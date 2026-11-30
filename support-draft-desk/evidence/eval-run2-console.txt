@@ -1,0 +1,6 @@
+Acceptance key seal verified: be591288561343125d208d631eb296a84efcc933a91be26997fb774fc53cea01
+Evaluating inputs fixtures/emails.jsonl against key answer-key/emails.jsonl
+Calibration (live Jev): 12/12 passed; thresholds unchanged.
+Rules-only: 20/20 passed (routes 20/20, draft FAQs 6/6, labels 20/20)
+Jev-only (no code vetoes): 20/20 passed (routes 20/20, draft FAQs 6/6, labels 20/20)
+Shipped pipeline (code vetoes + Jev): 20/20 passed (routes 20/20, draft FAQs 6/6, labels 20/20, Jev calls 18, spend $0.001656)

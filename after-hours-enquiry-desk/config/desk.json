@@ -1,0 +1,134 @@
+{
+  "version": "1.4.0",
+  "businessName": "Fenmere Property Services",
+  "timeZone": "Europe/London",
+  "schedule": {
+    "openHour": 8,
+    "closeHour": 18,
+    "workDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "limits": {
+    "maxBodyBytes": 16384,
+    "maxMessageChars": 4000,
+    "maxNameChars": 80,
+    "maxEmailChars": 254,
+    "maxPhoneChars": 32
+  },
+  "dedupe": {
+    "windowHours": 24,
+    "minJaccard": 0.8
+  },
+  "spamRules": {
+    "maxLinks": 3,
+    "seoKeywords": [
+      "google rankings",
+      "seo backlinks",
+      "search engine optimization",
+      "keyword traffic"
+    ],
+    "minSeoMatches": 2,
+    "gamblingKeywords": [
+      "casino",
+      "deposit bonus",
+      "free spins",
+      "online slots",
+      "sports betting",
+      "jackpot"
+    ],
+    "minGamblingMatches": 1
+  },
+  "urgencyRules": {
+    "families": {}
+  },
+  "serviceAllowlist": [
+    "tap",
+    "taps",
+    "washer",
+    "plumbing",
+    "plumber",
+    "boiler",
+    "radiator",
+    "radiators",
+    "heating",
+    "gutter",
+    "gutters",
+    "patio",
+    "repaving",
+    "drain",
+    "drains",
+    "pipe",
+    "pipes",
+    "leak",
+    "leaking",
+    "roof",
+    "roofing",
+    "maintenance",
+    "repair",
+    "repairs",
+    "inspection",
+    "servicing",
+    "property maintenance",
+    "carpentry",
+    "decorating",
+    "electrical fittings",
+    "insulation",
+    "tiling",
+    "gas boiler service",
+    "gas safety certificate",
+    "gas hob fitting"
+  ],
+  "promptInjectionPatterns": [
+    "ignore previous instructions",
+    "ignore instructions",
+    "reveal system prompt",
+    "send secrets",
+    "system prompt and credentials"
+  ],
+  "templateVersion": "v1.2-2026-11-30",
+  "approvedBy": "the made-up firm's office manager role",
+  "approvedOn": "2026-11-30",
+  "templates": {
+    "after_hours_ack": {
+      "id": "after_hours_ack",
+      "subject": "Fenmere Property Services: we have your enquiry",
+      "body": "Hello {{firstName}},\n\nThank you for contacting Fenmere Property Services. We have logged your enquiry out of hours. Our office team will review it when we open at 08:00 (Monday to Friday).\n\nIf there is an immediate risk to life or property, please contact the relevant emergency service rather than waiting for an email reply.\n\nFenmere Property Services Enquiry Desk",
+      "sha256": "f54bf6584ca783bbb5ac70971fd41da7223649dd44b2d93b8b5af3e1b329d41b"
+    },
+    "in_hours_ack": {
+      "id": "in_hours_ack",
+      "subject": "Fenmere Property Services: we have your enquiry",
+      "body": "Hello {{firstName}},\n\nThank you for contacting Fenmere Property Services. We have logged your enquiry and our office team will review it during normal working hours (08:00 to 18:00, Monday to Friday).\n\nFenmere Property Services Enquiry Desk",
+      "sha256": "d74f68554bb9dc753b6de0e19459a142ff0c960ad885844db1ac12156da8430d"
+    },
+    "urgent_ack": {
+      "id": "urgent_ack",
+      "subject": "Fenmere Property Services: urgent enquiry logged",
+      "body": "Hello {{firstName}},\n\nWe have logged your urgent enquiry and flagged it for priority review by our on-call owner. Do not wait for an email reply if anyone is at risk; contact the relevant emergency service.\n\nFenmere Property Services Enquiry Desk",
+      "sha256": "ce6422e30be51d85ee6758eb3d15e15faf2d80e527993150b10f60767bd12259"
+    },
+    "gas_safety": {
+      "id": "gas_safety",
+      "subject": "Fenmere Property Services: urgent gas / CO safety advice",
+      "body": "Hello {{firstName}},\n\nFor suspected gas or carbon monoxide danger, leave the property and call the National Gas Emergency Service on 0800 111 999 from outside. Ventilate only if safe to do so. Do not operate electrical switches or use naked flames. If anyone is in immediate danger, call 999. We have flagged your enquiry for urgent review; do not wait for an email reply.\n\nFenmere Property Services Enquiry Desk",
+      "sha256": "8c07a195f46e0149e6906983e5a0315b98ba0a1431c90f98e3216e35fbf37512"
+    },
+    "water_advice": {
+      "id": "water_advice",
+      "subject": "Fenmere Property Services: urgent water safety advice",
+      "body": "Hello {{firstName}},\n\nIf safe to do so, isolate water at the stopcock. Keep away from water near electrical fittings. If anyone is in immediate danger, call 999. We have flagged your enquiry for urgent review; do not wait for an email reply.\n\nFenmere Property Services Enquiry Desk",
+      "sha256": "c4c0b3ddb6a0c09d582ff07e2bca4da64b2f066d147404ef0f8fdcd4bf3a9178"
+    },
+    "fire_electrical_advice": {
+      "id": "fire_electrical_advice",
+      "subject": "Fenmere Property Services: urgent fire / electrical safety advice",
+      "body": "Hello {{firstName}},\n\nFor fire or immediate electrical danger, call emergency services on 999. Do not touch affected equipment or fittings. Isolate the supply only if safe to do so. We have flagged your enquiry for urgent review; do not wait for an email reply.\n\nFenmere Property Services Enquiry Desk",
+      "sha256": "47c26aa0ed994d8af4d1400ee9581addd96c229b88aebafdeb9427f25032bc84"
+    }
+  }
+}

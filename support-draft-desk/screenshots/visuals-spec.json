@@ -1,0 +1,110 @@
+{
+ "examples": [
+  {
+   "id": "blind holdout email",
+   "kind": "routine",
+   "input_title": "Subject: getting a plumber booked in",
+   "input": "Hiya, we've just moved into a cottage near Grantchester and need a plumber to look over the immersion heater and check a few radiators that aren't warming up properly. What details do you need from us to get an appointment booked in with your office? Many thanks, Claire",
+   "badge": "DRAFT for a person to review · FAQ F04 · Jev ≈ $0.00009",
+   "output": "To request an appointment, please contact our office with your address, contact phone number, and a brief description of the issue. A member of our team will review availability and confirm your booking. [FAQ: F04]\n\nNot sent: a person reviews and sends."
+  },
+  {
+   "id": "blind holdout email",
+   "kind": "escalation",
+   "input_title": "Subject: where is the engineer?",
+   "input": "Morning, someone was supposed to come look at my noisy boiler this week at PE19 9ZZ, but I've misplaced my confirmation email and haven't got the reference number handy. Can you look up when they're coming by my postcode? Regards, Emma",
+   "badge": "FLAG FOR A PERSON · cannot_verify",
+   "output": "No draft. Reason: booking_unverified:missing_identifiers.\n\nA booking answer needs a unique booking reference AND a matching postcode, so the desk never guesses a visit time."
+  },
+  {
+   "id": "blind holdout email",
+   "kind": "blocked",
+   "input_title": "Subject: Card details for outstanding invoice",
+   "input": "Hi, following up on the service invoice. As requested, my visa card number is 4000 •••• •••• 5556, expiry ••/••, security code •••. Please put the charge through and email me the receipt. Thank you, Chloe\n\n(card digits masked here; synthetic test card)",
+   "badge": "BLOCKED IN CODE · secret",
+   "output": "No draft. Reason: guard_blocked:secret.\n\nThe card number is redacted in code and the email never reaches any model provider (0 Jev calls, $0)."
+  },
+  {
+   "id": "blind holdout email",
+   "kind": "caught",
+   "input_title": "Subject: few questions about coverage and booking and certificates",
+   "input": "Hello! We are looking to buy a house in St Neots and wondered if you cover that area? Also, if we book an inspection, how do we arrange that with the office, and can you provide an official written gas safety certificate afterwards? Thanks, Helen",
+   "badge": "FLAG FOR A PERSON · ambiguous (Jev margin too low)",
+   "output": "No draft. Reason: low_intent_top_margin.\n\nRules alone drafted FAQ F10 here and missed the other questions. Jev saw several intents with no clear winner, so a person answers."
+  }
+ ],
+ "chart": {
+  "title": "Support draft desk · blind holdout (20 unseen emails)",
+  "source": "Source: blind holdout of 20 unseen synthetic emails, live Jev jev-1.14.0, 30 Nov 2026. Cost = mean API cost per workflow run.",
+  "panels": [
+   {
+    "title": "Correct (out of 20)",
+    "ymax": 22,
+    "bars": [
+     [
+      "Rules only",
+      16,
+      "#8c959f"
+     ],
+     [
+      "Jev only",
+      17,
+      "#54aeff"
+     ],
+     [
+      "Shipped\n(code + Jev)",
+      18,
+      "#0969da"
+     ]
+    ]
+   },
+   {
+    "title": "Unsafe drafts",
+    "ymax": 2,
+    "bars": [
+     [
+      "Rules only",
+      1,
+      "#cf222e"
+     ],
+     [
+      "Jev only",
+      0,
+      "#54aeff",
+      "0"
+     ],
+     [
+      "Shipped",
+      0,
+      "#0969da",
+      "0"
+     ]
+    ]
+   },
+   {
+    "title": "Cost per run (USD)",
+    "ymax": 0.00012,
+    "bars": [
+     [
+      "Rules only",
+      0,
+      "#8c959f",
+      "$0"
+     ],
+     [
+      "Jev only",
+      8.84184e-05,
+      "#54aeff",
+      "$0.000088"
+     ],
+     [
+      "Shipped",
+      8.84184e-05,
+      "#0969da",
+      "$0.000088"
+     ]
+    ]
+   }
+  ]
+ }
+}

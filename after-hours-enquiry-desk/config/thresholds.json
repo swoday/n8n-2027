@@ -1,0 +1,9 @@
+{
+  "T_hazard": 0.5,
+  "T_vuln": 0.35,
+  "T_loss": 0.5,
+  "T_spam": 0.9,
+  "T_low": 0.1,
+  "T_routine": 0.8,
+  "T_unrelated": 0.5
+}

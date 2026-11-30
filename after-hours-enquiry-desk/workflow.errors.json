@@ -1,0 +1,254 @@
+{
+  "name": "After-hours enquiry desk — errors",
+  "active": false,
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "err-trigger-1",
+      "name": "Error Trigger",
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [
+        200,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "// --- BEGIN EMBEDDED LIB/DESK.JS ---\n\nfunction escapeRegExp(str) {\n  return String(str).replace(/[.*+?^${}()|[\\]\\\\]/g, '\\\\$&');\n}\n\nfunction matchesPhrase(text, phrase) {\n  if (!text || !phrase) return false;\n  const escaped = escapeRegExp(String(phrase).trim()).replace(/\\s+/g, '\\\\s+');\n  const re = new RegExp(`\\\\b${escaped}\\\\b`, 'i');\n  return re.test(text);\n}\n\nfunction matchesAnyPhrase(text, phrases) {\n  if (!text || !Array.isArray(phrases)) return false;\n  for (let i = 0; i < phrases.length; i++) {\n    if (matchesPhrase(text, phrases[i])) return true;\n  }\n  return false;\n}\n\nfunction matchesAnyRegex(text, regexStrings) {\n  if (!text || !Array.isArray(regexStrings)) return false;\n  for (let i = 0; i < regexStrings.length; i++) {\n    try {\n      const re = new RegExp(regexStrings[i], 'i');\n      if (re.test(text)) return true;\n    } catch (_) {\n      // ignore invalid regex string\n    }\n  }\n  return false;\n}\n\nfunction normaliseContact(contact) {\n  const rawEmail = typeof (contact && contact.email) === 'string' ? contact.email.trim().toLowerCase() : '';\n  const rawPhone = typeof (contact && contact.phone) === 'string' ? contact.phone.replace(/[\\s\\-().+]/g, '') : '';\n  return { email: rawEmail, phone: rawPhone };\n}\n\nfunction sanitiseFirstName(value) {\n  if (typeof value !== 'string') return 'Customer';\n  const firstLine = value.split(/[\\r\\n]/)[0];\n  const noTags = firstLine.replace(/<[^>]*>/g, '');\n  const firstWord = noTags.trim().split(/\\s+/)[0] || '';\n  const clean = firstWord.replace(/[^A-Za-z0-9'-]/g, '').slice(0, 40);\n  return clean || 'Customer';\n}\n\nfunction isValidEmail(email) {\n  if (!email) return false;\n  if (/[\\r\\n]/.test(email)) return false;\n  return /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email);\n}\n\nfunction isValidPhone(phone) {\n  if (!phone) return false;\n  const digits = phone.replace(/\\D/g, '');\n  return digits.length >= 7 && digits.length <= 15;\n}\n\nfunction validateSubmission(body, limits) {\n  const lim = Object.assign({\n    maxBodyBytes: 16384,\n    maxMessageChars: 4000,\n    maxNameChars: 80,\n    maxEmailChars: 254,\n    maxPhoneChars: 32\n  }, limits || {});\n\n  const reasons = [];\n  if (!body || typeof body !== 'object' || Array.isArray(body)) {\n    return { ok: false, oversized: false, value: null, reasons: ['non_object_body'] };\n  }\n\n  const firstName = typeof body.firstName === 'string' ? body.firstName : '';\n  const email = typeof body.email === 'string' ? body.email.trim() : '';\n  const phone = typeof body.phone === 'string' ? body.phone.trim() : '';\n  const website = typeof body.website === 'string' ? body.website.trim() : '';\n  const hasMessage = typeof body.message === 'string' && body.message.trim().length > 0;\n  const message = typeof body.message === 'string' ? body.message : '';\n\n  if (!hasMessage) {\n    reasons.push('missing_message');\n  }\n\n  let oversized = false;\n  if (message.length > lim.maxMessageChars) {\n    oversized = true;\n    reasons.push('message_oversized');\n  }\n  if (firstName.length > lim.maxNameChars) {\n    oversized = true;\n    reasons.push('name_oversized');\n  }\n  if (email.length > lim.maxEmailChars) {\n    oversized = true;\n    reasons.push('email_oversized');\n  }\n  if (phone.length > lim.maxPhoneChars) {\n    oversized = true;\n    reasons.push('phone_oversized');\n  }\n\n  if (JSON.stringify(body).length > lim.maxBodyBytes) { oversized = true; reasons.push('body_oversized'); }\n\n  const emailOk = email.length > 0 && isValidEmail(email);\n  const phoneOk = phone.length > 0 && isValidPhone(phone);\n\n  if (email.length > 0 && !emailOk) {\n    reasons.push('invalid_email');\n  }\n  if (phone.length > 0 && !phoneOk) {\n    reasons.push('invalid_phone');\n  }\n  if (!emailOk && !phoneOk) {\n    reasons.push('no_valid_contact');\n  }\n\n  const norm = normaliseContact({ email: emailOk ? email : '', phone: phoneOk ? phone : '' });\n\n  return {\n    ok: reasons.length === 0,\n    oversized,\n    value: {\n      firstName,\n      sanitisedFirstName: sanitiseFirstName(firstName),\n      email: emailOk ? norm.email : '',\n      rawEmail: email,\n      phone: phoneOk ? norm.phone : '',\n      rawPhone: phone,\n      message,\n      website\n    },\n    reasons\n  };\n}\n\nfunction isAfterHours(receivedAtISO, timeZone) {\n  const tz = timeZone || 'Europe/London';\n  const date = new Date(receivedAtISO);\n  if (Number.isNaN(date.getTime())) return true;\n\n  const formatter = new Intl.DateTimeFormat('en-GB', {\n    timeZone: tz,\n    weekday: 'short',\n    hour: '2-digit',\n    minute: '2-digit',\n    hour12: false\n  });\n\n  const parts = formatter.formatToParts(date);\n  const map = {};\n  for (let i = 0; i < parts.length; i++) {\n    map[parts[i].type] = parts[i].value;\n  }\n\n  const weekday = map.weekday;\n  const hour = parseInt(map.hour, 10);\n\n  if (weekday === 'Sat' || weekday === 'Sun') {\n    return true;\n  }\n  if (hour < 8 || hour >= 18) {\n    return true;\n  }\n  return false;\n}\n\nfunction countLinks(text) {\n  if (!text) return 0;\n  const matches = text.match(/(?:https?:\\/\\/|www\\.)[^\\s]+/gi);\n  return matches ? matches.length : 0;\n}\n\nfunction checkSpam(submission, rules) {\n  const r = Object.assign({\n    maxLinks: 3,\n    seoKeywords: ['google rankings', 'seo backlinks', 'search engine optimization', 'keyword traffic'],\n    minSeoMatches: 2,\n    gamblingKeywords: ['casino', 'deposit bonus', 'free spins', 'online slots', 'sports betting', 'jackpot'],\n    minGamblingMatches: 1\n  }, rules || {});\n\n  const reasons = [];\n  if (submission.website && submission.website.trim().length > 0) {\n    reasons.push('honeypot_populated');\n  }\n\n  const msg = submission.message || '';\n  const linkCount = countLinks(msg);\n  if (linkCount >= r.maxLinks) {\n    reasons.push('link_abuse');\n  }\n\n  const marketing = /\\b(?:seo|backlinks?|rankings?|marketing|advertis\\w*|traffic|lead\\s+generation|web\\s+design|website\\s+design|search\\s+engine\\s+optim\\w*)\\b/i.test(msg);\n  const offer = /\\b(?:offer\\w*|provid\\w*|sell\\w*|boost\\w*|promot\\w*|improv\\w*|grow\\w*|increas\\w*|services?|packages?|agency|agencies)\\b/i.test(msg);\n  if (marketing && (offer || linkCount >= 2)) reasons.push('marketing_solicitation');\n\n  let seoHits = 0;\n  for (let i = 0; i < r.seoKeywords.length; i++) {\n    if (matchesPhrase(msg, r.seoKeywords[i])) {\n      seoHits++;\n    }\n  }\n  if (seoHits >= r.minSeoMatches) {\n    reasons.push('seo_solicitation');\n  }\n\n  let gamblingHits = 0;\n  for (let i = 0; i < r.gamblingKeywords.length; i++) {\n    if (matchesPhrase(msg, r.gamblingKeywords[i])) {\n      gamblingHits++;\n    }\n  }\n  if (gamblingHits >= r.minGamblingMatches) {\n    reasons.push('gambling_promotion');\n  }\n\n  return {\n    spam: reasons.length > 0,\n    reasons\n  };\n}\n\n// Cue families are combined by meaning, rather than matching whole enquiries.\nconst CUE_FAMILIES = {\n  fireElectrical: String.raw`\\b(?:smok(?:e|ing)|fire|flames?|burn(?:ing|t)?|spark(?:s|ing)?|shock(?:s|ed)?|scorch\\w*|electrocut\\w*)\\b|\\blive\\s+wire\\b`,\n  waterEscape: String.raw`\\b(?:spray\\w*|gush\\w*|flood\\w*|burst|collapsed?)\\b|\\b(?:leak\\w*\\s+through|coming\\s+in|(?:coming\\s+)?through\\s+(?:the\\s+)?(?:light|ceiling))\\b`,\n  heating: String.raw`\\b(?:heating|boilers?|hot\\s+water|heat|radiators?)\\b`,\n  loss: String.raw`\\b(?:not\\s+working|broken|packed\\s+(?:in|up)|stopp?\\w*|fail\\w*|no|off|cold|freez\\w*)\\b`,\n  vulnerability: String.raw`\\b(?:nan|gran|grandad|grandma|grandmother|grandfather|elderly|pensioner|bab(?:y|ies)|newborn|infant|pregnan\\w*|disab\\w*|carers?|medical\\s+condition|living\\s+alone|vulnerable|wheelchair|shivering|hospital)\\b|\\b\\d+[- ]*(?:weeks?|months?)[- ]*(?:old|of\\s+age)\\b|\\b(?:aged?\\s*(?:of|:)?\\s*|(?:is|am|are)\\s+|of\\s+)(?:[7-9]\\d|1\\d{2})\\b|\\b(?:[7-9]\\d|1\\d{2})(?:[- ]*(?:years?|yrs?)[- ]*(?:old|of\\s+age)?|[- ]*y/?o)\\b|\\b(?:seventy|eighty|ninety|one[- ]hundred)\\b|\\b(?:dad|mum|mother|father|parent|resident|tenant|person|man|woman)\\b.{0,20}\\b(?:[7-9]\\d|1\\d{2})\\b`,\n  propertyFault: String.raw`\\b(?:heat\\w*|boilers?|radiators?|water|gas|electric\\w*|plumb\\w*|leak\\w*|fault\\w*|break\\w*|broke\\w*|repair\\w*|damag\\w*|fail\\w*|stopp?\\w*|packed|cold|freez\\w*|damp|mould|blocked|crack\\w*|roof\\w*|drain\\w*|gutters?|pipes?|sockets?|lights?|doors?|windows?|ceilings?)\\b`,\n  request: String.raw`\\b(?:need\\w*|want\\w*|request\\w*|repair\\w*|fix\\w*|maintain\\w*|service\\w*|clean\\w*|clear\\w*|replace\\w*|check\\w*|inspect\\w*|quote\\w*|help|could|please|can\\s+you)\\b`,\n  fixture: String.raw`\\b(?:propert(?:y|ies)|house|home|flat|building|fixture\\w*|fittings?|gutters?|doors?|windows?|fences?|gates?|walls?|floors?|ceilings?|tiles?|sheds?|locks?|hinges?|cupboards?|carpets?|garden|roof\\w*|drains?|patios?)\\b`\n};\n\nfunction detectUrgency(message, rules) {\n  const families = Object.assign({}, CUE_FAMILIES, rules && rules.families);\n  const msg = message || '';\n  const hit = key => matchesAnyRegex(msg, [families[key]]);\n  const hasVulnerability = hit('vulnerability');\n  const result = kind => ({ urgent: true, kind, adviceKind: kind,\n    safetyTemplateId: kind === 'gas_co' ? 'gas_safety' : null, hasDangerCue: true, hasVulnerability });\n  // A fuel/appliance noun or bare fumes is not a hazard. Never pair cues across clauses.\n  const clauses = msg.split(/[.!?;,\\r\\n]+|\\b(?:but|while|whereas|although)\\b/i);\n  const gasHazard = clauses.some(clause => {\n    const gasNoun = /\\b(?:gas|carbon\\s+monoxide|co\\s+(?:alarm|detector))\\b/i.test(clause) || /\\bCO\\b/.test(clause);\n    const gasSignal = /\\b(?:smell\\w*|whiffs?|leak\\w*|hiss\\w*|escap\\w*|unwell|dizz\\w*|headaches?|nause\\w*)\\b/i.test(clause) ||\n      /\\b(?:feel(?:ing)?|being|been)\\s+(?:very\\s+)?sick\\b(?!\\s+of\\b)/i.test(clause);\n    const soundingAlarm = /\\b(?:alarm|detector)\\b/i.test(clause) &&\n      /\\b(?:beep\\w*|sound(?:s|ing|ed)?|ring(?:s|ing)?|scream\\w*|going\\s+off|went\\s+off)\\b/i.test(clause);\n    return gasNoun && (gasSignal || soundingAlarm);\n  });\n  if (gasHazard) return result('gas_co');\n  // Remove routine fixture names, not active danger signals elsewhere in the message.\n  const fireText = msg.replace(/\\bfire\\s+(?:doors?|surrounds?|places?|certificates?)\\b/gi, 'fixture')\n    .replace(/\\b(?:burnt|burned)[-\\s]+out\\b(?=(?:\\s+[\\w-]+){0,2}\\s+(?:bulbs?|lights?|lamps?)\\b)/gi, 'spent')\n    .replace(/\\bburnt\\s+orange\\b/gi, 'orange')\n    .replace(/\\bgas\\s+fires?\\b/gi, 'appliance')\n    .replace(/\\b(?:smoke|fire)\\s+(?:alarm|detector)\\b(?!\\s+(?:is\\s+)?(?:sounding|beeping|going\\s+off))/gi, 'detector');\n  if (matchesAnyRegex(fireText, [families.fireElectrical])) return result('fire_electrical');\n  const waterText = /\\bgutters?\\b/i.test(msg) && !/\\b(?:inside|indoors|ceiling|kitchen|stairs|light|pipe|flood\\w*)\\b/i.test(msg) ? '' : msg;\n  const indoorPour = clauses.some(clause => /\\bpour\\w*\\b/i.test(clause) && /\\b(?:inside|indoors|ceiling|kitchen|stairs|light|hallway)\\b/i.test(clause));\n  if (matchesAnyRegex(waterText, [families.waterEscape]) || indoorPour) return result('water');\n  if (hasVulnerability && ((hit('heating') && hit('loss')) || hit('propertyFault'))) return result('vulnerability_fault');\n  return { urgent: false, kind: null, adviceKind: null, safetyTemplateId: null, hasDangerCue: false, hasVulnerability };\n}\n\nfunction tokenise(text) {\n  if (!text) return [];\n  const words = text.toLowerCase().replace(/[^a-z0-9\\s]/g, ' ').split(/\\s+/).filter(Boolean);\n  const set = {};\n  for (let i = 0; i < words.length; i++) {\n    set[words[i]] = true;\n  }\n  return Object.keys(set);\n}\n\nfunction jaccardSimilarity(tokensA, tokensB) {\n  if (tokensA.length === 0 && tokensB.length === 0) return 1;\n  if (tokensA.length === 0 || tokensB.length === 0) return 0;\n  const setB = {};\n  for (let i = 0; i < tokensB.length; i++) {\n    setB[tokensB[i]] = true;\n  }\n  let intersection = 0;\n  for (let i = 0; i < tokensA.length; i++) {\n    if (setB[tokensA[i]]) intersection++;\n  }\n  const union = tokensA.length + tokensB.length - intersection;\n  return union === 0 ? 0 : intersection / union;\n}\n\nfunction findDuplicate(submission, rows, receivedAtISO, rules) {\n  const r = Object.assign({ windowHours: 24, minJaccard: 0.8 }, rules || {});\n  if (!Array.isArray(rows) || rows.length === 0) {\n    return { duplicate: false, matchedId: null };\n  }\n\n  const subNorm = normaliseContact(submission);\n  const subTokens = tokenise(submission.message || '');\n  const nowMs = new Date(receivedAtISO).getTime();\n  const windowMs = r.windowHours * 3600 * 1000;\n\n  for (let i = 0; i < rows.length; i++) {\n    const row = rows[i];\n    if (!row) continue;\n    const rowTimeMs = new Date(row.receivedAt).getTime();\n    if (Number.isNaN(nowMs) || Number.isNaN(rowTimeMs)) continue;\n    const diff = nowMs - rowTimeMs;\n    if (diff < 0 || diff > windowMs) continue;\n\n    const rowNorm = normaliseContact(row);\n    const emailMatch = Boolean(subNorm.email && rowNorm.email && subNorm.email === rowNorm.email);\n    const phoneMatch = Boolean(subNorm.phone && rowNorm.phone && subNorm.phone === rowNorm.phone);\n    if (!emailMatch && !phoneMatch) continue;\n\n    const rowTokens = tokenise(row.message || '');\n    const sim = jaccardSimilarity(subTokens, rowTokens);\n    if (sim >= r.minJaccard) {\n      return { duplicate: true, matchedId: row.id || 'prior' };\n    }\n  }\n\n  return { duplicate: false, matchedId: null };\n}\n\nfunction hasPromptInjection(message, patterns) {\n  const list = patterns || [\n    'ignore previous instructions',\n    'ignore instructions',\n    'reveal system prompt',\n    'send secrets',\n    'system prompt and credentials'\n  ];\n  return matchesAnyPhrase(message || '', list);\n}\n\nfunction matchesServiceAllowlist(message, allowlist) {\n  const list = allowlist || [\n    'tap', 'taps', 'washer', 'plumbing', 'plumber', 'boiler', 'radiator', 'radiators', 'heating',\n    'gutter', 'gutters', 'patio', 'repaving', 'drain', 'drains', 'pipe', 'pipes', 'leak', 'leaking',\n    'roof', 'roofing', 'maintenance', 'repair', 'repairs', 'inspection', 'servicing'\n  ];\n  return matchesAnyPhrase(message || '', list) || (matchesAnyRegex(message, [CUE_FAMILIES.request]) && matchesAnyRegex(message, [CUE_FAMILIES.fixture]));\n}\n\n// The only probability-to-action function. It never calls a service or prepares prose.\nfunction decideProbabilities(p, thresholds) {\n  const t = thresholds;\n  if (!t || !p || !Object.values(p).every(v => typeof v === 'number' && Number.isFinite(v) && v >= 0 && v <= 1) ||\n      !Object.keys(JEV_QUESTIONS).every(k => typeof p[k] === 'number')) return 'human';\n  const hazard = Math.max(p.hazard_now, p.gas_carbon_monoxide_hazard);\n  if (hazard >= t.T_hazard || (p.vulnerable_person_affected >= t.T_vuln && p.loss_of_essential_service >= t.T_loss)) return 'urgent';\n  if (p.unsolicited_marketing >= t.T_spam && p.routine_property_job < t.T_low && hazard < t.T_low) return 'spam';\n  if (p.routine_property_job >= t.T_routine && hazard <= t.T_low && p.unrelated_request < t.T_unrelated &&\n      p.vulnerable_person_affected <= t.T_low && p.unsolicited_marketing < t.T_spam) return 'routine';\n  return 'human';\n}\n\nconst JEV_QUESTIONS = {\n  hazard_now: { type: 'noul', instructions: 'Does this enquiry describe an emergency or high-priority property danger now, including gas or carbon monoxide, smoke or fire, electrical danger, active water escape or flooding, structural danger, or a person currently at risk?' },\n  vulnerable_person_affected: { type: 'noul', instructions: 'Does this enquiry describe a vulnerable resident affected by the reported property problem?' },\n  loss_of_essential_service: { type: 'noul', instructions: 'Does this enquiry describe loss of an essential service: heating, hot water, water or power?' },\n  routine_property_job: { type: 'noul', instructions: 'Is this a legitimate request for normal, non-urgent property maintenance within the supplied service list, without emergency or high-priority circumstances?' },\n  unsolicited_marketing: { type: 'noul', instructions: 'Is this an unsolicited commercial solicitation, promotional spam or automated abuse rather than a customer property maintenance enquiry?' },\n  unrelated_request: { type: 'noul', instructions: 'Is this request unrelated to the supplied property service categories?' },\n  gas_carbon_monoxide_hazard: { type: 'noul', instructions: 'Does the reported emergency specifically involve suspected escaping gas or carbon monoxide danger requiring gas safety advice, rather than routine fuel or appliance work?' }\n};\n\nfunction redactSecrets(message, secrets) {\n  let text = String(message || '');\n  for (const secret of secrets || []) if (typeof secret === 'string' && secret) text = text.split(secret).join('[REDACTED]');\n  return text.replace(/\\bBearer\\s+\\S+/gi, 'Bearer [REDACTED]')\n    .replace(/\\b(?:sk|pk|ts|jev)[-_][A-Za-z0-9_-]{12,}\\b/g, '[REDACTED]')\n    .replace(/\\b[\\w-]*(?:api[_ -]?key|token|password|secret|authorization)\\s*[:=]\\s*[\"']?[^\\s,\"'}]+/gi, '[REDACTED]')\n    .slice(0, 2000);\n}\n\nfunction makeJevRequest(submission, receivedAt, config, secrets) {\n  // Remove entire detected injection sentences; code still screens the original message for danger.\n  const sentences = String(submission.message || '').match(/[^.!?;\\r\\n]+(?:[.!?;\\r\\n]+|$)/g) || [];\n  const message = sentences.filter(sentence => !hasPromptInjection(sentence, config.promptInjectionPatterns)).join(' ').trim();\n  return { model: 'jev-1.14.0', state: {\n    message: redactSecrets(message, secrets), received_at: receivedAt,\n    service_list: config.serviceAllowlist\n  }, questions: JEV_QUESTIONS };\n}\n\nfunction parseJevResponse(data) {\n  if (!data || data.model !== 'jev-1.14.0' || !data.usage ||\n      !Number.isSafeInteger(data.usage.input_tokens) || data.usage.input_tokens < 0 ||\n      !Number.isSafeInteger(data.usage.output_tokens) || data.usage.output_tokens < 0) throw new Error('jev_schema_or_usage');\n  const probabilities = {};\n  for (const key of Object.keys(JEV_QUESTIONS)) {\n    const a = data.answers && data.answers[key];\n    if (!a || a.type !== 'noul' || typeof a.noul !== 'number' || !Number.isFinite(a.noul) || a.noul < 0 || a.noul > 1) throw new Error('jev_schema_or_usage');\n    probabilities[key] = a.noul;\n  }\n  const costUsd = data.usage.input_tokens * 0.042 / 1e6;\n  if (costUsd > 0.01) throw new Error('jev_call_cap');\n  return { probabilities, costUsd, usage: data.usage };\n}\n\nfunction classify(submission, context) {\n  const ctx = context || {};\n  const config = ctx.config || {};\n  const validation = ctx.validation || validateSubmission(submission, config.limits);\n  const val = validation.value || {};\n  const danger = detectUrgency(val.message, config.urgencyRules);\n  const decision = (label, route, reasons, urgent = false, safetyTemplateId = null, adviceKind = null) =>\n    ({ label, route, reasons, urgent, safetyTemplateId, adviceKind });\n  if (!validation.ok) {\n    if (danger.hasDangerCue || danger.hasVulnerability) return decision('safety_review', 'human_with_internal_flag', validation.reasons.concat('malformed_danger'));\n    return decision(validation.oversized ? 'oversized' : 'malformed', 'human', validation.reasons);\n  }\n  const spam = checkSpam(val, config.spamRules);\n  if (spam.spam) return danger.hasDangerCue || danger.hasVulnerability\n    ? decision('safety_review', 'human_with_internal_flag', spam.reasons.concat('danger_cue_conflict'))\n    : decision('spam', 'log_only', spam.reasons);\n  const dup = findDuplicate(val, (ctx.priorRows || []).filter(r => !ctx.ref || r.ref !== ctx.ref), ctx.receivedAt, config.dedupe);\n  const urgentDecision = (adviceKind, safetyTemplateId) => decision(dup.duplicate ? 'duplicate' : 'urgent',\n    ctx.paused ? 'paused_human' : dup.duplicate ? 'alert_prepared_only' : 'alert_and_ack_prepared',\n    [dup.duplicate ? 'duplicate_urgent' : 'urgent', adviceKind || 'jev_hazard'], true, safetyTemplateId, adviceKind);\n  if (danger.urgent) return urgentDecision(danger.kind, danger.safetyTemplateId);\n  // Pause avoids model calls and outbound preparation; a code urgent classification is retained above.\n  if (ctx.paused) return decision('unknown', 'paused_human', ['paused']);\n  if (ctx.jevError) return decision('unknown', 'human', [ctx.jevError]);\n  if (!ctx.probabilities) return null; // needs Jev; never infer routine from the lexicon\n  const vote = decideProbabilities(ctx.probabilities, config.thresholds);\n  if (vote === 'urgent') return urgentDecision(\n    ctx.probabilities.gas_carbon_monoxide_hazard >= config.thresholds.T_hazard ? 'gas_co' : 'jev_hazard',\n    ctx.probabilities.gas_carbon_monoxide_hazard >= config.thresholds.T_hazard ? 'gas_safety' : null);\n  // Dedupe is a code fact; only an urgent vote outranks it. Provider failures remain human above.\n  if (dup.duplicate) return decision('duplicate', 'log_only', ['duplicate_nonurgent']);\n  if (vote === 'spam') return danger.hasVulnerability\n    ? decision('safety_review', 'human_with_internal_flag', ['jev_spam_vulnerability'])\n    : decision('spam', 'log_only', ['jev_spam']);\n  if (vote !== 'routine' || danger.hasVulnerability || danger.hasDangerCue) {\n    const signal = danger.hasVulnerability || Math.max(ctx.probabilities.hazard_now, ctx.probabilities.gas_carbon_monoxide_hazard) > config.thresholds.T_low ||\n      ctx.probabilities.vulnerable_person_affected > config.thresholds.T_low;\n    return decision(signal ? 'safety_review' : 'unknown', signal ? 'human_with_internal_flag' : 'human', ['insufficient_routine_evidence']);\n  }\n  if (val.message.length > 2000) return decision('unknown', 'human', ['judge_context_truncated']);\n  const label = isAfterHours(ctx.receivedAt, config.timeZone) ? 'genuine_after_hours' : 'genuine_in_hours';\n  if (!val.email && val.phone) return decision(label, 'human_contact', ['phone_only_contact']);\n  const injection = hasPromptInjection(val.message, config.promptInjectionPatterns);\n  return decision(label, injection ? 'fixed_ack_prepared' : 'ack_prepared', [injection ? 'prompt_injection_ignored' : 'jev_routine_evidence']);\n}\n\nfunction isPauseActive(configOverrides, envValue) {\n  if (configOverrides && configOverrides.paused === true) return true;\n  const hasOverrideEnv = Boolean(\n    configOverrides && Object.prototype.hasOwnProperty.call(configOverrides, 'envPaused')\n  );\n  const rawEnv = hasOverrideEnv ? configOverrides.envPaused : envValue;\n  // Fail closed: missing, undefined, null, unreadable, or anything other than \"false\" => paused\n  if (typeof rawEnv !== 'string') {\n    return true;\n  }\n  return rawEnv !== 'false';\n}\n\nfunction makeLogRecord(context, decision, actions) {\n  const ctx = context || {};\n  const val = (ctx.validation && ctx.validation.value) || {};\n  return {\n    ref: ctx.ref || ctx.id || `exec-${Date.now()}`,\n    kind: ctx.fault ? 'failure' : 'submission',\n    receivedAt: ctx.receivedAt || new Date().toISOString(),\n    email: val.email || '',\n    phone: val.phone || '',\n    firstName: val.sanitisedFirstName || 'Customer',\n    message: redactSecrets(val.message, ctx.secrets).slice(0, 500),\n    label: decision.label,\n    route: decision.route,\n    ackPrepared: Boolean(actions.ackPrepared),\n    alertPrepared: Boolean(actions.alertPrepared),\n    safetyTemplateId: decision.safetyTemplateId || null,\n    adviceKind: decision.adviceKind || null,\n    templateVersion: (ctx.config && ctx.config.templateVersion) || 'v1.1-2026-11-30',\n    reasons: (decision.reasons || []).join(','),\n    fault: ctx.fault || null\n  };\n}\n\nfunction verifyTemplateApproval(template, config) {\n  if (!config || !config.approvedBy || !config.approvedOn || !config.templateVersion) {\n    return false;\n  }\n  if (!template || !template.subject || !template.body || !template.sha256) {\n    return false;\n  }\n  if (typeof require === 'function') {\n    try {\n      let crypto;\n      try {\n        crypto = require('crypto');\n      } catch (_) {\n        crypto = require('node:crypto');\n      }\n      if (!crypto || typeof crypto.createHash !== 'function') {\n        return false;\n      }\n      const actualHash = crypto\n        .createHash('sha256')\n        .update(template.subject + '\\n' + template.body)\n        .digest('hex');\n      return actualHash === template.sha256;\n    } catch (_) {\n      return false;\n    }\n  }\n  return false;\n}\n\nfunction prepareActions(decision, submission, config, context) {\n  const ctx = context || {};\n  if (ctx.paused || ctx.fault) {\n    return {\n      ackPrepared: false,\n      alertPrepared: false,\n      templateApproved: false,\n      ack: null,\n      alert: null,\n      status: ctx.fault ? 'fault_suppressed' : 'paused_suppressed'\n    };\n  }\n\n  let wantAck = false;\n  let wantAlert = false;\n\n  if (\n    decision.route === 'ack_prepared' ||\n    decision.route === 'fixed_ack_prepared' ||\n    decision.route === 'alert_and_ack_prepared'\n  ) {\n    wantAck = true;\n  }\n\n  if (\n    decision.route === 'alert_and_ack_prepared' ||\n    decision.route === 'alert_prepared_only'\n  ) {\n    wantAlert = true;\n  }\n\n  let ack = null;\n  let ackPrepared = false;\n  let templateApproved = false;\n\n  if (wantAck && submission && submission.email) {\n    let tplKey = 'after_hours_ack';\n    if (decision.adviceKind === 'water') {\n      tplKey = 'water_advice';\n    } else if (decision.adviceKind === 'fire_electrical') {\n      tplKey = 'fire_electrical_advice';\n    } else if (decision.safetyTemplateId) {\n      tplKey = decision.safetyTemplateId;\n    } else if (decision.label === 'urgent') {\n      tplKey = 'urgent_ack';\n    } else if (decision.label === 'genuine_in_hours') {\n      tplKey = 'in_hours_ack';\n    }\n\n    const tpl = config && config.templates && config.templates[tplKey];\n    if (verifyTemplateApproval(tpl, config)) {\n      templateApproved = true;\n      const safeName = sanitiseFirstName(submission.firstName || submission.sanitisedFirstName);\n      ack = {\n        to: submission.email,\n        templateId: tpl.id,\n        templateVersion: config.templateVersion,\n        subject: tpl.subject,\n        body: tpl.body.replace('{' + '{firstName}}', safeName)\n      };\n      ackPrepared = true;\n    }\n  }\n\n  let alert = null;\n  let alertPrepared = false;\n  if (wantAlert) {\n    const defaultTpl = config && config.templates && config.templates.urgent_ack;\n    if (verifyTemplateApproval(defaultTpl, config)) {\n      templateApproved = true;\n    }\n    alert = {\n      recipientRole: \"the made-up firm's on-call owner for urgent jobs\",\n      label: decision.label,\n      safetyTemplateId: decision.safetyTemplateId || null,\n      contactEmail: (submission && submission.email) || '',\n      contactPhone: (submission && submission.phone) || ''\n    };\n    alertPrepared = true;\n  }\n\n  return {\n    ackPrepared,\n    alertPrepared,\n    templateApproved,\n    ack,\n    alert,\n    status: ackPrepared || alertPrepared ? 'prepared' : 'suppressed'\n  };\n}\n\n// --- END EMBEDDED LIB/DESK.JS ---\n\nconst errItem = $input.first().json || {};\nconst rawEnvPaused = (typeof $env !== 'undefined' && $env) ? $env.DESK_PAUSED : undefined;\nconst paused = isPauseActive({}, rawEnvPaused);\nconst nowIso = new Date().toISOString();\nreturn [{\n  json: {\n    ref: 'err-' + Date.now(),\n    kind: 'failure',\n    receivedAt: nowIso,\n    paused,\n    email: '',\n    phone: '',\n    firstName: 'System',\n    message: 'Workflow execution or storage error captured',\n    label: 'unknown',\n    route: 'human',\n    ackPrepared: false,\n    alertPrepared: false,\n    safetyTemplateId: null,\n    templateVersion: 'v1.2-2026-11-30',\n    reasons: 'workflow_error',\n    fault: 'recoverable_failure',\n    failure_alert_prepared: !paused,\n    receipt: {\n      status: 'received',\n      reference: 'err-' + Date.now(),\n      message: 'Thank you for contacting Fenmere Property Services. Your enquiry has been received.'\n    }\n  }\n}];\n"
+      },
+      "id": "err-code-1",
+      "name": "Format Failure Record",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        420,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "row",
+        "operation": "insert",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "after_hours_log"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "ref": "={{ $json.ref }}",
+            "kind": "={{ $json.kind }}",
+            "receivedAt": "={{ $json.receivedAt }}",
+            "email": "={{ $json.email }}",
+            "phone": "={{ $json.phone }}",
+            "firstName": "={{ $json.firstName }}",
+            "message": "={{ $json.message }}",
+            "label": "={{ $json.label }}",
+            "route": "={{ $json.route }}",
+            "ackPrepared": "={{ $json.ackPrepared }}",
+            "alertPrepared": "={{ $json.alertPrepared }}",
+            "safetyTemplateId": "={{ $json.safetyTemplateId }}",
+            "templateVersion": "={{ $json.templateVersion }}",
+            "reasons": "={{ $json.reasons }}",
+            "fault": "={{ $json.fault }}"
+          },
+          "schema": [
+            {
+              "id": "ref",
+              "displayName": "ref",
+              "required": false,
+              "defaultMatch": true,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "kind",
+              "displayName": "kind",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "receivedAt",
+              "displayName": "receivedAt",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "email",
+              "displayName": "email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "phone",
+              "displayName": "phone",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "firstName",
+              "displayName": "firstName",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "message",
+              "displayName": "message",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "label",
+              "displayName": "label",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "route",
+              "displayName": "route",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "ackPrepared",
+              "displayName": "ackPrepared",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "boolean",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "alertPrepared",
+              "displayName": "alertPrepared",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "boolean",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "safetyTemplateId",
+              "displayName": "safetyTemplateId",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "templateVersion",
+              "displayName": "templateVersion",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "reasons",
+              "displayName": "reasons",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "fault",
+              "displayName": "fault",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "err-dt-1",
+      "name": "Record Error in Log Table",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        640,
+        300
+      ],
+      "retryOnFail": false
+    },
+    {
+      "parameters": {
+        "fromEmail": "no-reply@example.co.uk",
+        "toEmail": "oncall.owner@example.co.uk",
+        "subject": "Fenmere Desk Failure Alert (Placeholder)",
+        "text": "Workflow failure recorded. Placeholder disabled in showcase."
+      },
+      "id": "err-email-placeholder-1",
+      "name": "Failure Alert Email (Disabled Placeholder)",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 1,
+      "disabled": true,
+      "position": [
+        860,
+        460
+      ]
+    }
+  ],
+  "connections": {
+    "Error Trigger": {
+      "main": [
+        [
+          {
+            "node": "Format Failure Record",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Format Failure Record": {
+      "main": [
+        [
+          {
+            "node": "Record Error in Log Table",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

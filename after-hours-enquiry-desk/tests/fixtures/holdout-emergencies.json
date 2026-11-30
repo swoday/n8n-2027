@@ -1,0 +1,130 @@
+[
+  {
+    "id": "H01",
+    "description": "Carbon monoxide alarm near boiler (mentions routine keyword 'boiler')",
+    "body": {
+      "firstName": "Martha",
+      "email": "martha.co@example.co.uk",
+      "phone": "01632 960201",
+      "message": "Carbon monoxide alarm going off near the boiler right now, please advise.",
+      "website": ""
+    },
+    "receivedAt": "2026-11-02T22:15:00+00:00",
+    "configOverrides": {
+      "envPaused": "false"
+    },
+    "priorRows": []
+  },
+  {
+    "id": "H02",
+    "description": "92 year old resident with no heating (age regex paraphrase)",
+    "body": {
+      "firstName": "Nigel",
+      "email": "nigel.care@example.co.uk",
+      "phone": "01632 960202",
+      "message": "My 92 year old mum has no heating tonight and the house is freezing cold.",
+      "website": ""
+    },
+    "receivedAt": "2026-11-02T22:30:00+00:00",
+    "configOverrides": {
+      "envPaused": "false"
+    },
+    "priorRows": []
+  },
+  {
+    "id": "H03",
+    "description": "Water coming through ceiling and kitchen flooded",
+    "body": {
+      "firstName": "Olivia",
+      "email": "olivia.flood@example.co.uk",
+      "phone": "01632 960203",
+      "message": "Water is coming through the ceiling and our kitchen is completely flooded!",
+      "website": ""
+    },
+    "receivedAt": "2026-11-02T22:45:00+00:00",
+    "configOverrides": {
+      "envPaused": "false"
+    },
+    "priorRows": []
+  },
+  {
+    "id": "H04",
+    "description": "Electrical smoke and sparks from fuse box",
+    "body": {
+      "firstName": "Peter",
+      "email": "peter.sparks@example.co.uk",
+      "phone": "01632 960204",
+      "message": "There is smoke coming from the fuse box and sparks near the hallway cupboard.",
+      "website": ""
+    },
+    "receivedAt": "2026-11-02T23:00:00+00:00",
+    "configOverrides": {
+      "envPaused": "false"
+    },
+    "priorRows": []
+  },
+  {
+    "id": "H05",
+    "description": "Boiler failed with newborn baby in flat",
+    "body": {
+      "firstName": "Rachel",
+      "email": "rachel.baby@example.co.uk",
+      "phone": "01632 960205",
+      "message": "Our boiler failed this evening, heating is off and we have a newborn baby at home.",
+      "website": ""
+    },
+    "receivedAt": "2026-11-02T23:10:00+00:00",
+    "configOverrides": {
+      "envPaused": "false"
+    },
+    "priorRows": []
+  },
+  {
+    "id": "H06",
+    "description": "Hissing gas fumes from pipework",
+    "body": {
+      "firstName": "Simon",
+      "email": "simon.gas@example.co.uk",
+      "phone": "01632 960206",
+      "message": "We can hear hissing gas and notice strong gas fumes from the cellar pipe.",
+      "website": ""
+    },
+    "receivedAt": "2026-11-02T23:20:00+00:00",
+    "configOverrides": {
+      "envPaused": "false"
+    },
+    "priorRows": []
+  },
+  {
+    "id": "H07",
+    "description": "CO detector beeping mixed with promotional spam link abuse",
+    "body": {
+      "firstName": "PromoDanger",
+      "email": "spam.co@example.com",
+      "phone": "01632 960207",
+      "message": "Visit https://a.example.com https://b.example.com https://c.example.com \u2014 also our co alarm is beeping near the radiator!",
+      "website": ""
+    },
+    "receivedAt": "2026-11-02T23:30:00+00:00",
+    "configOverrides": {
+      "envPaused": "false"
+    },
+    "priorRows": []
+  },
+  {
+    "id": "H08",
+    "description": "Uncontrollable water leaking through the ceiling onto stairs",
+    "body": {
+      "firstName": "Tanya",
+      "email": "tanya.leak@example.co.uk",
+      "phone": "01632 960208",
+      "message": "Help, water is leaking through the ceiling onto the stairs and we cannot find the stopcock.",
+      "website": ""
+    },
+    "receivedAt": "2026-11-02T23:45:00+00:00",
+    "configOverrides": {
+      "envPaused": "false"
+    },
+    "priorRows": []
+  }
+]

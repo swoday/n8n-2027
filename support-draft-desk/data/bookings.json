@@ -1,0 +1,62 @@
+[
+  {
+    "booking_ref": "ALD-1041",
+    "postcode": "CB4 9ZZ",
+    "status": "booked",
+    "booked_slot": "2026-12-04 AM"
+  },
+  {
+    "booking_ref": "ALD-1042",
+    "postcode": "CB2 1ZZ",
+    "status": "engineer_assigned",
+    "booked_slot": "2026-12-05 PM"
+  },
+  {
+    "booking_ref": "ALD-1043",
+    "postcode": "CB3 8XX",
+    "status": "booked",
+    "booked_slot": "2026-12-08 AM"
+  },
+  {
+    "booking_ref": "ALD-1044",
+    "postcode": "CB1 9ZZ",
+    "status": "engineer_assigned",
+    "booked_slot": "2026-12-02 AM"
+  },
+  {
+    "booking_ref": "ALD-1045",
+    "postcode": "CB5 7XX",
+    "status": "booked",
+    "booked_slot": "2026-12-09 AM"
+  },
+  {
+    "booking_ref": "ALD-1045",
+    "postcode": "CB5 7XX",
+    "status": "awaiting_parts",
+    "booked_slot": "2026-12-10 PM"
+  },
+  {
+    "booking_ref": "ALD-1046",
+    "postcode": "PE19 9ZZ",
+    "status": "completed",
+    "booked_slot": "2026-11-28 AM"
+  },
+  {
+    "booking_ref": "ALD-1047",
+    "postcode": "SG8 4XX",
+    "status": "awaiting_parts",
+    "booked_slot": null
+  },
+  {
+    "booking_ref": "ALD-1048",
+    "postcode": "CB24 9ZZ",
+    "status": "cancelled",
+    "booked_slot": null
+  },
+  {
+    "booking_ref": "ALD-1049",
+    "postcode": "CB22 5XX",
+    "status": "booked",
+    "booked_slot": "2026-12-11 PM"
+  }
+]

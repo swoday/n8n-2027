@@ -1,0 +1,134 @@
+[
+  {
+    "id": "F01",
+    "intent": "services",
+    "question_examples": [
+      "What plumbing services do you cover?",
+      "Can you fix leaking pipes and boiler issues?",
+      "Do you handle central heating repairs?"
+    ],
+    "answer": "Alderwick Plumbing & Heating provides general domestic plumbing, central heating maintenance, boiler servicing, radiator repairs, and emergency leak isolation across our service area.",
+    "version": "2026-11-30"
+  },
+  {
+    "id": "F02",
+    "intent": "coverage",
+    "question_examples": [
+      "Which areas do you cover?",
+      "Do you service homes in Cambridgeshire?",
+      "What is your coverage area?"
+    ],
+    "answer": "We cover Cambridge and the surrounding South Cambridgeshire villages, including Ely, Newmarket, and Royston. If you are unsure whether your property falls within our catchment, our office team can assist.",
+    "version": "2026-11-30"
+  },
+  {
+    "id": "F03",
+    "intent": "office contact",
+    "question_examples": [
+      "How should I contact the office?",
+      "What is your telephone number and email?",
+      "How do I get in touch with customer support?"
+    ],
+    "answer": "You can contact the Alderwick Plumbing & Heating office by telephone on 01632 960100 or by email at office@alderwick.example.co.uk. Our office team handles enquiries, updates, and non-emergency scheduling.",
+    "version": "2026-11-30"
+  },
+  {
+    "id": "F04",
+    "intent": "requesting a booking",
+    "question_examples": [
+      "How do I request an appointment?",
+      "Can I book an engineer visit?",
+      "What information is needed to book a service?"
+    ],
+    "answer": "To request an appointment, please contact our office with your address, contact phone number, and a brief description of the issue. A member of our team will review availability and confirm your booking.",
+    "version": "2026-11-30"
+  },
+  {
+    "id": "F05",
+    "intent": "visit preparation",
+    "question_examples": [
+      "What should I prepare before a visit?",
+      "What do I need to do before the plumber arrives?",
+      "How can I prepare for an engineer appointment?"
+    ],
+    "answer": "Before an engineer arrives, please ensure clear access to the stopcock, boiler, radiators, or fixtures needing inspection. Please clear any items or clutter around the working area and ensure paths and hallways are unobstructed.",
+    "version": "2026-11-30"
+  },
+  {
+    "id": "F06",
+    "intent": "access",
+    "question_examples": [
+      "What access requirements are needed for engineers?",
+      "Do I need to be home for the engineer?",
+      "Can someone else let the engineer in?"
+    ],
+    "answer": "An adult aged eighteen or older must be present at the property to admit our engineer and authorise access to work areas. If you arrange for a representative or neighbour to grant entry, please advise the office in advance.",
+    "version": "2026-11-30"
+  },
+  {
+    "id": "F07",
+    "intent": "parking information",
+    "question_examples": [
+      "What are your parking requirements?",
+      "Do you need a visitor permit to park?",
+      "Where will the engineer park their van?"
+    ],
+    "answer": "Our engineers drive marked service vans and require legal parking near the property. If your street requires a resident visitor permit, please arrange one in advance or notify our office of local parking restrictions.",
+    "version": "2026-11-30"
+  },
+  {
+    "id": "F08",
+    "intent": "pets",
+    "question_examples": [
+      "Should I keep pets away during the visit?",
+      "Do I need to lock up my dog when the plumber comes?",
+      "Are pets allowed in the room while work is done?"
+    ],
+    "answer": "For the safety of your animals and our engineers, please keep pets secured in a separate room away from the work areas, boiler, and external doors for the duration of the visit.",
+    "version": "2026-11-30"
+  },
+  {
+    "id": "F09",
+    "intent": "engineer identification",
+    "question_examples": [
+      "How will I know it is an Alderwick engineer?",
+      "Do your engineers carry identification?",
+      "How can I verify the plumber at my door?"
+    ],
+    "answer": "Every Alderwick Plumbing & Heating engineer arrives in a company-liveried vehicle and carries an official photographic identity badge, which you are welcome to inspect prior to granting entry.",
+    "version": "2026-11-30"
+  },
+  {
+    "id": "F10",
+    "intent": "document requests",
+    "question_examples": [
+      "Can I request a copy of my gas safety certificate?",
+      "How do I get an invoice or work receipt?",
+      "Can you email me the documentation for my service?"
+    ],
+    "answer": "To obtain copies of gas safety records, inspection certificates, or service invoices, please contact our office quoting your property address or booking reference, and our team will issue the documentation.",
+    "version": "2026-11-30"
+  },
+  {
+    "id": "F11",
+    "intent": "changing a booking request",
+    "question_examples": [
+      "How do I reschedule my appointment?",
+      "Can I change the date or time of my visit?",
+      "What is the process to alter a booking?"
+    ],
+    "answer": "If you need to reschedule or alter an existing booking request, please contact our office by phone or email as soon as possible with your booking reference so we can adjust our schedule accordingly.",
+    "version": "2026-11-30"
+  },
+  {
+    "id": "F12",
+    "intent": "booking-status explanation",
+    "question_examples": [
+      "How do I check the status of my booking?",
+      "What does my appointment status mean?",
+      "Can you explain my booking progress?"
+    ],
+    "answer": "We can confirm the current administrative status of an existing appointment when provided with a valid booking reference and matching property postcode. If an engineer has been assigned, your scheduled time window will be confirmed directly by the office.",
+    "version": "2026-11-30"
+  }
+]

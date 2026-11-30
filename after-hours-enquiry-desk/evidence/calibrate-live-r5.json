@@ -1,0 +1,18 @@
+{
+  "mode": "live",
+  "fixtureCount": 20,
+  "suggested": {
+    "thresholds": {
+      "T_hazard": 0.5,
+      "T_vuln": 0.35,
+      "T_loss": 0.5,
+      "T_routine": 0.8,
+      "T_low": 0.1,
+      "T_spam": 0.9,
+      "T_unrelated": 0.5
+    },
+    "weightedErrors": 3,
+    "distance": 0
+  },
+  "spentUsd": 0.000593712
+}

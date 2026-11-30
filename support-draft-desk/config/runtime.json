@@ -1,0 +1,16 @@
+{
+  "version": "2026-11-30",
+  "workflow_name": "Support draft desk",
+  "model": "jev-1.14.0",
+  "DRAFTING_ENABLED": false,
+  "price_per_input_token_usd": 4.2e-8,
+  "output_token_price_usd": 0,
+  "conservative_bytes_per_token": 3,
+  "max_usd_per_call": 0.01,
+  "max_cumulative_eval_usd": 0.25,
+  "max_input_chars": 4000,
+  "max_request_bytes": 24000,
+  "max_retries": 2,
+  "retry_status_codes": [429, 503, 529],
+  "timeout_ms": 15000
+}

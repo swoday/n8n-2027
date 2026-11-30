@@ -1,0 +1,5 @@
+Acceptance key seal verified: be591288561343125d208d631eb296a84efcc933a91be26997fb774fc53cea01
+Evaluating inputs ../_holdout/support-draft-desk/inputs.jsonl against key ../_holdout/support-draft-desk/key.jsonl
+Rules-only: 16/20 passed (routes 18/20, draft FAQs 7/8, labels 16/20)
+Jev-only (no code vetoes): 17/20 passed (routes 19/20, draft FAQs 7/8, labels 17/20)
+Shipped pipeline (code vetoes + Jev): 18/20 passed (routes 19/20, draft FAQs 7/8, labels 18/20, Jev calls 19, spend $0.001768)

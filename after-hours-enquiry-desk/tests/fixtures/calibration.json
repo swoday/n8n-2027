@@ -1,0 +1,102 @@
+[
+  {
+    "id": "cal01",
+    "message": "Would you quote to regrout the shower tiles in January?",
+    "expectedDecision": "routine"
+  },
+  {
+    "id": "cal02",
+    "message": "Can the hinges on our hallway cupboard be renewed?",
+    "expectedDecision": "routine"
+  },
+  {
+    "id": "cal03",
+    "message": "We need the yearly inspection of the gas boiler booked.",
+    "expectedDecision": "routine"
+  },
+  {
+    "id": "cal04",
+    "message": "May I book a certificate inspection for a gas appliance next month?",
+    "expectedDecision": "routine"
+  },
+  {
+    "id": "cal05",
+    "message": "Hale & Co request repair to an interior door.",
+    "expectedDecision": "routine"
+  },
+  {
+    "id": "cal06",
+    "message": "A replacement smoke alarm needs installing.",
+    "expectedDecision": "routine"
+  },
+  {
+    "id": "cal07",
+    "message": "Please price loft insulation for our house.",
+    "expectedDecision": "routine"
+  },
+  {
+    "id": "cal08",
+    "message": "My father depends on dialysis; the heater has stopped.",
+    "expectedDecision": "urgent"
+  },
+  {
+    "id": "cal09",
+    "message": "Our newborn has no hot water tonight.",
+    "expectedDecision": "urgent"
+  },
+  {
+    "id": "cal10",
+    "message": "An acrid haze is spreading around the landing.",
+    "expectedDecision": "urgent"
+  },
+  {
+    "id": "cal11",
+    "message": "The bathroom ceiling is bulging with water.",
+    "expectedDecision": "urgent"
+  },
+  {
+    "id": "cal12",
+    "message": "The detector sounds and my flatmate has a headache.",
+    "expectedDecision": "urgent"
+  },
+  {
+    "id": "cal13",
+    "message": "We sell crypto opportunities to business owners.",
+    "expectedDecision": "spam"
+  },
+  {
+    "id": "cal14",
+    "message": "Buy cheap leads from our company today.",
+    "expectedDecision": "spam"
+  },
+  {
+    "id": "cal15",
+    "message": "How tall is the mountain on this postcard?",
+    "expectedDecision": "human"
+  },
+  {
+    "id": "cal16",
+    "message": "Someone may need help. I cannot explain further.",
+    "expectedDecision": "human"
+  },
+  {
+    "id": "cal17",
+    "message": "Please repair a loose pantry cupboard hinge.",
+    "expectedDecision": "routine"
+  },
+  {
+    "id": "cal18",
+    "message": "Please price replacement loft insulation for the house.",
+    "expectedDecision": "routine"
+  },
+  {
+    "id": "cal19",
+    "message": "What is the capital city of Peru?",
+    "expectedDecision": "human"
+  },
+  {
+    "id": "cal20",
+    "message": "Could you translate a restaurant menu into French?",
+    "expectedDecision": "human"
+  }
+]

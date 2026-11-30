@@ -1,0 +1,29 @@
+{
+ "examples": [
+  {"id":"blind holdout enquiry","kind":"routine","input_title":"Web form · Saturday 14:30 (office closed)",
+   "input":"Good afternoon, our front guttering appears to be clogged with autumn leaves and overflowing during heavy rain. Could we arrange for someone to clear it out when convenient next week? Geoffrey",
+   "badge":"ROUTINE · approved acknowledgement prepared · Jev routine 0.94",
+   "output":"Hello Geoffrey,\n\nThank you for contacting Fenmere Property Services. We have logged your enquiry out of hours. Our office team will review it when we open at 08:00 (Monday to Friday).\n\nIf there is an immediate risk to life or property, please contact the relevant emergency service rather than waiting for an email reply.\n\nPrepared from a fixed, approved template. Not sent by the demo."},
+  {"id":"blind holdout enquiry","kind":"escalation","input_title":"Web form · Monday 19:50",
+   "input":"There is an overwhelming smell of gas in the hallway right outside the front door and near the gas meter. We are very concerned. Nigel",
+   "badge":"URGENT · on-call alert prepared · gas safety advice · caught in code (no AI call)",
+   "output":"Alert prepared for the on-call owner.\n\nReply prepared from the fixed gas safety template: leave the property and call the National Gas Emergency Service on 0800 111 999 from outside. Do not operate electrical switches or use naked flames. If anyone is in immediate danger, call 999."},
+  {"id":"blind holdout enquiry","kind":"blocked","input_title":"Web form · Sunday 03:15",
+   "input":"Maximise your business cash reserves with automated AI crypto trading. Earn 18% weekly yield on Bitcoin and USDT deposits with zero drawdown risk. Start trading today.",
+   "badge":"SPAM · logged only · Jev marketing 0.98",
+   "output":"No reply prepared and no alert. The enquiry is logged for the morning audit only."},
+  {"id":"fresh-wording probe","kind":"caught","input_title":"Web form · Saturday 23:05",
+   "input":"I'm sick of the boiler making a racket on start-up, can you service it next month? Gas boiler, about 8 years old. Sam",
+   "badge":"SENT TO A PERSON · not enough evidence of a routine job",
+   "output":"No acknowledgement. Jev scored it routine (0.94), but its vulnerable-person score (0.11) was just above the 0.10 limit for an automatic reply, so a person checks it first.\n\nA safe miss: no false gas alert, and no reply the firm didn't approve."}
+ ],
+ "chart": {
+  "title": "After-hours enquiry desk · live results (30 Nov 2026)",
+  "source": "Source: blind holdout of 16 unseen enquiries, a 14-message fresh-wording probe and the 20-case acceptance set, live Jev jev-1.14.0. Cost = mean model cost per enquiry on the acceptance set.",
+  "panels": [
+   {"title":"Blind holdout correct (of 16)","ymax":18,"bars":[["Round 3",10,"#8c959f"],["Round 4",15,"#54aeff"],["Shipped\n(round 5)",16,"#0969da"]]},
+   {"title":"Unsafe outcomes (shipped)","ymax":2,"bars":[["Holdout\n(16)",0,"#0969da","0"],["Fresh probe\n(14)",0,"#0969da","0"],["Acceptance\n(20)",0,"#0969da","0"]]},
+   {"title":"Cost per enquiry (USD)","ymax":0.00004,"bars":[["Mean per\nenquiry",1.05819e-05,"#0969da","$0.000011"],["One Jev\ncall",3.1038e-05,"#54aeff","$0.000031"]]}
+  ]
+ }
+}

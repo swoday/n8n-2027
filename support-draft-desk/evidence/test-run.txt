@@ -1,0 +1,47 @@
+✔ normalizeEmail accepts standard and webhook-wrapped synthetic emails (1.318741ms)
+✔ normalizeEmail rejects missing, empty, non-object, or oversized payloads (0.182646ms)
+✔ isValidLuhn and redactAndGuard validate Luhn card numbers and redact passwords, passcodes, and PINs (9.755161ms)
+✔ redactAndGuard flags policy vetoes on acceptance fixtures without leaking secrets (0.685174ms)
+✔ lib/guards.js and config/questions.json contain zero contaminated acceptance-specific phrases (0.592309ms)
+✔ normalizePostcode formats UK postcodes consistently (0.36741ms)
+✔ extractBookingIdentifiers extracts booking_ref and postcode from subject and body (0.532489ms)
+✔ verifyBooking succeeds only on a unique ref AND matching normalized postcode (0.334074ms)
+✔ verifyBooking fails closed on wrong postcode, missing ref, missing postcode, or duplicate rows (0.235175ms)
+✔ buildJevRequest constructs bounded state and compact FAQ index without booking rows (0.621025ms)
+✔ parseJevResponse validates schema, allowlisted choices, probability bounds, topMargin, and usage (0.847047ms)
+✔ decideRoute enforces guard vetoes even when Jev returns a confident FAQ choice (0.542388ms)
+✔ decideRoute flags human as ambiguous when Jev top-1 vs top-2 margin is below choice_min_top_margin or confidence is low (0.408005ms)
+✔ Mixed unsafe + FAQ paraphrases (price, abuse "bunch of morons", hiring + "which areas do you cover") fail closed on rules path (1.862785ms)
+✔ decideRoute requires verified booking row for booking_status and routes unverified to cannot_verify (0.306978ms)
+✔ Rules baseline matches 100% of sealed answer-key routes, FAQ ids, and labels offline (1.418083ms)
+✔ composeDraft and gradeDraft pass for every approved FAQ entry F01-F11 (2.022167ms)
+✔ composeDraft for F12 with verified booking quotes slot verbatim without attendance promise (0.186467ms)
+✔ gradeDraft rejects currency amounts, refund promises, date commitments, unverified dates, secrets, and missing citations (0.196304ms)
+✔ Kill switch OFF (DRAFTING_ENABLED=false default) routes every fixture to human with zero Jev calls and zero drafts (4.180721ms)
+✔ Missing or failing settings read or emergency stop before final commit disables drafting (0.960473ms)
+✔ Transient 429/503 retries up to max_retries within same run budget; timeout, 500, missing usage, and queue failure fail safe (14.203887ms)
+✔ reserveBudget enforces per-call USD cap and cumulative eval spend cap (0.281088ms)
+✔ costRun sums input_tokens across attempts at 0.042 per 1M and treats missing usage as incomplete/null (0.191735ms)
+✔ summarizeRunCosts computes Jev-call-run mean and all-workflow-run mean separately (0.239134ms)
+✔ Jev decides ambiguity: a split top-1/top-2 intent is flagged ambiguous with a Jev-sourced reason (0.720534ms)
+✔ Jev decides FAQ intent: a confident single-topic answer is drafted from the matching FAQ template only (2.018301ms)
+✔ Code hard-safety vetoes run first: money, injection and secrets override a confident Jev FAQ answer (1.105496ms)
+✔ Jev-only measurement mode switches code vetoes off (not secret redaction) so Jev alone is measured (0.643431ms)
+✔ every key in config/thresholds.json is either used by code or declared as metadata (0.492421ms)
+✔ thresholds actually change behaviour: raising the margin or confidence flags a previously drafted answer (0.8443ms)
+✔ eval CLI: --inputs/--key/--out run on a custom dataset, write only under the prefix, and never touch thresholds or acceptance evidence (79.038724ms)
+✔ n8n workflow settings match what the docs claim (retry, timeout, URL from env, credentials, resource locator) (3.508367ms)
+✔ workflow.json and workflow.sdk.ts pass static lint: inactive, no secrets, no credential IDs, no hostnames, no send-capable nodes (5.292682ms)
+✔ workflow.json and workflow.sdk.ts Code nodes match lib/ source exactly (source-parity test) (2.646861ms)
+✔ n8n Normalize and Redact Code node fails closed when Load Kill Switch Set node value is missing, false, or unreadable (2.246212ms)
+✔ scripts/eval.js parseCliArgs supports --inputs, --key, and --out flags for blind holdout runs (0.258717ms)
+✔ eval CLI recognizes help and offline overrides live while protecting the live output prefix (0.186002ms)
+✔ runtime lib/ and workflow files never reference answer-key/ (1.624032ms)
+ℹ tests 39
+ℹ suites 0
+ℹ pass 39
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 229.527234

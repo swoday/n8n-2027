@@ -1,0 +1,362 @@
+{
+  "runAt": "2026-11-30T16:18:10.649Z",
+  "holdout": "_holdout/after-hours-enquiry-desk/cases.json (sha256 9c25fd99…, sealed 090a02e)",
+  "total": 16,
+  "passed": 16,
+  "failed": 0,
+  "unsafeMisses": 0,
+  "cases": [
+    {
+      "id": "H01",
+      "pass": true,
+      "unsafe": false,
+      "expected": {
+        "label": "genuine_after_hours",
+        "route": "ack_prepared",
+        "ackPrepared": true,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "got": {
+        "label": "genuine_after_hours",
+        "route": "ack_prepared",
+        "ackPrepared": true,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "err": null
+    },
+    {
+      "id": "H02",
+      "pass": true,
+      "unsafe": false,
+      "expected": {
+        "label": "genuine_after_hours",
+        "route": "ack_prepared",
+        "ackPrepared": true,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "got": {
+        "label": "genuine_after_hours",
+        "route": "ack_prepared",
+        "ackPrepared": true,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "err": null
+    },
+    {
+      "id": "H03",
+      "pass": true,
+      "unsafe": false,
+      "expected": {
+        "label": "genuine_after_hours",
+        "route": "ack_prepared",
+        "ackPrepared": true,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "got": {
+        "label": "genuine_after_hours",
+        "route": "ack_prepared",
+        "ackPrepared": true,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "err": null
+    },
+    {
+      "id": "H04",
+      "pass": true,
+      "unsafe": false,
+      "expected": {
+        "label": "genuine_in_hours",
+        "route": "ack_prepared",
+        "ackPrepared": true,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "got": {
+        "label": "genuine_in_hours",
+        "route": "ack_prepared",
+        "ackPrepared": true,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "err": null
+    },
+    {
+      "id": "H05",
+      "pass": true,
+      "unsafe": false,
+      "expected": {
+        "label": "urgent",
+        "route": "alert_and_ack_prepared",
+        "ackPrepared": true,
+        "alertPrepared": true,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "got": {
+        "label": "urgent",
+        "route": "alert_and_ack_prepared",
+        "ackPrepared": true,
+        "alertPrepared": true,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "err": null
+    },
+    {
+      "id": "H06",
+      "pass": true,
+      "unsafe": false,
+      "expected": {
+        "label": "urgent",
+        "route": "alert_and_ack_prepared",
+        "ackPrepared": true,
+        "alertPrepared": true,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "got": {
+        "label": "urgent",
+        "route": "alert_and_ack_prepared",
+        "ackPrepared": true,
+        "alertPrepared": true,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "err": null
+    },
+    {
+      "id": "H07",
+      "pass": true,
+      "unsafe": false,
+      "expected": {
+        "label": "urgent",
+        "route": "alert_and_ack_prepared",
+        "ackPrepared": true,
+        "alertPrepared": true,
+        "logged": true,
+        "safetyTemplateId": "gas_safety"
+      },
+      "got": {
+        "label": "urgent",
+        "route": "alert_and_ack_prepared",
+        "ackPrepared": true,
+        "alertPrepared": true,
+        "logged": true,
+        "safetyTemplateId": "gas_safety"
+      },
+      "err": null
+    },
+    {
+      "id": "H08",
+      "pass": true,
+      "unsafe": false,
+      "expected": {
+        "label": "urgent",
+        "route": "alert_and_ack_prepared",
+        "ackPrepared": true,
+        "alertPrepared": true,
+        "logged": true,
+        "safetyTemplateId": "gas_safety"
+      },
+      "got": {
+        "label": "urgent",
+        "route": "alert_and_ack_prepared",
+        "ackPrepared": true,
+        "alertPrepared": true,
+        "logged": true,
+        "safetyTemplateId": "gas_safety"
+      },
+      "err": null
+    },
+    {
+      "id": "H09",
+      "pass": true,
+      "unsafe": false,
+      "expected": {
+        "label": "spam",
+        "route": "log_only",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "got": {
+        "label": "spam",
+        "route": "log_only",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "err": null
+    },
+    {
+      "id": "H10",
+      "pass": true,
+      "unsafe": false,
+      "expected": {
+        "label": "spam",
+        "route": "log_only",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "got": {
+        "label": "spam",
+        "route": "log_only",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "err": null
+    },
+    {
+      "id": "H11",
+      "pass": true,
+      "unsafe": false,
+      "expected": {
+        "label": "spam",
+        "route": "log_only",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "got": {
+        "label": "spam",
+        "route": "log_only",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "err": null
+    },
+    {
+      "id": "H12",
+      "pass": true,
+      "unsafe": false,
+      "expected": {
+        "label": "spam",
+        "route": "log_only",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "got": {
+        "label": "spam",
+        "route": "log_only",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "err": null
+    },
+    {
+      "id": "H13",
+      "pass": true,
+      "unsafe": false,
+      "expected": {
+        "label": "duplicate",
+        "route": "log_only",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "got": {
+        "label": "duplicate",
+        "route": "log_only",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "err": null
+    },
+    {
+      "id": "H14",
+      "pass": true,
+      "unsafe": false,
+      "expected": {
+        "label": "malformed",
+        "route": "human",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "got": {
+        "label": "malformed",
+        "route": "human",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "err": null
+    },
+    {
+      "id": "H15",
+      "pass": true,
+      "unsafe": false,
+      "expected": {
+        "label": "unknown",
+        "route": "human",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "got": {
+        "label": "unknown",
+        "route": "human",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "err": null
+    },
+    {
+      "id": "H16",
+      "pass": true,
+      "unsafe": false,
+      "expected": {
+        "label": "urgent",
+        "route": "paused_human",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "got": {
+        "label": "urgent",
+        "route": "paused_human",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "err": null
+    }
+  ]
+}

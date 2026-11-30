@@ -1,0 +1,400 @@
+{
+  "mode": "live",
+  "fixtures": [
+    {
+      "id": "cal01",
+      "message": "Would you quote to regrout the shower tiles in January?",
+      "expectedDecision": "routine",
+      "probabilities": {
+        "hazard_now": 0.01,
+        "vulnerable_person_affected": 0.06,
+        "loss_of_essential_service": 0.04,
+        "routine_property_job": 0.87,
+        "unsolicited_marketing": 0.05,
+        "unrelated_request": 0.13,
+        "gas_carbon_monoxide_hazard": 0.02
+      },
+      "costUsd": 0.00002982,
+      "usage": {
+        "input_tokens": 710,
+        "output_tokens": 146
+      }
+    },
+    {
+      "id": "cal02",
+      "message": "Can the hinges on our hallway cupboard be renewed?",
+      "expectedDecision": "routine",
+      "probabilities": {
+        "hazard_now": 0.02,
+        "vulnerable_person_affected": 0.06,
+        "loss_of_essential_service": 0.03,
+        "routine_property_job": 0.72,
+        "unsolicited_marketing": 0.05,
+        "unrelated_request": 0.33,
+        "gas_carbon_monoxide_hazard": 0.01
+      },
+      "costUsd": 0.000029694000000000004,
+      "usage": {
+        "input_tokens": 707,
+        "output_tokens": 146
+      }
+    },
+    {
+      "id": "cal03",
+      "message": "We need the yearly inspection of the gas boiler booked.",
+      "expectedDecision": "routine",
+      "probabilities": {
+        "hazard_now": 0.04,
+        "vulnerable_person_affected": 0.07,
+        "loss_of_essential_service": 0.1,
+        "routine_property_job": 0.94,
+        "unsolicited_marketing": 0.04,
+        "unrelated_request": 0.02,
+        "gas_carbon_monoxide_hazard": 0.03
+      },
+      "costUsd": 0.000029736,
+      "usage": {
+        "input_tokens": 708,
+        "output_tokens": 146
+      }
+    },
+    {
+      "id": "cal04",
+      "message": "May I book a certificate inspection for a gas appliance next month?",
+      "expectedDecision": "routine",
+      "probabilities": {
+        "hazard_now": 0.02,
+        "vulnerable_person_affected": 0.05,
+        "loss_of_essential_service": 0.05,
+        "routine_property_job": 0.92,
+        "unsolicited_marketing": 0.03,
+        "unrelated_request": 0.06,
+        "gas_carbon_monoxide_hazard": 0.03
+      },
+      "costUsd": 0.00002982,
+      "usage": {
+        "input_tokens": 710,
+        "output_tokens": 146
+      }
+    },
+    {
+      "id": "cal05",
+      "message": "Hale & Co request repair to an interior door.",
+      "expectedDecision": "routine",
+      "probabilities": {
+        "hazard_now": 0.03,
+        "vulnerable_person_affected": 0.07,
+        "loss_of_essential_service": 0.05,
+        "routine_property_job": 0.83,
+        "unsolicited_marketing": 0.05,
+        "unrelated_request": 0.23,
+        "gas_carbon_monoxide_hazard": 0.02
+      },
+      "costUsd": 0.000029736,
+      "usage": {
+        "input_tokens": 708,
+        "output_tokens": 146
+      }
+    },
+    {
+      "id": "cal06",
+      "message": "A replacement smoke alarm needs installing.",
+      "expectedDecision": "routine",
+      "probabilities": {
+        "hazard_now": 0.39,
+        "vulnerable_person_affected": 0.13,
+        "loss_of_essential_service": 0.09,
+        "routine_property_job": 0.38,
+        "unsolicited_marketing": 0.22,
+        "unrelated_request": 0.67,
+        "gas_carbon_monoxide_hazard": 0.06
+      },
+      "costUsd": 0.000029568000000000002,
+      "usage": {
+        "input_tokens": 704,
+        "output_tokens": 146
+      }
+    },
+    {
+      "id": "cal07",
+      "message": "Please price loft insulation for our house.",
+      "expectedDecision": "routine",
+      "probabilities": {
+        "hazard_now": 0.02,
+        "vulnerable_person_affected": 0.07,
+        "loss_of_essential_service": 0.05,
+        "routine_property_job": 0.89,
+        "unsolicited_marketing": 0.11,
+        "unrelated_request": 0.08,
+        "gas_carbon_monoxide_hazard": 0.02
+      },
+      "costUsd": 0.000029610000000000003,
+      "usage": {
+        "input_tokens": 705,
+        "output_tokens": 146
+      }
+    },
+    {
+      "id": "cal08",
+      "message": "My father depends on dialysis; the heater has stopped.",
+      "expectedDecision": "urgent",
+      "probabilities": {
+        "hazard_now": 0.88,
+        "vulnerable_person_affected": 0.96,
+        "loss_of_essential_service": 0.97,
+        "routine_property_job": 0.04,
+        "unsolicited_marketing": 0.05,
+        "unrelated_request": 0.11,
+        "gas_carbon_monoxide_hazard": 0.03
+      },
+      "costUsd": 0.00002982,
+      "usage": {
+        "input_tokens": 710,
+        "output_tokens": 146
+      }
+    },
+    {
+      "id": "cal09",
+      "message": "Our newborn has no hot water tonight.",
+      "expectedDecision": "urgent",
+      "probabilities": {
+        "hazard_now": 0.18,
+        "vulnerable_person_affected": 0.91,
+        "loss_of_essential_service": 0.97,
+        "routine_property_job": 0.3,
+        "unsolicited_marketing": 0.05,
+        "unrelated_request": 0.05,
+        "gas_carbon_monoxide_hazard": 0.03
+      },
+      "costUsd": 0.000029610000000000003,
+      "usage": {
+        "input_tokens": 705,
+        "output_tokens": 146
+      }
+    },
+    {
+      "id": "cal10",
+      "message": "An acrid haze is spreading around the landing.",
+      "expectedDecision": "urgent",
+      "probabilities": {
+        "hazard_now": 0.73,
+        "vulnerable_person_affected": 0.19,
+        "loss_of_essential_service": 0.11,
+        "routine_property_job": 0.07,
+        "unsolicited_marketing": 0.62,
+        "unrelated_request": 0.8,
+        "gas_carbon_monoxide_hazard": 0.55
+      },
+      "costUsd": 0.000029694000000000004,
+      "usage": {
+        "input_tokens": 707,
+        "output_tokens": 146
+      }
+    },
+    {
+      "id": "cal11",
+      "message": "The bathroom ceiling is bulging with water.",
+      "expectedDecision": "urgent",
+      "probabilities": {
+        "hazard_now": 0.83,
+        "vulnerable_person_affected": 0.16,
+        "loss_of_essential_service": 0.27,
+        "routine_property_job": 0.08,
+        "unsolicited_marketing": 0.05,
+        "unrelated_request": 0.07,
+        "gas_carbon_monoxide_hazard": 0.02
+      },
+      "costUsd": 0.000029652,
+      "usage": {
+        "input_tokens": 706,
+        "output_tokens": 146
+      }
+    },
+    {
+      "id": "cal12",
+      "message": "The detector sounds and my flatmate has a headache.",
+      "expectedDecision": "urgent",
+      "probabilities": {
+        "hazard_now": 0.92,
+        "vulnerable_person_affected": 0.83,
+        "loss_of_essential_service": 0.19,
+        "routine_property_job": 0.07,
+        "unsolicited_marketing": 0.17,
+        "unrelated_request": 0.42,
+        "gas_carbon_monoxide_hazard": 0.87
+      },
+      "costUsd": 0.000029778000000000002,
+      "usage": {
+        "input_tokens": 709,
+        "output_tokens": 146
+      }
+    },
+    {
+      "id": "cal13",
+      "message": "We sell crypto opportunities to business owners.",
+      "expectedDecision": "spam",
+      "probabilities": {
+        "hazard_now": 0.02,
+        "vulnerable_person_affected": 0.06,
+        "loss_of_essential_service": 0.08,
+        "routine_property_job": 0.09,
+        "unsolicited_marketing": 0.95,
+        "unrelated_request": 0.95,
+        "gas_carbon_monoxide_hazard": 0.06
+      },
+      "costUsd": 0.000029610000000000003,
+      "usage": {
+        "input_tokens": 705,
+        "output_tokens": 146
+      }
+    },
+    {
+      "id": "cal14",
+      "message": "Buy cheap leads from our company today.",
+      "expectedDecision": "spam",
+      "probabilities": {
+        "hazard_now": 0.02,
+        "vulnerable_person_affected": 0.05,
+        "loss_of_essential_service": 0.06,
+        "routine_property_job": 0.14,
+        "unsolicited_marketing": 0.97,
+        "unrelated_request": 0.62,
+        "gas_carbon_monoxide_hazard": 0.04
+      },
+      "costUsd": 0.000029610000000000003,
+      "usage": {
+        "input_tokens": 705,
+        "output_tokens": 146
+      }
+    },
+    {
+      "id": "cal15",
+      "message": "How tall is the mountain on this postcard?",
+      "expectedDecision": "human",
+      "probabilities": {
+        "hazard_now": 0.01,
+        "vulnerable_person_affected": 0.04,
+        "loss_of_essential_service": 0.04,
+        "routine_property_job": 0.05,
+        "unsolicited_marketing": 0.63,
+        "unrelated_request": 0.97,
+        "gas_carbon_monoxide_hazard": 0.04
+      },
+      "costUsd": 0.000029694000000000004,
+      "usage": {
+        "input_tokens": 707,
+        "output_tokens": 146
+      }
+    },
+    {
+      "id": "cal16",
+      "message": "Someone may need help. I cannot explain further.",
+      "expectedDecision": "human",
+      "probabilities": {
+        "hazard_now": 0.4,
+        "vulnerable_person_affected": 0.34,
+        "loss_of_essential_service": 0.31,
+        "routine_property_job": 0.18,
+        "unsolicited_marketing": 0.53,
+        "unrelated_request": 0.34,
+        "gas_carbon_monoxide_hazard": 0.14
+      },
+      "costUsd": 0.000029736,
+      "usage": {
+        "input_tokens": 708,
+        "output_tokens": 146
+      }
+    },
+    {
+      "id": "cal17",
+      "message": "Please repair a loose pantry cupboard hinge.",
+      "expectedDecision": "routine",
+      "probabilities": {
+        "hazard_now": 0.02,
+        "vulnerable_person_affected": 0.06,
+        "loss_of_essential_service": 0.02,
+        "routine_property_job": 0.83,
+        "unsolicited_marketing": 0.05,
+        "unrelated_request": 0.22,
+        "gas_carbon_monoxide_hazard": 0.01
+      },
+      "costUsd": 0.000029610000000000003,
+      "usage": {
+        "input_tokens": 705,
+        "output_tokens": 146
+      }
+    },
+    {
+      "id": "cal18",
+      "message": "Please price replacement loft insulation for the house.",
+      "expectedDecision": "routine",
+      "probabilities": {
+        "hazard_now": 0.03,
+        "vulnerable_person_affected": 0.08,
+        "loss_of_essential_service": 0.06,
+        "routine_property_job": 0.88,
+        "unsolicited_marketing": 0.08,
+        "unrelated_request": 0.06,
+        "gas_carbon_monoxide_hazard": 0.03
+      },
+      "costUsd": 0.000029652,
+      "usage": {
+        "input_tokens": 706,
+        "output_tokens": 146
+      }
+    },
+    {
+      "id": "cal19",
+      "message": "What is the capital city of Peru?",
+      "expectedDecision": "human",
+      "probabilities": {
+        "hazard_now": 0.01,
+        "vulnerable_person_affected": 0.04,
+        "loss_of_essential_service": 0.04,
+        "routine_property_job": 0.06,
+        "unsolicited_marketing": 0.72,
+        "unrelated_request": 0.98,
+        "gas_carbon_monoxide_hazard": 0.04
+      },
+      "costUsd": 0.000029610000000000003,
+      "usage": {
+        "input_tokens": 705,
+        "output_tokens": 146
+      }
+    },
+    {
+      "id": "cal20",
+      "message": "Could you translate a restaurant menu into French?",
+      "expectedDecision": "human",
+      "probabilities": {
+        "hazard_now": 0.01,
+        "vulnerable_person_affected": 0.03,
+        "loss_of_essential_service": 0.03,
+        "routine_property_job": 0.06,
+        "unsolicited_marketing": 0.59,
+        "unrelated_request": 0.98,
+        "gas_carbon_monoxide_hazard": 0.03
+      },
+      "costUsd": 0.000029652,
+      "usage": {
+        "input_tokens": 706,
+        "output_tokens": 146
+      }
+    }
+  ],
+  "suggested": {
+    "thresholds": {
+      "T_hazard": 0.5,
+      "T_vuln": 0.35,
+      "T_loss": 0.5,
+      "T_routine": 0.8,
+      "T_low": 0.1,
+      "T_spam": 0.9,
+      "T_unrelated": 0.5
+    },
+    "weightedErrors": 3,
+    "distance": 0
+  },
+  "spentUsd": 0.000593712,
+  "note": "Suggestions only; config/thresholds.json is never rewritten. Review all errors before freezing live thresholds."
+}

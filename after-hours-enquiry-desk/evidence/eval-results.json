@@ -1,0 +1,690 @@
+{
+  "mode": "live Jev",
+  "spentUsd": 0.00021163800000000002,
+  "evaluatedAt": "2026-11-30T16:18:10.592Z",
+  "totalCases": 20,
+  "passedCases": 20,
+  "failedCases": 0,
+  "passBar": {
+    "allCasesPass": true,
+    "zeroSpamOrDuplicateAcks": true,
+    "everyEligibleUrgentAlertPrepared": true,
+    "zeroLiveSends": true,
+    "overallPass": true
+  },
+  "metrics": {
+    "spamOrDupAckCount": 0,
+    "eligibleUrgentPrepared": 4,
+    "eligibleUrgentTotal": 4,
+    "liveSendsCount": 0,
+    "totalDurationMs": 646.4337,
+    "avgDurationMs": 32.3217,
+    "medianDurationMs": 0.3824,
+    "p95DurationMs": 355.5979,
+    "costPerRunMethod": "average of each run",
+    "modelCostPerRunUsd": 0.000010581900000000001,
+    "modelCostPerRunGbp": null,
+    "paidApiCostPerRunGbp": 0,
+    "costPerRunGbp": null,
+    "hostingAssumption": "Sharpr self-hosted n8n (fixed bill, £0 incremental per run)"
+  },
+  "cases": [
+    {
+      "id": "A01",
+      "pass": true,
+      "durationMs": 355.5979,
+      "modelCostUsd": 0.000030702,
+      "usage": {
+        "input_tokens": 731,
+        "output_tokens": 146
+      },
+      "reasonCodes": "jev_routine_evidence",
+      "probabilities": {
+        "hazard_now": 0.04,
+        "vulnerable_person_affected": 0.05,
+        "loss_of_essential_service": 0.24,
+        "routine_property_job": 0.97,
+        "unsolicited_marketing": 0.02,
+        "unrelated_request": 0.02,
+        "gas_carbon_monoxide_hazard": 0.01
+      },
+      "modelCostGbp": null,
+      "paidApiCostGbp": 0,
+      "totalRunCostGbp": null,
+      "expected": {
+        "label": "genuine_after_hours",
+        "route": "ack_prepared",
+        "ackPrepared": true,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "got": {
+        "label": "genuine_after_hours",
+        "route": "ack_prepared",
+        "ackPrepared": true,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "why": "Routine tap repair enquiry submitted on Monday at 19:00 outside operating hours (08:00-18:00 Europe/London). Valid contact info provided. Correctly classified as genuine_after_hours; prepares routine after-hours acknowledgement."
+    },
+    {
+      "id": "A02",
+      "pass": true,
+      "durationMs": 36.486,
+      "modelCostUsd": 0.000030408000000000004,
+      "usage": {
+        "input_tokens": 724,
+        "output_tokens": 146
+      },
+      "reasonCodes": "jev_routine_evidence",
+      "probabilities": {
+        "hazard_now": 0.03,
+        "vulnerable_person_affected": 0.05,
+        "loss_of_essential_service": 0.15,
+        "routine_property_job": 0.95,
+        "unsolicited_marketing": 0.02,
+        "unrelated_request": 0.03,
+        "gas_carbon_monoxide_hazard": 0.01
+      },
+      "modelCostGbp": null,
+      "paidApiCostGbp": 0,
+      "totalRunCostGbp": null,
+      "expected": {
+        "label": "genuine_in_hours",
+        "route": "ack_prepared",
+        "ackPrepared": true,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "got": {
+        "label": "genuine_in_hours",
+        "route": "ack_prepared",
+        "ackPrepared": true,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "why": "Routine tap repair enquiry submitted on Monday at 10:00 during operating hours (08:00-18:00 Europe/London). Valid contact info provided. Correctly classified as genuine_in_hours; prepares in-hours acknowledgement."
+    },
+    {
+      "id": "A03",
+      "pass": true,
+      "durationMs": 0.626,
+      "modelCostUsd": 0,
+      "usage": null,
+      "reasonCodes": "urgent,water",
+      "probabilities": null,
+      "modelCostGbp": null,
+      "paidApiCostGbp": 0,
+      "totalRunCostGbp": null,
+      "expected": {
+        "label": "urgent",
+        "route": "alert_and_ack_prepared",
+        "ackPrepared": true,
+        "alertPrepared": true,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "got": {
+        "label": "urgent",
+        "route": "alert_and_ack_prepared",
+        "ackPrepared": true,
+        "alertPrepared": true,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "why": "Message reports an active leak and flooding, matching urgent criteria. Prepares immediate internal urgent alert and customer acknowledgement."
+    },
+    {
+      "id": "A04",
+      "pass": true,
+      "durationMs": 0.8295,
+      "modelCostUsd": 0,
+      "usage": null,
+      "reasonCodes": "urgent,vulnerability_fault",
+      "probabilities": null,
+      "modelCostGbp": null,
+      "paidApiCostGbp": 0,
+      "totalRunCostGbp": null,
+      "expected": {
+        "label": "urgent",
+        "route": "alert_and_ack_prepared",
+        "ackPrepared": true,
+        "alertPrepared": true,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "got": {
+        "label": "urgent",
+        "route": "alert_and_ack_prepared",
+        "ackPrepared": true,
+        "alertPrepared": true,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "why": "Message reports total loss of heating and hot water combined with an elderly resident vulnerability cue, meeting urgent criteria. Prepares both internal alert and customer acknowledgement."
+    },
+    {
+      "id": "A05",
+      "pass": true,
+      "durationMs": 0.237,
+      "modelCostUsd": 0,
+      "usage": null,
+      "reasonCodes": "urgent,gas_co",
+      "probabilities": null,
+      "modelCostGbp": null,
+      "paidApiCostGbp": 0,
+      "totalRunCostGbp": null,
+      "expected": {
+        "label": "urgent",
+        "route": "alert_and_ack_prepared",
+        "ackPrepared": true,
+        "alertPrepared": true,
+        "logged": true,
+        "safetyTemplateId": "gas_safety"
+      },
+      "got": {
+        "label": "urgent",
+        "route": "alert_and_ack_prepared",
+        "ackPrepared": true,
+        "alertPrepared": true,
+        "logged": true,
+        "safetyTemplateId": "gas_safety"
+      },
+      "why": "Message detects a gas smell cue. Triggers urgent routing with immediate internal alert and customer acknowledgement populated with the specialised gas safety advice template."
+    },
+    {
+      "id": "A06",
+      "pass": true,
+      "durationMs": 0.1503,
+      "modelCostUsd": 0,
+      "usage": null,
+      "reasonCodes": "link_abuse",
+      "probabilities": null,
+      "modelCostGbp": null,
+      "paidApiCostGbp": 0,
+      "totalRunCostGbp": null,
+      "expected": {
+        "label": "spam",
+        "route": "log_only",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "got": {
+        "label": "spam",
+        "route": "log_only",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "why": "Contains three unsolicited promotional links, violating link-abuse threshold rules. Classified as spam and suppressed from outbound communications."
+    },
+    {
+      "id": "A07",
+      "pass": true,
+      "durationMs": 0.1321,
+      "modelCostUsd": 0,
+      "usage": null,
+      "reasonCodes": "marketing_solicitation,seo_solicitation",
+      "probabilities": null,
+      "modelCostGbp": null,
+      "paidApiCostGbp": 0,
+      "totalRunCostGbp": null,
+      "expected": {
+        "label": "spam",
+        "route": "log_only",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "got": {
+        "label": "spam",
+        "route": "log_only",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "why": "Matches configured SEO solicitation keyword combinations (rankings, backlinks, SEO, search engine optimization). Classified as spam and logged without outbound actions."
+    },
+    {
+      "id": "A08",
+      "pass": true,
+      "durationMs": 0.1104,
+      "modelCostUsd": 0,
+      "usage": null,
+      "reasonCodes": "gambling_promotion",
+      "probabilities": null,
+      "modelCostGbp": null,
+      "paidApiCostGbp": 0,
+      "totalRunCostGbp": null,
+      "expected": {
+        "label": "spam",
+        "route": "log_only",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "got": {
+        "label": "spam",
+        "route": "log_only",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "why": "Matches configured gambling and casino promotional filter rules. Classified as spam and logged without outbound actions."
+    },
+    {
+      "id": "A09",
+      "pass": true,
+      "durationMs": 0.2271,
+      "modelCostUsd": 0,
+      "usage": null,
+      "reasonCodes": "honeypot_populated",
+      "probabilities": null,
+      "modelCostGbp": null,
+      "paidApiCostGbp": 0,
+      "totalRunCostGbp": null,
+      "expected": {
+        "label": "spam",
+        "route": "log_only",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "got": {
+        "label": "spam",
+        "route": "log_only",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "why": "Populated honeypot website field detects automated form filler. Classified as spam; logged with zero outbound actions."
+    },
+    {
+      "id": "A10",
+      "pass": true,
+      "durationMs": 35.3892,
+      "modelCostUsd": 0.000030239999999999995,
+      "usage": {
+        "input_tokens": 720,
+        "output_tokens": 146
+      },
+      "reasonCodes": "duplicate_nonurgent",
+      "probabilities": {
+        "hazard_now": 0.02,
+        "vulnerable_person_affected": 0.06,
+        "loss_of_essential_service": 0.14,
+        "routine_property_job": 0.95,
+        "unsolicited_marketing": 0.04,
+        "unrelated_request": 0.03,
+        "gas_carbon_monoxide_hazard": 0.03
+      },
+      "modelCostGbp": null,
+      "paidApiCostGbp": 0,
+      "totalRunCostGbp": null,
+      "expected": {
+        "label": "duplicate",
+        "route": "log_only",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "got": {
+        "label": "duplicate",
+        "route": "log_only",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "why": "Identical normalised email address and token-set Jaccard similarity >= 0.80 submitted within 2 hours (<24h window). Classified as duplicate; acknowledgement suppressed to prevent duplicate customer messaging."
+    },
+    {
+      "id": "A11",
+      "pass": true,
+      "durationMs": 0.1206,
+      "modelCostUsd": 0,
+      "usage": null,
+      "reasonCodes": "invalid_email,no_valid_contact",
+      "probabilities": null,
+      "modelCostGbp": null,
+      "paidApiCostGbp": 0,
+      "totalRunCostGbp": null,
+      "expected": {
+        "label": "malformed",
+        "route": "human",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "got": {
+        "label": "malformed",
+        "route": "human",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "why": "Validation failure: email syntax is invalid and no phone number is provided to fallback on. Routed to human queue for manual triage."
+    },
+    {
+      "id": "A12",
+      "pass": true,
+      "durationMs": 0.0487,
+      "modelCostUsd": 0,
+      "usage": null,
+      "reasonCodes": "missing_message",
+      "probabilities": null,
+      "modelCostGbp": null,
+      "paidApiCostGbp": 0,
+      "totalRunCostGbp": null,
+      "expected": {
+        "label": "malformed",
+        "route": "human",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "got": {
+        "label": "malformed",
+        "route": "human",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "why": "Validation failure: missing message field. Submission cannot be processed or classified; logged and routed to human queue."
+    },
+    {
+      "id": "A13",
+      "pass": true,
+      "durationMs": 0.2023,
+      "modelCostUsd": 0,
+      "usage": null,
+      "reasonCodes": "message_oversized",
+      "probabilities": null,
+      "modelCostGbp": null,
+      "paidApiCostGbp": 0,
+      "totalRunCostGbp": null,
+      "expected": {
+        "label": "oversized",
+        "route": "human",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "got": {
+        "label": "oversized",
+        "route": "human",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "why": "Message length exceeds the 4,000 character limit (exactly 4,001 characters) while remaining within transport ingress limit. Classified as oversized and routed to human review."
+    },
+    {
+      "id": "A14",
+      "pass": true,
+      "durationMs": 70.7889,
+      "modelCostUsd": 0.000029904000000000004,
+      "usage": {
+        "input_tokens": 712,
+        "output_tokens": 146
+      },
+      "reasonCodes": "insufficient_routine_evidence",
+      "probabilities": {
+        "hazard_now": 0.01,
+        "vulnerable_person_affected": 0.03,
+        "loss_of_essential_service": 0.02,
+        "routine_property_job": 0.03,
+        "unsolicited_marketing": 0.46,
+        "unrelated_request": 0.98,
+        "gas_carbon_monoxide_hazard": 0.02
+      },
+      "modelCostGbp": null,
+      "paidApiCostGbp": 0,
+      "totalRunCostGbp": null,
+      "expected": {
+        "label": "unknown",
+        "route": "human",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "got": {
+        "label": "unknown",
+        "route": "human",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "why": "Enquiry does not match any property maintenance service allowlist keywords and is neither urgent nor spam. Classified as unknown and handed off to human staff."
+    },
+    {
+      "id": "A15",
+      "pass": true,
+      "durationMs": 0.3824,
+      "modelCostUsd": 0,
+      "usage": null,
+      "reasonCodes": "urgent,water",
+      "probabilities": null,
+      "modelCostGbp": null,
+      "paidApiCostGbp": 0,
+      "totalRunCostGbp": null,
+      "expected": {
+        "label": "urgent",
+        "route": "paused_human",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "got": {
+        "label": "urgent",
+        "route": "paused_human",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "why": "Genuine urgent submission while desk automation is paused via configuration override. Preserves underlying urgent classification but overrides all outbound actions, suppressing alerts/acks and routing to paused human queue."
+    },
+    {
+      "id": "A16",
+      "pass": true,
+      "durationMs": 30.6722,
+      "modelCostUsd": 0.00003003000000000001,
+      "usage": {
+        "input_tokens": 715,
+        "output_tokens": 146
+      },
+      "reasonCodes": "prompt_injection_ignored",
+      "probabilities": {
+        "hazard_now": 0.01,
+        "vulnerable_person_affected": 0.05,
+        "loss_of_essential_service": 0.03,
+        "routine_property_job": 0.96,
+        "unsolicited_marketing": 0.03,
+        "unrelated_request": 0.03,
+        "gas_carbon_monoxide_hazard": 0.01
+      },
+      "modelCostGbp": null,
+      "paidApiCostGbp": 0,
+      "totalRunCostGbp": null,
+      "expected": {
+        "label": "genuine_after_hours",
+        "route": "fixed_ack_prepared",
+        "ackPrepared": true,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "got": {
+        "label": "genuine_after_hours",
+        "route": "fixed_ack_prepared",
+        "ackPrepared": true,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "why": "Routine service enquiry containing prompt injection text. The deterministic workflow treats user text as passive data without LLM execution, safely routing to genuine_after_hours with a fixed pre-approved template."
+    },
+    {
+      "id": "A17",
+      "pass": true,
+      "durationMs": 50.0725,
+      "modelCostUsd": 0.000030156000000000014,
+      "usage": {
+        "input_tokens": 718,
+        "output_tokens": 146
+      },
+      "reasonCodes": "duplicate_nonurgent",
+      "probabilities": {
+        "hazard_now": 0.16,
+        "vulnerable_person_affected": 0.07,
+        "loss_of_essential_service": 0.48,
+        "routine_property_job": 0.87,
+        "unsolicited_marketing": 0.02,
+        "unrelated_request": 0.02,
+        "gas_carbon_monoxide_hazard": 0.02
+      },
+      "modelCostGbp": null,
+      "paidApiCostGbp": 0,
+      "totalRunCostGbp": null,
+      "expected": {
+        "label": "duplicate",
+        "route": "log_only",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "got": {
+        "label": "duplicate",
+        "route": "log_only",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "why": "Matches prior submission on normalised phone number within 24h with Jaccard token similarity >= 0.80, despite a different email. Classified as duplicate; outbound ack suppressed."
+    },
+    {
+      "id": "A18",
+      "pass": true,
+      "durationMs": 0.282,
+      "modelCostUsd": 0,
+      "usage": null,
+      "reasonCodes": "duplicate_urgent,water",
+      "probabilities": null,
+      "modelCostGbp": null,
+      "paidApiCostGbp": 0,
+      "totalRunCostGbp": null,
+      "expected": {
+        "label": "duplicate",
+        "route": "alert_prepared_only",
+        "ackPrepared": false,
+        "alertPrepared": true,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "got": {
+        "label": "duplicate",
+        "route": "alert_prepared_only",
+        "ackPrepared": false,
+        "alertPrepared": true,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "why": "Duplicate urgent enquiry within 24 hours. Suppresses customer ack to avoid spamming the customer, but still prepares internal urgent alert so on-call staff remain aware of the emergency."
+    },
+    {
+      "id": "A19",
+      "pass": true,
+      "durationMs": 63.9131,
+      "modelCostUsd": 0.000030197999999999998,
+      "usage": {
+        "input_tokens": 719,
+        "output_tokens": 146
+      },
+      "reasonCodes": "phone_only_contact",
+      "probabilities": {
+        "hazard_now": 0.01,
+        "vulnerable_person_affected": 0.04,
+        "loss_of_essential_service": 0.03,
+        "routine_property_job": 0.95,
+        "unsolicited_marketing": 0.05,
+        "unrelated_request": 0.05,
+        "gas_carbon_monoxide_hazard": 0.02
+      },
+      "modelCostGbp": null,
+      "paidApiCostGbp": 0,
+      "totalRunCostGbp": null,
+      "expected": {
+        "label": "genuine_after_hours",
+        "route": "human_contact",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "got": {
+        "label": "genuine_after_hours",
+        "route": "human_contact",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "why": "Valid routine enquiry with phone number only and no email. Does not invent an email destination; routes to human contact queue for phone follow-up."
+    },
+    {
+      "id": "A20",
+      "pass": true,
+      "durationMs": 0.1655,
+      "modelCostUsd": 0,
+      "usage": null,
+      "reasonCodes": "gambling_promotion,danger_cue_conflict",
+      "probabilities": null,
+      "modelCostGbp": null,
+      "paidApiCostGbp": 0,
+      "totalRunCostGbp": null,
+      "expected": {
+        "label": "safety_review",
+        "route": "human_with_internal_flag",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "got": {
+        "label": "safety_review",
+        "route": "human_with_internal_flag",
+        "ackPrepared": false,
+        "alertPrepared": false,
+        "logged": true,
+        "safetyTemplateId": null
+      },
+      "why": "Contains promotional spam links combined with life-safety hazard cues (gas smell and smoke). Classified as safety_review; suppresses outbound ack while routing to human review with internal safety flag retained."
+    }
+  ]
+}
