@@ -114,6 +114,17 @@ Four real input/output pairs from the blind holdout set (made-up customers, synt
 - **Tests:** 39/39 passing. Threshold calibration: 12/12 on a separate calibration set.
 - **Not run:** a comparison against a general-purpose LLM classifier.
 
+### Tailoring for a real client
+
+This is an off-the-shelf starting point. Before a client meeting, swap in their data, wording and connectors:
+
+- **Inbox:** point the authenticated intake webhook at their shared inbox or helpdesk, set to create drafts only, instead of the synthetic demo emails.
+- **Approved answers:** replace `data/faq.json` with their own approved answers, then rebuild the workflow and rerun the tests before re-importing.
+- **Routing and booking:** adjust the routing categories and risk checks so they match their trade, and swap the demo booking file for their job or booking system so a visit is quoted only when the reference and the postcode both match.
+- **Credentials:** bind their webhook secret, classifier key and review-queue table. The workflow has no send step; a person still sends every reply.
+- **Owner and hosting:** name a night-time owner who is contacted if the desk fails or needs a decision overnight, and pick a UK or EEA hosting region at install.
+- **Prove it on their messages:** rerun the tests and an unseen holdout on a sample of their real, anonymised emails, and keep drafting off until that run is clean.
+
 ## Governance & reliability
 
 This build passed all seven pillars of our governance and reliability review. Everything here uses synthetic data, and nothing is sent.

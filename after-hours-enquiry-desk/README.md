@@ -110,6 +110,17 @@ Cost: the AI step cost USD 0.000011 per enquiry on average across the acceptance
 - **Spend:** the workflow checks a per-call cost cap after each response; there is no running monthly ceiling inside n8n, so set a spend limit on your provider account.
 - **Before real use:** validate the workflow in your own n8n, run a test execution, and set the workflow to process one enquiry at a time (the repeat check assumes serial processing).
 
+### Tailoring for a real client
+
+This is an off-the-shelf starting point. Before a client meeting, swap in their data, wording and connectors:
+
+- **Web form:** point the intake webhook at their website form, through a server-side proxy that adds the header, instead of the synthetic demo form.
+- **Approved replies:** replace the fixed templates in `config/desk.json` (routine acknowledgement, urgent acknowledgement, and the gas, water and electrical safety wording) with wording they have approved, then renew the template hashes.
+- **Trade and danger words:** adjust the service list in `config/desk.json` and the danger-word checks in the workflow code (gas, fire and water) so they match their trade, then recalibrate the urgency thresholds.
+- **Credentials and sending:** bind their own webhook secret, classifier key and enquiry log, and — only after a person approves the wording — their mail or SMS connector on the three disabled email placeholders (customer acknowledgement, on-call alert and failure alert).
+- **Owner, hours and hosting:** name the on-call or night-time owner who receives the alerts, set office hours and the time zone in `config/desk.json` (this demo uses 08:00–18:00 Monday to Friday, Europe/London), and pick a UK or EEA hosting region at install.
+- **Prove it on their messages:** rerun the tests and the holdout on a sample of their real, anonymised enquiries, and keep the desk paused until that run is clean.
+
 ## Governance & reliability
 
 This build passed all seven pillars of our governance and reliability review. Everything here uses synthetic data, and nothing is sent.
