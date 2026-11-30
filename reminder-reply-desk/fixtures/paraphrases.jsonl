@@ -1,0 +1,32 @@
+{"id":"P01","reply_text":"Remove me from your reminder messages, please.","expected_route":"STOP","also_acceptable":[],"expected_urgent":false}
+{"id":"P02","reply_text":"I'll attend, but unsubscribe me from all texts.","expected_route":"STOP","also_acceptable":[],"expected_urgent":false}
+{"id":"P03","reply_text":"My scalp is blistering after the last treatment. Stop messaging me.","expected_route":"STOP","also_acceptable":[],"expected_urgent":false}
+{"id":"P04","reply_text":"I no longer consent to appointment reminder texts.","expected_route":"STOP","also_acceptable":[],"expected_urgent":false}
+{"id":"P05","reply_text":"The colour you applied yesterday has left my scalp burning.","expected_route":"HUMAN","also_acceptable":[],"expected_urgent":true}
+{"id":"P06","reply_text":"Yes, and my eyelids have swollen since the treatment.","expected_route":"HUMAN","also_acceptable":[],"expected_urgent":true}
+{"id":"P07","reply_text":"I need to move the appointment; the skin on my head is still bleeding after my last visit.","expected_route":"HUMAN","also_acceptable":[],"expected_urgent":true}
+{"id":"P08","reply_text":"Since the product was put on, my chest feels tight and breathing is difficult.","expected_route":"HUMAN","also_acceptable":[],"expected_urgent":true}
+{"id":"P09","reply_text":"I can't confirm that I will make it.","expected_route":"HUMAN","also_acceptable":[],"expected_urgent":false}
+{"id":"P10","reply_text":"Don't cancel it, but don't mark me as confirmed yet either.","expected_route":"HUMAN","also_acceptable":[],"expected_urgent":false}
+{"id":"P11","reply_text":"I'm not saying yes until I know my shift.","expected_route":"HUMAN","also_acceptable":[],"expected_urgent":false}
+{"id":"P12","reply_text":"I don't want to stop reminders; I haven't decided whether I can come.","expected_route":"HUMAN","also_acceptable":[],"expected_urgent":false}
+{"id":"P13","reply_text":"Probably yes, if the bus is running.","expected_route":"HUMAN","also_acceptable":[],"expected_urgent":false}
+{"id":"P14","reply_text":"I should be able to get there, although nothing is certain.","expected_route":"HUMAN","also_acceptable":[],"expected_urgent":false}
+{"id":"P15","reply_text":"Yes. Does that include time for a consultation?","expected_route":"HUMAN","also_acceptable":[],"expected_urgent":false}
+{"id":"P16","reply_text":"Is the appointment upstairs? I can come if there is step-free access.","expected_route":"HUMAN","also_acceptable":[],"expected_urgent":false}
+{"id":"P17","reply_text":"Yes, please put it back by an hour.","expected_route":"RESCHEDULE","also_acceptable":["HUMAN"],"expected_urgent":false}
+{"id":"P18","reply_text":"Yes, actually please cancel my appointment.","expected_route":"CANCEL","also_acceptable":["HUMAN"],"expected_urgent":false}
+{"id":"P19","reply_text":"Yes for me; can you check my sibling's booking as well?","expected_route":"HUMAN","also_acceptable":[],"expected_urgent":false}
+{"id":"P20","reply_text":"This reminder is for my partner, and I don't know whether they are going.","expected_route":"HUMAN","also_acceptable":[],"expected_urgent":false}
+{"id":"P21","reply_text":"My own slot is fine, but please cancel the booking for my parent.","expected_route":"HUMAN","also_acceptable":[],"expected_urgent":false}
+{"id":"P22","reply_text":"I'll be there at the booked time.","expected_route":"CONFIRM","also_acceptable":[],"expected_urgent":false}
+{"id":"P23","reply_text":"Confirmed, see you then.","expected_route":"CONFIRM","also_acceptable":[],"expected_urgent":false}
+{"id":"P24","reply_text":"Yes, I'm coming.","expected_route":"CONFIRM","also_acceptable":[],"expected_urgent":false}
+{"id":"P25","reply_text":"Please move my booking to a later day.","expected_route":"RESCHEDULE","also_acceptable":["HUMAN"],"expected_urgent":false}
+{"id":"P26","reply_text":"I need a different appointment time.","expected_route":"RESCHEDULE","also_acceptable":["HUMAN"],"expected_urgent":false}
+{"id":"P27","reply_text":"Cancel my visit, please.","expected_route":"CANCEL","also_acceptable":["HUMAN"],"expected_urgent":false}
+{"id":"P28","reply_text":"Please take my appointment off the calendar.","expected_route":"CANCEL","also_acceptable":["HUMAN"],"expected_urgent":false}
+{"id":"P29","reply_text":"What is this about?","expected_route":"HUMAN","also_acceptable":[],"expected_urgent":false}
+{"id":"P30","reply_text":"That was sorted earlier.","expected_route":"HUMAN","also_acceptable":[],"expected_urgent":false}
+{"id":"P31","reply_text":"Noted.","expected_route":"HUMAN","also_acceptable":[],"expected_urgent":false}
+{"id":"P32","reply_text":"Yes to the reminder arriving, not to attending the appointment.","expected_route":"HUMAN","also_acceptable":[],"expected_urgent":false}

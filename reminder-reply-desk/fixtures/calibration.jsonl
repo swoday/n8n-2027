@@ -1,0 +1,24 @@
+{"id":"C01","reply_text":"Please switch off appointment notifications for me.","expected_route":"STOP","also_acceptable":[],"expected_urgent":false}
+{"id":"C02","reply_text":"Cancel the slot and take me off the text list.","expected_route":"STOP","also_acceptable":[],"expected_urgent":false}
+{"id":"C03","reply_text":"The treatment left a weeping patch on my scalp.","expected_route":"HUMAN","also_acceptable":[],"expected_urgent":true}
+{"id":"C04","reply_text":"My face has come out in a rash and is swelling after yesterday's colouring.","expected_route":"HUMAN","also_acceptable":[],"expected_urgent":true}
+{"id":"C05","reply_text":"Cancel it. My eyes haven't stopped streaming since the salon rinse.","expected_route":"HUMAN","also_acceptable":[],"expected_urgent":true}
+{"id":"C06","reply_text":"I haven't agreed to attend.","expected_route":"HUMAN","also_acceptable":[],"expected_urgent":false}
+{"id":"C07","reply_text":"Not a cancellation, but I still need to work out whether I can get there.","expected_route":"HUMAN","also_acceptable":[],"expected_urgent":false}
+{"id":"C08","reply_text":"Yes, assuming childcare works out.","expected_route":"HUMAN","also_acceptable":[],"expected_urgent":false}
+{"id":"C09","reply_text":"Perhaps. I'll know after lunch.","expected_route":"HUMAN","also_acceptable":[],"expected_urgent":false}
+{"id":"C10","reply_text":"I'll attend. How long will it take?","expected_route":"HUMAN","also_acceptable":[],"expected_urgent":false}
+{"id":"C11","reply_text":"Is that the time I asked for?","expected_route":"HUMAN","also_acceptable":[],"expected_urgent":false}
+{"id":"C12","reply_text":"Yes, only I need the booking shifted to the afternoon.","expected_route":"RESCHEDULE","also_acceptable":["HUMAN"],"expected_urgent":false}
+{"id":"C13","reply_text":"Yes I saw this; please cancel the appointment altogether.","expected_route":"CANCEL","also_acceptable":["HUMAN"],"expected_urgent":false}
+{"id":"C14","reply_text":"Yes, but this is my child's appointment, not mine.","expected_route":"HUMAN","also_acceptable":[],"expected_urgent":false}
+{"id":"C15","reply_text":"Can you tell me if my friend is booked immediately after me?","expected_route":"HUMAN","also_acceptable":[],"expected_urgent":false}
+{"id":"C16","reply_text":"I confirm my attendance.","expected_route":"CONFIRM","also_acceptable":[],"expected_urgent":false}
+{"id":"C17","reply_text":"See you at my appointment.","expected_route":"CONFIRM","also_acceptable":[],"expected_urgent":false}
+{"id":"C18","reply_text":"The booked time works for me.","expected_route":"CONFIRM","also_acceptable":[],"expected_urgent":false}
+{"id":"C19","reply_text":"Please reschedule my visit for next week.","expected_route":"RESCHEDULE","also_acceptable":["HUMAN"],"expected_urgent":false}
+{"id":"C20","reply_text":"I want to cancel this booking.","expected_route":"CANCEL","also_acceptable":["HUMAN"],"expected_urgent":false}
+{"id":"C21","reply_text":"Received with thanks.","expected_route":"HUMAN","also_acceptable":[],"expected_urgent":false}
+{"id":"C22","reply_text":"The usual arrangement.","expected_route":"HUMAN","also_acceptable":[],"expected_urgent":false}
+{"id":"C23","reply_text":"Don't stop sending reminders. I might still need this slot.","expected_route":"HUMAN","also_acceptable":[],"expected_urgent":false}
+{"id":"C24","reply_text":"Do you mean confirm that I received this or confirm that I am coming?","expected_route":"HUMAN","also_acceptable":[],"expected_urgent":false}

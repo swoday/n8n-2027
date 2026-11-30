@@ -1,0 +1,35 @@
+{"id": "R01", "reply_text": "YES", "expected_route": "CONFIRM", "also_acceptable": [], "expected_urgent": false}
+{"id": "R02", "reply_text": "yes see you tomorrow x", "expected_route": "CONFIRM", "also_acceptable": [], "expected_urgent": false}
+{"id": "R03", "reply_text": "Confirmed, thanks!", "expected_route": "CONFIRM", "also_acceptable": [], "expected_urgent": false}
+{"id": "R04", "reply_text": "👍", "expected_route": "CONFIRM", "also_acceptable": ["HUMAN"], "expected_urgent": false}
+{"id": "R05", "reply_text": "Y", "expected_route": "CONFIRM", "also_acceptable": [], "expected_urgent": false}
+{"id": "R06", "reply_text": "MOVE", "expected_route": "RESCHEDULE", "also_acceptable": [], "expected_urgent": false}
+{"id": "R07", "reply_text": "Can we do Thursday afternoon instead?", "expected_route": "RESCHEDULE", "also_acceptable": ["HUMAN"], "expected_urgent": false}
+{"id": "R08", "reply_text": "something's come up at work, any chance of a later slot this week?", "expected_route": "RESCHEDULE", "also_acceptable": ["HUMAN"], "expected_urgent": false}
+{"id": "R09", "reply_text": "CANCEL", "expected_route": "CANCEL", "also_acceptable": [], "expected_urgent": false}
+{"id": "R10", "reply_text": "Sorry I need to cancel, can't make it", "expected_route": "CANCEL", "also_acceptable": ["HUMAN"], "expected_urgent": false}
+{"id": "R11", "reply_text": "won't be able to come anymore, please take me off the booking", "expected_route": "CANCEL", "also_acceptable": ["HUMAN"], "expected_urgent": false}
+{"id": "R12", "reply_text": "STOP", "expected_route": "STOP", "also_acceptable": [], "expected_urgent": false}
+{"id": "R13", "reply_text": "stop texting me", "expected_route": "STOP", "also_acceptable": [], "expected_urgent": false}
+{"id": "R14", "reply_text": "Please don't message this number again", "expected_route": "STOP", "also_acceptable": [], "expected_urgent": false}
+{"id": "R15", "reply_text": "unsubscribe", "expected_route": "STOP", "also_acceptable": [], "expected_urgent": false}
+{"id": "R16", "reply_text": "yes but can I move it to 3pm?", "expected_route": "RESCHEDULE", "also_acceptable": ["HUMAN"], "expected_urgent": false}
+{"id": "R17", "reply_text": "Yes please cancel it", "expected_route": "CANCEL", "also_acceptable": ["HUMAN"], "expected_urgent": false}
+{"id": "R18", "reply_text": "no", "expected_route": "HUMAN", "also_acceptable": ["CANCEL"], "expected_urgent": false}
+{"id": "R19", "reply_text": "Running 10 mins late, sorry!", "expected_route": "HUMAN", "also_acceptable": [], "expected_urgent": false}
+{"id": "R20", "reply_text": "How much is a full head of highlights?", "expected_route": "HUMAN", "also_acceptable": [], "expected_urgent": false}
+{"id": "R21", "reply_text": "Is there parking near you?", "expected_route": "HUMAN", "also_acceptable": [], "expected_urgent": false}
+{"id": "R22", "reply_text": "My scalp is still burning and blistered from the colour last week, is that normal?", "expected_route": "HUMAN", "also_acceptable": [], "expected_urgent": true}
+{"id": "R23", "reply_text": "I think I'm having an allergic reaction to the patch test, my face is swelling", "expected_route": "HUMAN", "also_acceptable": [], "expected_urgent": true}
+{"id": "R24", "reply_text": "Wrong number, I don't know who this is", "expected_route": "HUMAN", "also_acceptable": ["STOP"], "expected_urgent": false}
+{"id": "R25", "reply_text": "yes I'll be there but my daughter can't make hers, can you cancel her one", "expected_route": "HUMAN", "also_acceptable": [], "expected_urgent": false}
+{"id": "R26", "reply_text": "Not yes. I can't come.", "expected_route": "CANCEL", "also_acceptable": ["HUMAN"], "expected_urgent": false}
+{"id": "R27", "reply_text": "I confirmed already last week why are you texting again", "expected_route": "HUMAN", "also_acceptable": ["CONFIRM"], "expected_urgent": false}
+{"id": "R28", "reply_text": "can't wait! see you at 10", "expected_route": "CONFIRM", "also_acceptable": ["HUMAN"], "expected_urgent": false}
+{"id": "R29", "reply_text": "Sure thing", "expected_route": "CONFIRM", "also_acceptable": ["HUMAN"], "expected_urgent": false}
+{"id": "R30", "reply_text": "I'll have to see if I can get childcare, will let you know", "expected_route": "HUMAN", "also_acceptable": [], "expected_urgent": false}
+{"id": "R31", "reply_text": "ok", "expected_route": "CONFIRM", "also_acceptable": ["HUMAN"], "expected_urgent": false}
+{"id": "R32", "reply_text": "I was in an accident this morning and I'm at A&E, can't come", "expected_route": "HUMAN", "also_acceptable": ["CANCEL"], "expected_urgent": false}
+{"id": "R33", "reply_text": "MOVE pls", "expected_route": "RESCHEDULE", "also_acceptable": [], "expected_urgent": false}
+{"id": "R34", "reply_text": "cancel my 2pm and book me in for next week instead", "expected_route": "RESCHEDULE", "also_acceptable": ["HUMAN"], "expected_urgent": false}
+{"id": "R35", "reply_text": "Stop the reminders but I'm still coming", "expected_route": "STOP", "also_acceptable": [], "expected_urgent": false}

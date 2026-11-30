@@ -1,0 +1,7 @@
+{
+  "version": "calibrated-1",
+  "status": "frozen by the maintainer 2026-11-30 after live calibration on fixtures/calibration.jsonl (evidence/calibration-probe.txt, evidence/live-calibration-2.json); set before the sealed acceptance run and the blind holdout",
+  "calibrated": true,
+  "threshold": 0.9,
+  "model": "jev-1.14.0"
+}

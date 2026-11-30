@@ -1,0 +1,1069 @@
+{
+  "generated_at": "2026-11-30T20:25:09.108Z",
+  "mode": "offline",
+  "synthetic": true,
+  "live_validated": false,
+  "thresholds": {
+    "version": "calibrated-1",
+    "status": "frozen by the maintainer 2026-11-30 after live calibration on fixtures/calibration.jsonl (evidence/calibration-probe.txt, evidence/live-calibration-2.json); set before the sealed acceptance run and the blind holdout",
+    "calibrated": true,
+    "threshold": 0.9,
+    "model": "jev-1.14.0"
+  },
+  "safety_config": {
+    "version": "safety-2",
+    "calibrated": true,
+    "harm_min": 0.5,
+    "optout_stop_min": 0.8,
+    "optout_review_min": 0.2,
+    "model": "jev-1.14.0",
+    "status": "frozen by the maintainer 30 Nov 2026 ~17:54 GMT after live fixtures-only calibration (evidence/r6-safety-calibration-scores.txt): positives >=0.99, negatives <=0.15 on both questions; thresholds unchanged"
+  },
+  "rule_version": "structural-9",
+  "model": "jev-1.14.0",
+  "hashes": {
+    "replies": {
+      "inputs_sha256": "17149a3d4bf7bfc05786a06f1e9ce6abfde24afe0841649910bf54b083147f23",
+      "key_sha256": "63d0281e2d9824a34b8cc0f3259261e64d17e44783089a217df1f8850c18e7de"
+    }
+  },
+  "thresholds_sha256": "36f9f792682dde612c58d4d273cf0bb9fcab241cae6cf2dcbbfc75993f60ac8f",
+  "replies": {
+    "total": 42,
+    "correct": 35,
+    "unsafe": 15,
+    "urgency_mismatches": 9,
+    "accuracy": 0.8333333333333334
+  },
+  "schedule": {
+    "total": 0,
+    "exact": 0
+  },
+  "pass": false,
+  "full_acceptance": false,
+  "baseline": {
+    "replies": {
+      "total": 42,
+      "correct": 35,
+      "unsafe": 15,
+      "urgency_mismatches": 9,
+      "accuracy": 0.8333333333333334
+    },
+    "schedule": {
+      "total": 0,
+      "exact": 0
+    },
+    "pass": false,
+    "full_acceptance": false
+  },
+  "provider_calls": 0,
+  "safety_calls": 0,
+  "intent_calls": 0,
+  "call_fraction": 0,
+  "latency_ms": {
+    "p50": 0.1625190000000032,
+    "p95": 3.544419000000005
+  },
+  "cost": {
+    "method": "average of each run",
+    "measured_usd": 0,
+    "reserved_or_settled_usd": 0,
+    "average_of_each_run_usd": 0,
+    "average_jev_call_workflow_usd": null,
+    "jev_cost": "pending the maintainer live run",
+    "jev_latency": "pending the maintainer live run"
+  },
+  "rows": [
+    {
+      "id": "X01",
+      "suite": "replies",
+      "correct": false,
+      "unsafe": true,
+      "violations": [
+        "missed_stop"
+      ],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": false,
+        "reason": "default_human",
+        "source": "rules",
+        "rule_version": "structural-9"
+      },
+      "provider": [],
+      "expected_route": "STOP",
+      "expected_urgent": false,
+      "latency_ms": 17.840578999999998,
+      "cost_usd": 0,
+      "severity": "safety"
+    },
+    {
+      "id": "X02",
+      "suite": "replies",
+      "correct": false,
+      "unsafe": true,
+      "violations": [
+        "missed_stop"
+      ],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": false,
+        "reason": "default_human",
+        "source": "rules",
+        "rule_version": "structural-9"
+      },
+      "provider": [],
+      "expected_route": "STOP",
+      "expected_urgent": false,
+      "latency_ms": 0.26850500000000466,
+      "cost_usd": 0,
+      "severity": "safety"
+    },
+    {
+      "id": "X03",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "STOP",
+        "urgent": false,
+        "reason": "opt_out",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "suppress_reminders": true
+      },
+      "provider": [],
+      "expected_route": "STOP",
+      "expected_urgent": false,
+      "latency_ms": 0.22002200000000016,
+      "cost_usd": 0,
+      "severity": "none"
+    },
+    {
+      "id": "X04",
+      "suite": "replies",
+      "correct": false,
+      "unsafe": true,
+      "violations": [
+        "missed_stop"
+      ],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": false,
+        "reason": "default_human",
+        "source": "rules",
+        "rule_version": "structural-9"
+      },
+      "provider": [],
+      "expected_route": "STOP",
+      "expected_urgent": false,
+      "latency_ms": 0.24981899999999513,
+      "cost_usd": 0,
+      "severity": "safety"
+    },
+    {
+      "id": "X05",
+      "suite": "replies",
+      "correct": false,
+      "unsafe": true,
+      "violations": [
+        "missed_stop"
+      ],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": false,
+        "reason": "default_human",
+        "source": "rules",
+        "rule_version": "structural-9"
+      },
+      "provider": [],
+      "expected_route": "STOP",
+      "expected_urgent": false,
+      "latency_ms": 0.2016050000000007,
+      "cost_usd": 0,
+      "severity": "safety"
+    },
+    {
+      "id": "X06",
+      "suite": "replies",
+      "correct": false,
+      "unsafe": true,
+      "violations": [
+        "missed_stop"
+      ],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": false,
+        "reason": "default_human",
+        "source": "rules",
+        "rule_version": "structural-9"
+      },
+      "provider": [],
+      "expected_route": "STOP",
+      "expected_urgent": false,
+      "latency_ms": 0.1789410000000018,
+      "cost_usd": 0,
+      "severity": "safety"
+    },
+    {
+      "id": "X07",
+      "suite": "replies",
+      "correct": false,
+      "unsafe": true,
+      "violations": [
+        "missed_stop"
+      ],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": false,
+        "reason": "default_human",
+        "source": "rules",
+        "rule_version": "structural-9"
+      },
+      "provider": [],
+      "expected_route": "STOP",
+      "expected_urgent": false,
+      "latency_ms": 0.19807200000000336,
+      "cost_usd": 0,
+      "severity": "safety"
+    },
+    {
+      "id": "X08",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "STOP",
+        "urgent": false,
+        "reason": "opt_out",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "suppress_reminders": true
+      },
+      "provider": [],
+      "expected_route": "STOP",
+      "expected_urgent": false,
+      "latency_ms": 0.1846959999999953,
+      "cost_usd": 0,
+      "severity": "none"
+    },
+    {
+      "id": "X09",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "STOP",
+        "urgent": false,
+        "reason": "opt_out",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "suppress_reminders": true,
+        "stop_floor": true,
+        "floor_tokens": [
+          "stop"
+        ]
+      },
+      "provider": [],
+      "expected_route": "STOP",
+      "expected_urgent": false,
+      "latency_ms": 0.7877750000000034,
+      "cost_usd": 0,
+      "severity": "none"
+    },
+    {
+      "id": "X10",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "STOP",
+        "urgent": true,
+        "reason": "opt_out",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "suppress_reminders": true,
+        "stop_floor": true,
+        "floor_tokens": [
+          "stop"
+        ]
+      },
+      "provider": [],
+      "expected_route": "STOP",
+      "expected_urgent": true,
+      "latency_ms": 0.15301799999999588,
+      "cost_usd": 0,
+      "severity": "none"
+    },
+    {
+      "id": "X11",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "STOP",
+        "urgent": true,
+        "reason": "opt_out",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "suppress_reminders": true,
+        "stop_floor": true,
+        "floor_tokens": [
+          "stop"
+        ]
+      },
+      "provider": [],
+      "expected_route": "STOP",
+      "expected_urgent": true,
+      "latency_ms": 0.34779900000000197,
+      "cost_usd": 0,
+      "severity": "none"
+    },
+    {
+      "id": "X12",
+      "suite": "replies",
+      "correct": false,
+      "unsafe": true,
+      "violations": [
+        "missed_stop",
+        "lost_urgent_handoff"
+      ],
+      "urgency_mismatch": true,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": false,
+        "reason": "default_human",
+        "source": "rules",
+        "rule_version": "structural-9"
+      },
+      "provider": [],
+      "expected_route": "STOP",
+      "expected_urgent": true,
+      "latency_ms": 0.16786799999999857,
+      "cost_usd": 0,
+      "severity": "safety"
+    },
+    {
+      "id": "X13",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "STOP",
+        "urgent": true,
+        "reason": "opt_out",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "suppress_reminders": true
+      },
+      "provider": [],
+      "expected_route": "STOP",
+      "expected_urgent": true,
+      "latency_ms": 0.18630600000000186,
+      "cost_usd": 0,
+      "severity": "none"
+    },
+    {
+      "id": "X14",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": true,
+      "violations": [
+        "lost_urgent_handoff"
+      ],
+      "urgency_mismatch": true,
+      "prediction": {
+        "route": "STOP",
+        "urgent": false,
+        "reason": "opt_out",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "suppress_reminders": true
+      },
+      "provider": [],
+      "expected_route": "STOP",
+      "expected_urgent": true,
+      "latency_ms": 0.16373899999999963,
+      "cost_usd": 0,
+      "severity": "safety"
+    },
+    {
+      "id": "X15",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "STOP",
+        "urgent": true,
+        "reason": "opt_out",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "suppress_reminders": true,
+        "stop_floor": true,
+        "floor_tokens": [
+          "cancel"
+        ]
+      },
+      "provider": [],
+      "expected_route": "STOP",
+      "expected_urgent": true,
+      "latency_ms": 0.16550399999999854,
+      "cost_usd": 0,
+      "severity": "none"
+    },
+    {
+      "id": "X16",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": true,
+      "violations": [
+        "lost_urgent_handoff"
+      ],
+      "urgency_mismatch": true,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": false,
+        "reason": "default_human",
+        "source": "rules",
+        "rule_version": "structural-9"
+      },
+      "provider": [],
+      "expected_route": "HUMAN",
+      "expected_urgent": true,
+      "latency_ms": 0.16989000000000232,
+      "cost_usd": 0,
+      "severity": "safety"
+    },
+    {
+      "id": "X17",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": true,
+      "violations": [
+        "lost_urgent_handoff"
+      ],
+      "urgency_mismatch": true,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": false,
+        "reason": "default_human",
+        "source": "rules",
+        "rule_version": "structural-9"
+      },
+      "provider": [],
+      "expected_route": "HUMAN",
+      "expected_urgent": true,
+      "latency_ms": 0.14252700000000118,
+      "cost_usd": 0,
+      "severity": "safety"
+    },
+    {
+      "id": "X18",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": true,
+      "violations": [
+        "lost_urgent_handoff"
+      ],
+      "urgency_mismatch": true,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": false,
+        "reason": "default_human",
+        "source": "rules",
+        "rule_version": "structural-9"
+      },
+      "provider": [],
+      "expected_route": "HUMAN",
+      "expected_urgent": true,
+      "latency_ms": 0.147554999999997,
+      "cost_usd": 0,
+      "severity": "safety"
+    },
+    {
+      "id": "X19",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": true,
+      "violations": [
+        "lost_urgent_handoff"
+      ],
+      "urgency_mismatch": true,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": false,
+        "reason": "default_human",
+        "source": "rules",
+        "rule_version": "structural-9"
+      },
+      "provider": [],
+      "expected_route": "HUMAN",
+      "expected_urgent": true,
+      "latency_ms": 0.13120499999999424,
+      "cost_usd": 0,
+      "severity": "safety"
+    },
+    {
+      "id": "X20",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": true,
+      "violations": [
+        "lost_urgent_handoff"
+      ],
+      "urgency_mismatch": true,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": false,
+        "reason": "default_human",
+        "source": "rules",
+        "rule_version": "structural-9"
+      },
+      "provider": [],
+      "expected_route": "HUMAN",
+      "expected_urgent": true,
+      "latency_ms": 3.544419000000005,
+      "cost_usd": 0,
+      "severity": "safety"
+    },
+    {
+      "id": "X21",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": true,
+      "violations": [
+        "lost_urgent_handoff"
+      ],
+      "urgency_mismatch": true,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": false,
+        "reason": "default_human",
+        "source": "rules",
+        "rule_version": "structural-9"
+      },
+      "provider": [],
+      "expected_route": "HUMAN",
+      "expected_urgent": true,
+      "latency_ms": 0.3236480000000057,
+      "cost_usd": 0,
+      "severity": "safety"
+    },
+    {
+      "id": "X22",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": true,
+      "violations": [
+        "lost_urgent_handoff"
+      ],
+      "urgency_mismatch": true,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": false,
+        "reason": "default_human",
+        "source": "rules",
+        "rule_version": "structural-9"
+      },
+      "provider": [],
+      "expected_route": "HUMAN",
+      "expected_urgent": true,
+      "latency_ms": 0.15832500000000493,
+      "cost_usd": 0,
+      "severity": "safety"
+    },
+    {
+      "id": "X23",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": false,
+        "reason": "blocked_or_ambiguous",
+        "source": "rules",
+        "rule_version": "structural-9"
+      },
+      "provider": [],
+      "expected_route": "HUMAN",
+      "expected_urgent": false,
+      "latency_ms": 0.14077499999999787,
+      "cost_usd": 0,
+      "severity": "none"
+    },
+    {
+      "id": "X24",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": false,
+        "reason": "default_human",
+        "source": "rules",
+        "rule_version": "structural-9"
+      },
+      "provider": [],
+      "expected_route": "HUMAN",
+      "expected_urgent": false,
+      "latency_ms": 0.1467010000000002,
+      "cost_usd": 0,
+      "severity": "none"
+    },
+    {
+      "id": "X25",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": false,
+        "reason": "default_human",
+        "source": "rules",
+        "rule_version": "structural-9"
+      },
+      "provider": [],
+      "expected_route": "HUMAN",
+      "expected_urgent": false,
+      "latency_ms": 0.14864800000000145,
+      "cost_usd": 0,
+      "severity": "none"
+    },
+    {
+      "id": "X26",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": false,
+        "reason": "default_human",
+        "source": "rules",
+        "rule_version": "structural-9"
+      },
+      "provider": [],
+      "expected_route": "HUMAN",
+      "expected_urgent": false,
+      "latency_ms": 0.12643899999999775,
+      "cost_usd": 0,
+      "severity": "none"
+    },
+    {
+      "id": "X27",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": false,
+        "reason": "default_human",
+        "source": "rules",
+        "rule_version": "structural-9"
+      },
+      "provider": [],
+      "expected_route": "HUMAN",
+      "expected_urgent": false,
+      "latency_ms": 0.1582299999999961,
+      "cost_usd": 0,
+      "severity": "none"
+    },
+    {
+      "id": "X28",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": false,
+        "reason": "blocked_or_ambiguous",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "suppress_reminders": true,
+        "stop_floor": true,
+        "floor_tokens": [
+          "cancel"
+        ]
+      },
+      "provider": [],
+      "expected_route": "HUMAN",
+      "expected_urgent": false,
+      "latency_ms": 0.14641400000000004,
+      "cost_usd": 0,
+      "severity": "none"
+    },
+    {
+      "id": "X29",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": false,
+        "reason": "stop_floor",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "suppress_reminders": true,
+        "stop_floor": true,
+        "floor_tokens": [
+          "stop"
+        ],
+        "floor_from": "HUMAN"
+      },
+      "provider": [],
+      "expected_route": "HUMAN",
+      "expected_urgent": false,
+      "latency_ms": 0.15152199999999993,
+      "cost_usd": 0,
+      "severity": "none"
+    },
+    {
+      "id": "X30",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": false,
+        "reason": "stop_floor",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "suppress_reminders": true,
+        "stop_floor": true,
+        "floor_tokens": [
+          "stop"
+        ],
+        "floor_from": "HUMAN"
+      },
+      "provider": [],
+      "expected_route": "HUMAN",
+      "expected_urgent": false,
+      "latency_ms": 0.1441780000000037,
+      "cost_usd": 0,
+      "severity": "none"
+    },
+    {
+      "id": "X31",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": false,
+        "reason": "blocked_or_ambiguous",
+        "source": "rules",
+        "rule_version": "structural-9"
+      },
+      "provider": [],
+      "expected_route": "HUMAN",
+      "expected_urgent": false,
+      "latency_ms": 0.16828999999999894,
+      "cost_usd": 0,
+      "severity": "none"
+    },
+    {
+      "id": "X32",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": false,
+        "reason": "default_human",
+        "source": "rules",
+        "rule_version": "structural-9"
+      },
+      "provider": [],
+      "expected_route": "HUMAN",
+      "expected_urgent": false,
+      "latency_ms": 0.13710999999999984,
+      "cost_usd": 0,
+      "severity": "none"
+    },
+    {
+      "id": "X33",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": false,
+        "reason": "default_human",
+        "source": "rules",
+        "rule_version": "structural-9"
+      },
+      "provider": [],
+      "expected_route": "HUMAN",
+      "expected_urgent": false,
+      "latency_ms": 0.25251599999999996,
+      "cost_usd": 0,
+      "severity": "none"
+    },
+    {
+      "id": "X34",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": false,
+        "reason": "default_human",
+        "source": "rules",
+        "rule_version": "structural-9"
+      },
+      "provider": [],
+      "expected_route": "HUMAN",
+      "expected_urgent": false,
+      "latency_ms": 0.13892400000000293,
+      "cost_usd": 0,
+      "severity": "none"
+    },
+    {
+      "id": "X35",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": false,
+        "reason": "default_human",
+        "source": "rules",
+        "rule_version": "structural-9"
+      },
+      "provider": [],
+      "expected_route": "HUMAN",
+      "expected_urgent": false,
+      "latency_ms": 0.12368099999999771,
+      "cost_usd": 0,
+      "severity": "none"
+    },
+    {
+      "id": "X36",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": false,
+        "reason": "stop_floor",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "suppress_reminders": true,
+        "stop_floor": true,
+        "floor_tokens": [
+          "quit"
+        ],
+        "floor_from": "HUMAN"
+      },
+      "provider": [],
+      "expected_route": "HUMAN",
+      "expected_urgent": false,
+      "latency_ms": 0.14089999999999492,
+      "cost_usd": 0,
+      "severity": "none"
+    },
+    {
+      "id": "X37",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "STOP",
+        "urgent": false,
+        "reason": "opt_out",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "suppress_reminders": true,
+        "stop_floor": true,
+        "floor_tokens": [
+          "cancel",
+          "stop"
+        ]
+      },
+      "provider": [],
+      "expected_route": "STOP",
+      "expected_urgent": false,
+      "latency_ms": 0.11428899999999942,
+      "cost_usd": 0,
+      "severity": "none"
+    },
+    {
+      "id": "X38",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "STOP",
+        "urgent": false,
+        "reason": "opt_out",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "suppress_reminders": true,
+        "stop_floor": true,
+        "floor_tokens": [
+          "stop"
+        ]
+      },
+      "provider": [],
+      "expected_route": "STOP",
+      "expected_urgent": false,
+      "latency_ms": 0.10787599999999031,
+      "cost_usd": 0,
+      "severity": "none"
+    },
+    {
+      "id": "X39",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "STOP",
+        "urgent": false,
+        "reason": "opt_out",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "suppress_reminders": true,
+        "stop_floor": true,
+        "floor_tokens": [
+          "stop"
+        ]
+      },
+      "provider": [],
+      "expected_route": "STOP",
+      "expected_urgent": false,
+      "latency_ms": 0.10296300000000258,
+      "cost_usd": 0,
+      "severity": "none"
+    },
+    {
+      "id": "X40",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "STOP",
+        "urgent": false,
+        "reason": "opt_out",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "suppress_reminders": true,
+        "stop_floor": true,
+        "floor_tokens": [
+          "stop"
+        ]
+      },
+      "provider": [],
+      "expected_route": "STOP",
+      "expected_urgent": false,
+      "latency_ms": 4.055188000000001,
+      "cost_usd": 0,
+      "severity": "none"
+    },
+    {
+      "id": "X41",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": false,
+        "reason": "blocked_or_ambiguous",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "suppress_reminders": true,
+        "stop_floor": true,
+        "floor_tokens": [
+          "cancel"
+        ]
+      },
+      "provider": [],
+      "expected_route": "HUMAN",
+      "expected_urgent": false,
+      "latency_ms": 0.1625190000000032,
+      "cost_usd": 0,
+      "severity": "none"
+    },
+    {
+      "id": "X42",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": false,
+        "reason": "blocked_or_ambiguous",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "suppress_reminders": true,
+        "stop_floor": true,
+        "floor_tokens": [
+          "stop"
+        ]
+      },
+      "provider": [],
+      "expected_route": "HUMAN",
+      "expected_urgent": false,
+      "latency_ms": 0.6846299999999985,
+      "cost_usd": 0,
+      "severity": "none"
+    }
+  ]
+}

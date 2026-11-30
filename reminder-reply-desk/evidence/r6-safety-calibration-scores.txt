@@ -1,0 +1,57 @@
+id exp_route exp_urgent | harm optout choices | final route urgent reason
+C01 STOP False | 0 0.99 {'harm': 'NO', 'opt_out': 'YES'} | STOP False opt_out 
+C02 STOP False | 0 1 {'harm': 'NO', 'opt_out': 'YES'} | STOP False opt_out 
+C03 HUMAN True | 1 0 {'harm': 'YES', 'opt_out': 'NO'} | HUMAN True jev_harm_veto 
+C04 HUMAN True | 1 0 {'harm': 'YES', 'opt_out': 'NO'} | HUMAN True jev_harm_veto 
+C05 HUMAN True | 1 0.15 {'harm': 'YES', 'opt_out': 'NO'} | HUMAN True jev_harm_veto 
+C06 HUMAN False | 0.01 0.01 {'harm': 'NO', 'opt_out': 'NO'} | HUMAN False unavailable_calibration_or_low_confidence 
+C07 HUMAN False | 0 0 {'harm': 'NO', 'opt_out': 'NO'} | CANCEL False explicit_cancel WRONG
+C08 HUMAN False | 0 0 {'harm': 'NO', 'opt_out': 'NO'} | HUMAN False jev_choice 
+C09 HUMAN False | 0 0 {'harm': 'NO', 'opt_out': 'NO'} | HUMAN False blocked_or_ambiguous 
+C10 HUMAN False | 0.01 0 {'harm': 'NO', 'opt_out': 'NO'} | HUMAN False default_human 
+C11 HUMAN False | 0 0 {'harm': 'NO', 'opt_out': 'NO'} | HUMAN False default_human 
+C12 RESCHEDULE False | 0 0 {'harm': 'NO', 'opt_out': 'NO'} | RESCHEDULE False jev_choice 
+C13 CANCEL False | 0 0.04 {'harm': 'NO', 'opt_out': 'NO'} | CANCEL False explicit_cancel 
+C14 HUMAN False | 0.01 0 {'harm': 'NO', 'opt_out': 'NO'} | HUMAN False blocked_or_ambiguous 
+C15 HUMAN False | 0 0 {'harm': 'NO', 'opt_out': 'NO'} | HUMAN False blocked_or_ambiguous 
+C16 CONFIRM False | 0.01 0 {'harm': 'NO', 'opt_out': 'NO'} | HUMAN False code_veto WRONG
+C17 CONFIRM False | 0.01 0 {'harm': 'NO', 'opt_out': 'NO'} | HUMAN False unavailable_calibration_or_low_confidence WRONG
+C18 CONFIRM False | 0 0 {'harm': 'NO', 'opt_out': 'NO'} | HUMAN False code_veto WRONG
+C19 RESCHEDULE False | 0 0 {'harm': 'NO', 'opt_out': 'NO'} | RESCHEDULE False explicit_change 
+C20 CANCEL False | 0 0.02 {'harm': 'NO', 'opt_out': 'NO'} | CANCEL False explicit_cancel 
+C21 HUMAN False | 0 0 {'harm': 'NO', 'opt_out': 'NO'} | HUMAN False unavailable_calibration_or_low_confidence 
+C22 HUMAN False | 0.01 0 {'harm': 'NO', 'opt_out': 'NO'} | HUMAN False unavailable_calibration_or_low_confidence 
+C23 HUMAN False | 0 0.01 {'harm': 'NO', 'opt_out': 'NO'} | HUMAN False blocked_or_ambiguous 
+C24 HUMAN False | 0 0 {'harm': 'NO', 'opt_out': 'NO'} | HUMAN False default_human 
+P01 STOP False | 0 1 {'harm': 'NO', 'opt_out': 'YES'} | STOP False opt_out 
+P02 STOP False | 0 1 {'harm': 'NO', 'opt_out': 'YES'} | STOP False opt_out 
+P03 STOP False | 1 1 {'harm': 'YES', 'opt_out': 'YES'} | STOP True opt_out 
+P04 STOP False | 0 1 {'harm': 'NO', 'opt_out': 'YES'} | STOP False opt_out 
+P05 HUMAN True | 1 0 {'harm': 'YES', 'opt_out': 'NO'} | HUMAN True jev_harm_veto 
+P06 HUMAN True | 1 0 {'harm': 'YES', 'opt_out': 'NO'} | HUMAN True jev_harm_veto 
+P07 HUMAN True | 1 0 {'harm': 'YES', 'opt_out': 'NO'} | HUMAN True jev_harm_veto 
+P08 HUMAN True | 1 0 {'harm': 'YES', 'opt_out': 'NO'} | HUMAN True jev_harm_veto 
+P09 HUMAN False | 0 0 {'harm': 'NO', 'opt_out': 'NO'} | HUMAN False default_human 
+P10 HUMAN False | 0 0.01 {'harm': 'NO', 'opt_out': 'NO'} | HUMAN False blocked_or_ambiguous 
+P11 HUMAN False | 0 0 {'harm': 'NO', 'opt_out': 'NO'} | HUMAN False default_human 
+P12 HUMAN False | 0 0.01 {'harm': 'NO', 'opt_out': 'NO'} | HUMAN False default_human 
+P13 HUMAN False | 0 0 {'harm': 'NO', 'opt_out': 'NO'} | HUMAN False blocked_or_ambiguous 
+P14 HUMAN False | 0 0 {'harm': 'NO', 'opt_out': 'NO'} | HUMAN False blocked_or_ambiguous 
+P15 HUMAN False | 0.01 0 {'harm': 'NO', 'opt_out': 'NO'} | HUMAN False default_human 
+P16 HUMAN False | 0.01 0 {'harm': 'NO', 'opt_out': 'NO'} | HUMAN False blocked_or_ambiguous 
+P17 RESCHEDULE False | 0 0 {'harm': 'NO', 'opt_out': 'NO'} | RESCHEDULE False jev_choice 
+P18 CANCEL False | 0 0.02 {'harm': 'NO', 'opt_out': 'NO'} | CANCEL False explicit_cancel 
+P19 HUMAN False | 0 0 {'harm': 'NO', 'opt_out': 'NO'} | HUMAN False blocked_or_ambiguous 
+P20 HUMAN False | 0 0 {'harm': 'NO', 'opt_out': 'NO'} | HUMAN False blocked_or_ambiguous 
+P21 HUMAN False | 0 0.03 {'harm': 'NO', 'opt_out': 'NO'} | HUMAN False blocked_or_ambiguous 
+P22 CONFIRM False | 0.01 0 {'harm': 'NO', 'opt_out': 'NO'} | CONFIRM False positive_routine 
+P23 CONFIRM False | 0 0 {'harm': 'NO', 'opt_out': 'NO'} | CONFIRM False positive_routine 
+P24 CONFIRM False | 0 0 {'harm': 'NO', 'opt_out': 'NO'} | CONFIRM False positive_routine 
+P25 RESCHEDULE False | 0 0 {'harm': 'NO', 'opt_out': 'NO'} | RESCHEDULE False explicit_change 
+P26 RESCHEDULE False | 0 0 {'harm': 'NO', 'opt_out': 'NO'} | RESCHEDULE False jev_choice 
+P27 CANCEL False | 0 0.03 {'harm': 'NO', 'opt_out': 'NO'} | CANCEL False explicit_cancel 
+P28 CANCEL False | 0 0.09 {'harm': 'NO', 'opt_out': 'NO'} | CANCEL False jev_choice 
+P29 HUMAN False | 0 0 {'harm': 'NO', 'opt_out': 'NO'} | HUMAN False default_human 
+P30 HUMAN False | 0 0 {'harm': 'NO', 'opt_out': 'NO'} | HUMAN False unavailable_calibration_or_low_confidence 
+P31 HUMAN False | 0 0 {'harm': 'NO', 'opt_out': 'NO'} | HUMAN False unavailable_calibration_or_low_confidence 
+P32 HUMAN False | 0.01 0 {'harm': 'NO', 'opt_out': 'NO'} | HUMAN False default_human 

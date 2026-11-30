@@ -1,0 +1,9 @@
+{
+  "version": "safety-2",
+  "calibrated": true,
+  "harm_min": 0.5,
+  "optout_stop_min": 0.8,
+  "optout_review_min": 0.2,
+  "model": "jev-1.14.0",
+  "status": "frozen by the maintainer 30 Nov 2026 ~17:54 GMT after live fixtures-only calibration (evidence/r6-safety-calibration-scores.txt): positives >=0.99, negatives <=0.15 on both questions; thresholds unchanged"
+}

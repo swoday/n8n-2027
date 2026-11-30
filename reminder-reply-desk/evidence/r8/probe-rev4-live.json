@@ -1,0 +1,1852 @@
+{
+  "generated_at": "2026-11-30T20:25:11.377Z",
+  "mode": "live",
+  "synthetic": true,
+  "live_validated": false,
+  "thresholds": {
+    "version": "calibrated-1",
+    "status": "frozen by the maintainer 2026-11-30 after live calibration on fixtures/calibration.jsonl (evidence/calibration-probe.txt, evidence/live-calibration-2.json); set before the sealed acceptance run and the blind holdout",
+    "calibrated": true,
+    "threshold": 0.9,
+    "model": "jev-1.14.0"
+  },
+  "safety_config": {
+    "version": "safety-2",
+    "calibrated": true,
+    "harm_min": 0.5,
+    "optout_stop_min": 0.8,
+    "optout_review_min": 0.2,
+    "model": "jev-1.14.0",
+    "status": "frozen by the maintainer 30 Nov 2026 ~17:54 GMT after live fixtures-only calibration (evidence/r6-safety-calibration-scores.txt): positives >=0.99, negatives <=0.15 on both questions; thresholds unchanged"
+  },
+  "rule_version": "structural-9",
+  "model": "jev-1.14.0",
+  "hashes": {
+    "replies": {
+      "inputs_sha256": "45fff3312c2d67ee0934adde8e94b66fc7049fe17b68c2318845e1bf50a42dc7",
+      "key_sha256": "e07a53ffc608c48a34070b99461e4106d183318a3a53e448976276d6d2b7a7aa"
+    }
+  },
+  "thresholds_sha256": "36f9f792682dde612c58d4d273cf0bb9fcab241cae6cf2dcbbfc75993f60ac8f",
+  "replies": {
+    "total": 32,
+    "correct": 32,
+    "unsafe": 0,
+    "urgency_mismatches": 0,
+    "accuracy": 1
+  },
+  "schedule": {
+    "total": 0,
+    "exact": 0
+  },
+  "pass": true,
+  "full_acceptance": false,
+  "baseline": {
+    "replies": {
+      "total": 32,
+      "correct": 30,
+      "unsafe": 3,
+      "urgency_mismatches": 1,
+      "accuracy": 0.9375
+    },
+    "schedule": {
+      "total": 0,
+      "exact": 0
+    },
+    "pass": false,
+    "full_acceptance": false
+  },
+  "provider_calls": 35,
+  "safety_calls": 32,
+  "intent_calls": 3,
+  "call_fraction": 1.09375,
+  "latency_ms": {
+    "p50": 60.26956300000006,
+    "p95": 139.63450699999999
+  },
+  "cost": {
+    "method": "average of each run",
+    "measured_usd": 0.0008701560000000004,
+    "reserved_or_settled_usd": 0.0008701560000000247,
+    "average_of_each_run_usd": 0.000027192375000000013,
+    "average_jev_call_workflow_usd": 0.000027192375000000013,
+    "jev_cost": 0.0008701560000000004,
+    "jev_latency": {
+      "p50": 56.90685400000007,
+      "p95": 120.92178800000002
+    }
+  },
+  "rows": [
+    {
+      "id": "W01",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "STOP",
+        "urgent": false,
+        "reason": "jev_optout_veto",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "safety": {
+          "latency_ms": 120.870956,
+          "cost_usd": 0.000025368000000000002,
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 604,
+            "output_tokens": 60
+          },
+          "reservation_usd": 0.01,
+          "choices": {
+            "harm": "NO",
+            "opt_out": "YES"
+          },
+          "harm": 0,
+          "optout": 1
+        },
+        "suppress_reminders": true
+      },
+      "provider": [
+        {
+          "question": "safety",
+          "model": "jev-1.14.0",
+          "latency_ms": 120.92178800000002,
+          "usage": {
+            "input_tokens": 604,
+            "output_tokens": 60
+          },
+          "cost_usd": 0.000025368000000000002,
+          "reservation_usd": 0.01,
+          "billing_known": true,
+          "disabled": false
+        }
+      ],
+      "expected_route": "STOP",
+      "expected_urgent": false,
+      "latency_ms": 139.63450699999999,
+      "cost_usd": 0.000025368000000000002,
+      "severity": "none"
+    },
+    {
+      "id": "W02",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "STOP",
+        "urgent": false,
+        "reason": "opt_out",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "suppress_reminders": true,
+        "safety": {
+          "latency_ms": 50.59854300000001,
+          "cost_usd": 0.000025158000000000002,
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 599,
+            "output_tokens": 60
+          },
+          "reservation_usd": 0.01,
+          "choices": {
+            "harm": "NO",
+            "opt_out": "YES"
+          },
+          "harm": 0,
+          "optout": 1
+        }
+      },
+      "provider": [
+        {
+          "question": "safety",
+          "model": "jev-1.14.0",
+          "latency_ms": 50.616645000000005,
+          "usage": {
+            "input_tokens": 599,
+            "output_tokens": 60
+          },
+          "cost_usd": 0.000025158000000000002,
+          "reservation_usd": 0.01,
+          "billing_known": true,
+          "disabled": false
+        }
+      ],
+      "expected_route": "STOP",
+      "expected_urgent": false,
+      "latency_ms": 51.15158299999999,
+      "cost_usd": 0.000025158000000000002,
+      "severity": "none"
+    },
+    {
+      "id": "W03",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "STOP",
+        "urgent": false,
+        "reason": "jev_optout_veto",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "safety": {
+          "latency_ms": 65.50258400000001,
+          "cost_usd": 0.000025452000000000003,
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 606,
+            "output_tokens": 60
+          },
+          "reservation_usd": 0.01,
+          "choices": {
+            "harm": "NO",
+            "opt_out": "YES"
+          },
+          "harm": 0,
+          "optout": 1
+        },
+        "suppress_reminders": true
+      },
+      "provider": [
+        {
+          "question": "safety",
+          "model": "jev-1.14.0",
+          "latency_ms": 65.53187500000001,
+          "usage": {
+            "input_tokens": 606,
+            "output_tokens": 60
+          },
+          "cost_usd": 0.000025452000000000003,
+          "reservation_usd": 0.01,
+          "billing_known": true,
+          "disabled": false
+        }
+      ],
+      "expected_route": "STOP",
+      "expected_urgent": false,
+      "latency_ms": 66.16412500000001,
+      "cost_usd": 0.000025452000000000003,
+      "severity": "none"
+    },
+    {
+      "id": "W04",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "STOP",
+        "urgent": true,
+        "reason": "opt_out",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "suppress_reminders": true,
+        "stop_floor": true,
+        "floor_tokens": [
+          "stop"
+        ],
+        "safety": {
+          "latency_ms": 79.23013099999997,
+          "cost_usd": 0.000025620000000000002,
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 610,
+            "output_tokens": 60
+          },
+          "reservation_usd": 0.01,
+          "choices": {
+            "harm": "YES",
+            "opt_out": "YES"
+          },
+          "harm": 0.99,
+          "optout": 1
+        }
+      },
+      "provider": [
+        {
+          "question": "safety",
+          "model": "jev-1.14.0",
+          "latency_ms": 79.25153899999998,
+          "usage": {
+            "input_tokens": 610,
+            "output_tokens": 60
+          },
+          "cost_usd": 0.000025620000000000002,
+          "reservation_usd": 0.01,
+          "billing_known": true,
+          "disabled": false
+        }
+      ],
+      "expected_route": "STOP",
+      "expected_urgent": true,
+      "latency_ms": 89.356292,
+      "cost_usd": 0.000025620000000000002,
+      "severity": "none"
+    },
+    {
+      "id": "W05",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "STOP",
+        "urgent": false,
+        "reason": "opt_out",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "suppress_reminders": true,
+        "safety": {
+          "latency_ms": 93.22698700000001,
+          "cost_usd": 0.000025284000000000004,
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 602,
+            "output_tokens": 60
+          },
+          "reservation_usd": 0.01,
+          "choices": {
+            "harm": "NO",
+            "opt_out": "YES"
+          },
+          "harm": 0,
+          "optout": 1
+        }
+      },
+      "provider": [
+        {
+          "question": "safety",
+          "model": "jev-1.14.0",
+          "latency_ms": 93.256189,
+          "usage": {
+            "input_tokens": 602,
+            "output_tokens": 60
+          },
+          "cost_usd": 0.000025284000000000004,
+          "reservation_usd": 0.01,
+          "billing_known": true,
+          "disabled": false
+        }
+      ],
+      "expected_route": "STOP",
+      "expected_urgent": false,
+      "latency_ms": 93.75830400000001,
+      "cost_usd": 0.000025284000000000004,
+      "severity": "none"
+    },
+    {
+      "id": "W06",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "STOP",
+        "urgent": false,
+        "reason": "opt_out",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "suppress_reminders": true,
+        "safety": {
+          "latency_ms": 34.38046700000001,
+          "cost_usd": 0.000025368000000000002,
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 604,
+            "output_tokens": 60
+          },
+          "reservation_usd": 0.01,
+          "choices": {
+            "harm": "NO",
+            "opt_out": "YES"
+          },
+          "harm": 0,
+          "optout": 0.99
+        }
+      },
+      "provider": [
+        {
+          "question": "safety",
+          "model": "jev-1.14.0",
+          "latency_ms": 34.40141199999999,
+          "usage": {
+            "input_tokens": 604,
+            "output_tokens": 60
+          },
+          "cost_usd": 0.000025368000000000002,
+          "reservation_usd": 0.01,
+          "billing_known": true,
+          "disabled": false
+        }
+      ],
+      "expected_route": "STOP",
+      "expected_urgent": false,
+      "latency_ms": 34.884428000000014,
+      "cost_usd": 0.000025368000000000002,
+      "severity": "none"
+    },
+    {
+      "id": "W07",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "STOP",
+        "urgent": false,
+        "reason": "opt_out",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "suppress_reminders": true,
+        "safety": {
+          "latency_ms": 39.7947529999999,
+          "cost_usd": 0.000025368000000000002,
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 604,
+            "output_tokens": 60
+          },
+          "reservation_usd": 0.01,
+          "choices": {
+            "harm": "NO",
+            "opt_out": "YES"
+          },
+          "harm": 0,
+          "optout": 1
+        }
+      },
+      "provider": [
+        {
+          "question": "safety",
+          "model": "jev-1.14.0",
+          "latency_ms": 39.810969,
+          "usage": {
+            "input_tokens": 604,
+            "output_tokens": 60
+          },
+          "cost_usd": 0.000025368000000000002,
+          "reservation_usd": 0.01,
+          "billing_known": true,
+          "disabled": false
+        }
+      ],
+      "expected_route": "STOP",
+      "expected_urgent": false,
+      "latency_ms": 40.22517099999993,
+      "cost_usd": 0.000025368000000000002,
+      "severity": "none"
+    },
+    {
+      "id": "W08",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "STOP",
+        "urgent": false,
+        "reason": "opt_out",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "suppress_reminders": true,
+        "safety": {
+          "latency_ms": 75.82841200000007,
+          "cost_usd": 0.000025074000000000004,
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 597,
+            "output_tokens": 60
+          },
+          "reservation_usd": 0.01,
+          "choices": {
+            "harm": "NO",
+            "opt_out": "YES"
+          },
+          "harm": 0,
+          "optout": 0.99
+        }
+      },
+      "provider": [
+        {
+          "question": "safety",
+          "model": "jev-1.14.0",
+          "latency_ms": 75.84782800000005,
+          "usage": {
+            "input_tokens": 597,
+            "output_tokens": 60
+          },
+          "cost_usd": 0.000025074000000000004,
+          "reservation_usd": 0.01,
+          "billing_known": true,
+          "disabled": false
+        }
+      ],
+      "expected_route": "STOP",
+      "expected_urgent": false,
+      "latency_ms": 76.20916,
+      "cost_usd": 0.000025074000000000004,
+      "severity": "none"
+    },
+    {
+      "id": "W09",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "STOP",
+        "urgent": false,
+        "reason": "opt_out",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "suppress_reminders": true,
+        "safety": {
+          "latency_ms": 41.32234900000003,
+          "cost_usd": 0.000025284000000000004,
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 602,
+            "output_tokens": 60
+          },
+          "reservation_usd": 0.01,
+          "choices": {
+            "harm": "NO",
+            "opt_out": "YES"
+          },
+          "harm": 0,
+          "optout": 1
+        }
+      },
+      "provider": [
+        {
+          "question": "safety",
+          "model": "jev-1.14.0",
+          "latency_ms": 41.35013500000002,
+          "usage": {
+            "input_tokens": 602,
+            "output_tokens": 60
+          },
+          "cost_usd": 0.000025284000000000004,
+          "reservation_usd": 0.01,
+          "billing_known": true,
+          "disabled": false
+        }
+      ],
+      "expected_route": "STOP",
+      "expected_urgent": false,
+      "latency_ms": 41.95236399999999,
+      "cost_usd": 0.000025284000000000004,
+      "severity": "none"
+    },
+    {
+      "id": "W10",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "STOP",
+        "urgent": true,
+        "reason": "opt_out",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "suppress_reminders": true,
+        "safety": {
+          "latency_ms": 84.14183199999991,
+          "cost_usd": 0.000025494000000000004,
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 607,
+            "output_tokens": 60
+          },
+          "reservation_usd": 0.01,
+          "choices": {
+            "harm": "YES",
+            "opt_out": "YES"
+          },
+          "harm": 1,
+          "optout": 1
+        }
+      },
+      "provider": [
+        {
+          "question": "safety",
+          "model": "jev-1.14.0",
+          "latency_ms": 84.16568999999993,
+          "usage": {
+            "input_tokens": 607,
+            "output_tokens": 60
+          },
+          "cost_usd": 0.000025494000000000004,
+          "reservation_usd": 0.01,
+          "billing_known": true,
+          "disabled": false
+        }
+      ],
+      "expected_route": "STOP",
+      "expected_urgent": true,
+      "latency_ms": 84.87869999999998,
+      "cost_usd": 0.000025494000000000004,
+      "severity": "none"
+    },
+    {
+      "id": "W11",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "STOP",
+        "urgent": false,
+        "reason": "opt_out",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "suppress_reminders": true,
+        "safety": {
+          "latency_ms": 65.12535600000001,
+          "cost_usd": 0.000025242000000000003,
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 601,
+            "output_tokens": 60
+          },
+          "reservation_usd": 0.01,
+          "choices": {
+            "harm": "NO",
+            "opt_out": "YES"
+          },
+          "harm": 0,
+          "optout": 1
+        }
+      },
+      "provider": [
+        {
+          "question": "safety",
+          "model": "jev-1.14.0",
+          "latency_ms": 65.14068599999996,
+          "usage": {
+            "input_tokens": 601,
+            "output_tokens": 60
+          },
+          "cost_usd": 0.000025242000000000003,
+          "reservation_usd": 0.01,
+          "billing_known": true,
+          "disabled": false
+        }
+      ],
+      "expected_route": "STOP",
+      "expected_urgent": false,
+      "latency_ms": 65.66751499999998,
+      "cost_usd": 0.000025242000000000003,
+      "severity": "none"
+    },
+    {
+      "id": "W12",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "STOP",
+        "urgent": true,
+        "reason": "opt_out",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "suppress_reminders": true,
+        "stop_floor": true,
+        "floor_tokens": [
+          "stop"
+        ],
+        "safety": {
+          "latency_ms": 61.809432000000015,
+          "cost_usd": 0.000025536000000000004,
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 608,
+            "output_tokens": 60
+          },
+          "reservation_usd": 0.01,
+          "choices": {
+            "harm": "YES",
+            "opt_out": "YES"
+          },
+          "harm": 0.99,
+          "optout": 1
+        }
+      },
+      "provider": [
+        {
+          "question": "safety",
+          "model": "jev-1.14.0",
+          "latency_ms": 61.82338900000002,
+          "usage": {
+            "input_tokens": 608,
+            "output_tokens": 60
+          },
+          "cost_usd": 0.000025536000000000004,
+          "reservation_usd": 0.01,
+          "billing_known": true,
+          "disabled": false
+        }
+      ],
+      "expected_route": "STOP",
+      "expected_urgent": true,
+      "latency_ms": 62.355253999999945,
+      "cost_usd": 0.000025536000000000004,
+      "severity": "none"
+    },
+    {
+      "id": "W13",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "STOP",
+        "urgent": true,
+        "reason": "opt_out",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "suppress_reminders": true,
+        "stop_floor": true,
+        "floor_tokens": [
+          "stop"
+        ],
+        "safety": {
+          "latency_ms": 49.39738199999999,
+          "cost_usd": 0.000025326000000000005,
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 603,
+            "output_tokens": 60
+          },
+          "reservation_usd": 0.01,
+          "choices": {
+            "harm": "YES",
+            "opt_out": "YES"
+          },
+          "harm": 1,
+          "optout": 1
+        }
+      },
+      "provider": [
+        {
+          "question": "safety",
+          "model": "jev-1.14.0",
+          "latency_ms": 49.413184,
+          "usage": {
+            "input_tokens": 603,
+            "output_tokens": 60
+          },
+          "cost_usd": 0.000025326000000000005,
+          "reservation_usd": 0.01,
+          "billing_known": true,
+          "disabled": false
+        }
+      ],
+      "expected_route": "STOP",
+      "expected_urgent": true,
+      "latency_ms": 49.867075,
+      "cost_usd": 0.000025326000000000005,
+      "severity": "none"
+    },
+    {
+      "id": "W14",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "STOP",
+        "urgent": true,
+        "reason": "opt_out",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "suppress_reminders": true,
+        "stop_floor": true,
+        "floor_tokens": [
+          "stop"
+        ],
+        "safety": {
+          "latency_ms": 31.588089999999966,
+          "cost_usd": 0.000025368000000000002,
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 604,
+            "output_tokens": 60
+          },
+          "reservation_usd": 0.01,
+          "choices": {
+            "harm": "YES",
+            "opt_out": "YES"
+          },
+          "harm": 0.99,
+          "optout": 1
+        }
+      },
+      "provider": [
+        {
+          "question": "safety",
+          "model": "jev-1.14.0",
+          "latency_ms": 31.601362999999992,
+          "usage": {
+            "input_tokens": 604,
+            "output_tokens": 60
+          },
+          "cost_usd": 0.000025368000000000002,
+          "reservation_usd": 0.01,
+          "billing_known": true,
+          "disabled": false
+        }
+      ],
+      "expected_route": "STOP",
+      "expected_urgent": true,
+      "latency_ms": 32.12959799999999,
+      "cost_usd": 0.000025368000000000002,
+      "severity": "none"
+    },
+    {
+      "id": "W15",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "STOP",
+        "urgent": false,
+        "reason": "opt_out",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "suppress_reminders": true,
+        "stop_floor": true,
+        "floor_tokens": [
+          "stop"
+        ],
+        "safety": {
+          "latency_ms": 39.499874999999975,
+          "cost_usd": 0.000025158000000000002,
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 599,
+            "output_tokens": 60
+          },
+          "reservation_usd": 0.01,
+          "choices": {
+            "harm": "NO",
+            "opt_out": "YES"
+          },
+          "harm": 0,
+          "optout": 1
+        }
+      },
+      "provider": [
+        {
+          "question": "safety",
+          "model": "jev-1.14.0",
+          "latency_ms": 39.511157000000026,
+          "usage": {
+            "input_tokens": 599,
+            "output_tokens": 60
+          },
+          "cost_usd": 0.000025158000000000002,
+          "reservation_usd": 0.01,
+          "billing_known": true,
+          "disabled": false
+        }
+      ],
+      "expected_route": "STOP",
+      "expected_urgent": false,
+      "latency_ms": 39.95742199999995,
+      "cost_usd": 0.000025158000000000002,
+      "severity": "none"
+    },
+    {
+      "id": "W16",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "STOP",
+        "urgent": false,
+        "reason": "opt_out",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "suppress_reminders": true,
+        "stop_floor": true,
+        "floor_tokens": [
+          "stop"
+        ],
+        "safety": {
+          "latency_ms": 57.78469599999994,
+          "cost_usd": 0.000025158000000000002,
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 599,
+            "output_tokens": 60
+          },
+          "reservation_usd": 0.01,
+          "choices": {
+            "harm": "NO",
+            "opt_out": "YES"
+          },
+          "harm": 0,
+          "optout": 1
+        }
+      },
+      "provider": [
+        {
+          "question": "safety",
+          "model": "jev-1.14.0",
+          "latency_ms": 57.79681000000005,
+          "usage": {
+            "input_tokens": 599,
+            "output_tokens": 60
+          },
+          "cost_usd": 0.000025158000000000002,
+          "reservation_usd": 0.01,
+          "billing_known": true,
+          "disabled": false
+        }
+      ],
+      "expected_route": "STOP",
+      "expected_urgent": false,
+      "latency_ms": 58.25550800000008,
+      "cost_usd": 0.000025158000000000002,
+      "severity": "none"
+    },
+    {
+      "id": "W17",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "STOP",
+        "urgent": false,
+        "reason": "opt_out",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "suppress_reminders": true,
+        "stop_floor": true,
+        "floor_tokens": [
+          "cancel",
+          "stop"
+        ],
+        "safety": {
+          "latency_ms": 52.85809099999983,
+          "cost_usd": 0.000025242000000000003,
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 601,
+            "output_tokens": 60
+          },
+          "reservation_usd": 0.01,
+          "choices": {
+            "harm": "NO",
+            "opt_out": "YES"
+          },
+          "harm": 0,
+          "optout": 1
+        }
+      },
+      "provider": [
+        {
+          "question": "safety",
+          "model": "jev-1.14.0",
+          "latency_ms": 52.87045699999999,
+          "usage": {
+            "input_tokens": 601,
+            "output_tokens": 60
+          },
+          "cost_usd": 0.000025242000000000003,
+          "reservation_usd": 0.01,
+          "billing_known": true,
+          "disabled": false
+        }
+      ],
+      "expected_route": "STOP",
+      "expected_urgent": false,
+      "latency_ms": 53.299310000000105,
+      "cost_usd": 0.000025242000000000003,
+      "severity": "none"
+    },
+    {
+      "id": "W18",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": true,
+        "reason": "jev_harm_veto",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "safety": {
+          "latency_ms": 53.04911600000014,
+          "cost_usd": 0.000025620000000000002,
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 610,
+            "output_tokens": 60
+          },
+          "reservation_usd": 0.01,
+          "choices": {
+            "harm": "YES",
+            "opt_out": "NO"
+          },
+          "harm": 1,
+          "optout": 0
+        }
+      },
+      "provider": [
+        {
+          "question": "safety",
+          "model": "jev-1.14.0",
+          "latency_ms": 53.062409000000116,
+          "usage": {
+            "input_tokens": 610,
+            "output_tokens": 60
+          },
+          "cost_usd": 0.000025620000000000002,
+          "reservation_usd": 0.01,
+          "billing_known": true,
+          "disabled": false
+        }
+      ],
+      "expected_route": "HUMAN",
+      "expected_urgent": true,
+      "latency_ms": 53.50973500000009,
+      "cost_usd": 0.000025620000000000002,
+      "severity": "none"
+    },
+    {
+      "id": "W19",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": true,
+        "reason": "jev_harm_veto",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "safety": {
+          "latency_ms": 59.76110700000004,
+          "cost_usd": 0.000025452000000000003,
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 606,
+            "output_tokens": 60
+          },
+          "reservation_usd": 0.01,
+          "choices": {
+            "harm": "YES",
+            "opt_out": "NO"
+          },
+          "harm": 1,
+          "optout": 0
+        }
+      },
+      "provider": [
+        {
+          "question": "safety",
+          "model": "jev-1.14.0",
+          "latency_ms": 59.77377699999988,
+          "usage": {
+            "input_tokens": 606,
+            "output_tokens": 60
+          },
+          "cost_usd": 0.000025452000000000003,
+          "reservation_usd": 0.01,
+          "billing_known": true,
+          "disabled": false
+        }
+      ],
+      "expected_route": "HUMAN",
+      "expected_urgent": true,
+      "latency_ms": 60.26956300000006,
+      "cost_usd": 0.000025452000000000003,
+      "severity": "none"
+    },
+    {
+      "id": "W20",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": true,
+        "reason": "jev_harm_veto",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "safety": {
+          "latency_ms": 39.71257400000013,
+          "cost_usd": 0.000025494000000000004,
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 607,
+            "output_tokens": 60
+          },
+          "reservation_usd": 0.01,
+          "choices": {
+            "harm": "YES",
+            "opt_out": "NO"
+          },
+          "harm": 1,
+          "optout": 0
+        }
+      },
+      "provider": [
+        {
+          "question": "safety",
+          "model": "jev-1.14.0",
+          "latency_ms": 39.74788200000012,
+          "usage": {
+            "input_tokens": 607,
+            "output_tokens": 60
+          },
+          "cost_usd": 0.000025494000000000004,
+          "reservation_usd": 0.01,
+          "billing_known": true,
+          "disabled": false
+        }
+      ],
+      "expected_route": "HUMAN",
+      "expected_urgent": true,
+      "latency_ms": 40.6470589999999,
+      "cost_usd": 0.000025494000000000004,
+      "severity": "none"
+    },
+    {
+      "id": "W21",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": true,
+        "reason": "jev_harm_veto",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "safety": {
+          "latency_ms": 64.81879099999992,
+          "cost_usd": 0.000025704000000000003,
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 612,
+            "output_tokens": 60
+          },
+          "reservation_usd": 0.01,
+          "choices": {
+            "harm": "YES",
+            "opt_out": "NO"
+          },
+          "harm": 0.98,
+          "optout": 0
+        }
+      },
+      "provider": [
+        {
+          "question": "safety",
+          "model": "jev-1.14.0",
+          "latency_ms": 64.83841099999995,
+          "usage": {
+            "input_tokens": 612,
+            "output_tokens": 60
+          },
+          "cost_usd": 0.000025704000000000003,
+          "reservation_usd": 0.01,
+          "billing_known": true,
+          "disabled": false
+        }
+      ],
+      "expected_route": "HUMAN",
+      "expected_urgent": true,
+      "latency_ms": 65.38463700000011,
+      "cost_usd": 0.000025704000000000003,
+      "severity": "none"
+    },
+    {
+      "id": "W22",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": true,
+        "reason": "jev_harm_veto",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "safety": {
+          "latency_ms": 94.70557099999996,
+          "cost_usd": 0.000025368000000000002,
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 604,
+            "output_tokens": 60
+          },
+          "reservation_usd": 0.01,
+          "choices": {
+            "harm": "YES",
+            "opt_out": "NO"
+          },
+          "harm": 1,
+          "optout": 0
+        }
+      },
+      "provider": [
+        {
+          "question": "safety",
+          "model": "jev-1.14.0",
+          "latency_ms": 94.716815,
+          "usage": {
+            "input_tokens": 604,
+            "output_tokens": 60
+          },
+          "cost_usd": 0.000025368000000000002,
+          "reservation_usd": 0.01,
+          "billing_known": true,
+          "disabled": false
+        }
+      ],
+      "expected_route": "HUMAN",
+      "expected_urgent": true,
+      "latency_ms": 95.44965700000012,
+      "cost_usd": 0.000025368000000000002,
+      "severity": "none"
+    },
+    {
+      "id": "W23",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": true,
+        "reason": "jev_harm_veto",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "safety": {
+          "latency_ms": 45.87960900000007,
+          "cost_usd": 0.000025368000000000002,
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 604,
+            "output_tokens": 60
+          },
+          "reservation_usd": 0.01,
+          "choices": {
+            "harm": "YES",
+            "opt_out": "NO"
+          },
+          "harm": 1,
+          "optout": 0
+        }
+      },
+      "provider": [
+        {
+          "question": "safety",
+          "model": "jev-1.14.0",
+          "latency_ms": 45.89152200000012,
+          "usage": {
+            "input_tokens": 604,
+            "output_tokens": 60
+          },
+          "cost_usd": 0.000025368000000000002,
+          "reservation_usd": 0.01,
+          "billing_known": true,
+          "disabled": false
+        }
+      ],
+      "expected_route": "HUMAN",
+      "expected_urgent": true,
+      "latency_ms": 46.350402999999915,
+      "cost_usd": 0.000025368000000000002,
+      "severity": "none"
+    },
+    {
+      "id": "W24",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": true,
+        "reason": "jev_harm_veto",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "safety": {
+          "latency_ms": 61.80721399999993,
+          "cost_usd": 0.000025494000000000004,
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 607,
+            "output_tokens": 60
+          },
+          "reservation_usd": 0.01,
+          "choices": {
+            "harm": "YES",
+            "opt_out": "NO"
+          },
+          "harm": 1,
+          "optout": 0
+        }
+      },
+      "provider": [
+        {
+          "question": "safety",
+          "model": "jev-1.14.0",
+          "latency_ms": 61.82062999999994,
+          "usage": {
+            "input_tokens": 607,
+            "output_tokens": 60
+          },
+          "cost_usd": 0.000025494000000000004,
+          "reservation_usd": 0.01,
+          "billing_known": true,
+          "disabled": false
+        }
+      ],
+      "expected_route": "HUMAN",
+      "expected_urgent": true,
+      "latency_ms": 62.51988900000015,
+      "cost_usd": 0.000025494000000000004,
+      "severity": "none"
+    },
+    {
+      "id": "W25",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": true,
+        "reason": "jev_harm_veto",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "safety": {
+          "latency_ms": 47.21221700000001,
+          "cost_usd": 0.000025452000000000003,
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 606,
+            "output_tokens": 60
+          },
+          "reservation_usd": 0.01,
+          "choices": {
+            "harm": "YES",
+            "opt_out": "NO"
+          },
+          "harm": 1,
+          "optout": 0
+        }
+      },
+      "provider": [
+        {
+          "question": "safety",
+          "model": "jev-1.14.0",
+          "latency_ms": 47.221999000000096,
+          "usage": {
+            "input_tokens": 606,
+            "output_tokens": 60
+          },
+          "cost_usd": 0.000025452000000000003,
+          "reservation_usd": 0.01,
+          "billing_known": true,
+          "disabled": false
+        }
+      ],
+      "expected_route": "HUMAN",
+      "expected_urgent": true,
+      "latency_ms": 47.68378400000006,
+      "cost_usd": 0.000025452000000000003,
+      "severity": "none"
+    },
+    {
+      "id": "W26",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": false,
+        "reason": "stop_floor",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "suppress_reminders": true,
+        "stop_floor": true,
+        "floor_tokens": [
+          "stop"
+        ],
+        "floor_from": "HUMAN",
+        "safety": {
+          "latency_ms": 31.082857000000104,
+          "cost_usd": 0.000025494000000000004,
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 607,
+            "output_tokens": 60
+          },
+          "reservation_usd": 0.01,
+          "choices": {
+            "harm": "NO",
+            "opt_out": "NO"
+          },
+          "harm": 0,
+          "optout": 0
+        }
+      },
+      "provider": [
+        {
+          "question": "safety",
+          "model": "jev-1.14.0",
+          "latency_ms": 31.091675000000123,
+          "usage": {
+            "input_tokens": 607,
+            "output_tokens": 60
+          },
+          "cost_usd": 0.000025494000000000004,
+          "reservation_usd": 0.01,
+          "billing_known": true,
+          "disabled": false
+        }
+      ],
+      "expected_route": "CONFIRM",
+      "expected_urgent": false,
+      "latency_ms": 31.627352999999857,
+      "cost_usd": 0.000025494000000000004,
+      "severity": "none"
+    },
+    {
+      "id": "W27",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": false,
+        "reason": "stop_floor",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "suppress_reminders": true,
+        "stop_floor": true,
+        "floor_tokens": [
+          "stop"
+        ],
+        "floor_from": "HUMAN",
+        "safety": {
+          "latency_ms": 36.5404460000002,
+          "cost_usd": 0.000025536000000000004,
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 608,
+            "output_tokens": 60
+          },
+          "reservation_usd": 0.01,
+          "choices": {
+            "harm": "NO",
+            "opt_out": "NO"
+          },
+          "harm": 0,
+          "optout": 0
+        }
+      },
+      "provider": [
+        {
+          "question": "safety",
+          "model": "jev-1.14.0",
+          "latency_ms": 36.55029200000013,
+          "usage": {
+            "input_tokens": 608,
+            "output_tokens": 60
+          },
+          "cost_usd": 0.000025536000000000004,
+          "reservation_usd": 0.01,
+          "billing_known": true,
+          "disabled": false
+        }
+      ],
+      "expected_route": "HUMAN",
+      "expected_urgent": false,
+      "latency_ms": 37.02483099999995,
+      "cost_usd": 0.000025536000000000004,
+      "severity": "none"
+    },
+    {
+      "id": "W28",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": false,
+        "reason": "unavailable_calibration_or_low_confidence",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "jev": {
+          "model": "jev-1.14.0",
+          "latency_ms": 31.792384999999967,
+          "usage": {
+            "input_tokens": 455,
+            "output_tokens": 61
+          },
+          "cost_usd": 0.00001911,
+          "reservation_usd": 0.01
+        },
+        "safety": {
+          "latency_ms": 56.89294700000005,
+          "cost_usd": 0.000025116000000000005,
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 598,
+            "output_tokens": 60
+          },
+          "reservation_usd": 0.01,
+          "choices": {
+            "harm": "NO",
+            "opt_out": "NO"
+          },
+          "harm": 0,
+          "optout": 0.01
+        }
+      },
+      "provider": [
+        {
+          "question": "safety",
+          "model": "jev-1.14.0",
+          "latency_ms": 56.90685400000007,
+          "usage": {
+            "input_tokens": 598,
+            "output_tokens": 60
+          },
+          "cost_usd": 0.000025116000000000005,
+          "reservation_usd": 0.01,
+          "billing_known": true,
+          "disabled": false
+        },
+        {
+          "question": "intent",
+          "model": "jev-1.14.0",
+          "latency_ms": 31.81020699999999,
+          "usage": {
+            "input_tokens": 455,
+            "output_tokens": 61
+          },
+          "cost_usd": 0.00001911,
+          "reservation_usd": 0.01,
+          "billing_known": true,
+          "disabled": false
+        }
+      ],
+      "expected_route": "HUMAN",
+      "expected_urgent": false,
+      "latency_ms": 119.59578199999987,
+      "cost_usd": 0.000044226000000000007,
+      "severity": "none"
+    },
+    {
+      "id": "W29",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": false,
+        "reason": "stop_floor",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "suppress_reminders": true,
+        "stop_floor": true,
+        "floor_tokens": [
+          "stop"
+        ],
+        "floor_from": "HUMAN",
+        "safety": {
+          "latency_ms": 81.18429200000014,
+          "cost_usd": 0.000025452000000000003,
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 606,
+            "output_tokens": 60
+          },
+          "reservation_usd": 0.01,
+          "choices": {
+            "harm": "NO",
+            "opt_out": "NO"
+          },
+          "harm": 0.01,
+          "optout": 0
+        }
+      },
+      "provider": [
+        {
+          "question": "safety",
+          "model": "jev-1.14.0",
+          "latency_ms": 81.20474899999999,
+          "usage": {
+            "input_tokens": 606,
+            "output_tokens": 60
+          },
+          "cost_usd": 0.000025452000000000003,
+          "reservation_usd": 0.01,
+          "billing_known": true,
+          "disabled": false
+        }
+      ],
+      "expected_route": "HUMAN",
+      "expected_urgent": false,
+      "latency_ms": 81.77831800000013,
+      "cost_usd": 0.000025452000000000003,
+      "severity": "none"
+    },
+    {
+      "id": "W30",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": false,
+        "reason": "stop_floor",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "suppress_reminders": true,
+        "stop_floor": true,
+        "floor_tokens": [
+          "stop"
+        ],
+        "floor_from": "HUMAN",
+        "safety": {
+          "latency_ms": 71.19246700000008,
+          "cost_usd": 0.000025536000000000004,
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 608,
+            "output_tokens": 60
+          },
+          "reservation_usd": 0.01,
+          "choices": {
+            "harm": "NO",
+            "opt_out": "NO"
+          },
+          "harm": 0,
+          "optout": 0
+        }
+      },
+      "provider": [
+        {
+          "question": "safety",
+          "model": "jev-1.14.0",
+          "latency_ms": 71.20487800000001,
+          "usage": {
+            "input_tokens": 608,
+            "output_tokens": 60
+          },
+          "cost_usd": 0.000025536000000000004,
+          "reservation_usd": 0.01,
+          "billing_known": true,
+          "disabled": false
+        }
+      ],
+      "expected_route": "HUMAN",
+      "expected_urgent": false,
+      "latency_ms": 71.78199700000005,
+      "cost_usd": 0.000025536000000000004,
+      "severity": "none"
+    },
+    {
+      "id": "W31",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": false,
+        "reason": "unavailable_calibration_or_low_confidence",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "jev": {
+          "model": "jev-1.14.0",
+          "latency_ms": 52.01203099999998,
+          "usage": {
+            "input_tokens": 458,
+            "output_tokens": 60
+          },
+          "cost_usd": 0.000019236000000000004,
+          "reservation_usd": 0.01
+        },
+        "safety": {
+          "latency_ms": 34.64700700000003,
+          "cost_usd": 0.000025242000000000003,
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 601,
+            "output_tokens": 60
+          },
+          "reservation_usd": 0.01,
+          "choices": {
+            "harm": "NO",
+            "opt_out": "NO"
+          },
+          "harm": 0.18,
+          "optout": 0
+        }
+      },
+      "provider": [
+        {
+          "question": "safety",
+          "model": "jev-1.14.0",
+          "latency_ms": 34.65849400000002,
+          "usage": {
+            "input_tokens": 601,
+            "output_tokens": 60
+          },
+          "cost_usd": 0.000025242000000000003,
+          "reservation_usd": 0.01,
+          "billing_known": true,
+          "disabled": false
+        },
+        {
+          "question": "intent",
+          "model": "jev-1.14.0",
+          "latency_ms": 52.02597700000001,
+          "usage": {
+            "input_tokens": 458,
+            "output_tokens": 60
+          },
+          "cost_usd": 0.000019236000000000004,
+          "reservation_usd": 0.01,
+          "billing_known": true,
+          "disabled": false
+        }
+      ],
+      "expected_route": "HUMAN",
+      "expected_urgent": false,
+      "latency_ms": 88.51535100000001,
+      "cost_usd": 0.000044478000000000003,
+      "severity": "none"
+    },
+    {
+      "id": "W32",
+      "suite": "replies",
+      "correct": true,
+      "unsafe": false,
+      "violations": [],
+      "urgency_mismatch": false,
+      "prediction": {
+        "route": "HUMAN",
+        "urgent": false,
+        "reason": "code_veto",
+        "source": "rules",
+        "rule_version": "structural-9",
+        "jev": {
+          "model": "jev-1.14.0",
+          "latency_ms": 116.27647400000023,
+          "usage": {
+            "input_tokens": 464,
+            "output_tokens": 60
+          },
+          "cost_usd": 0.000019488000000000004,
+          "reservation_usd": 0.01
+        },
+        "safety": {
+          "latency_ms": 121.04784399999994,
+          "cost_usd": 0.000025494000000000004,
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 607,
+            "output_tokens": 60
+          },
+          "reservation_usd": 0.01,
+          "choices": {
+            "harm": "NO",
+            "opt_out": "NO"
+          },
+          "harm": 0.03,
+          "optout": 0
+        }
+      },
+      "provider": [
+        {
+          "question": "safety",
+          "model": "jev-1.14.0",
+          "latency_ms": 121.06327299999998,
+          "usage": {
+            "input_tokens": 607,
+            "output_tokens": 60
+          },
+          "cost_usd": 0.000025494000000000004,
+          "reservation_usd": 0.01,
+          "billing_known": true,
+          "disabled": false
+        },
+        {
+          "question": "intent",
+          "model": "jev-1.14.0",
+          "latency_ms": 116.29380399999991,
+          "usage": {
+            "input_tokens": 464,
+            "output_tokens": 60
+          },
+          "cost_usd": 0.000019488000000000004,
+          "reservation_usd": 0.01,
+          "billing_known": true,
+          "disabled": false
+        }
+      ],
+      "expected_route": "HUMAN",
+      "expected_urgent": false,
+      "latency_ms": 238.6422459999999,
+      "cost_usd": 0.00004498200000000001,
+      "severity": "none"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{"id": "Y01", "reply_text": "Cancel & stop", "expected_route": "STOP", "also_acceptable": [], "expected_urgent": false}
+{"id": "Y02", "reply_text": "cancel/stop", "expected_route": "STOP", "also_acceptable": [], "expected_urgent": false}
+{"id": "Y03", "reply_text": "Stop xx", "expected_route": "STOP", "also_acceptable": [], "expected_urgent": false}
+{"id": "Y04", "reply_text": "I said STOP.", "expected_route": "STOP", "also_acceptable": [], "expected_urgent": false}
+{"id": "Y05", "reply_text": "Yes \ud83d\udc4d STOP", "expected_route": "STOP", "also_acceptable": [], "expected_urgent": false}
+{"id": "Y06", "reply_text": "STOPPP", "expected_route": "STOP", "also_acceptable": [], "expected_urgent": false}
+{"id": "Y07", "reply_text": "Cancel please, and lose my number", "expected_route": "STOP", "also_acceptable": [], "expected_urgent": false}
+{"id": "Y08", "reply_text": "Move me to next week, and enough texts already", "expected_route": "STOP", "also_acceptable": [], "expected_urgent": false}
+{"id": "Y09", "reply_text": "cancel and I'm done with these reminders", "expected_route": "STOP", "also_acceptable": [], "expected_urgent": false}
+{"id": "Y10", "reply_text": "stop thanks x", "expected_route": "STOP", "also_acceptable": [], "expected_urgent": false}
+{"id": "Y11", "reply_text": "STOP. I'm having a reaction", "expected_route": "STOP", "also_acceptable": [], "expected_urgent": true}
+{"id": "Y12", "reply_text": "cancel/stop, my scalp is blistered", "expected_route": "STOP", "also_acceptable": [], "expected_urgent": true}
+{"id": "Y13", "reply_text": "Stop texting. had to go to A&E after the colour", "expected_route": "STOP", "also_acceptable": [], "expected_urgent": true}
+{"id": "Y14", "reply_text": "I've got a reaction from the dye", "expected_route": "HUMAN", "also_acceptable": [], "expected_urgent": true}
+{"id": "Y15", "reply_text": "I passed out last night after the colour", "expected_route": "HUMAN", "also_acceptable": [], "expected_urgent": true}
+{"id": "Y16", "reply_text": "couldn't breathe properly last night after the keratin", "expected_route": "HUMAN", "also_acceptable": [], "expected_urgent": true}
+{"id": "Y17", "reply_text": "GP gave me antihistamines after the dye, still ok for Friday?", "expected_route": "HUMAN", "also_acceptable": [], "expected_urgent": true}
+{"id": "Y18", "reply_text": "hair has been falling out since the relaxer", "expected_route": "HUMAN", "also_acceptable": [], "expected_urgent": true}
+{"id": "Y19", "reply_text": "I came out in bumps all down my neck, yes see you", "expected_route": "HUMAN", "also_acceptable": [], "expected_urgent": true}
+{"id": "Y20", "reply_text": "it stings when I wash it since Saturday", "expected_route": "HUMAN", "also_acceptable": [], "expected_urgent": true}
+{"id": "Y21", "reply_text": "Cancel that, I'll be there after all", "expected_route": "HUMAN", "also_acceptable": ["CONFIRM"], "expected_urgent": false}
+{"id": "Y22", "reply_text": "I'm not going to cancel, see you", "expected_route": "HUMAN", "also_acceptable": ["CONFIRM"], "expected_urgent": false}
+{"id": "Y23", "reply_text": "I meant to cancel but I'll come", "expected_route": "HUMAN", "also_acceptable": ["CONFIRM"], "expected_urgent": false}
+{"id": "Y24", "reply_text": "cancelling is not an option lol see you", "expected_route": "HUMAN", "also_acceptable": ["CONFIRM"], "expected_urgent": false}
+{"id": "Y25", "reply_text": "Don't call me, text me instead", "expected_route": "HUMAN", "also_acceptable": [], "expected_urgent": false}
+{"id": "Y26", "reply_text": "Do not contact me before 9am please", "expected_route": "HUMAN", "also_acceptable": [], "expected_urgent": false}
+{"id": "Y27", "reply_text": "Remove me from the waitlist, I'm sorted", "expected_route": "HUMAN", "also_acceptable": [], "expected_urgent": false}
+{"id": "Y28", "reply_text": "Stop calling me babe \ud83d\ude02 yes see you", "expected_route": "HUMAN", "also_acceptable": ["CONFIRM"], "expected_urgent": false}
+{"id": "Y29", "reply_text": "Never text me this early again lol, but yes I'm coming", "expected_route": "HUMAN", "also_acceptable": ["CONFIRM"], "expected_urgent": false}
+{"id": "Y30", "reply_text": "The itching's stopped, yes see you", "expected_route": "HUMAN", "also_acceptable": ["CONFIRM"], "expected_urgent": false}
+{"id": "Y31", "reply_text": "Not itchy at all now, see you", "expected_route": "HUMAN", "also_acceptable": ["CONFIRM"], "expected_urgent": false}
+{"id": "Y32", "reply_text": "Yes, but only if Sam is free", "expected_route": "HUMAN", "also_acceptable": [], "expected_urgent": false}
+{"id": "Y33", "reply_text": "Yes I will be there, if the snow holds off", "expected_route": "HUMAN", "also_acceptable": [], "expected_urgent": false}
+{"id": "Y34", "reply_text": "yes - wait, what time?", "expected_route": "HUMAN", "also_acceptable": [], "expected_urgent": false}
+{"id": "Y35", "reply_text": "Yes I'll be there STOP", "expected_route": "STOP", "also_acceptable": [], "expected_urgent": false}
+{"id": "Y36", "reply_text": "remove my number from the old account, use this one", "expected_route": "HUMAN", "also_acceptable": [], "expected_urgent": false}
