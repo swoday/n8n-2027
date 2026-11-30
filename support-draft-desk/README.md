@@ -196,7 +196,7 @@ Prices are indicative and exclude model usage, which runs on your own account wi
 >
 > Hi [First name],
 >
-> Quick one. A lot of [trade] offices we talk to lose the first hour of every Monday to the same questions: "can you book me in?", "when's the engineer coming?", "do you cover [area]?".
+> Quick one. Many [trade] offices lose the first hour of every Monday to the same questions: "can you book me in?", "when's the engineer coming?", "do you cover [area]?".
 >
 > We built a small desk that drafts those replies from your own approved answers, checks booking details before quoting them, and leaves complaints and anything about money to a person. Nothing sends without someone in your office pressing send.
 >

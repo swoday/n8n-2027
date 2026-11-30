@@ -193,7 +193,7 @@ Prices are indicative and exclude model usage, which runs on your own account wi
 >
 > Hi [First name],
 >
-> A lot of [trade] firms we speak to find the same thing on a Monday: a stack of weekend form enquiries, a couple already booked with someone else, and the odd one that was actually urgent.
+> Many [trade] firms find the same thing on a Monday: a stack of weekend form enquiries, a couple already booked with someone else, and the odd one that was actually urgent.
 >
 > We built a small desk that logs every enquiry, sends an approved "we've got it" reply to clear routine jobs, alerts whoever is on call when it sees real danger, and leaves everything unclear for your office in the morning.
 >
