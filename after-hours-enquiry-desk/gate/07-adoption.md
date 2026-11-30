@@ -35,6 +35,8 @@ The office manager owns the 08:00 morning queue, human and phone-only follow-up,
 
 The fictional showcase has no live staff, measured adoption rate, revenue uplift or proof of response time. Release remains blocked until the maintainer records current live calibration, independent evaluation, n8n validation/synthetic execution and concurrency evidence. Keep workflows inactive and sends disabled. Review unknown/spam/safety-review rows at 7 and 30 days after any approved real launch; replay proposed changes against independent evidence. Changing fixed wording requires hash renewal and owner approval. Jev never supplies reply prose.
 
+Update (30 Nov 2026, Europe/London): live calibration, independent evaluation and the governance and reliability review have since been recorded, and this folder is public as a synthetic, no-send showcase. Hosted n8n validation, synthetic execution and concurrency evidence remain outstanding before any real install is activated. Workflows stay inactive and sends stay disabled.
+
 ## Intended users
 
 Office manager: reviews the morning/human queue and calls phone-only customers. On-call owner: assesses urgent alerts. Sharpr operator: maintains credentials, thresholds and infrastructure.
@@ -43,6 +45,10 @@ Office manager: reviews the morning/human queue and calls phone-only customers. 
 
 The firm needs overnight cover for uncertain human rows and an actual 08:00 morning review habit. No workflow can prove that people respond. Jev's live and independent evaluation and the deployment concurrency proof are also outstanding release gates.
 
+Update (30 Nov 2026, Europe/London): live and independent evaluation have since been recorded (see gate/05-evals.md). Overnight cover for uncertain human rows, the morning review habit, and the deployment concurrency proof remain outstanding before any real install is activated.
+
 ## Handover
 
 The workflow maintainer owns build, dependencies and changes. The office manager owns flags and fixed wording approval. The on-call owner owns urgent response; Sharpr owns workflow failures. Keep inactive until the maintainer records current hosted checks and independent results. Reassess 7 and 30 days after any approved launch.
+
+Update (30 Nov 2026, Europe/London): independent results have since been recorded. Hosted n8n checks remain outstanding, so the published workflows stay inactive.

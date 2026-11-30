@@ -54,6 +54,8 @@ Schema bounds, code hazards, the pure threshold policy, native Header Auth, fail
 
 Probability judgments can miss danger or over-alert; uncertain human rows may wait overnight. Credentials can auto-bind incorrectly on import. Date-query semantics and concurrent dedupe need the maintainer evidence. Release stays blocked until these checks and independent evaluation are recorded.
 
+Update (30 Nov 2026, Europe/London): independent evaluation has since been recorded (blind holdout 16/16 as expected, fresh-wording probe 12/14 as expected, 0 unsafe outcomes). The governance and reliability review passed at 16:21, and this folder is public as a synthetic, no-send showcase. Live sending, credential binding, hosted n8n validation and concurrency checks remain outstanding before any real install is activated.
+
 ## Kill switch
 
 Only exact env string false activates. All other values suppress ack/urgent/failure preparations; active fixture overrides must use envPaused: 'false'. A paused:true override can force pause, while paused:false cannot bypass a missing environment value.

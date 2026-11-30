@@ -1,4 +1,4 @@
-# After-hours Enquiry Desk: every website enquiry answered overnight, and real emergencies flagged to whoever is on call
+# After-hours Enquiry Desk: clear routine enquiries get an approved acknowledgement overnight, danger cases raise an alert, and anything unclear waits for the morning
 
 "Someone filled in the form at 9pm saying they could smell gas, and we didn't see it until the morning." This desk logs every out-of-hours web-form enquiry, prepares an approved reply for clear routine jobs, raises an on-call alert for danger, and leaves everything unclear for a person.
 
@@ -119,10 +119,12 @@ This build passed all seven pillars of our governance and reliability review. Ev
 - **Unknown input:** errors, timeouts, an exhausted budget, an invalid AI response or anything ambiguous goes to a person with no reply.
 - **What the AI sees:** only the message text (with secrets removed), the time received and the service list. Name, email and phone are not sent.
 - **Data retention:** the log keeps a bounded excerpt (first 500 characters) for the repeat check. Retention and access must be set by the firm before live data.
+- **Night-time owner:** the client names an on-call or night-time owner who receives the alerts. Workflow failures go to the workflow maintainer the client names at install.
+- **Hosting region:** UK or EEA, chosen at install.
 - **Regions** (working notes for this synthetic demo; flag for counsel, not legal advice):
   - **EU AI Act and EU GDPR:** people reviewing the queue should be told the scores come from an automated classifier; a real deployment needs a lawful basis, a processor agreement with each provider, and a hosting-region check.
   - **UK GDPR and the Data Protection Act 2018 (ICO guidance):** privacy notice, lawful basis and retention, with care over vulnerability information, which may be sensitive.
-  - **UK PECR:** the demo sends nothing; any real reply goes only to the person who asked, with no marketing.
+  - **UK PECR:** the demo sends nothing; any real reply goes only to the person who asked, with no marketing, and must include an opt-out. Outreach email is also covered: B2B cold email needs an opt-out and clear identification of the sender. Live use should be checked with a lawyer.
   - **US state privacy laws (such as CCPA/CPRA), the FTC Act and TCPA:** results come from a synthetic test set, not a client; no texts or calls are sent.
   - **Asia (Singapore PDPA, Japan APPI, China PIPL):** a real deployment needs a local review first.
 
@@ -185,7 +187,7 @@ Prices are indicative and exclude model usage, which runs on your own account wi
 
 ### Example outreach templates
 
-*Example templates: adapt them before use. They are never sent automatically.*
+*Example templates: adapt them before use. They are never sent automatically. An opt-out line is required before any live send; each example includes one.*
 
 **1. Warm, consultative**
 
@@ -195,19 +197,21 @@ Prices are indicative and exclude model usage, which runs on your own account wi
 >
 > Many [trade] firms find the same thing on a Monday: a stack of weekend form enquiries, a couple already booked with someone else, and the odd one that was actually urgent.
 >
-> We built a small desk that logs every enquiry, sends an approved "we've got it" reply to clear routine jobs, alerts whoever is on call when it sees real danger, and leaves everything unclear for your office in the morning.
+> We built a small desk that logs every enquiry, prepares an approved "we've got it" reply to clear routine jobs, alerts whoever is on call when it sees real danger, and leaves everything unclear for your office in the morning.
 >
 > Would a 15-minute look at a demo on a made-up firm be useful? If it's not a fit, no problem.
+>
+> If you would rather not get further emails, reply unsubscribe and I will stop.
 >
 > [Your name]
 
 **2. Short and direct**
 
-> Hi [First name], what happens to [Firm]'s website enquiries after 5pm? We set up an after-hours desk that acknowledges routine jobs with your own wording and flags emergencies to whoever is on call. Builds start from £1,500. Happy to send a 2-minute demo. [Your name]
+> Hi [First name], what happens to [Firm]'s website enquiries after 5pm? We set up an after-hours desk that acknowledges routine jobs with your own wording and flags emergencies to whoever is on call. Builds start from £1,500. Happy to send a 2-minute demo. If you would rather not get further emails, reply unsubscribe and I will stop. [Your name]
 
 **3. Follow-up (one week later, no reply)**
 
-> Hi [First name], following up with the demo link: [link]. On 16 test enquiries it had never seen, it handled all 16 as expected and gave no routine reply to any emergency. If out-of-hours enquiries aren't a problem at [Firm], ignore this and I won't chase. [Your name]
+> Hi [First name], following up with the demo link: [link]. On 16 test enquiries it had never seen, it handled all 16 as expected and gave no routine reply to any emergency. If out-of-hours enquiries aren't a problem at [Firm], ignore this and I won't chase. If you would rather not get further emails, reply unsubscribe and I will stop. [Your name]
 
 ## Case study
 

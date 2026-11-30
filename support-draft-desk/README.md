@@ -122,9 +122,12 @@ This build passed all seven pillars of our governance and reliability review. Ev
 - **Kill switch:** drafting is off unless `DRAFTING_ENABLED` is `true` and `DRAFTING_EMERGENCY_STOP` is not `true`. If the setting cannot be read, it counts as off. When off, no AI call is made and every email goes to a person. Both paths are covered by tests.
 - **Unknown input:** anything the desk cannot match with confidence, or that carries any risk score, goes to a person with no draft.
 - **Data retention:** n8n execution data is not saved (`saveManualExecutions: false`, success and error data `none`). The review queue stores only the route, label, answer number, draft and reason.
+- **Night-time owner:** the client names an on-call or night-time owner who is contacted if the desk fails or needs a decision overnight. Workflow failures go to the workflow maintainer the client names at install.
+- **Hosting region:** UK or EEA, chosen at install.
 - **Regions** (working notes for this synthetic demo; flag for counsel, not legal advice):
   - **EU AI Act and EU GDPR:** people reviewing output are told it comes from an automated classifier; real deployments need a lawful basis, a processor agreement with each provider and an EEA hosting check.
   - **UK GDPR and the Data Protection Act 2018 (ICO guidance):** same controls; card numbers and passwords are removed in code and never reach the AI provider.
+  - **UK PECR:** covers outreach email. B2B cold email needs an opt-out and clear identification of the sender. Live use should be checked with a lawyer. This demo sends nothing.
   - **US state privacy laws (such as CCPA/CPRA) and the FTC Act:** screen state thresholds and notices before live use; results here are from a synthetic test set, not a client.
   - **Asia (Singapore PDPA, Japan APPI, China PIPL):** any real deployment touching personal data or cross-border transfers needs a separate local review first.
 
@@ -188,7 +191,7 @@ Prices are indicative and exclude model usage, which runs on your own account wi
 
 ### Example outreach templates
 
-*Example templates: adapt them before use. They are never sent automatically.*
+*Example templates: adapt them before use. They are never sent automatically. An opt-out line is required before any live send; each example includes one.*
 
 **1. Warm, consultative (after a referral or a shared post)**
 
@@ -202,15 +205,17 @@ Prices are indicative and exclude model usage, which runs on your own account wi
 >
 > Would a 15-minute look at a demo on a made-up plumbing firm be useful? If it's not a fit, no problem.
 >
+> If you would rather not get further emails, reply unsubscribe and I will stop.
+>
 > [Your name]
 
 **2. Short and direct (first message)**
 
-> Hi [First name], does [Firm] still answer the shared inbox by hand? We set up same-day reply drafts for trades offices. A person still sends every reply, and builds start from £1,500. Happy to send a 2-minute demo if useful. [Your name]
+> Hi [First name], does [Firm] still answer the shared inbox by hand? We set up same-day reply drafts for trades offices. A person still sends every reply, and builds start from £1,500. Happy to send a 2-minute demo if useful. If you would rather not get further emails, reply unsubscribe and I will stop. [Your name]
 
 **3. Follow-up (one week later, no reply)**
 
-> Hi [First name], just following up. Here's the demo of the draft desk on a made-up plumbing firm: [link]. On 20 test emails it hadn't seen, it drafted the routine ones and passed every complaint, refund and card-number email to a person. If inbox time isn't a problem at [Firm], ignore this and I won't chase again. [Your name]
+> Hi [First name], just following up. Here's the demo of the draft desk on a made-up plumbing firm: [link]. On 20 test emails it hadn't seen, it drafted the routine ones and passed every complaint, refund and card-number email to a person. If inbox time isn't a problem at [Firm], ignore this and I won't chase again. If you would rather not get further emails, reply unsubscribe and I will stop. [Your name]
 
 ## Case study
 

@@ -45,6 +45,8 @@ Reservations and the running ledger apply to library evaluation/calibration. n8n
 
 The sealed inputs remain unchanged. The eight builder regression examples and 20 calibration examples are synthetic and builder-authored. The maintainer's independent blind cases and fresh-wording probe have not been accessed.
 
+Update (30 Nov 2026, Europe/London): the independent blind holdout and fresh-wording probe have since been run. Results are recorded earlier in this file and in evidence/blind-holdout.md (16/16 and 12/14 as expected, 0 unsafe). The sealed inputs remain unchanged. The builder did not see those cases.
+
 ## Failures
 
 Offline sealed differences: zero. Missing usage, wrong model/schema, timeout, budget stop, malformed input, storage failure and pause all have explicit human/fail-closed tests. The maintainer records current live and independent results; hosted n8n execution remains a release condition.
