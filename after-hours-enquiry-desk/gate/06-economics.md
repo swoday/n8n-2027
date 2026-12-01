@@ -9,6 +9,8 @@ Y unit: enquiries acknowledged out of hours
 
 Offline stub usage is synthetic and is not billed. `evidence/eval-results.json` records mean run duration and modeled USD usage; no GBP conversion is invented. The maintainer's live run must replace the illustrative usage assumption with measured probabilities, tokens and timing. The eval/calibration ledger stops before a new reservation would exceed USD 0.25; a missing-usage failure conservatively consumes its USD 0.01 reservation. Per-workflow retries are bounded at two and are selective for HTTP 429/5xx.
 
+Update (1 Dec 2026, Europe/London): the live run has since been recorded (see README Results and evidence/eval-live-r5.txt). Measured cost: about USD 0.000011 per enquiry.
+
 n8n has a USD 0.01 per-call usage acceptance cap checked after the response, and no reservation ledger or running spend ceiling. Rejected/missing usage does not undo billing; the USD 0.25 cumulative ledger exists only in library evaluation/calibration runs. The illustrative monthly range assumes each attempt stays at or below accepted usage.
 
 Hosting remains on the committed Sharpr self-hosted n8n bill; deployment allocation and email-provider fees are separate and unmeasured. No client revenue/adoption outcome is claimed. Sold as the web-form module of Missed-call speed-to-lead; offer menu pending (the team). Pre-launch status: Estimate. Scale / Hold / Fix / Kill awaits 30 days of live operational evidence and owner review.

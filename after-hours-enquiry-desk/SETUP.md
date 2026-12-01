@@ -55,7 +55,7 @@ Check after import that n8n has not auto-attached an unrelated credential of the
 2. Import `workflow.json`. Keep it inactive.
 3. In the main workflow's settings, set the error workflow to the one you imported in step 1.
 4. Set the workflow **concurrency limit to 1** (or single-concurrency queue mode). The 24-hour repeat check assumes enquiries are processed one at a time.
-5. The three email nodes (customer acknowledgement, urgent alert, failure alert) are disabled placeholders with no credentials and no connections. Wire them to your own mail or SMS provider only after a person has approved the wording and the send step.
+5. The three email nodes (customer acknowledgement, urgent alert, failure alert) are disabled placeholders with no credentials and no connections. Wire them to your own mail or SMS provider only after a person has approved the wording and the send step. SMS also needs the client's own SMS account, quiet hours of 21:00 to 08:00 Europe/London and a counsel review of PECR, TCPA and A2P 10DLC.
 
 ## 6. Failure behaviour
 

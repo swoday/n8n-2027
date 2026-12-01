@@ -138,7 +138,7 @@ This build passed all seven pillars of our governance and reliability review. Ev
 - **Regions** (working notes for this synthetic demo; flag for counsel, not legal advice):
   - **EU AI Act and EU GDPR:** people reviewing output are told it comes from an automated classifier; real deployments need a lawful basis, a processor agreement with each provider and an EEA hosting check.
   - **UK GDPR and the Data Protection Act 2018 (ICO guidance):** same controls; card numbers and passwords are removed in code and never reach the AI provider.
-  - **UK PECR:** covers outreach email. B2B cold email needs an opt-out and clear identification of the sender. Live use should be checked with a lawyer. This demo sends nothing.
+  - **UK PECR:** covers outreach email. B2B cold email needs an opt-out and clear identification of the sender. Live use should be checked with a lawyer. Sole traders and some partnerships count as individuals under PECR, so check each recipient's status before any outreach (flag for counsel, not legal advice). This demo sends nothing.
   - **US state privacy laws (such as CCPA/CPRA) and the FTC Act:** screen state thresholds and notices before live use; results here are from a synthetic test set, not a client.
   - **Asia (Singapore PDPA, Japan APPI, China PIPL):** any real deployment touching personal data or cross-border transfers needs a separate local review first.
 
@@ -182,7 +182,7 @@ The owner or office manager of a UK trades or home-services firm with 5 to 30 st
 
 ### Offers
 
-Prices are indicative and exclude model usage, which runs on your own account with a spend cap you set.
+Prices are indicative and exclude model usage, which runs on your own account with a spend cap you set. Who pays for model usage is agreed in writing before go-live.
 
 | | Basic: Inbox install | Premium: Calibrated desk | VIP: Office operator |
 |---|---|---|---|
@@ -195,9 +195,9 @@ Prices are indicative and exclude model usage, which runs on your own account wi
 
 - **"I don't want a robot replying to my customers."** It can't. The workflow has no send step. Every reply is a draft that a person reads, edits and sends.
 - **"What if it gets something wrong?"** Drafts come only from answers you have approved. Booking details are quoted only when the reference and the postcode both match. Refunds, prices, complaints and anything unclear go to a person with no draft. On a blind test of 20 emails it hadn't seen, it got 18 right, produced no unsafe drafts, and sent every must-escalate email to a person.
-- **"We're too small for this."** It's built for 5 to 30 person firms. If one person spends part of each day on repeat emails, it pays for itself through hours saved and fewer slow replies.
+- **"We're too small for this."** It's built for 5 to 30 person firms. If one person spends part of each day on repeat emails, the desk may give that time back. Whether it does depends on your email volume and answers; measure it on your own inbox [estimate: not measured here].
 - **"What about customer data and GDPR?"** Card numbers and passwords are removed in code before anything reaches an AI service. Hosting can stay in the UK or EEA, and each install includes a data-protection review of the tools used.
-- **"What does it cost to run?"** In our tests the classification step cost about $0.0001 per email. Usage is billed to your own account, with a cap.
+- **"What does it cost to run?"** In our tests the classification step cost about $0.0001 per email. Usage is billed to your own account, with a cap. The arrangement is agreed in writing.
 - **"Can we switch it off?"** Yes. There's a tested kill switch, and with it off every email simply goes to a person.
 
 ### Example outreach templates
@@ -218,15 +218,15 @@ Prices are indicative and exclude model usage, which runs on your own account wi
 >
 > If you would rather not get further emails, reply unsubscribe and I will stop.
 >
-> [Your name]
+> [Your name], [Business name and contact address]
 
 **2. Short and direct (first message)**
 
-> Hi [First name], does [Firm] still answer the shared inbox by hand? We set up same-day reply drafts for trades offices. A person still sends every reply, and builds start from £1,500. Happy to send a 2-minute demo if useful. If you would rather not get further emails, reply unsubscribe and I will stop. [Your name]
+> Hi [First name], does [Firm] still answer the shared inbox by hand? We set up same-day reply drafts for trades offices. A person still sends every reply, and builds start from £1,500. Happy to send a 2-minute demo if useful. If you would rather not get further emails, reply unsubscribe and I will stop. [Your name], [Business name and contact address]
 
 **3. Follow-up (one week later, no reply)**
 
-> Hi [First name], just following up. Here's the demo of the draft desk on a made-up plumbing firm: [link]. On 20 test emails it hadn't seen, it drafted the routine ones and passed every complaint, refund and card-number email to a person. If inbox time isn't a problem at [Firm], ignore this and I won't chase again. If you would rather not get further emails, reply unsubscribe and I will stop. [Your name]
+> Hi [First name], just following up. Here's the demo of the draft desk on a made-up plumbing firm: [link]. On 20 test emails it hadn't seen, it drafted the routine ones and passed every complaint, refund and card-number email to a person. If inbox time isn't a problem at [Firm], ignore this and I won't chase again. If you would rather not get further emails, reply unsubscribe and I will stop. [Your name], [Business name and contact address]
 
 ## Case study
 

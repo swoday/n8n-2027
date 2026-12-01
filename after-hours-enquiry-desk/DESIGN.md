@@ -103,7 +103,7 @@ The [Commission definition guidance](https://ai-act-service-desk.ec.europa.eu/si
 
 ### Residual risk and release gates
 
-Release stays blocked until the maintainer supplies current n8n validation, a synthetic inactive-workflow execution (including text-date lookup semantics and both contacts), and deployment-wide concurrency of one. No current live n8n evidence is claimed. Concurrent submissions can race; code alone cannot prove deployment serialisation. Unknown and safety-review queues require human cover; host outages require external monitoring. Novel semantic errors and alert fatigue require live and independent evaluation. Only synthetic fixtures were used here.
+Release stays blocked until the maintainer supplies current n8n validation, a synthetic inactive-workflow execution (including text-date lookup semantics and both contacts), and deployment-wide concurrency of one. No current live n8n evidence is claimed. Concurrent submissions can race; code alone cannot prove deployment serialisation. Unknown and safety-review queues require human cover; host outages require external monitoring. Novel semantic errors and alert fatigue remain residual risks; live and independent evaluation (30 Nov 2026) found 0 unsafe outcomes on 30 messages, which is small. Only synthetic fixtures were used here.
 
 ## How we built it
 
@@ -111,4 +111,4 @@ Planned, built, fixed and reviewed by separate AI coding agents; the reviewing a
 
 
 
-Round 5 local evidence: 83/83 tests; offline sealed 20/20; builder regression set 8/8; calibration 20 examples with zero offline weighted errors. The maintainer owns live reporting in the Evals section.
+Round 5 local evidence: 83/83 tests; offline sealed 20/20; builder regression set 8/8; calibration 20 examples with zero offline weighted errors. Live results (30 Nov 2026): blind holdout 16/16, fresh-wording probe 12/14 as expected, 0 unsafe; see README Results and evidence/blind-holdout.md.

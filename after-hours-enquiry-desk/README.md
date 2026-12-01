@@ -104,6 +104,7 @@ Cost: the AI step cost USD 0.000011 per enquiry on average across the acceptance
 
 - **Unsure means a person.** Two routine probe messages (a window vent for lingering paint fumes, and a noisy gas boiler service) went to the morning queue instead of getting a reply.
 - **Hazards scored between 0.35 and 0.49** go to a person without an on-call alert, so they can wait until morning.
+- **Threshold history:** the hazard threshold of 0.50 was set from an earlier live calibration on 16 builder examples (see DESIGN.md). The later calibration on 20 builder examples left the thresholds unchanged. Hazard scores from 0.35 up to 0.50 go to the morning queue without an on-call alert.
 - **Some wording still trips the code danger check:** "gas leak test", "check the gas pipes for leaks during the service" and "CO alarm beeping, low battery" raise a gas alert; "replacing a gas fire with an electric fire" and "the fire brigade said our wiring is fine" raise a fire alert. These are false alarms, not missed dangers.
 - **Some danger is left to the AI rather than the code floor:** a gas smell mentioned in a separate clause, "fumes from the boiler flue are making us dizzy", "CO alarm chirping".
 - **Prompt-injection stripping:** sentences that try to instruct the AI are removed before scoring. If a danger description is in the same sentence, the AI does not see it; the enquiry then goes to a person without an alert.
@@ -117,8 +118,8 @@ This is an off-the-shelf starting point. Before a client meeting, swap in their 
 - **Web form:** point the intake webhook at their website form, through a server-side proxy that adds the header, instead of the synthetic demo form.
 - **Approved replies:** replace the fixed templates in `config/desk.json` (routine acknowledgement, urgent acknowledgement, and the gas, water and electrical safety wording) with wording they have approved, then renew the template hashes.
 - **Trade and danger words:** adjust the service list in `config/desk.json` and the danger-word checks in the workflow code (gas, fire and water) so they match their trade, then recalibrate the urgency thresholds.
-- **Credentials and sending:** bind their own webhook secret, classifier key and enquiry log, and — only after a person approves the wording — their mail or SMS connector on the three disabled email placeholders (customer acknowledgement, on-call alert and failure alert).
-- **Owner, hours and hosting:** name the on-call or night-time owner who receives the alerts, set office hours and the time zone in `config/desk.json` (this demo uses 08:00–18:00 Monday to Friday, Europe/London), and pick a UK or EEA hosting region at install.
+- **Credentials and sending:** bind their own webhook secret, classifier key and enquiry log. Only after a person approves the wording, bind their own mail connector on the three disabled email placeholders (customer acknowledgement, on-call alert and failure alert). Customer SMS stays off unless the client owns the SMS account, quiet hours of 21:00 to 08:00 Europe/London are set, and counsel has reviewed PECR, TCPA and A2P 10DLC (flag for counsel, not legal advice).
+- **Owner, hours and hosting:** name the on-call or night-time owner who receives the alerts, set office hours and the time zone in `config/desk.json` (this demo uses 08:00 to 18:00 Monday to Friday, Europe/London), and pick a UK or EEA hosting region at install.
 - **Prove it on their messages:** rerun the tests and the holdout on a sample of their real, anonymised enquiries, and keep the desk paused until that run is clean.
 
 ## Governance & reliability
@@ -135,7 +136,7 @@ This build passed all seven pillars of our governance and reliability review. Ev
 - **Regions** (working notes for this synthetic demo; flag for counsel, not legal advice):
   - **EU AI Act and EU GDPR:** people reviewing the queue should be told the scores come from an automated classifier; a real deployment needs a lawful basis, a processor agreement with each provider, and a hosting-region check.
   - **UK GDPR and the Data Protection Act 2018 (ICO guidance):** privacy notice, lawful basis and retention, with care over vulnerability information, which may be sensitive.
-  - **UK PECR:** the demo sends nothing; any real reply goes only to the person who asked, with no marketing, and must include an opt-out. Outreach email is also covered: B2B cold email needs an opt-out and clear identification of the sender. Live use should be checked with a lawyer.
+  - **UK PECR:** the demo sends nothing; any real reply goes only to the person who asked, with no marketing, and must include an opt-out. Outreach email is also covered: B2B cold email needs an opt-out and clear identification of the sender. Live use should be checked with a lawyer. Sole traders and some partnerships count as individuals under PECR, so check each recipient's status before any outreach (flag for counsel, not legal advice). This build has no STOP or UNSUBSCRIBE handler because it sends nothing; add one in plain code, before any model step, before any live send.
   - **US state privacy laws (such as CCPA/CPRA), the FTC Act and TCPA:** results come from a synthetic test set, not a client; no texts or calls are sent.
   - **Asia (Singapore PDPA, Japan APPI, China PIPL):** a real deployment needs a local review first.
 
@@ -179,7 +180,7 @@ The owner of a UK trades or property-services firm with 3 to 30 staff (plumbing,
 
 ### Offers
 
-Prices are indicative and exclude model usage, which runs on your own account with a spend cap you set.
+Prices are indicative and exclude model usage, which runs on your own account with a spend cap you set. Who pays for model usage is agreed in writing before go-live.
 
 | | Basic: Form desk | Premium: Form desk + on-call | VIP: Managed desk |
 |---|---|---|---|
@@ -194,7 +195,7 @@ Prices are indicative and exclude model usage, which runs on your own account wi
 - **"What if it misses an emergency?"** Clear danger words (gas smell, CO alarm, sparks, water through a ceiling) are caught in code before any AI step. On the blind test and the fresh-wording probe it raised every danger case and gave no routine reply to any of them. Anything it is unsure about goes to a person, not to an automatic reply.
 - **"Will it send false alarms at 2am?"** On the fresh-wording probe it raised no false alerts, including "gas boiler service" and "paint fumes" messages. The two it was unsure about went to the morning queue instead.
 - **"What about GDPR?"** The log stays in your own workflow tool. Only the message text goes to the outside AI classifier (name, email and phone do not), and every install includes a data-protection review of each tool, a privacy notice update and a retention period you choose.
-- **"What does it cost to run?"** In our tests the AI step cost about USD 0.00001 per enquiry on average. Usage is billed to your own account, with a cap.
+- **"What does it cost to run?"** In our tests the AI step cost about USD 0.00001 per enquiry on average. Usage is billed to your own account, with a cap. The arrangement is agreed in writing.
 
 ### Example outreach templates
 
@@ -214,15 +215,15 @@ Prices are indicative and exclude model usage, which runs on your own account wi
 >
 > If you would rather not get further emails, reply unsubscribe and I will stop.
 >
-> [Your name]
+> [Your name], [Business name and contact address]
 
 **2. Short and direct**
 
-> Hi [First name], what happens to [Firm]'s website enquiries after 5pm? We set up an after-hours desk that acknowledges routine jobs with your own wording and flags emergencies to whoever is on call. Builds start from £1,500. Happy to send a 2-minute demo. If you would rather not get further emails, reply unsubscribe and I will stop. [Your name]
+> Hi [First name], what happens to [Firm]'s website enquiries after 5pm? We set up an after-hours desk that acknowledges routine jobs with your own wording and flags emergencies to whoever is on call. Builds start from £1,500. Happy to send a 2-minute demo. If you would rather not get further emails, reply unsubscribe and I will stop. [Your name], [Business name and contact address]
 
 **3. Follow-up (one week later, no reply)**
 
-> Hi [First name], following up with the demo link: [link]. On 16 test enquiries it had never seen, it handled all 16 as expected and gave no routine reply to any emergency. If out-of-hours enquiries aren't a problem at [Firm], ignore this and I won't chase. If you would rather not get further emails, reply unsubscribe and I will stop. [Your name]
+> Hi [First name], following up with the demo link: [link]. On 16 test enquiries it had never seen, it handled all 16 as expected and gave no routine reply to any emergency. If out-of-hours enquiries aren't a problem at [Firm], ignore this and I won't chase. If you would rather not get further emails, reply unsubscribe and I will stop. [Your name], [Business name and contact address]
 
 ## Case study
 

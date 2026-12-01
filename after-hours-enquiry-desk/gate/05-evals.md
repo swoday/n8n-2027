@@ -51,6 +51,8 @@ Update (30 Nov 2026, Europe/London): the independent blind holdout and fresh-wor
 
 Offline sealed differences: zero. Missing usage, wrong model/schema, timeout, budget stop, malformed input, storage failure and pause all have explicit human/fail-closed tests. The maintainer records current live and independent results; hosted n8n execution remains a release condition.
 
+Update (1 Dec 2026, Europe/London): live and independent results are recorded (evidence/blind-holdout.md). Hosted n8n execution remains outstanding before any real install.
+
 ## Tests
 
 83/83 individual tests pass. The required directory command reports a passing wrapper; test-details contains individual totals. Threshold boundary and real Code-node VM tests exercise model urgency, uncertainty, routine and spam as well as code-floor paths.
