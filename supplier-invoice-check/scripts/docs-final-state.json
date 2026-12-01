@@ -56,5 +56,23 @@
    "from": "Practices already using adequate capture/approval tooling may have no gap. Obtain authorised interviews and real permitted examples first. Deployment remains inactive with judge unavailable; independent review r4 returned FIX and the holdout was rerun after the fixes; no further fix loop was run, and the open misses are listed in Known limits.",
    "to": "Practices already using adequate capture/approval tooling may have no gap. Obtain authorised interviews and real permitted examples first. Deployment remains inactive with judge unavailable; independent review r3 of the punctuation-separator fix was completed (verdict FIX); post-r3 holdout files are in evidence/."
   }
+ ],
+ "DESIGN.md": [
+  {
+   "re": "the [a-z]+ will rerun the holdout after the fixes\\.",
+   "to": "the holdout was rerun after the later fixes (post-r3 and post-r4 files are in evidence/) and kept 10/10 required reasons, 7/7 payment-family, 0 ready on a should-flag bill and 0 unsafe. Independent review r4 returned FIX; no further fix loop was run, and the remaining bank-detail misses are listed in Known limits in the README."
+  },
+  {
+   "re": "Token figures remain for[^.]*\\.",
+   "to": "Token figures per phase are in the table under How we built it (979,785 new input plus output tokens in total, cached reads excluded)."
+  },
+  {
+   "re": "\\| Phase \\| CLI/model/reasoning \\|[\\s\\S]*?\\| Final audit \\|[^\\n]*",
+   "to": "| Phase | Reason | New tokens (input plus output) |\n|---|---|---|\n| Plan | Read-only architecture and safety design | 74,535 |\n| Independent fixtures | Separate labels and sealed expectations | 111,131 |\n| Build | Pure JS implementation and n8n source parity | 148,197 |\n| Independent review (r1 to r4) | Reviewer differs from builder | 430,347 (117,276; 110,136; 103,502; 99,433) |\n| Fix rounds (r1, r3, r4) | Fixes after review findings | 215,575 (80,836; 74,059; 60,680) |\n| Final audit | Not run for this build; waived at publish because the audit tool's usage could not be read | Not run |\n| Total | | 979,785 |"
+  },
+  {
+   "re": "The [a-z]+ supplies actual phase assignments[^.]*\\.",
+   "to": "Phase figures come from the build tools' own usage output; cached reads are excluded, and money cost per phase was not recorded. One earlier build attempt exited with an error and recorded no usage."
+  }
  ]
 }

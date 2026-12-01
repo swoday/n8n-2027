@@ -1,3 +1,5 @@
+Dated record from fix round 1, 1 Dec 2026; superseded by later rounds, see README Known limits.
+
 # Fix round 1
 
 Both high findings fixed. Bank-shaped spaced/dashed/unlabelled runs and abbreviated labels now trigger independent code checks. Strict valid labelled ISO dates and recognised bank spans are excluded from fallback scanning; invalid or unlabelled dates remain held. Duplicate history and the n8n invoiceRef column now use an HMAC of the original normalised reference, with display redaction retained. Tests verify replay and no raw bank digits in local or mapped queue records, including references with letter suffixes.

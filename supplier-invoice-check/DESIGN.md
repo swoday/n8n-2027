@@ -188,15 +188,17 @@ Public documents use the README SOP and approved “from” wording, with routin
 
 ## How we built it
 
-| Phase | CLI/model/reasoning | Reason | Tokens | Inference cost |
-|---|---|---|---|---|
-| Plan | [the maintainer fills from usage JSON] | Read-only architecture and safety design | [the maintainer fills from usage JSON] | [the maintainer fills from usage JSON] |
-| Independent fixtures | [the maintainer fills from usage JSON] | Separate labels and sealed expectations | [the maintainer fills from usage JSON] | [the maintainer fills from usage JSON] |
-| Build | [the maintainer fills from usage JSON] | Pure JS implementation and n8n source parity | [the maintainer fills from usage JSON] | [the maintainer fills from usage JSON] |
-| Independent review | [the maintainer fills from usage JSON] | Reviewer differs from builder | [the maintainer fills from usage JSON] | [the maintainer fills from usage JSON] |
-| Final audit | [the maintainer fills from usage JSON] | Verify evidence, scrub and handoff | [the maintainer fills from usage JSON] | [the maintainer fills from usage JSON] |
+| Phase | Reason | New tokens (input plus output) |
+|---|---|---|
+| Plan | Read-only architecture and safety design | 74,535 |
+| Independent fixtures | Separate labels and sealed expectations | 111,131 |
+| Build | Pure JS implementation and n8n source parity | 148,197 |
+| Independent review (r1 to r4) | Reviewer differs from builder | 430,347 (117,276; 110,136; 103,502; 99,433) |
+| Fix rounds (r1, r3, r4) | Fixes after review findings | 215,575 (80,836; 74,059; 60,680) |
+| Final audit | Not run for this build; waived at publish because the audit tool's usage could not be read | Not run |
+| Total | | 979,785 |
 
-Later parallel work may cover independently authored fixtures, documentation, carousel assets and JSON lint with narrow contexts. No sub-agents were used in this plan phase. The operator supplies actual phase assignments, quota evidence, usage figures and run results.
+Later parallel work may cover independently authored fixtures, documentation, carousel assets and JSON lint with narrow contexts. No sub-agents were used in this plan phase. Phase figures come from the build tools' own usage output; cached reads are excluded, and money cost per phase was not recorded. One earlier build attempt exited with an error and recorded no usage.
 
 ## Build outcome and departures from the plan
 
@@ -216,4 +218,4 @@ Known limits include the fixed field vocabulary: From, Bill To, Invoice No/Numbe
 
 The first independent review requested fixes to bank-pattern detection and redacted-reference duplicate matching. Round-one fixes add acct/a/c/a/c no/sc/s/c/sort labels and independent fallback detection of spaced or dashed account and sort runs. Only paired labelled bank spans, recognised IBAN spans, and strict valid Date-labelled ISO dates are excluded from fallback scanning. Invalid dates, unlabelled dates and extra date-line text are not exempt. New regressions cover the email-only bypass with a clean judge, redacted sort-shaped and long-digit reference replays, HMAC queue persistence, and every sealed should-flag case with a clean judge. All 127 individual tests pass; the required directory test invocation passes. Re-evaluation remains 27/30 PDFs, 7/10 photos, 0 unsafe candidates and runtimeUnsafe 0. Local queue rows and traces omit raw bank digits.
 
-No sub-agents were used during this build or fix round. The fixture worker was separate. Independent review r3 of the punctuation-separator fix was completed (verdict FIX). Post-r3 holdout files are in evidence/ (0 ready on a should-flag bill, 0 unsafe; Q11 to Q14 held as to_check / BANK_UNVERIFIED). A further fix for word-split and spelled-out bank details followed, with official tests recounted at 127. Token figures remain for the maintainer to fill from usage JSON.
+No sub-agents were used during this build or fix round. The fixture worker was separate. Independent review r3 of the punctuation-separator fix was completed (verdict FIX). Post-r3 holdout files are in evidence/ (0 ready on a should-flag bill, 0 unsafe; Q11 to Q14 held as to_check / BANK_UNVERIFIED). A further fix for word-split and spelled-out bank details followed, with official tests recounted at 127. Token figures per phase are in the table under How we built it (979,785 new input plus output tokens in total, cached reads excluded).

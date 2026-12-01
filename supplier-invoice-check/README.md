@@ -34,7 +34,7 @@ Document capture will change as structured invoicing develops. Keeping the check
 |---|---|
 | Key bill fields by hand | Labelled text fields pre-filled for review |
 | Remember previous bills | Client and supplier scoped reference lookup |
-| Notice total or bank differences during review | Fixed reasons in a held queue |
+| Notice total or bank differences during review | Fixed reasons in a held queue for the differences the checks find; bank-detail misses are listed in Known limits |
 | Person approves payment externally | Person still approves payment externally |
 
 A ready label means “Ready for a person to approve”. This build cannot approve or pay.
@@ -166,11 +166,13 @@ Indicative practice-only scope and estimated delivery times. Extended tiers requ
 
 | Tier | Included scope | Estimated timescale | Price |
 |---|---|---|---|
-| Basic: Inbox check | First practice inbox, six checks and a Monday summary | About 2–3 weeks | from £1,500 |
-| Premium: Practice desk | Five client inboxes, bank hashes plus last four digits, bank-change holds and a separately configured human approval interface | About 3–5 weeks | from £2,500 and from £350 a month; 3-month minimum |
+| Basic: Inbox check | First practice inbox, PDF bills with a text layer only, six checks and a Monday summary | About 2–3 weeks | from £1,500 |
+| Premium: Practice desk | Five client inboxes, bank hashes plus last four digits kept for comparison, and a separately configured human approval interface; bank-detail limits are under Known limits | About 3–5 weeks | from £2,500 and from £350 a month; 3-month minimum |
 | VIP: Paid-twice watch | Fifteen inboxes, separately scoped statement/bank matching and a payment calendar | About 5–8 weeks | from £4,000 and from £650 a month; 3-month minimum |
 
 A person approves every payment; no tier gives this checker payment or bank-master editing powers.
+
+Photographed or scanned bills are not part of Basic, Premium or VIP until a re-test passes; they scored 7/10 exact against a 9/10 target. No tier promises that every changed bank detail, repeated reference or wrong total will be caught: the bank-detail misses found so far are listed under Known limits.
 
 ### Objections and answers
 
@@ -187,15 +189,15 @@ Example templates – adapt before use. These are never sent automatically.
 
 **Warm / consultative**
 
-Hi [First name], how does [Firm] check a repeated invoice reference or a changed account on an ordinary supplier PDF? We built a synthetic example that pre-fills fields and holds discrepancies for a person. It never pays or changes the supplier record. Would a walkthrough help your senior bookkeeper?
+Hi [First name], how does [Firm] check a repeated invoice reference or a changed account on an ordinary supplier PDF? We built a synthetic example that pre-fills fields and holds the discrepancies it finds for a person. It never pays or changes the supplier record. Would a walkthrough help your senior bookkeeper?
 
 **Short direct opener**
 
-Hi [First name], does [Firm] still check supplier bills by hand across client inboxes? There is a small demo showing reference, total and bank-change checks, with every payment staying with a person.
+Hi [First name], does [Firm] still check supplier bills by hand across client inboxes? There is a small demo showing reference and total checks and a bank-detail comparison with known misses, with every payment staying with a person.
 
 **Follow-up**
 
-Hi [First name], happy to show a synthetic duplicate and bank-change example when useful. If your existing tools cover the gap, there may be nothing to add.
+Hi [First name], happy to show a synthetic duplicate and bank-detail example, including the known misses, when useful. If your existing tools cover the gap, there may be nothing to add.
 
 ## Case-study blurb
 
