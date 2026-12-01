@@ -148,7 +148,7 @@ Follow [the setup guide](SETUP.md). Import the inactive workflow, create tables,
 
 ## Cost per run
 
-Measured inference API cost per evaluated input: **USD 0**, because no model calls were made. At any monthly volume this rules-only API cost remains USD 0; hosting and support are excluded and unmeasured. No paid monthly deployment estimate is claimed. Future classification needs a measured cost baseline and a shared reservation ledger before calls are enabled.
+Measured inference API cost per evaluated input: **USD 0**, because no model calls were made. At any monthly volume this rules-only API cost remains USD 0; hosting and support are excluded and unmeasured. No paid monthly deployment estimate is claimed. Future classification needs a measured cost baseline and a shared reservation ledger before calls are enabled. In a live install, who pays the classifier bill must be agreed in writing before any live provider is enabled.
 
 ## How to sell this
 
