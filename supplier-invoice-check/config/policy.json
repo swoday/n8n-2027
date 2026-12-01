@@ -1,0 +1,14 @@
+{
+  "version": "billcheck-1",
+  "keyVersion": "merebrook-fixture-hmac-v1",
+  "currencies": ["GBP"],
+  "vatRates": [0, 5, 20],
+  "confidence": 0.95,
+  "maxTextChars": 18000,
+  "model": "jev-1.14.0",
+  "liveEnabled": false,
+  "reservationUsd": 0.003,
+  "sharedCapUsd": 0.05,
+  "sharedStartingSpendUsd": 0.0284,
+  "reasonCodes": ["PAUSED","DUPLICATE","TOTAL_MISMATCH","VAT_RATE","AMOUNT_DRIFT","UNKNOWN_SUPPLIER","BANK_CHANGED","BANK_UNVERIFIED","BANK_DISAGREEMENT","ACCOUNT_NAME_CHANGED","DOCUMENT_TYPE","PAYMENT_CHANGE","LANGUAGE","SENDER_UNVERIFIED","UNSUPPORTED","MISSING_FIELD","JUDGE_UNAVAILABLE","JUDGE_INVALID","JUDGE_UNCERTAIN","BUDGET","INPUT_INVALID","STORAGE_ERROR"]
+}

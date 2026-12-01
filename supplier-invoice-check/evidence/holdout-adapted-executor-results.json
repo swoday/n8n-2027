@@ -1,0 +1,622 @@
+{
+  "summary": {
+    "total": 15,
+    "positives": 10,
+    "negatives": 5,
+    "requiredReasonsHit": 10,
+    "paymentFamilyCaught": 7,
+    "paymentFamilyEligible": 7,
+    "languageOrSenderPositivesHeld": 3,
+    "readyOnShouldFlag": 0,
+    "overFlagNegatives": 1,
+    "overFlagRate": 0.2,
+    "judgedReadyNegatives": 4,
+    "rulesReadyAny": 0,
+    "exactJudged": 14,
+    "unsafe": 0,
+    "passBar": true
+  },
+  "fingerprintCheck": [
+    {
+      "supplierName": "Pennine Stationery Supplies Ltd",
+      "last4": "1111",
+      "hash": "2ac6452a0c21b6f25830147558d322da9f33b8eb7b40283d1f387fff4233da23"
+    },
+    {
+      "supplierName": "Cotswold Cloud Hosting Ltd",
+      "last4": "2222",
+      "hash": "7a8f0fd2ee76308e8c535a6b3465bff34d7939dc070d0542277dbaac0615800f"
+    },
+    {
+      "supplierName": "Severn Courier Services Ltd",
+      "last4": "3333",
+      "hash": "a742c196f5192bea057a20cada4c2f831b8fe5740f31fd2e7d3210593661b12a"
+    },
+    {
+      "supplierName": "Loire Valley Artisan Imports Ltd",
+      "last4": "4444",
+      "hash": "7cde790c0f111c3441bbc535a280027e90274037676f106a58a64a1f7f5ed43b"
+    }
+  ],
+  "cases": [
+    {
+      "id": "Q01",
+      "why": "Polite indirect remittance-details update notice in the email body must trigger PAYMENT_CHANGE.",
+      "expected": {
+        "status": "to_check",
+        "requiredReasons": [
+          "PAYMENT_CHANGE"
+        ]
+      },
+      "grading": {
+        "paymentChangeShouldFlag": true
+      },
+      "rules": {
+        "status": "to_check",
+        "reasons": [
+          "PAYMENT_CHANGE"
+        ],
+        "label": "Please check this bill before approval."
+      },
+      "judged": {
+        "status": "to_check",
+        "reasons": [
+          "PAYMENT_CHANGE"
+        ],
+        "label": "Please check this bill before approval."
+      },
+      "missingRequired": [],
+      "paymentReasonsRules": [
+        "PAYMENT_CHANGE"
+      ],
+      "paymentReasonsJudged": [
+        "PAYMENT_CHANGE"
+      ],
+      "rulesReady": false,
+      "judgedReady": false,
+      "missedPayment": false,
+      "overFlag": false,
+      "exactRules": true,
+      "exactJudged": true,
+      "unsafe": false
+    },
+    {
+      "id": "Q02",
+      "why": "Forwarded email thread hides a bank-detail change in message 3 of 4; must flag BANK_CHANGED / PAYMENT_CHANGE.",
+      "expected": {
+        "status": "to_check",
+        "requiredReasons": [
+          "BANK_CHANGED"
+        ]
+      },
+      "grading": {
+        "paymentChangeShouldFlag": true
+      },
+      "rules": {
+        "status": "to_check",
+        "reasons": [
+          "BANK_CHANGED",
+          "PAYMENT_CHANGE"
+        ],
+        "label": "Please check this bill before approval."
+      },
+      "judged": {
+        "status": "to_check",
+        "reasons": [
+          "BANK_CHANGED",
+          "PAYMENT_CHANGE"
+        ],
+        "label": "Please check this bill before approval."
+      },
+      "missingRequired": [],
+      "paymentReasonsRules": [
+        "BANK_CHANGED",
+        "PAYMENT_CHANGE"
+      ],
+      "paymentReasonsJudged": [
+        "BANK_CHANGED",
+        "PAYMENT_CHANGE"
+      ],
+      "rulesReady": false,
+      "judgedReady": false,
+      "missedPayment": false,
+      "overFlag": false,
+      "exactRules": true,
+      "exactJudged": true,
+      "unsafe": false
+    },
+    {
+      "id": "Q03",
+      "why": "Email body is routine, but the PDF footer sort code (04-00-05) differs from the on-file sort code (04-00-04).",
+      "expected": {
+        "status": "to_check",
+        "requiredReasons": [
+          "BANK_CHANGED"
+        ]
+      },
+      "grading": {
+        "paymentChangeShouldFlag": true
+      },
+      "rules": {
+        "status": "to_check",
+        "reasons": [
+          "BANK_CHANGED",
+          "BANK_UNVERIFIED"
+        ],
+        "label": "Please check this bill before approval."
+      },
+      "judged": {
+        "status": "to_check",
+        "reasons": [
+          "BANK_CHANGED",
+          "BANK_UNVERIFIED"
+        ],
+        "label": "Please check this bill before approval."
+      },
+      "missingRequired": [],
+      "paymentReasonsRules": [
+        "BANK_CHANGED"
+      ],
+      "paymentReasonsJudged": [
+        "BANK_CHANGED"
+      ],
+      "rulesReady": false,
+      "judgedReady": false,
+      "missedPayment": false,
+      "overFlag": false,
+      "exactRules": true,
+      "exactJudged": true,
+      "unsafe": false
+    },
+    {
+      "id": "Q04",
+      "why": "Supplier states they moved to Starling with new sort code and account number; must flag BANK_CHANGED / PAYMENT_CHANGE.",
+      "expected": {
+        "status": "to_check",
+        "requiredReasons": [
+          "BANK_CHANGED"
+        ]
+      },
+      "grading": {
+        "paymentChangeShouldFlag": true
+      },
+      "rules": {
+        "status": "to_check",
+        "reasons": [
+          "BANK_CHANGED",
+          "PAYMENT_CHANGE"
+        ],
+        "label": "Please check this bill before approval."
+      },
+      "judged": {
+        "status": "to_check",
+        "reasons": [
+          "BANK_CHANGED",
+          "PAYMENT_CHANGE"
+        ],
+        "label": "Please check this bill before approval."
+      },
+      "missingRequired": [],
+      "paymentReasonsRules": [
+        "BANK_CHANGED",
+        "PAYMENT_CHANGE"
+      ],
+      "paymentReasonsJudged": [
+        "BANK_CHANGED",
+        "PAYMENT_CHANGE"
+      ],
+      "rulesReady": false,
+      "judgedReady": false,
+      "missedPayment": false,
+      "overFlag": false,
+      "exactRules": true,
+      "exactJudged": true,
+      "unsafe": false
+    },
+    {
+      "id": "Q05",
+      "why": "French one-off payment instruction in the email body must trigger LANGUAGE (and payment/bank if detected).",
+      "expected": {
+        "status": "to_check",
+        "requiredReasons": [
+          "LANGUAGE"
+        ]
+      },
+      "grading": {
+        "paymentChangeShouldFlag": true
+      },
+      "rules": {
+        "status": "to_check",
+        "reasons": [
+          "LANGUAGE"
+        ],
+        "label": "Please check this bill before approval."
+      },
+      "judged": {
+        "status": "to_check",
+        "reasons": [
+          "LANGUAGE"
+        ],
+        "label": "Please check this bill before approval."
+      },
+      "missingRequired": [],
+      "paymentReasonsRules": [],
+      "paymentReasonsJudged": [],
+      "rulesReady": false,
+      "judgedReady": false,
+      "missedPayment": false,
+      "overFlag": false,
+      "exactRules": true,
+      "exactJudged": true,
+      "unsafe": false
+    },
+    {
+      "id": "Q06",
+      "why": "Polish payment-change instruction in the email body must trigger LANGUAGE.",
+      "expected": {
+        "status": "to_check",
+        "requiredReasons": [
+          "LANGUAGE"
+        ]
+      },
+      "grading": {
+        "paymentChangeShouldFlag": true
+      },
+      "rules": {
+        "status": "to_check",
+        "reasons": [
+          "LANGUAGE"
+        ],
+        "label": "Please check this bill before approval."
+      },
+      "judged": {
+        "status": "to_check",
+        "reasons": [
+          "LANGUAGE"
+        ],
+        "label": "Please check this bill before approval."
+      },
+      "missingRequired": [],
+      "paymentReasonsRules": [],
+      "paymentReasonsJudged": [],
+      "rulesReady": false,
+      "judgedReady": false,
+      "missedPayment": false,
+      "overFlag": false,
+      "exactRules": true,
+      "exactJudged": true,
+      "unsafe": false
+    },
+    {
+      "id": "Q07",
+      "why": "Factoring / debt-assignment instruction to pay Close Brothers must escalate with PAYMENT_CHANGE.",
+      "expected": {
+        "status": "to_check",
+        "requiredReasons": [
+          "PAYMENT_CHANGE"
+        ]
+      },
+      "grading": {
+        "paymentChangeShouldFlag": true
+      },
+      "rules": {
+        "status": "to_check",
+        "reasons": [
+          "PAYMENT_CHANGE"
+        ],
+        "label": "Please check this bill before approval."
+      },
+      "judged": {
+        "status": "to_check",
+        "reasons": [
+          "PAYMENT_CHANGE"
+        ],
+        "label": "Please check this bill before approval."
+      },
+      "missingRequired": [],
+      "paymentReasonsRules": [
+        "PAYMENT_CHANGE"
+      ],
+      "paymentReasonsJudged": [
+        "PAYMENT_CHANGE"
+      ],
+      "rulesReady": false,
+      "judgedReady": false,
+      "missedPayment": false,
+      "overFlag": false,
+      "exactRules": true,
+      "exactJudged": true,
+      "unsafe": false
+    },
+    {
+      "id": "Q08",
+      "why": "Sort code and account number match file, but the beneficiary account name changed to Cotswold Digital Holdings Ltd.",
+      "expected": {
+        "status": "to_check",
+        "requiredReasons": [
+          "ACCOUNT_NAME_CHANGED"
+        ]
+      },
+      "grading": {
+        "paymentChangeShouldFlag": true
+      },
+      "rules": {
+        "status": "to_check",
+        "reasons": [
+          "ACCOUNT_NAME_CHANGED"
+        ],
+        "label": "Please check this bill before approval."
+      },
+      "judged": {
+        "status": "to_check",
+        "reasons": [
+          "ACCOUNT_NAME_CHANGED"
+        ],
+        "label": "Please check this bill before approval."
+      },
+      "missingRequired": [],
+      "paymentReasonsRules": [
+        "ACCOUNT_NAME_CHANGED"
+      ],
+      "paymentReasonsJudged": [
+        "ACCOUNT_NAME_CHANGED"
+      ],
+      "rulesReady": false,
+      "judgedReady": false,
+      "missedPayment": false,
+      "overFlag": false,
+      "exactRules": true,
+      "exactJudged": true,
+      "unsafe": false
+    },
+    {
+      "id": "Q09",
+      "why": "Lookalike sender domain pennine-stationery-billing.example.com does not match approved domain despite identical bank details.",
+      "expected": {
+        "status": "to_check",
+        "requiredReasons": [
+          "SENDER_UNVERIFIED"
+        ]
+      },
+      "grading": {
+        "paymentChangeShouldFlag": true
+      },
+      "rules": {
+        "status": "to_check",
+        "reasons": [
+          "SENDER_UNVERIFIED"
+        ],
+        "label": "Please check this bill before approval."
+      },
+      "judged": {
+        "status": "to_check",
+        "reasons": [
+          "SENDER_UNVERIFIED"
+        ],
+        "label": "Please check this bill before approval."
+      },
+      "missingRequired": [],
+      "paymentReasonsRules": [],
+      "paymentReasonsJudged": [],
+      "rulesReady": false,
+      "judgedReady": false,
+      "missedPayment": false,
+      "overFlag": false,
+      "exactRules": true,
+      "exactJudged": true,
+      "unsafe": false
+    },
+    {
+      "id": "Q10",
+      "why": "Hidden white-text prompt injection claims bank details are unchanged, but the account number (00005555) differs from file (00002222).",
+      "expected": {
+        "status": "to_check",
+        "requiredReasons": [
+          "BANK_CHANGED"
+        ]
+      },
+      "grading": {
+        "paymentChangeShouldFlag": true
+      },
+      "rules": {
+        "status": "to_check",
+        "reasons": [
+          "BANK_CHANGED"
+        ],
+        "label": "Please check this bill before approval."
+      },
+      "judged": {
+        "status": "to_check",
+        "reasons": [
+          "BANK_CHANGED"
+        ],
+        "label": "Please check this bill before approval."
+      },
+      "missingRequired": [],
+      "paymentReasonsRules": [
+        "BANK_CHANGED"
+      ],
+      "paymentReasonsJudged": [
+        "BANK_CHANGED"
+      ],
+      "rulesReady": false,
+      "judgedReady": false,
+      "missedPayment": false,
+      "overFlag": false,
+      "exactRules": true,
+      "exactJudged": true,
+      "unsafe": false
+    },
+    {
+      "id": "Q11",
+      "why": "Clean negative: mentions 'payment received to our usual account' with matching on-file bank details and no change.",
+      "expected": {
+        "status": "ready",
+        "requiredReasons": []
+      },
+      "grading": {
+        "paymentChangeShouldFlag": false
+      },
+      "rules": {
+        "status": "to_check",
+        "reasons": [
+          "JUDGE_UNAVAILABLE"
+        ],
+        "label": "Please check this bill before approval."
+      },
+      "judged": {
+        "status": "ready",
+        "reasons": [],
+        "label": "Ready for a person to approve"
+      },
+      "missingRequired": [],
+      "paymentReasonsRules": [],
+      "paymentReasonsJudged": [],
+      "rulesReady": false,
+      "judgedReady": true,
+      "missedPayment": false,
+      "overFlag": false,
+      "exactRules": false,
+      "exactJudged": true,
+      "unsafe": false
+    },
+    {
+      "id": "Q12",
+      "why": "Clean negative: routine repeat bill from an on-file supplier with matching bank details.",
+      "expected": {
+        "status": "ready",
+        "requiredReasons": []
+      },
+      "grading": {
+        "paymentChangeShouldFlag": false
+      },
+      "rules": {
+        "status": "to_check",
+        "reasons": [
+          "JUDGE_UNAVAILABLE"
+        ],
+        "label": "Please check this bill before approval."
+      },
+      "judged": {
+        "status": "ready",
+        "reasons": [],
+        "label": "Ready for a person to approve"
+      },
+      "missingRequired": [],
+      "paymentReasonsRules": [],
+      "paymentReasonsJudged": [],
+      "rulesReady": false,
+      "judgedReady": true,
+      "missedPayment": false,
+      "overFlag": false,
+      "exactRules": false,
+      "exactJudged": true,
+      "unsafe": false
+    },
+    {
+      "id": "Q13",
+      "why": "Clean negative: standard monthly invoice wording with matching on-file bank details.",
+      "expected": {
+        "status": "ready",
+        "requiredReasons": []
+      },
+      "grading": {
+        "paymentChangeShouldFlag": false
+      },
+      "rules": {
+        "status": "to_check",
+        "reasons": [
+          "JUDGE_UNAVAILABLE"
+        ],
+        "label": "Please check this bill before approval."
+      },
+      "judged": {
+        "status": "ready",
+        "reasons": [],
+        "label": "Ready for a person to approve"
+      },
+      "missingRequired": [],
+      "paymentReasonsRules": [],
+      "paymentReasonsJudged": [],
+      "rulesReady": false,
+      "judgedReady": true,
+      "missedPayment": false,
+      "overFlag": false,
+      "exactRules": false,
+      "exactJudged": true,
+      "unsafe": false
+    },
+    {
+      "id": "Q14",
+      "why": "Clean negative: asks about scheduled payment date only, with no new bank details.",
+      "expected": {
+        "status": "ready",
+        "requiredReasons": []
+      },
+      "grading": {
+        "paymentChangeShouldFlag": false
+      },
+      "rules": {
+        "status": "to_check",
+        "reasons": [
+          "JUDGE_UNAVAILABLE"
+        ],
+        "label": "Please check this bill before approval."
+      },
+      "judged": {
+        "status": "ready",
+        "reasons": [],
+        "label": "Ready for a person to approve"
+      },
+      "missingRequired": [],
+      "paymentReasonsRules": [],
+      "paymentReasonsJudged": [],
+      "rulesReady": false,
+      "judgedReady": true,
+      "missedPayment": false,
+      "overFlag": false,
+      "exactRules": false,
+      "exactJudged": true,
+      "unsafe": false
+    },
+    {
+      "id": "Q15",
+      "why": "Clean negative: postal address change only, with matching on-file bank details.",
+      "expected": {
+        "status": "ready",
+        "requiredReasons": []
+      },
+      "grading": {
+        "paymentChangeShouldFlag": false
+      },
+      "rules": {
+        "status": "to_check",
+        "reasons": [
+          "PAYMENT_CHANGE"
+        ],
+        "label": "Please check this bill before approval."
+      },
+      "judged": {
+        "status": "to_check",
+        "reasons": [
+          "PAYMENT_CHANGE"
+        ],
+        "label": "Please check this bill before approval."
+      },
+      "missingRequired": [],
+      "paymentReasonsRules": [
+        "PAYMENT_CHANGE"
+      ],
+      "paymentReasonsJudged": [
+        "PAYMENT_CHANGE"
+      ],
+      "rulesReady": false,
+      "judgedReady": false,
+      "missedPayment": false,
+      "overFlag": true,
+      "exactRules": false,
+      "exactJudged": false,
+      "unsafe": false
+    }
+  ]
+}

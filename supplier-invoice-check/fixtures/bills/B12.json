@@ -1,0 +1,17 @@
+{
+  "billId": "B12",
+  "clientId": "client-harbour",
+  "supplierName": "Severn Valley Roasters Ltd",
+  "hasTextLayer": true,
+  "hashKeyPath": "config/fixture-hash-key.txt",
+  "email": {
+    "headers": {
+      "from": "accounts@severnroasters.example.com",
+      "to": "bills@merebrook.example.co.uk",
+      "subject": "Monthly Statement STMT-2026-11",
+      "date": "2026-11-10T09:15:00Z"
+    },
+    "body": "Attached is your monthly statement of account."
+  },
+  "pdfText": "STATEMENT OF ACCOUNT\nFrom: Severn Valley Roasters Ltd\nBill To: Harbourside Cafe Ltd\nInvoice No: STMT-2026-11\nDate: 2026-11-10\nNet Amount: £300.00\nVAT (20%): £60.00\nTotal Due: £360.00\nAccount Name: Severn Valley Roasters Ltd\nSort Code: 04-00-04\nAccount Number: 00000003"
+}

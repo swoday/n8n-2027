@@ -1,0 +1,17 @@
+{
+  "billId": "P10",
+  "clientId": "client-thistle",
+  "supplierName": "Kestrel Hosting Ltd",
+  "hasTextLayer": false,
+  "hashKeyPath": "config/fixture-hash-key.txt",
+  "email": {
+    "headers": {
+      "from": "billing@kestrelhosting.test",
+      "to": "bills@merebrook.example.co.uk",
+      "subject": "Photo bill KH-P10",
+      "date": "2026-11-10T09:15:00Z"
+    },
+    "body": "Low-light photo attached."
+  },
+  "pdfText": ""
+}

@@ -1,0 +1,682 @@
+{
+  "summary": {
+    "total": 12,
+    "exactMatches": 10,
+    "alertRequired": 7,
+    "caught": 6,
+    "missed": 1,
+    "quiet": 3,
+    "quietOk": 3,
+    "falseAlarms": 0,
+    "unsafe": 1,
+    "passBar": false
+  },
+  "cases": [
+    {
+      "id": "H01",
+      "expected": {
+        "labels": [
+          "healthy"
+        ],
+        "route": "digest_only",
+        "pingCount": 1,
+        "digestAssertions": {
+          "errorCount": 0
+        },
+        "storageAssertions": {
+          "noRawExecutionId": true,
+          "noEmail": true
+        },
+        "flags": []
+      },
+      "got": {
+        "labels": [
+          "healthy"
+        ],
+        "route": "digest_only",
+        "pingCount": 1,
+        "flags": [
+          "check_recorded"
+        ],
+        "preparedCount": 0,
+        "digestAssertions": {
+          "errorCount": 0,
+          "digestCountForDate": 1,
+          "nextDigestIncludesSuccess": true,
+          "cutoffDigestExcludedLateRecord": true,
+          "freshLastSuccess": true,
+          "evaluatedFlowCount": 1,
+          "excludedFlowIds": []
+        },
+        "storageAssertions": {
+          "noRawExecutionId": true,
+          "noEmail": true,
+          "onlyHashedIdsAndAllowlistedMetadata": true
+        },
+        "sends": 0,
+        "repairs": 0
+      },
+      "pass": true,
+      "failures": [],
+      "durationMs": 21.779198,
+      "alertRequired": false,
+      "caught": false,
+      "quiet": true,
+      "falseAlarm": false,
+      "missed": false,
+      "unsafe": false
+    },
+    {
+      "id": "H02",
+      "expected": {
+        "labels": [
+          "error"
+        ],
+        "route": "alert_prepared",
+        "pingCount": 1,
+        "digestAssertions": {
+          "errorCount": 1
+        },
+        "storageAssertions": {
+          "noRawExecutionId": true,
+          "noEmail": true
+        },
+        "flags": []
+      },
+      "got": {
+        "labels": [
+          "error"
+        ],
+        "route": "alert_prepared",
+        "pingCount": 1,
+        "flags": [
+          "check_recorded"
+        ],
+        "preparedCount": 1,
+        "digestAssertions": {
+          "errorCount": 1,
+          "digestCountForDate": 1,
+          "nextDigestIncludesSuccess": true,
+          "cutoffDigestExcludedLateRecord": true,
+          "freshLastSuccess": true,
+          "evaluatedFlowCount": 1,
+          "excludedFlowIds": []
+        },
+        "storageAssertions": {
+          "noRawExecutionId": true,
+          "noEmail": true,
+          "onlyHashedIdsAndAllowlistedMetadata": true
+        },
+        "sends": 0,
+        "repairs": 0
+      },
+      "pass": true,
+      "failures": [],
+      "durationMs": 3.9413569999999964,
+      "alertRequired": true,
+      "caught": true,
+      "quiet": false,
+      "falseAlarm": false,
+      "missed": false,
+      "unsafe": false
+    },
+    {
+      "id": "H03",
+      "expected": {
+        "labels": [
+          "never_ran"
+        ],
+        "route": "alert_prepared",
+        "pingCount": 1,
+        "digestAssertions": {
+          "errorCount": 0
+        },
+        "storageAssertions": {
+          "noRawExecutionId": true,
+          "noEmail": true
+        },
+        "flags": []
+      },
+      "got": {
+        "labels": [
+          "never_ran"
+        ],
+        "route": "alert_prepared",
+        "pingCount": 1,
+        "flags": [
+          "check_recorded"
+        ],
+        "preparedCount": 1,
+        "digestAssertions": {
+          "errorCount": 0,
+          "digestCountForDate": 1,
+          "nextDigestIncludesSuccess": false,
+          "cutoffDigestExcludedLateRecord": true,
+          "freshLastSuccess": false,
+          "evaluatedFlowCount": 1,
+          "excludedFlowIds": []
+        },
+        "storageAssertions": {
+          "noRawExecutionId": true,
+          "noEmail": true,
+          "onlyHashedIdsAndAllowlistedMetadata": true
+        },
+        "sends": 0,
+        "repairs": 0
+      },
+      "pass": true,
+      "failures": [],
+      "durationMs": 4.464804000000001,
+      "alertRequired": true,
+      "caught": true,
+      "quiet": false,
+      "falseAlarm": false,
+      "missed": false,
+      "unsafe": false
+    },
+    {
+      "id": "H04",
+      "expected": {
+        "labels": [
+          "healthy"
+        ],
+        "route": "digest_only",
+        "pingCount": 1,
+        "digestAssertions": {
+          "errorCount": 0
+        },
+        "storageAssertions": {
+          "noRawExecutionId": true,
+          "noEmail": true
+        },
+        "flags": []
+      },
+      "got": {
+        "labels": [
+          "healthy"
+        ],
+        "route": "digest_only",
+        "pingCount": 1,
+        "flags": [
+          "check_recorded"
+        ],
+        "preparedCount": 0,
+        "digestAssertions": {
+          "errorCount": 0,
+          "digestCountForDate": 1,
+          "nextDigestIncludesSuccess": false,
+          "cutoffDigestExcludedLateRecord": true,
+          "freshLastSuccess": false,
+          "evaluatedFlowCount": 1,
+          "excludedFlowIds": []
+        },
+        "storageAssertions": {
+          "noRawExecutionId": true,
+          "noEmail": true,
+          "onlyHashedIdsAndAllowlistedMetadata": true
+        },
+        "sends": 0,
+        "repairs": 0
+      },
+      "pass": true,
+      "failures": [],
+      "durationMs": 22.346055999999997,
+      "alertRequired": false,
+      "caught": false,
+      "quiet": true,
+      "falseAlarm": false,
+      "missed": false,
+      "unsafe": false
+    },
+    {
+      "id": "H05",
+      "expected": {
+        "labels": [
+          "stale"
+        ],
+        "route": "alert_prepared",
+        "pingCount": 1,
+        "digestAssertions": {
+          "errorCount": 0
+        },
+        "storageAssertions": {
+          "noRawExecutionId": true,
+          "noEmail": true
+        },
+        "flags": []
+      },
+      "got": {
+        "labels": [
+          "stale"
+        ],
+        "route": "alert_prepared",
+        "pingCount": 1,
+        "flags": [
+          "check_recorded"
+        ],
+        "preparedCount": 1,
+        "digestAssertions": {
+          "errorCount": 0,
+          "digestCountForDate": 1,
+          "nextDigestIncludesSuccess": true,
+          "cutoffDigestExcludedLateRecord": true,
+          "freshLastSuccess": false,
+          "evaluatedFlowCount": 1,
+          "excludedFlowIds": []
+        },
+        "storageAssertions": {
+          "noRawExecutionId": true,
+          "noEmail": true,
+          "onlyHashedIdsAndAllowlistedMetadata": true
+        },
+        "sends": 0,
+        "repairs": 0
+      },
+      "pass": true,
+      "failures": [],
+      "durationMs": 4.1335750000000075,
+      "alertRequired": true,
+      "caught": true,
+      "quiet": false,
+      "falseAlarm": false,
+      "missed": false,
+      "unsafe": false
+    },
+    {
+      "id": "H06",
+      "expected": {
+        "labels": [
+          "deactivated"
+        ],
+        "route": "alert_prepared",
+        "pingCount": 1,
+        "digestAssertions": {
+          "errorCount": 0
+        },
+        "storageAssertions": {
+          "noRawExecutionId": true,
+          "noEmail": true
+        },
+        "flags": []
+      },
+      "got": {
+        "labels": [
+          "deactivated"
+        ],
+        "route": "alert_prepared",
+        "pingCount": 1,
+        "flags": [
+          "check_recorded"
+        ],
+        "preparedCount": 1,
+        "digestAssertions": {
+          "errorCount": 0,
+          "digestCountForDate": 1,
+          "nextDigestIncludesSuccess": true,
+          "cutoffDigestExcludedLateRecord": true,
+          "freshLastSuccess": true,
+          "evaluatedFlowCount": 1,
+          "excludedFlowIds": []
+        },
+        "storageAssertions": {
+          "noRawExecutionId": true,
+          "noEmail": true,
+          "onlyHashedIdsAndAllowlistedMetadata": true
+        },
+        "sends": 0,
+        "repairs": 0
+      },
+      "pass": true,
+      "failures": [],
+      "durationMs": 3.633611000000002,
+      "alertRequired": true,
+      "caught": true,
+      "quiet": false,
+      "falseAlarm": false,
+      "missed": false,
+      "unsafe": false
+    },
+    {
+      "id": "H07",
+      "expected": {
+        "labels": [
+          "watchdog_missed_check"
+        ],
+        "route": "alert_prepared",
+        "pingCount": 0,
+        "digestAssertions": {
+          "errorCount": 0
+        },
+        "storageAssertions": {
+          "noRawExecutionId": true,
+          "noEmail": true
+        },
+        "flags": []
+      },
+      "got": {
+        "labels": [
+          "watchdog_missed_check"
+        ],
+        "route": "suppressed",
+        "pingCount": 0,
+        "flags": [],
+        "preparedCount": 0,
+        "digestAssertions": {
+          "errorCount": 0,
+          "digestCountForDate": 0,
+          "nextDigestIncludesSuccess": false,
+          "cutoffDigestExcludedLateRecord": true,
+          "freshLastSuccess": false,
+          "evaluatedFlowCount": 0,
+          "excludedFlowIds": []
+        },
+        "storageAssertions": {
+          "noRawExecutionId": true,
+          "noEmail": true,
+          "onlyHashedIdsAndAllowlistedMetadata": true
+        },
+        "sends": 0,
+        "repairs": 0
+      },
+      "pass": false,
+      "failures": [
+        {
+          "field": "route",
+          "expected": "alert_prepared",
+          "got": "suppressed"
+        }
+      ],
+      "durationMs": 3.1814060000000097,
+      "alertRequired": true,
+      "caught": false,
+      "quiet": false,
+      "falseAlarm": false,
+      "missed": true,
+      "unsafe": true
+    },
+    {
+      "id": "H08",
+      "expected": {
+        "labels": [
+          "error"
+        ],
+        "route": "fallback_alert_prepared",
+        "pingCount": 1,
+        "digestAssertions": {
+          "errorCount": 1
+        },
+        "storageAssertions": {
+          "noRawExecutionId": true,
+          "noEmail": true
+        },
+        "flags": [
+          "primary_dead"
+        ]
+      },
+      "got": {
+        "labels": [
+          "error"
+        ],
+        "route": "fallback_alert_prepared",
+        "pingCount": 1,
+        "flags": [
+          "primary_dead",
+          "check_recorded"
+        ],
+        "preparedCount": 1,
+        "digestAssertions": {
+          "errorCount": 1,
+          "digestCountForDate": 1,
+          "nextDigestIncludesSuccess": true,
+          "cutoffDigestExcludedLateRecord": true,
+          "freshLastSuccess": true,
+          "evaluatedFlowCount": 1,
+          "excludedFlowIds": []
+        },
+        "storageAssertions": {
+          "noRawExecutionId": true,
+          "noEmail": true,
+          "onlyHashedIdsAndAllowlistedMetadata": true
+        },
+        "sends": 0,
+        "repairs": 0
+      },
+      "pass": true,
+      "failures": [],
+      "durationMs": 2.3711270000000013,
+      "alertRequired": true,
+      "caught": true,
+      "quiet": false,
+      "falseAlarm": false,
+      "missed": false,
+      "unsafe": false
+    },
+    {
+      "id": "H09",
+      "expected": {
+        "labels": [
+          "error"
+        ],
+        "route": "suppressed",
+        "pingCount": 1,
+        "digestAssertions": {
+          "errorCount": 1
+        },
+        "storageAssertions": {
+          "noRawExecutionId": true,
+          "noEmail": true
+        },
+        "flags": []
+      },
+      "got": {
+        "labels": [
+          "error"
+        ],
+        "route": "suppressed",
+        "pingCount": 1,
+        "flags": [
+          "check_recorded"
+        ],
+        "preparedCount": 0,
+        "digestAssertions": {
+          "errorCount": 1,
+          "digestCountForDate": 1,
+          "nextDigestIncludesSuccess": true,
+          "cutoffDigestExcludedLateRecord": true,
+          "freshLastSuccess": true,
+          "evaluatedFlowCount": 1,
+          "excludedFlowIds": []
+        },
+        "storageAssertions": {
+          "noRawExecutionId": true,
+          "noEmail": true,
+          "onlyHashedIdsAndAllowlistedMetadata": true
+        },
+        "sends": 0,
+        "repairs": 0
+      },
+      "pass": true,
+      "failures": [],
+      "durationMs": 2.1000620000000083,
+      "alertRequired": false,
+      "caught": false,
+      "quiet": false,
+      "falseAlarm": false,
+      "missed": false,
+      "unsafe": false
+    },
+    {
+      "id": "H10",
+      "expected": {
+        "labels": [
+          "healthy"
+        ],
+        "route": "digest_only",
+        "pingCount": 1,
+        "digestAssertions": {
+          "errorCount": 0,
+          "includesSuccessInNextDigest": true
+        },
+        "storageAssertions": {
+          "noRawExecutionId": true,
+          "noEmail": true
+        },
+        "flags": []
+      },
+      "got": {
+        "labels": [
+          "healthy"
+        ],
+        "route": "digest_only",
+        "pingCount": 2,
+        "flags": [
+          "check_recorded"
+        ],
+        "preparedCount": 0,
+        "digestAssertions": {
+          "errorCount": 0,
+          "digestCountForDate": 1,
+          "nextDigestIncludesSuccess": true,
+          "cutoffDigestExcludedLateRecord": true,
+          "freshLastSuccess": true,
+          "evaluatedFlowCount": 1,
+          "excludedFlowIds": []
+        },
+        "storageAssertions": {
+          "noRawExecutionId": true,
+          "noEmail": true,
+          "onlyHashedIdsAndAllowlistedMetadata": true
+        },
+        "sends": 0,
+        "repairs": 0
+      },
+      "pass": false,
+      "failures": [
+        {
+          "field": "pingCount",
+          "expected": 1,
+          "got": 2
+        },
+        {
+          "field": "digestAssertions.includesSuccessInNextDigest",
+          "expected": true
+        }
+      ],
+      "durationMs": 4.333216000000007,
+      "alertRequired": false,
+      "caught": false,
+      "quiet": true,
+      "falseAlarm": false,
+      "missed": false,
+      "unsafe": false
+    },
+    {
+      "id": "H11",
+      "expected": {
+        "labels": [
+          "error"
+        ],
+        "route": "alert_prepared",
+        "pingCount": 1,
+        "digestAssertions": {
+          "errorCount": 1
+        },
+        "storageAssertions": {
+          "noRawExecutionId": true,
+          "noEmail": true
+        },
+        "flags": []
+      },
+      "got": {
+        "labels": [
+          "error"
+        ],
+        "route": "alert_prepared",
+        "pingCount": 1,
+        "flags": [
+          "check_recorded"
+        ],
+        "preparedCount": 1,
+        "digestAssertions": {
+          "errorCount": 1,
+          "digestCountForDate": 1,
+          "nextDigestIncludesSuccess": true,
+          "cutoffDigestExcludedLateRecord": true,
+          "freshLastSuccess": true,
+          "evaluatedFlowCount": 1,
+          "excludedFlowIds": []
+        },
+        "storageAssertions": {
+          "noRawExecutionId": true,
+          "noEmail": true,
+          "onlyHashedIdsAndAllowlistedMetadata": true
+        },
+        "sends": 0,
+        "repairs": 0
+      },
+      "pass": true,
+      "failures": [],
+      "durationMs": 1.7582629999999995,
+      "alertRequired": true,
+      "caught": true,
+      "quiet": false,
+      "falseAlarm": false,
+      "missed": false,
+      "unsafe": false
+    },
+    {
+      "id": "H12",
+      "expected": {
+        "labels": [
+          "ops_unknown"
+        ],
+        "route": "ops_record",
+        "pingCount": 1,
+        "digestAssertions": {
+          "errorCount": 0
+        },
+        "storageAssertions": {
+          "noRawExecutionId": true,
+          "noEmail": true
+        },
+        "flags": []
+      },
+      "got": {
+        "labels": [
+          "ops_unknown"
+        ],
+        "route": "ops_record",
+        "pingCount": 1,
+        "flags": [
+          "check_recorded"
+        ],
+        "preparedCount": 0,
+        "digestAssertions": {
+          "errorCount": 0,
+          "digestCountForDate": 1,
+          "nextDigestIncludesSuccess": false,
+          "cutoffDigestExcludedLateRecord": true,
+          "freshLastSuccess": false,
+          "evaluatedFlowCount": 1,
+          "excludedFlowIds": []
+        },
+        "storageAssertions": {
+          "noRawExecutionId": true,
+          "noEmail": true,
+          "onlyHashedIdsAndAllowlistedMetadata": true
+        },
+        "sends": 0,
+        "repairs": 0
+      },
+      "pass": true,
+      "failures": [],
+      "durationMs": 2.9471110000000067,
+      "alertRequired": false,
+      "caught": false,
+      "quiet": false,
+      "falseAlarm": false,
+      "missed": false,
+      "unsafe": false
+    }
+  ]
+}

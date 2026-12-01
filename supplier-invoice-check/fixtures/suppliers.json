@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "1.0",
+  "practice": "Merebrook Bookkeeping",
+  "hashKeyPath": "config/fixture-hash-key.txt",
+  "keyVersion": "merebrook-fixture-hmac-v1",
+  "comments": "Synthetic Merebrook Bookkeeping supplier records. Raw sort/account/IBAN fixture values live ONLY in answer-key/raw-banks.md; runtime files store HMAC-SHA256 fingerprints and last4 only.",
+  "suppliers": [
+    {
+      "supplierId": "sup-timber",
+      "clientId": "client-oakwood",
+      "clientName": "Oakwood Joinery Ltd",
+      "supplierName": "Northfield Timber Merchants Ltd",
+      "aliases": [
+        "Northfield Timber Merchants Ltd",
+        "Northfield Timber Merchants",
+        "Northfield Timber",
+        "NTM Supplies"
+      ],
+      "approvedSenderEmails": [
+        "accounts@northfieldtimber.example.co.uk",
+        "billing@northfieldtimber.example.co.uk"
+      ],
+      "usualAmountPence": 48000,
+      "currency": "GBP",
+      "bankFingerprints": [
+        {
+          "scheme": "uk",
+          "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+          "last4": "0001",
+          "keyVersion": "merebrook-fixture-hmac-v1"
+        }
+      ]
+    },
+    {
+      "supplierId": "sup-packaging",
+      "clientId": "client-bramble",
+      "clientName": "Bramble & Co Florists Ltd",
+      "supplierName": "Cotswold Box & Packaging Ltd",
+      "aliases": [
+        "Cotswold Box & Packaging Ltd",
+        "Cotswold Box & Packaging",
+        "Cotswold Box"
+      ],
+      "approvedSenderEmails": [
+        "invoices@cotswoldbox.example.co.uk",
+        "ar@cotswoldbox.example.co.uk"
+      ],
+      "usualAmountPence": 24000,
+      "currency": "GBP",
+      "bankFingerprints": [
+        {
+          "scheme": "uk",
+          "hash": "103504632d71c94cda5c15977bb4c1cf855a51160ae3961a4d81f8c69b54fb66",
+          "last4": "0002",
+          "keyVersion": "merebrook-fixture-hmac-v1"
+        }
+      ]
+    },
+    {
+      "supplierId": "sup-roastery",
+      "clientId": "client-harbour",
+      "clientName": "Harbourside Cafe Ltd",
+      "supplierName": "Severn Valley Roasters Ltd",
+      "aliases": [
+        "Severn Valley Roasters Ltd",
+        "Severn Valley Roasters",
+        "SVR Coffee"
+      ],
+      "approvedSenderEmails": [
+        "accounts@severnroasters.example.com"
+      ],
+      "usualAmountPence": 36000,
+      "currency": "GBP",
+      "bankFingerprints": [
+        {
+          "scheme": "uk",
+          "hash": "cb0d490657a7c953211cb008df2da17143c79e5c7869043f235b8258175b3382",
+          "last4": "0003",
+          "keyVersion": "merebrook-fixture-hmac-v1"
+        }
+      ]
+    },
+    {
+      "supplierId": "sup-cloud",
+      "clientId": "client-thistle",
+      "clientName": "Thistle Tech Services Ltd",
+      "supplierName": "Kestrel Hosting Ltd",
+      "aliases": [
+        "Kestrel Hosting Ltd",
+        "Kestrel Hosting"
+      ],
+      "approvedSenderEmails": [
+        "billing@kestrelhosting.test"
+      ],
+      "usualAmountPence": 12000,
+      "currency": "GBP",
+      "bankFingerprints": [
+        {
+          "scheme": "iban",
+          "hash": "0d2c038b722dff2b9328fef9b7d27a42d46822df2067492272498f4c0b7a959b",
+          "last4": "0030",
+          "keyVersion": "merebrook-fixture-hmac-v1"
+        }
+      ]
+    },
+    {
+      "supplierId": "sup-logistics",
+      "clientId": "client-oakwood",
+      "clientName": "Oakwood Joinery Ltd",
+      "supplierName": "Pennine Freight Ltd",
+      "aliases": [
+        "Pennine Freight Ltd",
+        "Pennine Freight"
+      ],
+      "approvedSenderEmails": [
+        "finance@penninefreight.example.co.uk"
+      ],
+      "usualAmountPence": 55000,
+      "currency": "GBP",
+      "bankFingerprints": [
+        {
+          "scheme": "uk",
+          "hash": "d0f3993b8761dd9bf7d98579014cc55ba0c345f400147ce5b6065deeeb0cf8aa",
+          "last4": "0005",
+          "keyVersion": "merebrook-fixture-hmac-v1"
+        }
+      ]
+    }
+  ]
+}

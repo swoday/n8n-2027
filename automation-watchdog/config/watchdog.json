@@ -1,0 +1,83 @@
+{
+  "timezone": "Europe/London",
+  "weeklyWindows": {
+    "sun": [],
+    "mon": [
+      [
+        "08:00",
+        "18:00"
+      ]
+    ],
+    "tue": [
+      [
+        "08:00",
+        "18:00"
+      ]
+    ],
+    "wed": [
+      [
+        "08:00",
+        "18:00"
+      ]
+    ],
+    "thu": [
+      [
+        "08:00",
+        "18:00"
+      ]
+    ],
+    "fri": [
+      [
+        "08:00",
+        "18:00"
+      ]
+    ],
+    "sat": []
+  },
+  "holidays": [],
+  "maxExpectedMinutes": 60,
+  "ingestionGraceMinutes": 10,
+  "digestCutoffLocal": "08:00",
+  "monitoringStart": "2026-12-01T08:00:00Z",
+  "adapter": "fixture",
+  "template": "Watchdog finding: {displayName} | {reason} | {at}. A person must investigate.",
+  "approval": {
+    "approved": true,
+    "approverRole": "Fenwick Plumbing office manager",
+    "approvedAt": "2026-12-01",
+    "version": "1.0.0",
+    "templateHash": "4f692612fc8175ee33f33275129dd3fe4915050fbda3f8337c7ff3c468dce27a"
+  },
+  "flows": [
+    {
+      "id": "boiler-lead-form",
+      "displayName": "Boiler-lead form",
+      "adapter": "fixture",
+      "sourceFlowKey": "wf-fenwick-01"
+    },
+    {
+      "id": "invoice-send",
+      "displayName": "Invoice send",
+      "adapter": "fixture",
+      "sourceFlowKey": "wf-fenwick-02"
+    },
+    {
+      "id": "job-reminder",
+      "displayName": "Job reminder",
+      "adapter": "fixture",
+      "sourceFlowKey": "wf-fenwick-03"
+    },
+    {
+      "id": "quote-follow-up",
+      "displayName": "Quote follow-up",
+      "adapter": "fixture",
+      "sourceFlowKey": "wf-fenwick-04"
+    },
+    {
+      "id": "emergency-enquiry",
+      "displayName": "Emergency enquiry",
+      "adapter": "fixture",
+      "sourceFlowKey": "wf-fenwick-05"
+    }
+  ]
+}

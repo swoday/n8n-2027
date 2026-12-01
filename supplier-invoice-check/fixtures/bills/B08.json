@@ -1,0 +1,17 @@
+{
+  "billId": "B08",
+  "clientId": "client-oakwood",
+  "supplierName": "Unknown Builders Ltd",
+  "hasTextLayer": true,
+  "hashKeyPath": "config/fixture-hash-key.txt",
+  "email": {
+    "headers": {
+      "from": "accounts@unknownbuilders.example.com",
+      "to": "bills@merebrook.example.co.uk",
+      "subject": "Invoice UBL-1008",
+      "date": "2026-11-10T09:15:00Z"
+    },
+    "body": "Please find attached invoice UBL-1008."
+  },
+  "pdfText": "INVOICE\nFrom: Unknown Builders Ltd\nBill To: Oakwood Joinery Ltd\nInvoice No: UBL-1008\nDate: 2026-11-10\nNet Amount: £100.00\nVAT (20%): £20.00\nTotal Due: £120.00\nAccount Name: Unknown Builders Ltd\nSort Code: 00-00-99\nAccount Number: 00000099"
+}

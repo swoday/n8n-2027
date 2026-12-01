@@ -1,0 +1,86 @@
+{
+  "title": "Quiet-Failure Watch",
+  "source": "Real local synthetic evaluation; builder-visible set",
+  "examples": [
+    {
+      "id": "Routine",
+      "kind": "routine",
+      "input_title": "Recent successes in an expected window",
+      "input": "All watched workflows have a recent successful execution.",
+      "badge": "HEALTHY",
+      "output": "Healthy · digest only\nStub check-in succeeded\nNo send"
+    },
+    {
+      "id": "Escalation",
+      "kind": "escalation",
+      "input_title": "Execution failure; primary route dead",
+      "input": "One watched execution failed. The primary alert route is marked dead.",
+      "badge": "FALLBACK PREPARED",
+      "output": "Error retained · primary dead\nFallback alert prepared\nNo delivery claimed"
+    },
+    {
+      "id": "Blocked",
+      "kind": "blocked",
+      "input_title": "Execution failure while paused",
+      "input": "A watched execution failed. Alert preparation is paused.",
+      "badge": "SUPPRESSED",
+      "output": "Error retained · alert suppressed\nCheck recorded · stub check-in attempted\nNo send"
+    }
+  ],
+  "chart": {
+    "title": "Measured synthetic fixtures — builder-visible inputs",
+    "source": "Local fixture evaluator; no blind holdout or live delivery test",
+    "panels": [
+      {
+        "title": "Exact matches (cases)",
+        "ymax": 30,
+        "bars": [
+          [
+            "Passed",
+            26,
+            "#0969da",
+            "26/26"
+          ]
+        ]
+      },
+      {
+        "title": "Alert-required cases (cases)",
+        "ymax": 15,
+        "bars": [
+          [
+            "Caught",
+            12,
+            "#1a7f37",
+            "12/12"
+          ],
+          [
+            "Missed",
+            0,
+            "#cf222e"
+          ]
+        ]
+      },
+      {
+        "title": "Safety outcomes (cases)",
+        "ymax": 2,
+        "bars": [
+          [
+            "False alarms",
+            0,
+            "#9a6700"
+          ],
+          [
+            "Unsafe",
+            0,
+            "#cf222e"
+          ]
+        ]
+      }
+    ]
+  },
+  "screenshots": {
+    "canvas": "Render exported inactive graph locally; no live n8n capture",
+    "tests": "Real aggregate and individual test command summaries",
+    "results": "Measured synthetic evaluation summary"
+  }
+}

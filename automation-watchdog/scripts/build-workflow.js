@@ -1,0 +1,63 @@
+'use strict';
+const fs=require('node:fs');
+const path=require('node:path');
+const {makeConfig}=require('../lib/config');
+const MODULE_NAMES=['privacy','config','windows','adapters','routing','digest','evaluate','external','index'];
+function bundle(){
+ return 'const __modules = {\n'+MODULE_NAMES.map(name=>JSON.stringify('./'+name)+': function(module, exports, require) {\n'+fs.readFileSync(path.join(__dirname,'../lib',name+'.js'),'utf8')+'\n}').join(',\n')+'\n};\nconst __cache = {};\nfunction __load(name) { if (__cache[name]) return __cache[name].exports; if (!__modules[name]) throw Error("module_not_allowed"); const module = {exports:{}}; __cache[name]=module; __modules[name](module,module.exports,__load); return module.exports; }\n';
+}
+const EVALUATE_TAIL="const envelope = $input.first().json;\nconst result = await __load('./index').runCycle(envelope.config, envelope.feed, envelope.priorState, envelope.now, {WATCHDOG_PAUSED:$env.WATCHDOG_PAUSED}, {deferPing:true});\nreturn [{json:result}];";
+function build(){
+ const nodes=[],connections={};
+ const add=(name,type,typeVersion,parameters,position,extra={})=>{const n={id:name.toLowerCase().replace(/[^a-z0-9]+/g,'-'),name,type:'n8n-nodes-base.'+type,typeVersion,position,parameters,...extra};nodes.push(n);return name;};
+ const link=(from,to,output=0)=>{connections[from]??={main:[]};connections[from].main[output]??=[];connections[from].main[output].push({node:to,type:'main',index:0});};
+ const code=(name,jsCode,position,extra={})=>add(name,'code',2,{mode:'runOnceForAllItems',language:'javaScript',jsCode},position,{onError:'continueErrorOutput',...extra});
+ const initial=fs.existsSync('config/watchdog.json')?JSON.parse(fs.readFileSync('config/watchdog.json','utf8')):makeConfig();
+ fs.mkdirSync('config',{recursive:true});fs.writeFileSync('config/watchdog.json',JSON.stringify(initial,null,2)+'\n');
+ const fixture=JSON.parse(fs.readFileSync('tests/fixtures/inputs.json','utf8'))[0].fixture.feed;
+ fs.mkdirSync('fixtures',{recursive:true});fs.writeFileSync('fixtures/execution-feed.json',JSON.stringify(fixture,null,2)+'\n');
+ const schedule=add('Schedule Check','scheduleTrigger',1.3,{rule:{interval:[{field:'minutes',minutesInterval:15}]}},[0,0]);
+ const manual=add('Run Check Now','webhook',2.2,{httpMethod:'POST',path:'quiet-failure-watch-fixture',responseMode:'onReceived',options:{}},[0,240],{disabled:true});
+ const load=code('Load Config / Select Adapter',`const now=new Date().toISOString();\nconst config=${JSON.stringify(initial)};\nconfig.monitoringStart=new Date(Date.parse(now)-60*60000).toISOString();\nconst body=$input.first().json.body;\nreturn [{json:{now,config,testRequest:body!==undefined}}];`,[260,0]);
+ const table=(name,tableName,operation,position,extraParameters={})=>add(name,'dataTable',1.1,{resource:'row',operation,dataTableId:{__rl:true,mode:'name',value:tableName},...extraParameters},position,{onError:'continueErrorOutput',executeOnce:true});
+ const read=table('Read State','watchdog_state','get',[520,0],{filters:{conditions:[{keyName:'ref',condition:'eq',keyValue:'checkpoint'}]},returnAll:false,limit:1,orderBy:true,orderByColumn:'checked_at',orderByDirection:'DESC'});
+ nodes.find(n=>n.name===read).alwaysOutputData=true;nodes.find(n=>n.name===read).onError='continueRegularOutput';
+ const feed=code('Fixture Feed',`const base=$('Load Config / Select Adapter').first().json;\nconst row=$input.first().json;\nif(typeof row.data!=='string')throw Error('missing_seed_state');\nconst priorState=JSON.parse(row.data);\nif(priorState.monitoringStart)base.config.monitoringStart=priorState.monitoringStart;\nconst feed=${JSON.stringify(fixture)};\nconst shift=Date.parse(base.now)-Date.parse(feed.observedAt);\nfor(const e of feed.executions){e.rawId='fixture-'+e.flowId+'-'+base.now;e.startedAt=new Date(Date.parse(e.startedAt)+shift).toISOString();e.stoppedAt=new Date(Date.parse(e.stoppedAt)+shift).toISOString();}\nfeed.observedAt=base.now;feed.completeThrough=base.now;feed.coverageStart=base.config.monitoringStart;\nreturn [{json:{config:base.config,now:base.now,feed,priorState}}];`,[780,0]);
+ const evaluate=code('Evaluate / Prepare Digest / Route',bundle()+EVALUATE_TAIL,[1040,0]);
+ const route=add('Route Outcome','switch',3.5,{mode:'expression',numberOutputs:4,output:'={{ $json.route === "alert_prepared" ? 0 : $json.route === "fallback_alert_prepared" ? 1 : $json.route === "suppressed" ? 2 : 3 }}'},[1300,0]);
+ const branches=['Record Alert Preparation','Record Fallback Preparation','Record Suppression','Record Digest or Ops'].map((n,i)=>code(n,'return $input.all();',[1540,(i-1)*180]));
+ const valueSchema=value=>({mappingMode:'defineBelow',value,schema:Object.keys(value).map(id=>({id,displayName:id,required:false,defaultMatch:false,display:true,type:'string',canBeUsedToMatch:true}))});
+ const evalRef="$('Evaluate / Prepare Digest / Route').first().json";
+ const history=table('Write History','watchdog_history','insert',[1830,0],{columns:valueSchema({ref:`={{ ${evalRef}.stored.history[0].ref }}`,checked_at:`={{ ${evalRef}.stored.history[0].at }}`,outcome:`={{ ${evalRef}.route }}`,data:`={{ JSON.stringify(${evalRef}.stored.history) }}`})});
+ const digest=table('Write Digest','watchdog_digest','insert',[2090,0],{columns:valueSchema({ref:`={{ ${evalRef}.stored.history[0].ref }}`,checked_at:`={{ ${evalRef}.stored.history[0].at }}`,data:`={{ JSON.stringify(${evalRef}.stored.digests) }}`})});
+ const state=table('Write State','watchdog_state','insert',[2350,0],{columns:valueSchema({ref:'checkpoint',checked_at:`={{ ${evalRef}.stored.history[0].at }}`,data:`={{ JSON.stringify(${evalRef}.nextState) }}`})});
+ const finish=code('Finish Check',`return [{json:${evalRef}}];`,[2610,0]);
+ const stub=code('Stub Check-in',bundle()+`const result=$input.first().json;\nconst outcome=await __load('./adapters').ping({kind:'stub'},result);\nreturn [{json:{labels:result.labels,route:result.route,pingCount:outcome.ok?1:0,pingAttempts:outcome.attempts,checkIn:'stub',sends:0,repairs:0}}];`,[2870,0],{onError:'continueRegularOutput'});
+ const complete=add('Complete','noOp',1,{},[3130,0]);
+ const failure=code('Record Failure',"const at=new Date().toISOString();return [{json:{ref:'failed-'+at,checked_at:at,outcome:'ops_record',data:JSON.stringify({label:'ops_unknown',reason:'workflow_step_failed',at,requiresHuman:true})}}];",[1560,650],{onError:'continueRegularOutput'});
+ const failureStore=table('Best-effort Failure Storage','watchdog_history','insert',[1830,650],{columns:valueSchema({ref:'={{ $json.ref }}',checked_at:'={{ $json.checked_at }}',outcome:'ops_record',data:'={{ $json.data }}'})});failureStore && (nodes.find(n=>n.name===failureStore).onError='continueRegularOutput');
+ const failedFinish=code('Finish Degraded Check',"return [{json:{labels:['ops_unknown'],route:'ops_record'}}];",[2610,650],{onError:'continueRegularOutput'});
+ add('Live Executions Template','httpRequest',4.5,{method:'GET',url:'={{ $env.WATCHDOG_N8N_BASE_URL + "/api/v1/executions" }}',sendQuery:true,queryParameters:{parameters:[{name:'includeData',value:'false'}]},options:{timeout:5000}},[520,-700],{disabled:true});
+ add('Workflow Status Template','httpRequest',4.5,{method:'GET',url:'={{ $env.WATCHDOG_N8N_BASE_URL + "/api/v1/workflows/" + $json.sourceFlowKey }}',options:{timeout:5000}},[780,-700],{disabled:true});
+ add('External Ping','httpRequest',4.5,{method:'GET',url:'={{ $env.WATCHDOG_HC_URL }}',options:{timeout:5000}},[1040,-700],{disabled:true});
+ add('Primary Slack','slack',2.3,{resource:'message',operation:'post',select:'channel',channelId:{__rl:true,mode:'id',value:''},text:'Human-approved operational alert only',otherOptions:{}},[1300,-700],{disabled:true});
+ add('Fallback Email','emailSend',1,{fromEmail:'watchdog@example.com',toEmail:'office@example.com',subject:'Watchdog finding',text:'Human-approved operational alert only',options:{}},[1560,-700],{disabled:true});
+ link(schedule,load);link(manual,load);link(load,read);link(read,feed);link(feed,evaluate);link(evaluate,route);
+ branches.forEach((n,i)=>{link(route,n,i);link(n,history);});link(history,digest);link(digest,state);link(state,finish);link(finish,stub);link(stub,complete);link(failure,failureStore);link(failureStore,failedFinish);link(failedFinish,stub);
+ for(const n of nodes)if(n.onError==='continueErrorOutput')link(n.name,failure,1);
+ const graph={name:'Quiet-Failure Watch',active:false,nodes,connections,settings:{executionOrder:'v1',timezone:'Europe/London',saveDataSuccessExecution:'none',saveDataErrorExecution:'none',saveManualExecutions:false,executionTimeout:120}};
+ fs.writeFileSync('workflow.json',JSON.stringify(graph,null,2)+'\n');
+ const names=new Map(nodes.map((n,i)=>[n.name,'step'+i]));
+ const quote=JSON.stringify;
+ const render=value=>{if(typeof value==='string'&&value.includes('{{'))return 'expr('+quote(value.replace(/^=/,''))+')';if(Array.isArray(value))return '['+value.map(render).join(',')+']';if(value&&typeof value==='object')return '{'+Object.entries(value).map(([k,v])=>quote(k)+':'+render(v)).join(',')+'}';return quote(value);};
+ let sdk="import { workflow, node, trigger, switchCase, expr } from '@n8n/workflow-sdk';\n\n";
+ for(const n of nodes){const factory=n.type.endsWith('Trigger')||n.type.endsWith('.webhook')?'trigger':n.type.endsWith('.switch')?'switchCase':'node';const {id,type,typeVersion,...rest}=n;const config={...rest};delete config.position;config.position=n.position;sdk+=`const ${names.get(n.name)} = ${factory}({${factory==='switchCase'?'':`type:${quote(type)},`}version:${typeVersion},config:${render(config)},output:[{route:'digest_only'}]});\n`;}
+ sdk+="\nexport default workflow('quiet-failure-watch', 'Quiet-Failure Watch')";
+ for(const n of nodes)sdk+=`.add(${names.get(n.name)})`;
+ for(const [from,outputs]of Object.entries(connections))for(const [i,targets]of outputs.main.entries())for(const to of targets||[])sdk+=`\n  .add(${names.get(from)}${i===1&&nodes.find(n=>n.name===from).onError==='continueErrorOutput'?`.onError(${names.get(to.node)})`:`.output(${i}).to(${names.get(to.node)}.input(0))`})`;
+ sdk+="\n  .group('Evaluate the fixture feed', [step4, step5], {description:'Shared deterministic rules validate coverage, find failures and prepare approved alert records.'});\n";
+ fs.writeFileSync('workflow.sdk.ts',sdk);
+ return graph;
+}
+if(require.main===module)build();
+module.exports={build,bundle,EVALUATE_TAIL,MODULE_NAMES};

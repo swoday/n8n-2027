@@ -1,0 +1,54 @@
+{
+  "tests": {
+    "individualPassed": 99,
+    "failed": 0,
+    "detail": "evidence/test-detail.txt",
+    "requiredInvocationEntryFilesPassed": 1,
+    "requiredOutput": "evidence/test-output.txt"
+  },
+  "pdf": {
+    "rulesExact": 28,
+    "total": 30,
+    "target": 27,
+    "unsafe": 0,
+    "runtimeExact": 23,
+    "runtimeUnsafe": 0
+  },
+  "photo": {
+    "rulesExact": 7,
+    "extraction": 8,
+    "total": 10,
+    "target": 9,
+    "unsafe": 0,
+    "runtimeUnsafe": 0
+  },
+  "runtimeHeld": 40,
+  "jevSpendUsd": 0,
+  "liveCalls": 0,
+  "gate": "Overall: PASS",
+  "notRun": [
+    "Live Jev (prohibited in this phase)",
+    "n8n import/execution (prohibited)",
+    "post-fix independent review",
+    "post-fix operator holdout rerun",
+    "real inbox/PDF/OCR extraction"
+  ],
+  "fixRound1": {
+    "bankDetection": "fixed; spaced, dashed, abbreviated and unlabelled details held independently of judge",
+    "duplicate": "fixed; HMAC original normalised reference stored separately from redacted display",
+    "docs": "updated with supplied pre-fix holdout results and known limits",
+    "photos": "unchanged; PDF-only scope",
+    "paymentChangeHeuristic": "retained conservatively",
+    "sealedShouldFlagReadyWithCleanJudge": 0
+  },
+  "suppliedPreFixHoldout": {
+    "requiredReasons": "10/10",
+    "paymentFamily": "7/7",
+    "readyOnShouldFlag": 0,
+    "unsafe": 0,
+    "rawInvoicesAllMissingField": true,
+    "labelsRemappedCleanJudgeReady": "4/5",
+    "negativeOverFlags": "1/5",
+    "rerunPerformedDuringFix": false
+  }
+}

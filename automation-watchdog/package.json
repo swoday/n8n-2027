@@ -1,0 +1,1 @@
+{"name":"quiet-failure-watch","version":"1.0.0","private":true,"engines":{"node":">=20"},"scripts":{"test":"node --test tests/","build":"node scripts/build-workflow.js","eval":"node scripts/eval.js","benchmark":"node scripts/benchmark.js"}}

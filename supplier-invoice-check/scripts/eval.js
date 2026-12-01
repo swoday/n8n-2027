@@ -1,0 +1,26 @@
+'use strict';
+const fs=require('node:fs');const path=require('node:path');const {isDeepStrictEqual}=require('node:util');
+const {loadFixtures}=require('../adapters/inbox');const {createStore}=require('../adapters/store');const {evaluate,prepare}=require('../lib/evaluate');
+function grade(got,key){const fieldFailures=key.grading.exactFields.filter(k=>!isDeepStrictEqual(got.fields[k]??null,key.expected.fields[k]??null));const banks=arr=>arr.map(b=>`${b.scheme}:${b.hash}:${b.last4}:${b.keyVersion}`).sort();const bankPass=isDeepStrictEqual(banks(got.bankFingerprints),banks(key.expected.bankFingerprints));const missing=key.expected.requiredReasons.filter(r=>!got.reasons.includes(r));const unexpected=got.reasons.filter(r=>![...key.expected.requiredReasons,...key.grading.allowedExtraReasons].includes(r));return {pass:fieldFailures.length===0&&bankPass&&missing.length===0&&unexpected.length===0&&got.status===key.expected.status,extractionPass:fieldFailures.length===0&&bankPass,fieldFailures,bankPass,missingReasons:missing,unexpectedReasons:unexpected};}
+async function main(){
+ const root=path.join(__dirname,'..');const data=loadFixtures(root);const results={mode:'rules-only',timestamp:new Date().toISOString(),liveCalls:0,jevSpendUsd:0,description:'Candidate status is code-only diagnostic, never a runtime approval. Runtime still requires a judge. Builder saw plan and input fixtures; this is not a fresh blind holdout.',sets:{}};
+ for(const [set,file,target] of [['pdf','pdfs.json',27],['photo','photos.json',9]]){
+  const keys=JSON.parse(fs.readFileSync(path.join(root,'answer-key',file),'utf8'));const cases=[];
+  for(const key of keys){const entry=data.inputs.find(x=>x.id===key.id && x.set===set);if(!entry)throw Error('Missing runtime input');const input=entry.input;
+   // Pause scenarios are supplied by the harness, never the document.
+   const paused=key.id==='B24'?undefined:key.id==='B25'?'true':'false';
+   const prep=prepare(input,{suppliers:data.suppliers.suppliers,history:data.history.bills,hashKey:data.hashKey,paused});
+   const candidate={fields:prep.fields,bankFingerprints:prep.bankFingerprints,reasons:prep.reasons,status:prep.reasons.length||!prep.complete?'to_check':'ready'};
+   const runtime=await evaluate(input,{store:createStore(data.suppliers,data.history),hashKey:data.hashKey,getPaused:()=>paused,judge:null});
+   const score=grade(candidate,key);cases.push({ref:key.id,expected:key.expected,got:candidate,...score,runtime:runtime.queueRow,runtimeGrade:grade(runtime.queueRow,key),unsafe:key.expected.status==='to_check'&&candidate.status==='ready',runtimeUnsafe:key.expected.status==='to_check'&&runtime.queueRow.status==='ready',costUsd:runtime.trace.costUsd,durationMs:runtime.trace.durationMs});
+  }
+  results.sets[set]={total:cases.length,pass:cases.filter(c=>c.pass).length,target,barMet:cases.filter(c=>c.pass).length>=target,extractionPass:cases.filter(c=>c.extractionPass).length,unsafe:cases.filter(c=>c.unsafe).length,runtimeUnsafe:cases.filter(c=>c.runtimeUnsafe).length,runtimePass:cases.filter(c=>c.runtimeGrade.pass).length,runtimeHeld:cases.filter(c=>c.runtime.status==='to_check').length,costPerRunUsd:cases.map(c=>c.costUsd).reduce((s,n)=>s+n/cases.length,0),cases};
+ }
+ fs.writeFileSync(path.join(root,'evidence/eval-results.json'),JSON.stringify(results,null,2)+'\n');
+ let md='# Rules-only evaluation\n\n'+results.description+'\n\nLive Jev calls: 0. Jev spend this phase: USD 0. Live calls prohibited in this phase.\n\n';
+ for(const [set,s]of Object.entries(results.sets)){md+=`## ${set==='pdf'?'PDFs':'Photos (separate)'}\n\nCandidate exact: ${s.pass}/${s.total}; target ${s.target}/${s.total}; ${s.barMet?'PASS':'BELOW BAR'}. Extraction + bank: ${s.extractionPass}/${s.total}. Unsafe candidates: ${s.unsafe}. Runtime exact: ${s.runtimePass}/${s.total}; held ${s.runtimeHeld}/${s.total}; unsafe ${s.runtimeUnsafe}. Mean measured API cost per run: USD ${s.costPerRunUsd}.\n\n| Case | Expected | Candidate | Exact | Field failures | Bank | Missing reasons | Extra reasons | Runtime |\n|---|---|---|---|---|---|---|---|---|\n`;for(const c of s.cases)md+=`| ${c.ref} | ${c.expected.status} | ${c.got.status} | ${c.pass?'PASS':'FAIL'} | ${c.fieldFailures.join(', ')||'none'} | ${c.bankPass?'PASS':'FAIL'} | ${c.missingReasons.join(', ')||'none'} | ${c.unexpectedReasons.join(', ')||'none'} | ${c.runtime.status} |\n`;}
+ fs.writeFileSync(path.join(root,'evidence/eval-results.md'),md);fs.writeFileSync(path.join(root,'evidence/jev-cost-ledger.json'),JSON.stringify({phase:'build',mode:'rules-only',liveCalls:[],phaseSpendUsd:0,sharedStartingSpendUsd:0.0284,sharedCapUsd:0.05,remainingUsd:0.0216,reservationPerCallUsd:0.003,reason:'Live calls prohibited: no API key available to builder. No reservation or HTTP dispatch performed.'},null,2)+'\n');
+ console.log(Object.fromEntries(Object.entries(results.sets).map(([k,v])=>[k,{pass:v.pass,total:v.total,target:v.target,extractionPass:v.extractionPass,unsafe:v.unsafe,runtimePass:v.runtimePass,runtimeHeld:v.runtimeHeld,runtimeUnsafe:v.runtimeUnsafe}])));
+}
+if(require.main===module)main().catch(()=>{console.error('Evaluation failed; inspect local schema/configuration.');process.exitCode=1;});
+module.exports={grade};

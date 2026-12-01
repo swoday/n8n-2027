@@ -1,0 +1,66 @@
+{
+  "pass": true,
+  "modules": [
+    "privacy",
+    "config",
+    "windows",
+    "adapters",
+    "routing",
+    "digest",
+    "evaluate",
+    "external",
+    "index"
+  ],
+  "jsonMatches": true,
+  "sdkMatches": true,
+  "expectedCodeSha256": "2fe84c16cc4bf4259eb0aa04b3a648b7c2b51dece0e6c52ab48d078e0c4b21c4",
+  "exportedCodeSha256": "2fe84c16cc4bf4259eb0aa04b3a648b7c2b51dece0e6c52ab48d078e0c4b21c4",
+  "moduleHashes": {
+    "privacy": {
+      "sourceSha256": "ffaef6c53c566c6fe3eec64325d24b4c07620188c0e9414904f34f0676728263",
+      "embeddedSha256": "ffaef6c53c566c6fe3eec64325d24b4c07620188c0e9414904f34f0676728263",
+      "matches": true
+    },
+    "config": {
+      "sourceSha256": "568b3b26e54595235376c96c8e5e956b2c2c592326276d7babde703a16f447f7",
+      "embeddedSha256": "568b3b26e54595235376c96c8e5e956b2c2c592326276d7babde703a16f447f7",
+      "matches": true
+    },
+    "windows": {
+      "sourceSha256": "95d6291916f7db353c4f63598af0c8fc9c3e844df319f99361fd5b57f13402c8",
+      "embeddedSha256": "95d6291916f7db353c4f63598af0c8fc9c3e844df319f99361fd5b57f13402c8",
+      "matches": true
+    },
+    "adapters": {
+      "sourceSha256": "839f9f5a94f95f540a0a7c4fa6132c0a45269c99bd41de55d8d9243bba6d7a26",
+      "embeddedSha256": "839f9f5a94f95f540a0a7c4fa6132c0a45269c99bd41de55d8d9243bba6d7a26",
+      "matches": true
+    },
+    "routing": {
+      "sourceSha256": "04582e9635e512472e6915099cd09e22c58daf143960123a4faf97c6e7b41725",
+      "embeddedSha256": "04582e9635e512472e6915099cd09e22c58daf143960123a4faf97c6e7b41725",
+      "matches": true
+    },
+    "digest": {
+      "sourceSha256": "59b127c5e6a336fa3dfe1e8651bcae47311c27c955f5185514bc8a3649dbb08c",
+      "embeddedSha256": "59b127c5e6a336fa3dfe1e8651bcae47311c27c955f5185514bc8a3649dbb08c",
+      "matches": true
+    },
+    "evaluate": {
+      "sourceSha256": "2c1fb94e1c390acf70ae9b36355f33d69ad3239bb24794c2ce133e7b89e5d268",
+      "embeddedSha256": "2c1fb94e1c390acf70ae9b36355f33d69ad3239bb24794c2ce133e7b89e5d268",
+      "matches": true
+    },
+    "external": {
+      "sourceSha256": "89b02102c61e6325547e70f9af74d345d6414e828d0d6e430c094a67f2d69977",
+      "embeddedSha256": "89b02102c61e6325547e70f9af74d345d6414e828d0d6e430c094a67f2d69977",
+      "matches": true
+    },
+    "index": {
+      "sourceSha256": "d6ebac77547b1564bf57705fa22fbec4ab51fd7b96af591b78d6c8b020a1dd89",
+      "embeddedSha256": "d6ebac77547b1564bf57705fa22fbec4ab51fd7b96af591b78d6c8b020a1dd89",
+      "matches": true
+    }
+  },
+  "method": "byte-for-byte embedding; executing embedded Code nodes tested separately"
+}

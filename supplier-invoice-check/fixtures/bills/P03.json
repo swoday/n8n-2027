@@ -1,0 +1,17 @@
+{
+  "billId": "P03",
+  "clientId": "client-harbour",
+  "supplierName": "Severn Valley Roasters Ltd",
+  "hasTextLayer": false,
+  "hashKeyPath": "config/fixture-hash-key.txt",
+  "email": {
+    "headers": {
+      "from": "accounts@severnroasters.example.com",
+      "to": "bills@merebrook.example.co.uk",
+      "subject": "Photo bill SVR-P03",
+      "date": "2026-11-10T09:15:00Z"
+    },
+    "body": "Cropped photo of invoice SVR-P03."
+  },
+  "pdfText": "INVOICE\nFrom: Severn Valley Roasters Ltd\nBill To: Harbourside Cafe Ltd\nInvoice No: SVR-P03\nDate: 2026-11-10\nNet Amount: £200.00\nVAT (20%): £40.00"
+}

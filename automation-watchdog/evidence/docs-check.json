@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "files": [
+    "README.public.md",
+    "SETUP.public.md"
+  ],
+  "sections": 13,
+  "publicScrubHits": 0,
+  "linkedImagesPresent": true,
+  "imagesUnder500000Bytes": true,
+  "gateOverall": "PASS",
+  "gateCaveat": "The shared gate is a mechanical screen; its current result is recorded in gate/RESULT.md."
+}

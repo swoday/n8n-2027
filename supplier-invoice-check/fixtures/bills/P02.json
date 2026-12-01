@@ -1,0 +1,17 @@
+{
+  "billId": "P02",
+  "clientId": "client-bramble",
+  "supplierName": "Cotswold Box & Packaging Ltd",
+  "hasTextLayer": false,
+  "hashKeyPath": "config/fixture-hash-key.txt",
+  "email": {
+    "headers": {
+      "from": "invoices@cotswoldbox.example.co.uk",
+      "to": "bills@merebrook.example.co.uk",
+      "subject": "Photo bill CB-P02",
+      "date": "2026-11-10T09:15:00Z"
+    },
+    "body": "Phone photo of invoice CB-P02."
+  },
+  "pdfText": "INV0ICE\nCotsw0ld Box & Packaglng\nInvoice No: CB-P02\nDate: 2026-11-10\nNet Amount: £150.00\nVAT (20%): £30.00\nTotal Due: £180.00\nSort Code: 00-00-02\nAccount Number: 00000002"
+}

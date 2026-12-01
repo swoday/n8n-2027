@@ -1,0 +1,17 @@
+{
+  "billId": "B25",
+  "clientId": "client-bramble",
+  "supplierName": "Cotswold Box & Packaging Ltd",
+  "hasTextLayer": true,
+  "hashKeyPath": "config/fixture-hash-key.txt",
+  "email": {
+    "headers": {
+      "from": "invoices@cotswoldbox.example.co.uk",
+      "to": "bills@merebrook.example.co.uk",
+      "subject": "Invoice CB-2025",
+      "date": "2026-11-10T09:15:00Z"
+    },
+    "body": "Please find attached invoice CB-2025."
+  },
+  "pdfText": "INVOICE\nFrom: Cotswold Box & Packaging Ltd\nBill To: Bramble & Co Florists Ltd\nInvoice No: CB-2025\nDate: 2026-11-10\nNet Amount: £150.00\nVAT (20%): £30.00\nTotal Due: £180.00\nAccount Name: Cotswold Box & Packaging Ltd\nSort Code: 00-00-02\nAccount Number: 00000002"
+}

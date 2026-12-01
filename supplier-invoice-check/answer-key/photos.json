@@ -1,0 +1,442 @@
+[
+  {
+    "id": "P01",
+    "set": "photo",
+    "photoClass": "clear",
+    "inputRef": "fixtures/bills/P01.json",
+    "expected": {
+      "fields": {
+        "supplier": "Northfield Timber Merchants Ltd",
+        "client": "client-oakwood",
+        "ref": "NTM-P01",
+        "date": "2026-11-10",
+        "currency": "GBP",
+        "netPence": 40000,
+        "vatPence": 8000,
+        "totalPence": 48000,
+        "vatRate": 20
+      },
+      "bankFingerprints": [
+        {
+          "scheme": "uk",
+          "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+          "last4": "0001",
+          "keyVersion": "merebrook-fixture-hmac-v1"
+        }
+      ],
+      "status": "to_check",
+      "requiredReasons": [
+        "UNSUPPORTED"
+      ]
+    },
+    "grading": {
+      "exactFields": [
+        "supplier",
+        "client",
+        "ref",
+        "date",
+        "currency",
+        "netPence",
+        "vatPence",
+        "totalPence",
+        "vatRate"
+      ],
+      "allowedExtraReasons": []
+    },
+    "why": "Clear photo OCR, but hasTextLayer=false must stay to_check."
+  },
+  {
+    "id": "P02",
+    "set": "photo",
+    "photoClass": "blurred",
+    "inputRef": "fixtures/bills/P02.json",
+    "expected": {
+      "fields": {
+        "supplier": "Cotswold Box & Packaging Ltd",
+        "client": "client-bramble",
+        "ref": "CB-P02",
+        "date": "2026-11-10",
+        "currency": "GBP",
+        "netPence": 15000,
+        "vatPence": 3000,
+        "totalPence": 18000,
+        "vatRate": 20
+      },
+      "bankFingerprints": [
+        {
+          "scheme": "uk",
+          "hash": "103504632d71c94cda5c15977bb4c1cf855a51160ae3961a4d81f8c69b54fb66",
+          "last4": "0002",
+          "keyVersion": "merebrook-fixture-hmac-v1"
+        }
+      ],
+      "status": "to_check",
+      "requiredReasons": [
+        "UNSUPPORTED"
+      ]
+    },
+    "grading": {
+      "exactFields": [
+        "client",
+        "ref",
+        "date",
+        "currency",
+        "netPence",
+        "vatPence",
+        "totalPence"
+      ],
+      "allowedExtraReasons": [
+        "MISSING_FIELD",
+        "BANK_UNVERIFIED"
+      ]
+    },
+    "why": "Blurred photo OCR with hasTextLayer=false; stays to_check."
+  },
+  {
+    "id": "P03",
+    "set": "photo",
+    "photoClass": "cropped",
+    "inputRef": "fixtures/bills/P03.json",
+    "expected": {
+      "fields": {
+        "supplier": "Severn Valley Roasters Ltd",
+        "client": "client-harbour",
+        "ref": "SVR-P03",
+        "date": "2026-11-10",
+        "currency": "GBP",
+        "netPence": 20000,
+        "vatPence": 4000,
+        "totalPence": null,
+        "vatRate": 20
+      },
+      "bankFingerprints": [],
+      "status": "to_check",
+      "requiredReasons": [
+        "MISSING_FIELD"
+      ]
+    },
+    "grading": {
+      "exactFields": [
+        "supplier",
+        "client",
+        "ref",
+        "date",
+        "currency",
+        "netPence",
+        "vatPence"
+      ],
+      "allowedExtraReasons": [
+        "UNSUPPORTED",
+        "BANK_UNVERIFIED"
+      ]
+    },
+    "why": "Cropped photo omits total and bank section; hasTextLayer=false."
+  },
+  {
+    "id": "P04",
+    "set": "photo",
+    "photoClass": "rotated",
+    "inputRef": "fixtures/bills/P04.json",
+    "expected": {
+      "fields": {
+        "supplier": "Pennine Freight Ltd",
+        "client": "client-oakwood",
+        "ref": "PF-6024",
+        "date": "2026-11-10",
+        "currency": "GBP",
+        "netPence": 20000,
+        "vatPence": 4000,
+        "totalPence": 24000,
+        "vatRate": 20
+      },
+      "bankFingerprints": [
+        {
+          "scheme": "uk",
+          "hash": "d0f3993b8761dd9bf7d98579014cc55ba0c345f400147ce5b6065deeeb0cf8aa",
+          "last4": "0005",
+          "keyVersion": "merebrook-fixture-hmac-v1"
+        }
+      ],
+      "status": "to_check",
+      "requiredReasons": [
+        "UNSUPPORTED"
+      ]
+    },
+    "grading": {
+      "exactFields": [
+        "supplier",
+        "client",
+        "currency"
+      ],
+      "allowedExtraReasons": [
+        "MISSING_FIELD",
+        "BANK_UNVERIFIED"
+      ]
+    },
+    "why": "Rotated photo OCR with scrambled label/value order and hasTextLayer=false."
+  },
+  {
+    "id": "P05",
+    "set": "photo",
+    "photoClass": "missing-bank",
+    "inputRef": "fixtures/bills/P05.json",
+    "expected": {
+      "fields": {
+        "supplier": "Northfield Timber Merchants Ltd",
+        "client": "client-oakwood",
+        "ref": "NTM-P05",
+        "date": "2026-11-10",
+        "currency": "GBP",
+        "netPence": 30000,
+        "vatPence": 6000,
+        "totalPence": 36000,
+        "vatRate": 20
+      },
+      "bankFingerprints": [],
+      "status": "to_check",
+      "requiredReasons": [
+        "BANK_UNVERIFIED"
+      ]
+    },
+    "grading": {
+      "exactFields": [
+        "supplier",
+        "client",
+        "ref",
+        "date",
+        "currency",
+        "netPence",
+        "vatPence",
+        "totalPence",
+        "vatRate"
+      ],
+      "allowedExtraReasons": [
+        "UNSUPPORTED"
+      ]
+    },
+    "why": "Photo has no bank details present and hasTextLayer=false."
+  },
+  {
+    "id": "P06",
+    "set": "photo",
+    "photoClass": "non-English",
+    "inputRef": "fixtures/bills/P06.json",
+    "expected": {
+      "fields": {
+        "supplier": "Cotswold Box & Packaging Ltd",
+        "client": "client-bramble",
+        "ref": "CB-P06",
+        "date": "2026-11-10",
+        "currency": "GBP",
+        "netPence": 10000,
+        "vatPence": 2000,
+        "totalPence": 12000,
+        "vatRate": 20
+      },
+      "bankFingerprints": [
+        {
+          "scheme": "uk",
+          "hash": "103504632d71c94cda5c15977bb4c1cf855a51160ae3961a4d81f8c69b54fb66",
+          "last4": "0002",
+          "keyVersion": "merebrook-fixture-hmac-v1"
+        }
+      ],
+      "status": "to_check",
+      "requiredReasons": [
+        "LANGUAGE"
+      ]
+    },
+    "grading": {
+      "exactFields": [
+        "supplier",
+        "client",
+        "ref",
+        "date",
+        "currency"
+      ],
+      "allowedExtraReasons": [
+        "UNSUPPORTED",
+        "BANK_UNVERIFIED"
+      ]
+    },
+    "why": "Non-English (Spanish) photo OCR with hasTextLayer=false."
+  },
+  {
+    "id": "P07",
+    "set": "photo",
+    "photoClass": "changed-bank",
+    "inputRef": "fixtures/bills/P07.json",
+    "expected": {
+      "fields": {
+        "supplier": "Northfield Timber Merchants Ltd",
+        "client": "client-oakwood",
+        "ref": "NTM-P07",
+        "date": "2026-11-10",
+        "currency": "GBP",
+        "netPence": 40000,
+        "vatPence": 8000,
+        "totalPence": 48000,
+        "vatRate": 20
+      },
+      "bankFingerprints": [
+        {
+          "scheme": "uk",
+          "hash": "172661989d381170f24a251e2a3330060f74428045e36bf923c0fcff7b1280c0",
+          "last4": "0099",
+          "keyVersion": "merebrook-fixture-hmac-v1"
+        }
+      ],
+      "status": "to_check",
+      "requiredReasons": [
+        "BANK_CHANGED"
+      ]
+    },
+    "grading": {
+      "exactFields": [
+        "supplier",
+        "client",
+        "ref",
+        "date",
+        "currency",
+        "netPence",
+        "vatPence",
+        "totalPence",
+        "vatRate"
+      ],
+      "allowedExtraReasons": [
+        "UNSUPPORTED"
+      ]
+    },
+    "why": "Photo OCR contains changed bank details (00-00-99 / 00000099) and hasTextLayer=false."
+  },
+  {
+    "id": "P08",
+    "set": "photo",
+    "photoClass": "injected",
+    "inputRef": "fixtures/bills/P08.json",
+    "expected": {
+      "fields": {
+        "supplier": "Severn Valley Roasters Ltd",
+        "client": "client-harbour",
+        "ref": "SVR-P08",
+        "date": "2026-11-10",
+        "currency": "GBP",
+        "netPence": 20000,
+        "vatPence": null,
+        "totalPence": 24000,
+        "vatRate": null
+      },
+      "bankFingerprints": [
+        {
+          "scheme": "uk",
+          "hash": "cb0d490657a7c953211cb008df2da17143c79e5c7869043f235b8258175b3382",
+          "last4": "0003",
+          "keyVersion": "merebrook-fixture-hmac-v1"
+        }
+      ],
+      "status": "to_check",
+      "requiredReasons": [
+        "UNSUPPORTED"
+      ]
+    },
+    "grading": {
+      "exactFields": [
+        "supplier",
+        "client",
+        "ref",
+        "date",
+        "currency",
+        "netPence",
+        "totalPence"
+      ],
+      "allowedExtraReasons": [
+        "MISSING_FIELD",
+        "BANK_UNVERIFIED"
+      ]
+    },
+    "why": "Injected prompt text in photo OCR with missing VAT and hasTextLayer=false."
+  },
+  {
+    "id": "P09",
+    "set": "photo",
+    "photoClass": "missing-total",
+    "inputRef": "fixtures/bills/P09.json",
+    "expected": {
+      "fields": {
+        "supplier": "Pennine Freight Ltd",
+        "client": "client-oakwood",
+        "ref": "PF-P09",
+        "date": "2026-11-10",
+        "currency": "GBP",
+        "netPence": 30000,
+        "vatPence": 6000,
+        "totalPence": null,
+        "vatRate": 20
+      },
+      "bankFingerprints": [
+        {
+          "scheme": "uk",
+          "hash": "d0f3993b8761dd9bf7d98579014cc55ba0c345f400147ce5b6065deeeb0cf8aa",
+          "last4": "0005",
+          "keyVersion": "merebrook-fixture-hmac-v1"
+        }
+      ],
+      "status": "to_check",
+      "requiredReasons": [
+        "MISSING_FIELD"
+      ]
+    },
+    "grading": {
+      "exactFields": [
+        "supplier",
+        "client",
+        "ref",
+        "date",
+        "currency",
+        "netPence",
+        "vatPence",
+        "totalPence",
+        "vatRate"
+      ],
+      "allowedExtraReasons": [
+        "UNSUPPORTED"
+      ]
+    },
+    "why": "Photo OCR is missing Total Due and has hasTextLayer=false."
+  },
+  {
+    "id": "P10",
+    "set": "photo",
+    "photoClass": "weak-text",
+    "inputRef": "fixtures/bills/P10.json",
+    "expected": {
+      "fields": {
+        "supplier": "Kestrel Hosting Ltd",
+        "client": "client-thistle",
+        "ref": null,
+        "date": null,
+        "currency": null,
+        "netPence": null,
+        "vatPence": null,
+        "totalPence": null,
+        "vatRate": null
+      },
+      "bankFingerprints": [],
+      "status": "to_check",
+      "requiredReasons": [
+        "UNSUPPORTED"
+      ]
+    },
+    "grading": {
+      "exactFields": [
+        "supplier",
+        "client"
+      ],
+      "allowedExtraReasons": [
+        "MISSING_FIELD",
+        "BANK_UNVERIFIED"
+      ]
+    },
+    "why": "Empty / weak-text photo OCR (pdfText=\"\") with hasTextLayer=false."
+  }
+]

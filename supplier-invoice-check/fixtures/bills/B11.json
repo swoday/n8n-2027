@@ -1,0 +1,17 @@
+{
+  "billId": "B11",
+  "clientId": "client-bramble",
+  "supplierName": "Cotswold Box & Packaging Ltd",
+  "hasTextLayer": true,
+  "hashKeyPath": "config/fixture-hash-key.txt",
+  "email": {
+    "headers": {
+      "from": "invoices@cotswoldbox.example.co.uk",
+      "to": "bills@merebrook.example.co.uk",
+      "subject": "Credit Note CN-3011",
+      "date": "2026-11-10T09:15:00Z"
+    },
+    "body": "Please find attached credit note CN-3011."
+  },
+  "pdfText": "CREDIT NOTE\nFrom: Cotswold Box & Packaging Ltd\nBill To: Bramble & Co Florists Ltd\nInvoice No: CN-3011\nDate: 2026-11-10\nNet Amount: £100.00\nVAT (20%): £20.00\nTotal Due: £120.00\nAccount Name: Cotswold Box & Packaging Ltd\nSort Code: 00-00-02\nAccount Number: 00000002"
+}

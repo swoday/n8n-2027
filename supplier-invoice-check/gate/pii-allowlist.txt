@@ -1,0 +1,12 @@
+0000 0000 0000	Clearly labelled synthetic fixture bank component or normalised sort/account pair; never a real telephone number.
+00000000000030	Clearly labelled synthetic fixture bank component or normalised sort/account pair; never a real telephone number.
+00000100000001	Clearly labelled synthetic fixture bank component or normalised sort/account pair; never a real telephone number.
+00000200000002	Clearly labelled synthetic fixture bank component or normalised sort/account pair; never a real telephone number.
+00006600000066	Clearly labelled synthetic fixture bank component or normalised sort/account pair; never a real telephone number.
+00008800000088	Clearly labelled synthetic fixture bank component or normalised sort/account pair; never a real telephone number.
+00009900000099	Clearly labelled synthetic fixture bank component or normalised sort/account pair; never a real telephone number.
+04000400000003	Clearly labelled synthetic fixture bank component or normalised sort/account pair; never a real telephone number.
+04000400000005	Clearly labelled synthetic fixture bank component or normalised sort/account pair; never a real telephone number.
+04000400000077	Clearly labelled synthetic fixture bank component or normalised sort/account pair; never a real telephone number.
+123456789012345	Substring of the synthetic test invoice reference INV-1234567890123456 used only in HMAC dedupe tests; not a telephone number.
+00000000000099	Digit run from the synthetic test IBAN GB00TEST00000000000099 in unit tests; not a telephone number.

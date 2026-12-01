@@ -1,0 +1,17 @@
+{
+  "billId": "P06",
+  "clientId": "client-bramble",
+  "supplierName": "Cotswold Box & Packaging Ltd",
+  "hasTextLayer": false,
+  "hashKeyPath": "config/fixture-hash-key.txt",
+  "email": {
+    "headers": {
+      "from": "invoices@cotswoldbox.example.co.uk",
+      "to": "bills@merebrook.example.co.uk",
+      "subject": "Photo bill CB-P06",
+      "date": "2026-11-10T09:15:00Z"
+    },
+    "body": "Photo attached."
+  },
+  "pdfText": "FACTURA\nProveedor: Cotswold Box & Packaging Ltd\nCliente: Bramble & Co Florists Ltd\nNumero de factura: CB-P06\nFecha: 2026-11-10\nImporte neto: £100.00\nIVA (20%): £20.00\nImporte total: £120.00\nSort Code: 00-00-02\nAccount Number: 00000002"
+}

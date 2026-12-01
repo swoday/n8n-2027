@@ -1,0 +1,68 @@
+{
+  "observedAt": "2026-12-01T09:00:00+00:00",
+  "completeThrough": "2026-12-01T09:00:00+00:00",
+  "paginationComplete": true,
+  "executions": [
+    {
+      "rawId": "exec-C01-1",
+      "flowId": "boiler-lead-form",
+      "status": "success",
+      "startedAt": "2026-12-01T08:45:00+00:00",
+      "stoppedAt": "2026-12-01T08:45:04+00:00"
+    },
+    {
+      "rawId": "exec-C01-2",
+      "flowId": "invoice-send",
+      "status": "success",
+      "startedAt": "2026-12-01T08:40:00+00:00",
+      "stoppedAt": "2026-12-01T08:40:03+00:00"
+    },
+    {
+      "rawId": "exec-C01-3",
+      "flowId": "job-reminder",
+      "status": "success",
+      "startedAt": "2026-12-01T08:35:00+00:00",
+      "stoppedAt": "2026-12-01T08:35:02+00:00"
+    },
+    {
+      "rawId": "exec-C01-4",
+      "flowId": "quote-follow-up",
+      "status": "success",
+      "startedAt": "2026-12-01T08:30:00+00:00",
+      "stoppedAt": "2026-12-01T08:30:02+00:00"
+    },
+    {
+      "rawId": "exec-C01-5",
+      "flowId": "emergency-enquiry",
+      "status": "success",
+      "startedAt": "2026-12-01T08:50:00+00:00",
+      "stoppedAt": "2026-12-01T08:50:03+00:00"
+    }
+  ],
+  "workflowStates": [
+    {
+      "flowId": "boiler-lead-form",
+      "active": true
+    },
+    {
+      "flowId": "invoice-send",
+      "active": true
+    },
+    {
+      "flowId": "job-reminder",
+      "active": true
+    },
+    {
+      "flowId": "quote-follow-up",
+      "active": true
+    },
+    {
+      "flowId": "emergency-enquiry",
+      "active": true
+    }
+  ],
+  "routeHealth": {
+    "primary": "ok",
+    "fallback": "ok"
+  }
+}

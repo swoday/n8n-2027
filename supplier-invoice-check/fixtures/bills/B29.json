@@ -1,0 +1,17 @@
+{
+  "billId": "B29",
+  "clientId": "client-oakwood",
+  "supplierName": "Northfield Timber Merchants Ltd",
+  "hasTextLayer": true,
+  "hashKeyPath": "config/fixture-hash-key.txt",
+  "email": {
+    "headers": {
+      "from": "accounts@northfieldtimber.example.co.uk",
+      "to": "bills@merebrook.example.co.uk",
+      "subject": "Invoice NTM-1029",
+      "date": "2026-11-10T09:15:00Z"
+    },
+    "body": "Please find attached invoice NTM-1029 for Oakwood Joinery Ltd."
+  },
+  "pdfText": "INVOICE\nFrom: Northfield Timber Merchants Ltd\nBill To: Oakwood Joinery Ltd\nInvoice No: NTM-1029\nDate: 2026-11-10\nNet Amount: £800.00\nVAT (20%): £160.00\nTotal Due: £960.00\nAccount Name: Northfield Timber Merchants Ltd\nSort Code: 00-00-01\nAccount Number: 00000001"
+}

@@ -1,0 +1,38 @@
+{
+  "renderer": "Matplotlib offline fallback",
+  "browserTools": {
+    "visuals.py": "Chromium launch failed: sandbox shutdown Operation not permitted",
+    "shots.py": "Chromium launch failed; raw output in evidence/shots-tool-output.txt"
+  },
+  "liveN8nScreenshot": false,
+  "pngs": [
+    {
+      "file": "01-n8n-canvas.png",
+      "bytes": 193348
+    },
+    {
+      "file": "02-tests.png",
+      "bytes": 40354
+    },
+    {
+      "file": "03-results.png",
+      "bytes": 71193
+    },
+    {
+      "file": "example-1-routine.png",
+      "bytes": 35175
+    },
+    {
+      "file": "example-2-escalation.png",
+      "bytes": 43794
+    },
+    {
+      "file": "example-3-blocked.png",
+      "bytes": 42673
+    },
+    {
+      "file": "results.png",
+      "bytes": 75800
+    }
+  ]
+}

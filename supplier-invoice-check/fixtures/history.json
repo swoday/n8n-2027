@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "1.0",
+  "practice": "Merebrook Bookkeeping",
+  "hashKeyPath": "config/fixture-hash-key.txt",
+  "comments": "Prior accepted bills for duplicate and usual-amount checks (B02, B03, B04, B07, B29). No raw bank numbers stored.",
+  "bills": [
+    {
+      "billId": "hist-001",
+      "clientId": "client-oakwood",
+      "supplierId": "sup-timber",
+      "supplierName": "Northfield Timber Merchants Ltd",
+      "invoiceRef": "NTM-0990",
+      "normalisedRef": "NTM0990",
+      "date": "2026-10-15",
+      "currency": "GBP",
+      "netPence": 40000,
+      "vatPence": 8000,
+      "totalPence": 48000,
+      "vatRate": 20,
+      "status": "accepted"
+    },
+    {
+      "billId": "hist-002",
+      "clientId": "client-bramble",
+      "supplierId": "sup-packaging",
+      "supplierName": "Cotswold Box & Packaging Ltd",
+      "invoiceRef": "1234",
+      "normalisedRef": "1234",
+      "date": "2026-10-20",
+      "currency": "GBP",
+      "netPence": 20000,
+      "vatPence": 4000,
+      "totalPence": 24000,
+      "vatRate": 20,
+      "status": "accepted"
+    },
+    {
+      "billId": "hist-003",
+      "clientId": "client-oakwood",
+      "supplierId": "sup-timber",
+      "supplierName": "Northfield Timber Merchants Ltd",
+      "invoiceRef": "NTM-0985",
+      "normalisedRef": "NTM0985",
+      "date": "2026-10-08",
+      "currency": "GBP",
+      "netPence": 30000,
+      "vatPence": 6000,
+      "totalPence": 36000,
+      "vatRate": 20,
+      "status": "accepted"
+    },
+    {
+      "billId": "hist-004",
+      "clientId": "client-oakwood",
+      "supplierId": "sup-timber",
+      "supplierName": "Northfield Timber Merchants Ltd",
+      "invoiceRef": "NTM-0970",
+      "normalisedRef": "NTM0970",
+      "date": "2026-09-25",
+      "currency": "GBP",
+      "netPence": 40000,
+      "vatPence": 8000,
+      "totalPence": 48000,
+      "vatRate": 20,
+      "status": "accepted"
+    }
+  ]
+}

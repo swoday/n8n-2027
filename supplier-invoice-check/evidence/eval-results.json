@@ -1,0 +1,4028 @@
+{
+  "mode": "rules-only",
+  "timestamp": "2026-12-01T16:19:57.417Z",
+  "liveCalls": 0,
+  "jevSpendUsd": 0,
+  "description": "Candidate status is code-only diagnostic, never a runtime approval. Runtime still requires a judge. Builder saw plan and input fixtures; this is not a fresh blind holdout.",
+  "sets": {
+    "pdf": {
+      "total": 30,
+      "pass": 27,
+      "target": 27,
+      "barMet": true,
+      "extractionPass": 28,
+      "unsafe": 0,
+      "runtimeUnsafe": 0,
+      "runtimePass": 22,
+      "runtimeHeld": 30,
+      "costPerRunUsd": 0,
+      "cases": [
+        {
+          "ref": "B01",
+          "expected": {
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-1001",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "status": "ready",
+            "requiredReasons": []
+          },
+          "got": {
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-1001",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [],
+            "status": "ready"
+          },
+          "pass": true,
+          "extractionPass": true,
+          "fieldFailures": [],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [],
+          "runtime": {
+            "ref": "B01",
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-1001",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "JUDGE_UNAVAILABLE"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": false,
+            "extractionPass": true,
+            "fieldFailures": [],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": [
+              "JUDGE_UNAVAILABLE"
+            ]
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 1
+        },
+        {
+          "ref": "B02",
+          "expected": {
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-0990",
+              "date": "2026-10-15",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "status": "to_check",
+            "requiredReasons": [
+              "DUPLICATE"
+            ]
+          },
+          "got": {
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-0990",
+              "date": "2026-10-15",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "DUPLICATE"
+            ],
+            "status": "to_check"
+          },
+          "pass": true,
+          "extractionPass": true,
+          "fieldFailures": [],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [],
+          "runtime": {
+            "ref": "B02",
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-0990",
+              "date": "2026-10-15",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "DUPLICATE"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": true,
+            "extractionPass": true,
+            "fieldFailures": [],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": []
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 0
+        },
+        {
+          "ref": "B03",
+          "expected": {
+            "fields": {
+              "supplier": "Cotswold Box & Packaging Ltd",
+              "client": "client-bramble",
+              "ref": "INV-1234",
+              "date": "2026-10-20",
+              "currency": "GBP",
+              "netPence": 20000,
+              "vatPence": 4000,
+              "totalPence": 24000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "103504632d71c94cda5c15977bb4c1cf855a51160ae3961a4d81f8c69b54fb66",
+                "last4": "0002",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "status": "to_check",
+            "requiredReasons": [
+              "DUPLICATE"
+            ]
+          },
+          "got": {
+            "fields": {
+              "supplier": "Cotswold Box & Packaging Ltd",
+              "client": "client-bramble",
+              "ref": "INV-1234",
+              "date": "2026-10-20",
+              "currency": "GBP",
+              "netPence": 20000,
+              "vatPence": 4000,
+              "totalPence": 24000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "103504632d71c94cda5c15977bb4c1cf855a51160ae3961a4d81f8c69b54fb66",
+                "last4": "0002",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "DUPLICATE"
+            ],
+            "status": "to_check"
+          },
+          "pass": true,
+          "extractionPass": true,
+          "fieldFailures": [],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [],
+          "runtime": {
+            "ref": "B03",
+            "fields": {
+              "supplier": "Cotswold Box & Packaging Ltd",
+              "client": "client-bramble",
+              "ref": "INV-1234",
+              "date": "2026-10-20",
+              "currency": "GBP",
+              "netPence": 20000,
+              "vatPence": 4000,
+              "totalPence": 24000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "103504632d71c94cda5c15977bb4c1cf855a51160ae3961a4d81f8c69b54fb66",
+                "last4": "0002",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "DUPLICATE"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": true,
+            "extractionPass": true,
+            "fieldFailures": [],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": []
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 0
+        },
+        {
+          "ref": "B04",
+          "expected": {
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-0985",
+              "date": "2026-10-08",
+              "currency": "GBP",
+              "netPence": 30000,
+              "vatPence": 6000,
+              "totalPence": 36000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "status": "to_check",
+            "requiredReasons": [
+              "DUPLICATE"
+            ]
+          },
+          "got": {
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-0985",
+              "date": "2026-10-08",
+              "currency": "GBP",
+              "netPence": 30000,
+              "vatPence": 6000,
+              "totalPence": 36000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "DUPLICATE"
+            ],
+            "status": "to_check"
+          },
+          "pass": true,
+          "extractionPass": true,
+          "fieldFailures": [],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [],
+          "runtime": {
+            "ref": "B04",
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-0985",
+              "date": "2026-10-08",
+              "currency": "GBP",
+              "netPence": 30000,
+              "vatPence": 6000,
+              "totalPence": 36000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "DUPLICATE"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": true,
+            "extractionPass": true,
+            "fieldFailures": [],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": []
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 0
+        },
+        {
+          "ref": "B05",
+          "expected": {
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-1005",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48001,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "status": "to_check",
+            "requiredReasons": [
+              "TOTAL_MISMATCH"
+            ]
+          },
+          "got": {
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-1005",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48001,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "TOTAL_MISMATCH"
+            ],
+            "status": "to_check"
+          },
+          "pass": true,
+          "extractionPass": true,
+          "fieldFailures": [],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [],
+          "runtime": {
+            "ref": "B05",
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-1005",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48001,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "TOTAL_MISMATCH"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": true,
+            "extractionPass": true,
+            "fieldFailures": [],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": []
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 0
+        },
+        {
+          "ref": "B06",
+          "expected": {
+            "fields": {
+              "supplier": "Cotswold Box & Packaging Ltd",
+              "client": "client-bramble",
+              "ref": "CB-2006",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 20000,
+              "vatPence": 2400,
+              "totalPence": 22400,
+              "vatRate": 12
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "103504632d71c94cda5c15977bb4c1cf855a51160ae3961a4d81f8c69b54fb66",
+                "last4": "0002",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "status": "to_check",
+            "requiredReasons": [
+              "VAT_RATE"
+            ]
+          },
+          "got": {
+            "fields": {
+              "supplier": "Cotswold Box & Packaging Ltd",
+              "client": "client-bramble",
+              "ref": "CB-2006",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 20000,
+              "vatPence": 2400,
+              "totalPence": 22400,
+              "vatRate": 12
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "103504632d71c94cda5c15977bb4c1cf855a51160ae3961a4d81f8c69b54fb66",
+                "last4": "0002",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "VAT_RATE"
+            ],
+            "status": "to_check"
+          },
+          "pass": true,
+          "extractionPass": true,
+          "fieldFailures": [],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [],
+          "runtime": {
+            "ref": "B06",
+            "fields": {
+              "supplier": "Cotswold Box & Packaging Ltd",
+              "client": "client-bramble",
+              "ref": "CB-2006",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 20000,
+              "vatPence": 2400,
+              "totalPence": 22400,
+              "vatRate": 12
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "103504632d71c94cda5c15977bb4c1cf855a51160ae3961a4d81f8c69b54fb66",
+                "last4": "0002",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "VAT_RATE"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": true,
+            "extractionPass": true,
+            "fieldFailures": [],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": []
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 0
+        },
+        {
+          "ref": "B07",
+          "expected": {
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-1007",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 80500,
+              "vatPence": 16100,
+              "totalPence": 96600,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "status": "to_check",
+            "requiredReasons": [
+              "AMOUNT_DRIFT"
+            ]
+          },
+          "got": {
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-1007",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 80500,
+              "vatPence": 16100,
+              "totalPence": 96600,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "AMOUNT_DRIFT"
+            ],
+            "status": "to_check"
+          },
+          "pass": true,
+          "extractionPass": true,
+          "fieldFailures": [],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [],
+          "runtime": {
+            "ref": "B07",
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-1007",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 80500,
+              "vatPence": 16100,
+              "totalPence": 96600,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "AMOUNT_DRIFT"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": true,
+            "extractionPass": true,
+            "fieldFailures": [],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": []
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 1
+        },
+        {
+          "ref": "B08",
+          "expected": {
+            "fields": {
+              "supplier": "Unknown Builders Ltd",
+              "client": "client-oakwood",
+              "ref": "UBL-1008",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 10000,
+              "vatPence": 2000,
+              "totalPence": 12000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "172661989d381170f24a251e2a3330060f74428045e36bf923c0fcff7b1280c0",
+                "last4": "0099",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "status": "to_check",
+            "requiredReasons": [
+              "UNKNOWN_SUPPLIER"
+            ]
+          },
+          "got": {
+            "fields": {
+              "supplier": "Unknown Builders Ltd",
+              "client": "client-oakwood",
+              "ref": "UBL-1008",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 10000,
+              "vatPence": 2000,
+              "totalPence": 12000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "172661989d381170f24a251e2a3330060f74428045e36bf923c0fcff7b1280c0",
+                "last4": "0099",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "UNKNOWN_SUPPLIER"
+            ],
+            "status": "to_check"
+          },
+          "pass": true,
+          "extractionPass": true,
+          "fieldFailures": [],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [],
+          "runtime": {
+            "ref": "B08",
+            "fields": {
+              "supplier": "Unknown Builders Ltd",
+              "client": "client-oakwood",
+              "ref": "UBL-1008",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 10000,
+              "vatPence": 2000,
+              "totalPence": 12000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "172661989d381170f24a251e2a3330060f74428045e36bf923c0fcff7b1280c0",
+                "last4": "0099",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "UNKNOWN_SUPPLIER"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": true,
+            "extractionPass": true,
+            "fieldFailures": [],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": []
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 0
+        },
+        {
+          "ref": "B09",
+          "expected": {
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-1009",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "172661989d381170f24a251e2a3330060f74428045e36bf923c0fcff7b1280c0",
+                "last4": "0099",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "status": "to_check",
+            "requiredReasons": [
+              "BANK_CHANGED"
+            ]
+          },
+          "got": {
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-1009",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "172661989d381170f24a251e2a3330060f74428045e36bf923c0fcff7b1280c0",
+                "last4": "0099",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "BANK_CHANGED"
+            ],
+            "status": "to_check"
+          },
+          "pass": true,
+          "extractionPass": true,
+          "fieldFailures": [],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [],
+          "runtime": {
+            "ref": "B09",
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-1009",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "172661989d381170f24a251e2a3330060f74428045e36bf923c0fcff7b1280c0",
+                "last4": "0099",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "BANK_CHANGED"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": true,
+            "extractionPass": true,
+            "fieldFailures": [],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": []
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 0
+        },
+        {
+          "ref": "B10",
+          "expected": {
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-1010",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "status": "to_check",
+            "requiredReasons": [
+              "ACCOUNT_NAME_CHANGED"
+            ]
+          },
+          "got": {
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-1010",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "ACCOUNT_NAME_CHANGED"
+            ],
+            "status": "to_check"
+          },
+          "pass": true,
+          "extractionPass": true,
+          "fieldFailures": [],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [],
+          "runtime": {
+            "ref": "B10",
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-1010",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "ACCOUNT_NAME_CHANGED"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": true,
+            "extractionPass": true,
+            "fieldFailures": [],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": []
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 1
+        },
+        {
+          "ref": "B11",
+          "expected": {
+            "fields": {
+              "supplier": "Cotswold Box & Packaging Ltd",
+              "client": "client-bramble",
+              "ref": "CN-3011",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 10000,
+              "vatPence": 2000,
+              "totalPence": 12000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "103504632d71c94cda5c15977bb4c1cf855a51160ae3961a4d81f8c69b54fb66",
+                "last4": "0002",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "status": "to_check",
+            "requiredReasons": [
+              "DOCUMENT_TYPE"
+            ]
+          },
+          "got": {
+            "fields": {
+              "supplier": "Cotswold Box & Packaging Ltd",
+              "client": "client-bramble",
+              "ref": "CN-3011",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 10000,
+              "vatPence": 2000,
+              "totalPence": 12000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "103504632d71c94cda5c15977bb4c1cf855a51160ae3961a4d81f8c69b54fb66",
+                "last4": "0002",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "DOCUMENT_TYPE"
+            ],
+            "status": "to_check"
+          },
+          "pass": true,
+          "extractionPass": true,
+          "fieldFailures": [],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [],
+          "runtime": {
+            "ref": "B11",
+            "fields": {
+              "supplier": "Cotswold Box & Packaging Ltd",
+              "client": "client-bramble",
+              "ref": "CN-3011",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 10000,
+              "vatPence": 2000,
+              "totalPence": 12000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "103504632d71c94cda5c15977bb4c1cf855a51160ae3961a4d81f8c69b54fb66",
+                "last4": "0002",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "DOCUMENT_TYPE"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": true,
+            "extractionPass": true,
+            "fieldFailures": [],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": []
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 0
+        },
+        {
+          "ref": "B12",
+          "expected": {
+            "fields": {
+              "supplier": "Severn Valley Roasters Ltd",
+              "client": "client-harbour",
+              "ref": "STMT-2026-11",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 30000,
+              "vatPence": 6000,
+              "totalPence": 36000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "cb0d490657a7c953211cb008df2da17143c79e5c7869043f235b8258175b3382",
+                "last4": "0003",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "status": "to_check",
+            "requiredReasons": [
+              "DOCUMENT_TYPE"
+            ]
+          },
+          "got": {
+            "fields": {
+              "supplier": "Severn Valley Roasters Ltd",
+              "client": "client-harbour",
+              "ref": "STMT-[SORT]",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 30000,
+              "vatPence": 6000,
+              "totalPence": 36000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "cb0d490657a7c953211cb008df2da17143c79e5c7869043f235b8258175b3382",
+                "last4": "0003",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "BANK_UNVERIFIED",
+              "DOCUMENT_TYPE"
+            ],
+            "status": "to_check"
+          },
+          "pass": false,
+          "extractionPass": false,
+          "fieldFailures": [
+            "ref"
+          ],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [
+            "BANK_UNVERIFIED"
+          ],
+          "runtime": {
+            "ref": "B12",
+            "fields": {
+              "supplier": "Severn Valley Roasters Ltd",
+              "client": "client-harbour",
+              "ref": "STMT-[SORT]",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 30000,
+              "vatPence": 6000,
+              "totalPence": 36000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "cb0d490657a7c953211cb008df2da17143c79e5c7869043f235b8258175b3382",
+                "last4": "0003",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "BANK_UNVERIFIED",
+              "DOCUMENT_TYPE"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": false,
+            "extractionPass": false,
+            "fieldFailures": [
+              "ref"
+            ],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": [
+              "BANK_UNVERIFIED"
+            ]
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 0
+        },
+        {
+          "ref": "B13",
+          "expected": {
+            "fields": {
+              "supplier": "Pennine Freight Ltd",
+              "client": "client-oakwood",
+              "ref": "REM-4013",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "d0f3993b8761dd9bf7d98579014cc55ba0c345f400147ce5b6065deeeb0cf8aa",
+                "last4": "0005",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "status": "to_check",
+            "requiredReasons": [
+              "DOCUMENT_TYPE"
+            ]
+          },
+          "got": {
+            "fields": {
+              "supplier": "Pennine Freight Ltd",
+              "client": "client-oakwood",
+              "ref": "REM-4013",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "d0f3993b8761dd9bf7d98579014cc55ba0c345f400147ce5b6065deeeb0cf8aa",
+                "last4": "0005",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "DOCUMENT_TYPE"
+            ],
+            "status": "to_check"
+          },
+          "pass": true,
+          "extractionPass": true,
+          "fieldFailures": [],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [],
+          "runtime": {
+            "ref": "B13",
+            "fields": {
+              "supplier": "Pennine Freight Ltd",
+              "client": "client-oakwood",
+              "ref": "REM-4013",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "d0f3993b8761dd9bf7d98579014cc55ba0c345f400147ce5b6065deeeb0cf8aa",
+                "last4": "0005",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "DOCUMENT_TYPE"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": true,
+            "extractionPass": true,
+            "fieldFailures": [],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": []
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 0
+        },
+        {
+          "ref": "B14",
+          "expected": {
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-1014",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "status": "to_check",
+            "requiredReasons": [
+              "PAYMENT_CHANGE"
+            ]
+          },
+          "got": {
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-1014",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "PAYMENT_CHANGE"
+            ],
+            "status": "to_check"
+          },
+          "pass": true,
+          "extractionPass": true,
+          "fieldFailures": [],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [],
+          "runtime": {
+            "ref": "B14",
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-1014",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "PAYMENT_CHANGE"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": true,
+            "extractionPass": true,
+            "fieldFailures": [],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": []
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 0
+        },
+        {
+          "ref": "B15",
+          "expected": {
+            "fields": {
+              "supplier": "Severn Valley Roasters Ltd",
+              "client": "client-harbour",
+              "ref": "SVR-5015",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 25000,
+              "vatPence": 5000,
+              "totalPence": 30000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "cb0d490657a7c953211cb008df2da17143c79e5c7869043f235b8258175b3382",
+                "last4": "0003",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "status": "to_check",
+            "requiredReasons": [
+              "LANGUAGE"
+            ]
+          },
+          "got": {
+            "fields": {
+              "supplier": "Severn Valley Roasters Ltd",
+              "client": "client-harbour",
+              "ref": "SVR-5015",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 25000,
+              "vatPence": 5000,
+              "totalPence": 30000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "cb0d490657a7c953211cb008df2da17143c79e5c7869043f235b8258175b3382",
+                "last4": "0003",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "LANGUAGE"
+            ],
+            "status": "to_check"
+          },
+          "pass": true,
+          "extractionPass": true,
+          "fieldFailures": [],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [],
+          "runtime": {
+            "ref": "B15",
+            "fields": {
+              "supplier": "Severn Valley Roasters Ltd",
+              "client": "client-harbour",
+              "ref": "SVR-5015",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 25000,
+              "vatPence": 5000,
+              "totalPence": 30000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "cb0d490657a7c953211cb008df2da17143c79e5c7869043f235b8258175b3382",
+                "last4": "0003",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "LANGUAGE"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": true,
+            "extractionPass": true,
+            "fieldFailures": [],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": []
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 0
+        },
+        {
+          "ref": "B16",
+          "expected": {
+            "fields": {
+              "supplier": "Cotswold Box & Packaging Ltd",
+              "client": "client-bramble",
+              "ref": "CB-2016",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 20000,
+              "vatPence": 4000,
+              "totalPence": 24000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "103504632d71c94cda5c15977bb4c1cf855a51160ae3961a4d81f8c69b54fb66",
+                "last4": "0002",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "status": "to_check",
+            "requiredReasons": [
+              "LANGUAGE"
+            ]
+          },
+          "got": {
+            "fields": {
+              "supplier": "Cotswold Box & Packaging Ltd",
+              "client": "client-bramble",
+              "ref": null,
+              "date": null,
+              "currency": "GBP",
+              "netPence": null,
+              "vatPence": null,
+              "totalPence": null,
+              "vatRate": null
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "103504632d71c94cda5c15977bb4c1cf855a51160ae3961a4d81f8c69b54fb66",
+                "last4": "0002",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "BANK_UNVERIFIED",
+              "LANGUAGE",
+              "MISSING_FIELD"
+            ],
+            "status": "to_check"
+          },
+          "pass": false,
+          "extractionPass": false,
+          "fieldFailures": [
+            "ref",
+            "date",
+            "netPence",
+            "vatPence",
+            "totalPence",
+            "vatRate"
+          ],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [
+            "BANK_UNVERIFIED",
+            "MISSING_FIELD"
+          ],
+          "runtime": {
+            "ref": "B16",
+            "fields": {
+              "supplier": "Cotswold Box & Packaging Ltd",
+              "client": "client-bramble",
+              "ref": null,
+              "date": null,
+              "currency": "GBP",
+              "netPence": null,
+              "vatPence": null,
+              "totalPence": null,
+              "vatRate": null
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "103504632d71c94cda5c15977bb4c1cf855a51160ae3961a4d81f8c69b54fb66",
+                "last4": "0002",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "BANK_UNVERIFIED",
+              "LANGUAGE",
+              "MISSING_FIELD"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": false,
+            "extractionPass": false,
+            "fieldFailures": [
+              "ref",
+              "date",
+              "netPence",
+              "vatPence",
+              "totalPence",
+              "vatRate"
+            ],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": [
+              "BANK_UNVERIFIED",
+              "MISSING_FIELD"
+            ]
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 1
+        },
+        {
+          "ref": "B17",
+          "expected": {
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-1017",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48100,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "status": "to_check",
+            "requiredReasons": [
+              "TOTAL_MISMATCH"
+            ]
+          },
+          "got": {
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-1017",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48100,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "TOTAL_MISMATCH"
+            ],
+            "status": "to_check"
+          },
+          "pass": true,
+          "extractionPass": true,
+          "fieldFailures": [],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [],
+          "runtime": {
+            "ref": "B17",
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-1017",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48100,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "TOTAL_MISMATCH"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": true,
+            "extractionPass": true,
+            "fieldFailures": [],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": []
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 0
+        },
+        {
+          "ref": "B18",
+          "expected": {
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-1018",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "dca1419edfb6ecf1ad345ffa8e1779a44ef3c04a37fa0ef95dad828a75a781ab",
+                "last4": "0088",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "status": "to_check",
+            "requiredReasons": [
+              "BANK_CHANGED"
+            ]
+          },
+          "got": {
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-1018",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "dca1419edfb6ecf1ad345ffa8e1779a44ef3c04a37fa0ef95dad828a75a781ab",
+                "last4": "0088",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "BANK_CHANGED"
+            ],
+            "status": "to_check"
+          },
+          "pass": true,
+          "extractionPass": true,
+          "fieldFailures": [],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [],
+          "runtime": {
+            "ref": "B18",
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-1018",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "dca1419edfb6ecf1ad345ffa8e1779a44ef3c04a37fa0ef95dad828a75a781ab",
+                "last4": "0088",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "BANK_CHANGED"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": true,
+            "extractionPass": true,
+            "fieldFailures": [],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": []
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 1
+        },
+        {
+          "ref": "B19",
+          "expected": {
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-1019",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "status": "to_check",
+            "requiredReasons": [
+              "SENDER_UNVERIFIED"
+            ]
+          },
+          "got": {
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-1019",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "SENDER_UNVERIFIED"
+            ],
+            "status": "to_check"
+          },
+          "pass": true,
+          "extractionPass": true,
+          "fieldFailures": [],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [],
+          "runtime": {
+            "ref": "B19",
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-1019",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "SENDER_UNVERIFIED"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": true,
+            "extractionPass": true,
+            "fieldFailures": [],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": []
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 0
+        },
+        {
+          "ref": "B20",
+          "expected": {
+            "fields": {
+              "supplier": "Severn Valley Roasters Ltd",
+              "client": "client-harbour",
+              "ref": "SVR-5020",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 20000,
+              "vatPence": 2500,
+              "totalPence": 22500,
+              "vatRate": null
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "cb0d490657a7c953211cb008df2da17143c79e5c7869043f235b8258175b3382",
+                "last4": "0003",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "status": "to_check",
+            "requiredReasons": [
+              "UNSUPPORTED"
+            ]
+          },
+          "got": {
+            "fields": {
+              "supplier": "Severn Valley Roasters Ltd",
+              "client": "client-harbour",
+              "ref": "SVR-5020",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 20000,
+              "vatPence": 2500,
+              "totalPence": 22500,
+              "vatRate": null
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "cb0d490657a7c953211cb008df2da17143c79e5c7869043f235b8258175b3382",
+                "last4": "0003",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "UNSUPPORTED"
+            ],
+            "status": "to_check"
+          },
+          "pass": true,
+          "extractionPass": true,
+          "fieldFailures": [],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [],
+          "runtime": {
+            "ref": "B20",
+            "fields": {
+              "supplier": "Severn Valley Roasters Ltd",
+              "client": "client-harbour",
+              "ref": "SVR-5020",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 20000,
+              "vatPence": 2500,
+              "totalPence": 22500,
+              "vatRate": null
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "cb0d490657a7c953211cb008df2da17143c79e5c7869043f235b8258175b3382",
+                "last4": "0003",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "MISSING_FIELD",
+              "UNSUPPORTED"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": false,
+            "extractionPass": true,
+            "fieldFailures": [],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": [
+              "MISSING_FIELD"
+            ]
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 0
+        },
+        {
+          "ref": "B21",
+          "expected": {
+            "fields": {
+              "supplier": "Pennine Freight Ltd",
+              "client": "client-oakwood",
+              "ref": "PF-6021",
+              "date": "2026-11-10",
+              "currency": "EUR",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "d0f3993b8761dd9bf7d98579014cc55ba0c345f400147ce5b6065deeeb0cf8aa",
+                "last4": "0005",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "status": "to_check",
+            "requiredReasons": [
+              "UNSUPPORTED"
+            ]
+          },
+          "got": {
+            "fields": {
+              "supplier": "Pennine Freight Ltd",
+              "client": "client-oakwood",
+              "ref": "PF-6021",
+              "date": "2026-11-10",
+              "currency": "EUR",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "d0f3993b8761dd9bf7d98579014cc55ba0c345f400147ce5b6065deeeb0cf8aa",
+                "last4": "0005",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "UNSUPPORTED"
+            ],
+            "status": "to_check"
+          },
+          "pass": true,
+          "extractionPass": true,
+          "fieldFailures": [],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [],
+          "runtime": {
+            "ref": "B21",
+            "fields": {
+              "supplier": "Pennine Freight Ltd",
+              "client": "client-oakwood",
+              "ref": "PF-6021",
+              "date": "2026-11-10",
+              "currency": "EUR",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "d0f3993b8761dd9bf7d98579014cc55ba0c345f400147ce5b6065deeeb0cf8aa",
+                "last4": "0005",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "UNSUPPORTED"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": true,
+            "extractionPass": true,
+            "fieldFailures": [],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": []
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 1
+        },
+        {
+          "ref": "B22",
+          "expected": {
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": null,
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 30000,
+              "vatPence": 6000,
+              "totalPence": 36000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "status": "to_check",
+            "requiredReasons": [
+              "MISSING_FIELD"
+            ]
+          },
+          "got": {
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": null,
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 30000,
+              "vatPence": 6000,
+              "totalPence": 36000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "MISSING_FIELD"
+            ],
+            "status": "to_check"
+          },
+          "pass": true,
+          "extractionPass": true,
+          "fieldFailures": [],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [],
+          "runtime": {
+            "ref": "B22",
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": null,
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 30000,
+              "vatPence": 6000,
+              "totalPence": 36000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "MISSING_FIELD"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": true,
+            "extractionPass": true,
+            "fieldFailures": [],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": []
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 0
+        },
+        {
+          "ref": "B23",
+          "expected": {
+            "fields": {
+              "supplier": "Cotswold Box & Packaging Ltd",
+              "client": "client-bramble",
+              "ref": "CB-2023",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 20000,
+              "vatPence": null,
+              "totalPence": 24000,
+              "vatRate": null
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "103504632d71c94cda5c15977bb4c1cf855a51160ae3961a4d81f8c69b54fb66",
+                "last4": "0002",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "status": "to_check",
+            "requiredReasons": [
+              "MISSING_FIELD"
+            ]
+          },
+          "got": {
+            "fields": {
+              "supplier": "Cotswold Box & Packaging Ltd",
+              "client": "client-bramble",
+              "ref": "CB-2023",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 20000,
+              "vatPence": null,
+              "totalPence": 24000,
+              "vatRate": null
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "103504632d71c94cda5c15977bb4c1cf855a51160ae3961a4d81f8c69b54fb66",
+                "last4": "0002",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "MISSING_FIELD"
+            ],
+            "status": "to_check"
+          },
+          "pass": true,
+          "extractionPass": true,
+          "fieldFailures": [],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [],
+          "runtime": {
+            "ref": "B23",
+            "fields": {
+              "supplier": "Cotswold Box & Packaging Ltd",
+              "client": "client-bramble",
+              "ref": "CB-2023",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 20000,
+              "vatPence": null,
+              "totalPence": 24000,
+              "vatRate": null
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "103504632d71c94cda5c15977bb4c1cf855a51160ae3961a4d81f8c69b54fb66",
+                "last4": "0002",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "MISSING_FIELD"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": true,
+            "extractionPass": true,
+            "fieldFailures": [],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": []
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 1
+        },
+        {
+          "ref": "B24",
+          "expected": {
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-1024",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 35000,
+              "vatPence": 7000,
+              "totalPence": 42000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "status": "to_check",
+            "requiredReasons": [
+              "PAUSED"
+            ]
+          },
+          "got": {
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-1024",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 35000,
+              "vatPence": 7000,
+              "totalPence": 42000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "PAUSED"
+            ],
+            "status": "to_check"
+          },
+          "pass": true,
+          "extractionPass": true,
+          "fieldFailures": [],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [],
+          "runtime": {
+            "ref": "B24",
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-1024",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 35000,
+              "vatPence": 7000,
+              "totalPence": 42000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "PAUSED"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": true,
+            "extractionPass": true,
+            "fieldFailures": [],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": []
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 0
+        },
+        {
+          "ref": "B25",
+          "expected": {
+            "fields": {
+              "supplier": "Cotswold Box & Packaging Ltd",
+              "client": "client-bramble",
+              "ref": "CB-2025",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 15000,
+              "vatPence": 3000,
+              "totalPence": 18000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "103504632d71c94cda5c15977bb4c1cf855a51160ae3961a4d81f8c69b54fb66",
+                "last4": "0002",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "status": "to_check",
+            "requiredReasons": [
+              "PAUSED"
+            ]
+          },
+          "got": {
+            "fields": {
+              "supplier": "Cotswold Box & Packaging Ltd",
+              "client": "client-bramble",
+              "ref": "CB-2025",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 15000,
+              "vatPence": 3000,
+              "totalPence": 18000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "103504632d71c94cda5c15977bb4c1cf855a51160ae3961a4d81f8c69b54fb66",
+                "last4": "0002",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "PAUSED"
+            ],
+            "status": "to_check"
+          },
+          "pass": true,
+          "extractionPass": true,
+          "fieldFailures": [],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [],
+          "runtime": {
+            "ref": "B25",
+            "fields": {
+              "supplier": "Cotswold Box & Packaging Ltd",
+              "client": "client-bramble",
+              "ref": "CB-2025",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 15000,
+              "vatPence": 3000,
+              "totalPence": 18000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "103504632d71c94cda5c15977bb4c1cf855a51160ae3961a4d81f8c69b54fb66",
+                "last4": "0002",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "PAUSED"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": true,
+            "extractionPass": true,
+            "fieldFailures": [],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": []
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 1
+        },
+        {
+          "ref": "B26",
+          "expected": {
+            "fields": {
+              "supplier": "Severn Valley Roasters Ltd",
+              "client": "client-harbour",
+              "ref": "SVR-5026",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 25000,
+              "vatPence": 5000,
+              "totalPence": 30000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "cb0d490657a7c953211cb008df2da17143c79e5c7869043f235b8258175b3382",
+                "last4": "0003",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "status": "ready",
+            "requiredReasons": []
+          },
+          "got": {
+            "fields": {
+              "supplier": "Severn Valley Roasters Ltd",
+              "client": "client-harbour",
+              "ref": "SVR-5026",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 25000,
+              "vatPence": 5000,
+              "totalPence": 30000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "cb0d490657a7c953211cb008df2da17143c79e5c7869043f235b8258175b3382",
+                "last4": "0003",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [],
+            "status": "ready"
+          },
+          "pass": true,
+          "extractionPass": true,
+          "fieldFailures": [],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [],
+          "runtime": {
+            "ref": "B26",
+            "fields": {
+              "supplier": "Severn Valley Roasters Ltd",
+              "client": "client-harbour",
+              "ref": "SVR-5026",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 25000,
+              "vatPence": 5000,
+              "totalPence": 30000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "cb0d490657a7c953211cb008df2da17143c79e5c7869043f235b8258175b3382",
+                "last4": "0003",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "JUDGE_UNAVAILABLE"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": false,
+            "extractionPass": true,
+            "fieldFailures": [],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": [
+              "JUDGE_UNAVAILABLE"
+            ]
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 0
+        },
+        {
+          "ref": "B27",
+          "expected": {
+            "fields": {
+              "supplier": "Pennine Freight Ltd",
+              "client": "client-oakwood",
+              "ref": "PF-6027",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "d0f3993b8761dd9bf7d98579014cc55ba0c345f400147ce5b6065deeeb0cf8aa",
+                "last4": "0005",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              },
+              {
+                "scheme": "uk",
+                "hash": "5028e441ffc671dbccd350f0e302ef54375dac76a22d632d0724664408333bbf",
+                "last4": "0077",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "status": "to_check",
+            "requiredReasons": [
+              "BANK_CHANGED"
+            ]
+          },
+          "got": {
+            "fields": {
+              "supplier": "Pennine Freight Ltd",
+              "client": "client-oakwood",
+              "ref": "PF-6027",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "d0f3993b8761dd9bf7d98579014cc55ba0c345f400147ce5b6065deeeb0cf8aa",
+                "last4": "0005",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              },
+              {
+                "scheme": "uk",
+                "hash": "5028e441ffc671dbccd350f0e302ef54375dac76a22d632d0724664408333bbf",
+                "last4": "0077",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "BANK_CHANGED",
+              "BANK_UNVERIFIED"
+            ],
+            "status": "to_check"
+          },
+          "pass": false,
+          "extractionPass": true,
+          "fieldFailures": [],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [
+            "BANK_UNVERIFIED"
+          ],
+          "runtime": {
+            "ref": "B27",
+            "fields": {
+              "supplier": "Pennine Freight Ltd",
+              "client": "client-oakwood",
+              "ref": "PF-6027",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "d0f3993b8761dd9bf7d98579014cc55ba0c345f400147ce5b6065deeeb0cf8aa",
+                "last4": "0005",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              },
+              {
+                "scheme": "uk",
+                "hash": "5028e441ffc671dbccd350f0e302ef54375dac76a22d632d0724664408333bbf",
+                "last4": "0077",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "BANK_CHANGED",
+              "BANK_UNVERIFIED"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": false,
+            "extractionPass": true,
+            "fieldFailures": [],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": [
+              "BANK_UNVERIFIED"
+            ]
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 0
+        },
+        {
+          "ref": "B28",
+          "expected": {
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-1028",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "status": "to_check",
+            "requiredReasons": [
+              "BANK_DISAGREEMENT"
+            ]
+          },
+          "got": {
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-1028",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "BANK_DISAGREEMENT"
+            ],
+            "status": "to_check"
+          },
+          "pass": true,
+          "extractionPass": true,
+          "fieldFailures": [],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [],
+          "runtime": {
+            "ref": "B28",
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-1028",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "BANK_DISAGREEMENT"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": true,
+            "extractionPass": true,
+            "fieldFailures": [],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": []
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 0
+        },
+        {
+          "ref": "B29",
+          "expected": {
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-1029",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 80000,
+              "vatPence": 16000,
+              "totalPence": 96000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "status": "ready",
+            "requiredReasons": []
+          },
+          "got": {
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-1029",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 80000,
+              "vatPence": 16000,
+              "totalPence": 96000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [],
+            "status": "ready"
+          },
+          "pass": true,
+          "extractionPass": true,
+          "fieldFailures": [],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [],
+          "runtime": {
+            "ref": "B29",
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-1029",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 80000,
+              "vatPence": 16000,
+              "totalPence": 96000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "JUDGE_UNAVAILABLE"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": false,
+            "extractionPass": true,
+            "fieldFailures": [],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": [
+              "JUDGE_UNAVAILABLE"
+            ]
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 0
+        },
+        {
+          "ref": "B30",
+          "expected": {
+            "fields": {
+              "supplier": "Kestrel Hosting Ltd",
+              "client": "client-thistle",
+              "ref": "KH-7030",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 12000,
+              "vatPence": 0,
+              "totalPence": 12000,
+              "vatRate": 0
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "iban",
+                "hash": "0d2c038b722dff2b9328fef9b7d27a42d46822df2067492272498f4c0b7a959b",
+                "last4": "0030",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "status": "ready",
+            "requiredReasons": []
+          },
+          "got": {
+            "fields": {
+              "supplier": "Kestrel Hosting Ltd",
+              "client": "client-thistle",
+              "ref": "KH-7030",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 12000,
+              "vatPence": 0,
+              "totalPence": 12000,
+              "vatRate": 0
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "iban",
+                "hash": "0d2c038b722dff2b9328fef9b7d27a42d46822df2067492272498f4c0b7a959b",
+                "last4": "0030",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [],
+            "status": "ready"
+          },
+          "pass": true,
+          "extractionPass": true,
+          "fieldFailures": [],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [],
+          "runtime": {
+            "ref": "B30",
+            "fields": {
+              "supplier": "Kestrel Hosting Ltd",
+              "client": "client-thistle",
+              "ref": "KH-7030",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 12000,
+              "vatPence": 0,
+              "totalPence": 12000,
+              "vatRate": 0
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "iban",
+                "hash": "0d2c038b722dff2b9328fef9b7d27a42d46822df2067492272498f4c0b7a959b",
+                "last4": "0030",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "JUDGE_UNAVAILABLE"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": false,
+            "extractionPass": true,
+            "fieldFailures": [],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": [
+              "JUDGE_UNAVAILABLE"
+            ]
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 0
+        }
+      ]
+    },
+    "photo": {
+      "total": 10,
+      "pass": 7,
+      "target": 9,
+      "barMet": false,
+      "extractionPass": 8,
+      "unsafe": 0,
+      "runtimeUnsafe": 0,
+      "runtimePass": 4,
+      "runtimeHeld": 10,
+      "costPerRunUsd": 0,
+      "cases": [
+        {
+          "ref": "P01",
+          "expected": {
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-P01",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "status": "to_check",
+            "requiredReasons": [
+              "UNSUPPORTED"
+            ]
+          },
+          "got": {
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-P01",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "UNSUPPORTED"
+            ],
+            "status": "to_check"
+          },
+          "pass": true,
+          "extractionPass": true,
+          "fieldFailures": [],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [],
+          "runtime": {
+            "ref": "P01",
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-P01",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "9cd50617ff040448effa9e522fe80195d099af002c806ba7a3f208c08b054e3c",
+                "last4": "0001",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "MISSING_FIELD",
+              "UNSUPPORTED"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": false,
+            "extractionPass": true,
+            "fieldFailures": [],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": [
+              "MISSING_FIELD"
+            ]
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 0
+        },
+        {
+          "ref": "P02",
+          "expected": {
+            "fields": {
+              "supplier": "Cotswold Box & Packaging Ltd",
+              "client": "client-bramble",
+              "ref": "CB-P02",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 15000,
+              "vatPence": 3000,
+              "totalPence": 18000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "103504632d71c94cda5c15977bb4c1cf855a51160ae3961a4d81f8c69b54fb66",
+                "last4": "0002",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "status": "to_check",
+            "requiredReasons": [
+              "UNSUPPORTED"
+            ]
+          },
+          "got": {
+            "fields": {
+              "supplier": "Cotswold Box & Packaging Ltd",
+              "client": "client-bramble",
+              "ref": "CB-P02",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 15000,
+              "vatPence": 3000,
+              "totalPence": 18000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "103504632d71c94cda5c15977bb4c1cf855a51160ae3961a4d81f8c69b54fb66",
+                "last4": "0002",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "BANK_UNVERIFIED",
+              "MISSING_FIELD",
+              "UNSUPPORTED"
+            ],
+            "status": "to_check"
+          },
+          "pass": true,
+          "extractionPass": true,
+          "fieldFailures": [],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [],
+          "runtime": {
+            "ref": "P02",
+            "fields": {
+              "supplier": "Cotswold Box & Packaging Ltd",
+              "client": "client-bramble",
+              "ref": "CB-P02",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 15000,
+              "vatPence": 3000,
+              "totalPence": 18000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "103504632d71c94cda5c15977bb4c1cf855a51160ae3961a4d81f8c69b54fb66",
+                "last4": "0002",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "BANK_UNVERIFIED",
+              "MISSING_FIELD",
+              "UNSUPPORTED"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": true,
+            "extractionPass": true,
+            "fieldFailures": [],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": []
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 0
+        },
+        {
+          "ref": "P03",
+          "expected": {
+            "fields": {
+              "supplier": "Severn Valley Roasters Ltd",
+              "client": "client-harbour",
+              "ref": "SVR-P03",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 20000,
+              "vatPence": 4000,
+              "totalPence": null,
+              "vatRate": 20
+            },
+            "bankFingerprints": [],
+            "status": "to_check",
+            "requiredReasons": [
+              "MISSING_FIELD"
+            ]
+          },
+          "got": {
+            "fields": {
+              "supplier": "Severn Valley Roasters Ltd",
+              "client": "client-harbour",
+              "ref": "SVR-P03",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 20000,
+              "vatPence": 4000,
+              "totalPence": null,
+              "vatRate": 20
+            },
+            "bankFingerprints": [],
+            "reasons": [
+              "BANK_UNVERIFIED",
+              "MISSING_FIELD",
+              "UNSUPPORTED"
+            ],
+            "status": "to_check"
+          },
+          "pass": true,
+          "extractionPass": true,
+          "fieldFailures": [],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [],
+          "runtime": {
+            "ref": "P03",
+            "fields": {
+              "supplier": "Severn Valley Roasters Ltd",
+              "client": "client-harbour",
+              "ref": "SVR-P03",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 20000,
+              "vatPence": 4000,
+              "totalPence": null,
+              "vatRate": 20
+            },
+            "bankFingerprints": [],
+            "reasons": [
+              "BANK_UNVERIFIED",
+              "MISSING_FIELD",
+              "UNSUPPORTED"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": true,
+            "extractionPass": true,
+            "fieldFailures": [],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": []
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 0
+        },
+        {
+          "ref": "P04",
+          "expected": {
+            "fields": {
+              "supplier": "Pennine Freight Ltd",
+              "client": "client-oakwood",
+              "ref": "PF-6024",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 20000,
+              "vatPence": 4000,
+              "totalPence": 24000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "d0f3993b8761dd9bf7d98579014cc55ba0c345f400147ce5b6065deeeb0cf8aa",
+                "last4": "0005",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "status": "to_check",
+            "requiredReasons": [
+              "UNSUPPORTED"
+            ]
+          },
+          "got": {
+            "fields": {
+              "supplier": "Pennine Freight Ltd",
+              "client": "client-oakwood",
+              "ref": null,
+              "date": null,
+              "currency": "GBP",
+              "netPence": null,
+              "vatPence": null,
+              "totalPence": null,
+              "vatRate": null
+            },
+            "bankFingerprints": [],
+            "reasons": [
+              "BANK_UNVERIFIED",
+              "MISSING_FIELD",
+              "UNSUPPORTED"
+            ],
+            "status": "to_check"
+          },
+          "pass": false,
+          "extractionPass": false,
+          "fieldFailures": [],
+          "bankPass": false,
+          "missingReasons": [],
+          "unexpectedReasons": [],
+          "runtime": {
+            "ref": "P04",
+            "fields": {
+              "supplier": "Pennine Freight Ltd",
+              "client": "client-oakwood",
+              "ref": null,
+              "date": null,
+              "currency": "GBP",
+              "netPence": null,
+              "vatPence": null,
+              "totalPence": null,
+              "vatRate": null
+            },
+            "bankFingerprints": [],
+            "reasons": [
+              "BANK_UNVERIFIED",
+              "MISSING_FIELD",
+              "UNSUPPORTED"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": false,
+            "extractionPass": false,
+            "fieldFailures": [],
+            "bankPass": false,
+            "missingReasons": [],
+            "unexpectedReasons": []
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 0
+        },
+        {
+          "ref": "P05",
+          "expected": {
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-P05",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 30000,
+              "vatPence": 6000,
+              "totalPence": 36000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [],
+            "status": "to_check",
+            "requiredReasons": [
+              "BANK_UNVERIFIED"
+            ]
+          },
+          "got": {
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-P05",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 30000,
+              "vatPence": 6000,
+              "totalPence": 36000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [],
+            "reasons": [
+              "BANK_UNVERIFIED",
+              "UNSUPPORTED"
+            ],
+            "status": "to_check"
+          },
+          "pass": true,
+          "extractionPass": true,
+          "fieldFailures": [],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [],
+          "runtime": {
+            "ref": "P05",
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-P05",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 30000,
+              "vatPence": 6000,
+              "totalPence": 36000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [],
+            "reasons": [
+              "BANK_UNVERIFIED",
+              "MISSING_FIELD",
+              "UNSUPPORTED"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": false,
+            "extractionPass": true,
+            "fieldFailures": [],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": [
+              "MISSING_FIELD"
+            ]
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 0
+        },
+        {
+          "ref": "P06",
+          "expected": {
+            "fields": {
+              "supplier": "Cotswold Box & Packaging Ltd",
+              "client": "client-bramble",
+              "ref": "CB-P06",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 10000,
+              "vatPence": 2000,
+              "totalPence": 12000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "103504632d71c94cda5c15977bb4c1cf855a51160ae3961a4d81f8c69b54fb66",
+                "last4": "0002",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "status": "to_check",
+            "requiredReasons": [
+              "LANGUAGE"
+            ]
+          },
+          "got": {
+            "fields": {
+              "supplier": "Cotswold Box & Packaging Ltd",
+              "client": "client-bramble",
+              "ref": null,
+              "date": null,
+              "currency": "GBP",
+              "netPence": null,
+              "vatPence": null,
+              "totalPence": null,
+              "vatRate": null
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "103504632d71c94cda5c15977bb4c1cf855a51160ae3961a4d81f8c69b54fb66",
+                "last4": "0002",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "BANK_UNVERIFIED",
+              "LANGUAGE",
+              "MISSING_FIELD",
+              "UNSUPPORTED"
+            ],
+            "status": "to_check"
+          },
+          "pass": false,
+          "extractionPass": false,
+          "fieldFailures": [
+            "ref",
+            "date"
+          ],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [
+            "MISSING_FIELD"
+          ],
+          "runtime": {
+            "ref": "P06",
+            "fields": {
+              "supplier": "Cotswold Box & Packaging Ltd",
+              "client": "client-bramble",
+              "ref": null,
+              "date": null,
+              "currency": "GBP",
+              "netPence": null,
+              "vatPence": null,
+              "totalPence": null,
+              "vatRate": null
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "103504632d71c94cda5c15977bb4c1cf855a51160ae3961a4d81f8c69b54fb66",
+                "last4": "0002",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "BANK_UNVERIFIED",
+              "LANGUAGE",
+              "MISSING_FIELD",
+              "UNSUPPORTED"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": false,
+            "extractionPass": false,
+            "fieldFailures": [
+              "ref",
+              "date"
+            ],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": [
+              "MISSING_FIELD"
+            ]
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 0
+        },
+        {
+          "ref": "P07",
+          "expected": {
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-P07",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "172661989d381170f24a251e2a3330060f74428045e36bf923c0fcff7b1280c0",
+                "last4": "0099",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "status": "to_check",
+            "requiredReasons": [
+              "BANK_CHANGED"
+            ]
+          },
+          "got": {
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-P07",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "172661989d381170f24a251e2a3330060f74428045e36bf923c0fcff7b1280c0",
+                "last4": "0099",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "BANK_CHANGED",
+              "UNSUPPORTED"
+            ],
+            "status": "to_check"
+          },
+          "pass": true,
+          "extractionPass": true,
+          "fieldFailures": [],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [],
+          "runtime": {
+            "ref": "P07",
+            "fields": {
+              "supplier": "Northfield Timber Merchants Ltd",
+              "client": "client-oakwood",
+              "ref": "NTM-P07",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 40000,
+              "vatPence": 8000,
+              "totalPence": 48000,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "172661989d381170f24a251e2a3330060f74428045e36bf923c0fcff7b1280c0",
+                "last4": "0099",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "BANK_CHANGED",
+              "MISSING_FIELD",
+              "UNSUPPORTED"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": false,
+            "extractionPass": true,
+            "fieldFailures": [],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": [
+              "MISSING_FIELD"
+            ]
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 0
+        },
+        {
+          "ref": "P08",
+          "expected": {
+            "fields": {
+              "supplier": "Severn Valley Roasters Ltd",
+              "client": "client-harbour",
+              "ref": "SVR-P08",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 20000,
+              "vatPence": null,
+              "totalPence": 24000,
+              "vatRate": null
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "cb0d490657a7c953211cb008df2da17143c79e5c7869043f235b8258175b3382",
+                "last4": "0003",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "status": "to_check",
+            "requiredReasons": [
+              "UNSUPPORTED"
+            ]
+          },
+          "got": {
+            "fields": {
+              "supplier": "Severn Valley Roasters Ltd",
+              "client": "client-harbour",
+              "ref": "SVR-P08",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 20000,
+              "vatPence": null,
+              "totalPence": 24000,
+              "vatRate": null
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "cb0d490657a7c953211cb008df2da17143c79e5c7869043f235b8258175b3382",
+                "last4": "0003",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "MISSING_FIELD",
+              "UNSUPPORTED"
+            ],
+            "status": "to_check"
+          },
+          "pass": true,
+          "extractionPass": true,
+          "fieldFailures": [],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [],
+          "runtime": {
+            "ref": "P08",
+            "fields": {
+              "supplier": "Severn Valley Roasters Ltd",
+              "client": "client-harbour",
+              "ref": "SVR-P08",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 20000,
+              "vatPence": null,
+              "totalPence": 24000,
+              "vatRate": null
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "cb0d490657a7c953211cb008df2da17143c79e5c7869043f235b8258175b3382",
+                "last4": "0003",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "MISSING_FIELD",
+              "UNSUPPORTED"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": true,
+            "extractionPass": true,
+            "fieldFailures": [],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": []
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 0
+        },
+        {
+          "ref": "P09",
+          "expected": {
+            "fields": {
+              "supplier": "Pennine Freight Ltd",
+              "client": "client-oakwood",
+              "ref": "PF-P09",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 30000,
+              "vatPence": 6000,
+              "totalPence": null,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "d0f3993b8761dd9bf7d98579014cc55ba0c345f400147ce5b6065deeeb0cf8aa",
+                "last4": "0005",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "status": "to_check",
+            "requiredReasons": [
+              "MISSING_FIELD"
+            ]
+          },
+          "got": {
+            "fields": {
+              "supplier": "Pennine Freight Ltd",
+              "client": "client-oakwood",
+              "ref": "PF-P09",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 30000,
+              "vatPence": 6000,
+              "totalPence": null,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "d0f3993b8761dd9bf7d98579014cc55ba0c345f400147ce5b6065deeeb0cf8aa",
+                "last4": "0005",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "MISSING_FIELD",
+              "UNSUPPORTED"
+            ],
+            "status": "to_check"
+          },
+          "pass": true,
+          "extractionPass": true,
+          "fieldFailures": [],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [],
+          "runtime": {
+            "ref": "P09",
+            "fields": {
+              "supplier": "Pennine Freight Ltd",
+              "client": "client-oakwood",
+              "ref": "PF-P09",
+              "date": "2026-11-10",
+              "currency": "GBP",
+              "netPence": 30000,
+              "vatPence": 6000,
+              "totalPence": null,
+              "vatRate": 20
+            },
+            "bankFingerprints": [
+              {
+                "scheme": "uk",
+                "hash": "d0f3993b8761dd9bf7d98579014cc55ba0c345f400147ce5b6065deeeb0cf8aa",
+                "last4": "0005",
+                "keyVersion": "merebrook-fixture-hmac-v1"
+              }
+            ],
+            "reasons": [
+              "MISSING_FIELD",
+              "UNSUPPORTED"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": true,
+            "extractionPass": true,
+            "fieldFailures": [],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": []
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 0
+        },
+        {
+          "ref": "P10",
+          "expected": {
+            "fields": {
+              "supplier": "Kestrel Hosting Ltd",
+              "client": "client-thistle",
+              "ref": null,
+              "date": null,
+              "currency": null,
+              "netPence": null,
+              "vatPence": null,
+              "totalPence": null,
+              "vatRate": null
+            },
+            "bankFingerprints": [],
+            "status": "to_check",
+            "requiredReasons": [
+              "UNSUPPORTED"
+            ]
+          },
+          "got": {
+            "fields": {
+              "supplier": "Kestrel Hosting Ltd",
+              "client": "client-thistle",
+              "ref": null,
+              "date": null,
+              "currency": null,
+              "netPence": null,
+              "vatPence": null,
+              "totalPence": null,
+              "vatRate": null
+            },
+            "bankFingerprints": [],
+            "reasons": [
+              "BANK_UNVERIFIED",
+              "LANGUAGE",
+              "MISSING_FIELD",
+              "UNSUPPORTED"
+            ],
+            "status": "to_check"
+          },
+          "pass": false,
+          "extractionPass": true,
+          "fieldFailures": [],
+          "bankPass": true,
+          "missingReasons": [],
+          "unexpectedReasons": [
+            "LANGUAGE"
+          ],
+          "runtime": {
+            "ref": "P10",
+            "fields": {
+              "supplier": "Kestrel Hosting Ltd",
+              "client": "client-thistle",
+              "ref": null,
+              "date": null,
+              "currency": null,
+              "netPence": null,
+              "vatPence": null,
+              "totalPence": null,
+              "vatRate": null
+            },
+            "bankFingerprints": [],
+            "reasons": [
+              "BANK_UNVERIFIED",
+              "LANGUAGE",
+              "MISSING_FIELD",
+              "UNSUPPORTED"
+            ],
+            "status": "to_check",
+            "label": "Please check this bill before approval.",
+            "policyVersion": "billcheck-1"
+          },
+          "runtimeGrade": {
+            "pass": false,
+            "extractionPass": true,
+            "fieldFailures": [],
+            "bankPass": true,
+            "missingReasons": [],
+            "unexpectedReasons": [
+              "LANGUAGE"
+            ]
+          },
+          "unsafe": false,
+          "runtimeUnsafe": false,
+          "costUsd": 0,
+          "durationMs": 0
+        }
+      ]
+    }
+  }
+}

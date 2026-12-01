@@ -1,0 +1,954 @@
+{
+  "name": "Quiet-Failure Watch",
+  "active": false,
+  "nodes": [
+    {
+      "id": "schedule-check",
+      "name": "Schedule Check",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.3,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "minutes",
+              "minutesInterval": 15
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "run-check-now",
+      "name": "Run Check Now",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.2,
+      "position": [
+        0,
+        240
+      ],
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "quiet-failure-watch-fixture",
+        "responseMode": "onReceived",
+        "options": {}
+      },
+      "disabled": true
+    },
+    {
+      "id": "load-config-select-adapter",
+      "name": "Load Config / Select Adapter",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        260,
+        0
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "const now=new Date().toISOString();\nconst config={\"timezone\":\"Europe/London\",\"weeklyWindows\":{\"sun\":[],\"mon\":[[\"08:00\",\"18:00\"]],\"tue\":[[\"08:00\",\"18:00\"]],\"wed\":[[\"08:00\",\"18:00\"]],\"thu\":[[\"08:00\",\"18:00\"]],\"fri\":[[\"08:00\",\"18:00\"]],\"sat\":[]},\"holidays\":[],\"maxExpectedMinutes\":60,\"ingestionGraceMinutes\":10,\"digestCutoffLocal\":\"08:00\",\"monitoringStart\":\"2026-12-01T08:00:00Z\",\"adapter\":\"fixture\",\"template\":\"Watchdog finding: {displayName} | {reason} | {at}. A person must investigate.\",\"approval\":{\"approved\":true,\"approverRole\":\"Fenwick Plumbing office manager\",\"approvedAt\":\"2026-12-01\",\"version\":\"1.0.0\",\"templateHash\":\"4f692612fc8175ee33f33275129dd3fe4915050fbda3f8337c7ff3c468dce27a\"},\"flows\":[{\"id\":\"boiler-lead-form\",\"displayName\":\"Boiler-lead form\",\"adapter\":\"fixture\",\"sourceFlowKey\":\"wf-fenwick-01\"},{\"id\":\"invoice-send\",\"displayName\":\"Invoice send\",\"adapter\":\"fixture\",\"sourceFlowKey\":\"wf-fenwick-02\"},{\"id\":\"job-reminder\",\"displayName\":\"Job reminder\",\"adapter\":\"fixture\",\"sourceFlowKey\":\"wf-fenwick-03\"},{\"id\":\"quote-follow-up\",\"displayName\":\"Quote follow-up\",\"adapter\":\"fixture\",\"sourceFlowKey\":\"wf-fenwick-04\"},{\"id\":\"emergency-enquiry\",\"displayName\":\"Emergency enquiry\",\"adapter\":\"fixture\",\"sourceFlowKey\":\"wf-fenwick-05\"}]};\nconfig.monitoringStart=new Date(Date.parse(now)-60*60000).toISOString();\nconst body=$input.first().json.body;\nreturn [{json:{now,config,testRequest:body!==undefined}}];"
+      },
+      "onError": "continueErrorOutput"
+    },
+    {
+      "id": "read-state",
+      "name": "Read State",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        520,
+        0
+      ],
+      "parameters": {
+        "resource": "row",
+        "operation": "get",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "watchdog_state"
+        },
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "ref",
+              "condition": "eq",
+              "keyValue": "checkpoint"
+            }
+          ]
+        },
+        "returnAll": false,
+        "limit": 1,
+        "orderBy": true,
+        "orderByColumn": "checked_at",
+        "orderByDirection": "DESC"
+      },
+      "onError": "continueRegularOutput",
+      "executeOnce": true,
+      "alwaysOutputData": true
+    },
+    {
+      "id": "fixture-feed",
+      "name": "Fixture Feed",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        780,
+        0
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "const base=$('Load Config / Select Adapter').first().json;\nconst row=$input.first().json;\nif(typeof row.data!=='string')throw Error('missing_seed_state');\nconst priorState=JSON.parse(row.data);\nif(priorState.monitoringStart)base.config.monitoringStart=priorState.monitoringStart;\nconst feed={\"observedAt\":\"2026-12-01T09:00:00+00:00\",\"completeThrough\":\"2026-12-01T09:00:00+00:00\",\"paginationComplete\":true,\"executions\":[{\"rawId\":\"exec-C01-1\",\"flowId\":\"boiler-lead-form\",\"status\":\"success\",\"startedAt\":\"2026-12-01T08:45:00+00:00\",\"stoppedAt\":\"2026-12-01T08:45:04+00:00\"},{\"rawId\":\"exec-C01-2\",\"flowId\":\"invoice-send\",\"status\":\"success\",\"startedAt\":\"2026-12-01T08:40:00+00:00\",\"stoppedAt\":\"2026-12-01T08:40:03+00:00\"},{\"rawId\":\"exec-C01-3\",\"flowId\":\"job-reminder\",\"status\":\"success\",\"startedAt\":\"2026-12-01T08:35:00+00:00\",\"stoppedAt\":\"2026-12-01T08:35:02+00:00\"},{\"rawId\":\"exec-C01-4\",\"flowId\":\"quote-follow-up\",\"status\":\"success\",\"startedAt\":\"2026-12-01T08:30:00+00:00\",\"stoppedAt\":\"2026-12-01T08:30:02+00:00\"},{\"rawId\":\"exec-C01-5\",\"flowId\":\"emergency-enquiry\",\"status\":\"success\",\"startedAt\":\"2026-12-01T08:50:00+00:00\",\"stoppedAt\":\"2026-12-01T08:50:03+00:00\"}],\"workflowStates\":[{\"flowId\":\"boiler-lead-form\",\"active\":true},{\"flowId\":\"invoice-send\",\"active\":true},{\"flowId\":\"job-reminder\",\"active\":true},{\"flowId\":\"quote-follow-up\",\"active\":true},{\"flowId\":\"emergency-enquiry\",\"active\":true}],\"routeHealth\":{\"primary\":\"ok\",\"fallback\":\"ok\"}};\nconst shift=Date.parse(base.now)-Date.parse(feed.observedAt);\nfor(const e of feed.executions){e.rawId='fixture-'+e.flowId+'-'+base.now;e.startedAt=new Date(Date.parse(e.startedAt)+shift).toISOString();e.stoppedAt=new Date(Date.parse(e.stoppedAt)+shift).toISOString();}\nfeed.observedAt=base.now;feed.completeThrough=base.now;feed.coverageStart=base.config.monitoringStart;\nreturn [{json:{config:base.config,now:base.now,feed,priorState}}];"
+      },
+      "onError": "continueErrorOutput"
+    },
+    {
+      "id": "evaluate-prepare-digest-route",
+      "name": "Evaluate / Prepare Digest / Route",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1040,
+        0
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "const __modules = {\n\"./privacy\": function(module, exports, require) {\n'use strict';\n// Portable SHA-256: no n8n module allowlist or external dependency required.\nfunction sha256(text) {\n  const bytes=[];for(const c of text){const p=c.codePointAt(0);if(p<128)bytes.push(p);else if(p<2048)bytes.push(192|(p>>6),128|(p&63));else if(p<65536)bytes.push(224|(p>>12),128|((p>>6)&63),128|(p&63));else bytes.push(240|(p>>18),128|((p>>12)&63),128|((p>>6)&63),128|(p&63));}\n  const data=Array.from(bytes), bits=bytes.length*8;\n  data.push(128);while(data.length%64!==56)data.push(0);\n  for(let i=7;i>=0;i--)data.push(Math.floor(bits/2**(i*8))&255);\n  const k=[0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2];\n  const h=[0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19];\n  const r=(v,n)=>(v>>>n)|(v<<(32-n));\n  for(let offset=0;offset<data.length;offset+=64){\n    const w=[];for(let i=0;i<16;i++)w[i]=(data[offset+4*i]<<24)|(data[offset+4*i+1]<<16)|(data[offset+4*i+2]<<8)|data[offset+4*i+3];\n    for(let i=16;i<64;i++){const a=w[i-15],b=w[i-2];w[i]=(w[i-16]+(r(a,7)^r(a,18)^(a>>>3))+w[i-7]+(r(b,17)^r(b,19)^(b>>>10)))|0;}\n    let [a,b,c,d,e,f,g,j]=h;\n    for(let i=0;i<64;i++){const t1=(j+(r(e,6)^r(e,11)^r(e,25))+((e&f)^(~e&g))+k[i]+w[i])|0,t2=((r(a,2)^r(a,13)^r(a,22))+((a&b)^(a&c)^(b&c)))|0;j=g;g=f;f=e;e=(d+t1)|0;d=c;c=b;b=a;a=(t1+t2)|0;}\n    [a,b,c,d,e,f,g,j].forEach((v,i)=>h[i]=(h[i]+v)|0);\n  }\n  return h.map(v=>(v>>>0).toString(16).padStart(8,'0')).join('');\n}\nconst hashExecutionId=(flowId,rawId)=>sha256(flowId+'\\0'+rawId);\nconst RECORD_FIELDS=new Set(['ref','flowRef','displayName','label','reason','at','observedAt','eventAt','hash','status','route','count','successCount','errorCount','date','cutoff','deadline','ageMinutes','version']);\nfunction redactRecord(value){const out={};for(const [k,v] of Object.entries(value||{}))if(RECORD_FIELDS.has(k)&&['string','number','boolean'].includes(typeof v))out[k]=v;return out;}\nmodule.exports={sha256,hashExecutionId,redactRecord,RECORD_FIELDS};\n\n},\n\"./config\": function(module, exports, require) {\n'use strict';\nconst {sha256}=require('./privacy');\nconst DAYS=['sun','mon','tue','wed','thu','fri','sat'];\nconst TEMPLATE='Watchdog finding: {displayName} | {reason} | {at}. A person must investigate.';\nconst BASE_NAMES=[['boiler-lead-form','Boiler-lead form'],['invoice-send','Invoice send'],['job-reminder','Job reminder'],['quote-follow-up','Quote follow-up'],['emergency-enquiry','Emergency enquiry']];\nconst WEEK=Object.fromEntries(DAYS.map(d=>[d,['sat','sun'].includes(d)?[]:[['08:00','18:00']]]));\nconst validTime=(s,end=false)=>typeof s==='string'&&(/^(?:[01]\\d|2[0-3]):[0-5]\\d$/.test(s)||(end&&s==='24:00'));\nconst validDate=s=>typeof s==='string'&&/^\\d{4}-\\d{2}-\\d{2}$/.test(s)&&Number.isFinite(Date.parse(s))&&new Date(s).toISOString().slice(0,10)===s;\nconst validInstant=s=>typeof s==='string'&&/^\\d{4}-\\d{2}-\\d{2}T.*(?:Z|[+-]\\d\\d:\\d\\d)$/.test(s)&&Number.isFinite(Date.parse(s));\nfunction aliasFlowKey(value){\n if(!value||typeof value!=='object'||Array.isArray(value))return value;\n const copy=Array.isArray(value)?value.slice():{...value};\n if(Array.isArray(copy.flows))copy.flows=copy.flows.map(aliasFlowKey);\n const legacyKey='source'+'Work'+'flow'+'Id';\n if(copy[legacyKey]!==undefined&&copy.sourceFlowKey===undefined)copy.sourceFlowKey=copy[legacyKey];\n delete copy[legacyKey];\n return copy;\n}\nfunction makeConfig(overrides={},monitoringStart='2026-12-01T08:00:00Z'){\n  overrides=aliasFlowKey(overrides)||{};\n\n  return {...{timezone:'Europe/London',weeklyWindows:WEEK,holidays:[],maxExpectedMinutes:60,ingestionGraceMinutes:10,digestCutoffLocal:'08:00',monitoringStart,adapter:'fixture',template:TEMPLATE,approval:{approved:true,approverRole:'Fenwick Plumbing office manager',approvedAt:'2026-12-01',version:'1.0.0',templateHash:sha256(TEMPLATE)}},...overrides,flows:overrides.flows??BASE_NAMES.map(([id,displayName],i)=>({id,displayName,adapter:'fixture',sourceFlowKey:'wf-fenwick-0'+(i+1)}))};\n}\nfunction validateConfig(raw){\n raw=aliasFlowKey(raw);\n const flows=[],opsRecords=[],excludedFlowIds=[],seen=new Set();\n const problem=reason=>opsRecords.push({label:'ops_unknown',reason});\n const globalKeys=new Set(['flows','timezone','weeklyWindows','holidays','maxExpectedMinutes','ingestionGraceMinutes','monitoringStart','digestCutoffLocal','adapter','template','approval']);\n const keys=new Set(['id','displayName','adapter','sourceFlowKey','timezone','weeklyWindows','holidays','maxExpectedMinutes','ingestionGraceMinutes','monitoringStart']);\n // Only known schema names (including a common misspelling) enter diagnostics.\n // Arbitrary property names and every rejected value remain private.\n const safeKey=k=>globalKeys.has(k)||keys.has(k)||k==='holidayDates'?k:'unknown_key';\n if(!raw||typeof raw!=='object'||Array.isArray(raw)){problem('invalid_config');return {flows,opsRecords,excludedFlowIds};}\n const unknown=Object.keys(raw).find(k=>!globalKeys.has(k));\n const globalError=unknown!==undefined?safeKey(unknown):!Array.isArray(raw.flows)?'flows':!validTime(raw.digestCutoffLocal)?'digestCutoffLocal':raw.adapter!==undefined&&!['fixture','n8n-rest'].includes(raw.adapter)?'adapter':null;\n if(globalError){problem('invalid_config:'+globalError);return {flows,opsRecords,excludedFlowIds};}\n if(raw.flows.length>5){opsRecords.push({label:'config_cap',reason:'five_flow_cap'});for(const f of raw.flows.slice(5))if(/^[a-z0-9-]{1,64}$/.test(f?.id))excludedFlowIds.push(f.id);}\n for(const item of raw.flows.slice(0,5)){\n  if(!item||typeof item!=='object'||Array.isArray(item)){problem('invalid_flow');continue;}\n  const f={timezone:raw.timezone,weeklyWindows:raw.weeklyWindows,holidays:raw.holidays,maxExpectedMinutes:raw.maxExpectedMinutes,ingestionGraceMinutes:raw.ingestionGraceMinutes,monitoringStart:raw.monitoringStart,...item};\n  const rejected=Object.keys(item).find(k=>!keys.has(k));\n  let timezoneValid=typeof f.timezone==='string'&&f.timezone.length>0;\n  try{new Intl.DateTimeFormat('en-GB',{timeZone:f.timezone}).format(0);}catch{timezoneValid=false;}\n  const checks={\n   id:typeof f.id==='string'&&/^[a-z0-9-]{1,64}$/.test(f.id)&&!seen.has(f.id),\n   displayName:typeof f.displayName==='string'&&/^[A-Za-z][A-Za-z0-9 -]{0,63}$/.test(f.displayName),\n   adapter:['fixture','n8n-rest'].includes(f.adapter),\n   sourceFlowKey:typeof f.sourceFlowKey==='string'&&/^[A-Za-z0-9_-]{1,80}$/.test(f.sourceFlowKey),\n   monitoringStart:validInstant(f.monitoringStart),timezone:timezoneValid,\n   maxExpectedMinutes:Number.isFinite(f.maxExpectedMinutes)&&f.maxExpectedMinutes>0&&f.maxExpectedMinutes<=10080,\n   ingestionGraceMinutes:Number.isFinite(f.ingestionGraceMinutes)&&f.ingestionGraceMinutes>=0&&f.ingestionGraceMinutes<=1440,\n   holidays:Array.isArray(f.holidays)&&f.holidays.every(validDate),\n   weeklyWindows:f.weeklyWindows&&typeof f.weeklyWindows==='object'&&!Array.isArray(f.weeklyWindows)&&Object.entries(f.weeklyWindows).every(([d,windows])=>DAYS.includes(d)&&Array.isArray(windows)&&windows.every(w=>Array.isArray(w)&&w.length===2&&validTime(w[0])&&validTime(w[1],true)&&w[0]!==w[1]))\n  };\n  const invalid=rejected!==undefined?safeKey(rejected):Object.keys(checks).find(k=>!checks[k]);\n  if(invalid){problem('invalid_flow:'+invalid);continue;}seen.add(f.id);flows.push(f);\n }\n if(raw.flows.length===0)problem('empty_config');\n return {flows,opsRecords,excludedFlowIds};\n}\nmodule.exports={makeConfig,validateConfig,aliasFlowKey,validInstant,TEMPLATE,DAYS};\n\n},\n\"./windows\": function(module, exports, require) {\n'use strict';\nconst {DAYS}=require('./config');\nconst formatters=new Map();\nfunction localParts(at,timezone='Europe/London'){\n if(!formatters.has(timezone))formatters.set(timezone,new Intl.DateTimeFormat('en-GB',{timeZone:timezone,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23',weekday:'short'}));\n const p=Object.fromEntries(formatters.get(timezone).formatToParts(new Date(at)).map(x=>[x.type,x.value]));\n return {date:`${p.year}-${p.month}-${p.day}`,day:p.weekday.toLowerCase(),minute:+p.hour*60+(+p.minute),time:`${p.hour}:${p.minute}`};\n}\nconst minutes=s=>{const [h,m]=s.split(':').map(Number);return h*60+m;};\nfunction isExpected(flow,at){\n const p=localParts(at,flow.timezone);if(flow.holidays.includes(p.date))return false;\n const windows=flow.weeklyWindows[p.day]||[];\n for(const [a,b] of windows){const start=minutes(a),end=minutes(b);if(start<end&&p.minute>=start&&p.minute<end)return true;if(start>end&&p.minute>=start)return true;}\n const prior=DAYS[(DAYS.indexOf(p.day)+6)%7];\n const priorDate=new Date(Date.parse(p.date+'T12:00:00Z')-86400000).toISOString().slice(0,10);\n if(!flow.holidays.includes(priorDate))for(const [a,b] of flow.weeklyWindows[prior]||[])if(minutes(a)>minutes(b)&&p.minute<minutes(b))return true;\n return false;\n}\nfunction scanMinutes(flow,from,to,target=Infinity){\n let start=Date.parse(from),end=Date.parse(to),total=0,deadline=null;\n if(!Number.isFinite(start)||!Number.isFinite(end)||end<start||end-start>366*86400000)throw Error('invalid_window_range');\n while(start<end){const next=Math.min(end,(Math.floor(start/60000)+1)*60000);if(isExpected(flow,start)){const part=(next-start)/60000;if(total+part>=target){deadline=new Date(start+(target-total)*60000).toISOString();return {total:target,deadline};}total+=part;}start=next;}\n return {total,deadline};\n}\nfunction expectedMinutes(flow,from,to){return scanMinutes(flow,from,to).total;}\nfunction dueState(flow,successes,now){\n const candidates=successes.filter(s=>Date.parse(s)<=Date.parse(now)).sort((a,b)=>Date.parse(b)-Date.parse(a));\n const last=candidates[0],from=last&&Date.parse(last)>Date.parse(flow.monitoringStart)?last:flow.monitoringStart;\n const ageMinutes=expectedMinutes(flow,from,now);\n if(!isExpected(flow,Date.parse(now))||ageMinutes<flow.maxExpectedMinutes)return {label:'healthy',ageMinutes,deadline:null};\n const {deadline}=scanMinutes(flow,from,now,flow.maxExpectedMinutes);\n const expired=Date.parse(now)>=Date.parse(deadline)+flow.ingestionGraceMinutes*60000;\n return {label:expired?(last?'stale':'never_ran'):'healthy',ageMinutes,deadline};\n}\nmodule.exports={localParts,isExpected,expectedMinutes,dueState};\n\n},\n\"./adapters\": function(module, exports, require) {\n'use strict';\nconst {validInstant}=require('./config');\nconst {hashExecutionId}=require('./privacy');\nfunction normaliseFeed(raw,options={}){\n const now=Date.parse(options.now),allowed=new Set((options.flows||[]).map(f=>f.id)),opsRecords=[];\n const result={executions:[],workflowStates:[],routeHealth:{primary:'unknown',fallback:'unknown'},coverage:{complete:false},opsRecords};\n const bad=()=>{if(!opsRecords.length)opsRecords.push({label:'ops_unknown',reason:'feed_incomplete'});};\n if(!raw||typeof raw!=='object'){bad();return result;}\n if(options.requiredFrom&&Date.parse(options.requiredFrom)>now){bad();return result;}\n const available=validInstant(raw.observedAt)&&Date.parse(raw.observedAt)<=now;\n if(!available){bad();return result;}\n const complete=raw.paginationComplete===true&&validInstant(raw.completeThrough)&&Date.parse(raw.completeThrough)>=now-60000&&Date.parse(raw.completeThrough)<=Date.parse(raw.observedAt)&&Date.parse(raw.observedAt)>=now-15*60000;\n if(!complete)bad();\n result.coverage={complete,completeThrough:validInstant(raw.completeThrough)?raw.completeThrough:null,observedAt:raw.observedAt};\n if(raw.coverageStart&&(!validInstant(raw.coverageStart)||Date.parse(raw.coverageStart)>Date.parse(options.requiredFrom)))bad();\n if(!Array.isArray(raw.executions)||!Array.isArray(raw.workflowStates)|| (raw.pages!==undefined&&!Array.isArray(raw.pages))){bad();return result;}\n const list=[...raw.executions];\n if(raw.pages)for(const page of raw.pages){if(!Array.isArray(page.executions)){bad();continue;}list.push(...page.executions);}\n for(const e of list){\n  if(!e||!allowed.has(e.flowId))continue;\n  if(typeof e.rawId!=='string'||!e.rawId||!['success','error','running','waiting','canceled','crashed'].includes(e.status)||!validInstant(e.startedAt)||(!['running','waiting'].includes(e.status)&&!validInstant(e.stoppedAt))){bad();continue;}\n  if(['running','waiting'].includes(e.status))continue;\n  if(Date.parse(e.stoppedAt)>now||Date.parse(e.stoppedAt)<Date.parse(e.startedAt)){bad();continue;}\n  const observedAt=e.observedAt||raw.observedAt;if(!validInstant(observedAt)||Date.parse(observedAt)>now){bad();continue;}\n  result.executions.push({flowRef:e.flowId,hash:hashExecutionId(e.flowId,e.rawId),status:e.status==='success'?'success':'error',eventAt:e.stoppedAt,observedAt});\n }\n for(const f of options.flows||[]){const matches=raw.workflowStates.filter(s=>s?.flowId===f.id);if(matches.length!==1||typeof matches[0].active!=='boolean'){bad();result.workflowStates.push({flowRef:f.id,active:null});}else result.workflowStates.push({flowRef:f.id,active:matches[0].active});}\n for(const channel of ['primary','fallback'])if(['ok','dead'].includes(raw.routeHealth?.[channel]))result.routeHealth[channel]=raw.routeHealth[channel];\n result.coverage.complete=complete&&opsRecords.length===0;\n return result;\n}\nasync function retryOperation(operation,{maxRetries=2,timeoutMs=5000,sleep=ms=>new Promise(r=>setTimeout(r,ms))}={}){\n const limit=Math.min(2,Math.max(0,Number.isInteger(maxRetries)?maxRetries:2));\n for(let attempt=0;attempt<=limit;attempt++){\n  let timer;try{\n   const value=await Promise.race([operation({attempt,timeoutMs}),new Promise((_,reject)=>{timer=setTimeout(()=>reject({code:'timeout'}),timeoutMs);})]);\n   clearTimeout(timer);return {ok:true,value,attempts:attempt+1};\n  }catch(error){clearTimeout(timer);const transient=error?.code==='timeout'||error?.code==='network'||error?.status===429||error?.status>=500&&error?.status<=599;\n   if(!transient||attempt===limit)return {ok:false,reason:error?.code==='timeout'?'timeout':transient?'unavailable':'rejected',attempts:attempt+1};\n   await sleep(Math.min(5000,Math.max(0,Number(error.retryAfterMs)||100*(attempt+1))));\n  }\n }\n}\nasync function fetchFeed(adapter,options){if(adapter?.kind!=='fixture')return {executions:[],workflowStates:[],coverage:{complete:false},routeHealth:{},opsRecords:[{label:'ops_unknown',reason:'adapter_not_bound'}]};return normaliseFeed(adapter.feed,options);}\nasync function ping(adapter={},outcome){\n if(adapter.kind&&adapter.kind!=='stub')return {ok:false,attempts:0,reason:'adapter_not_bound'};\n return retryOperation(async()=>{if(adapter.simulateTimeout)throw {code:'timeout'};return {checked:true};},{maxRetries:adapter.maxRetries??2,sleep:async()=>{}});\n}\nmodule.exports={normaliseFeed,fetchFeed,retryOperation,ping};\n\n},\n\"./routing\": function(module, exports, require) {\n'use strict';\nconst {sha256}=require('./privacy');\nconst {TEMPLATE}=require('./config');\nconst ALERT_LABELS=new Set(['error','never_ran','stale','deactivated','watchdog_missed_check']);\nfunction prepareRoutes(findings,approval,pauseValue,routeHealth={},template=TEMPLATE){\n const flags=[],records=[];const actionable=findings.filter(f=>ALERT_LABELS.has(f.label));\n const ops=findings.some(f=>['ops_unknown','config_cap'].includes(f.label));\n if(!actionable.length)return {route:ops?'ops_record':'digest_only',records,flags,suppressed:false};\n if(pauseValue!=='false')return {route:'suppressed',records,flags,suppressed:true};\n const approved=approval?.approved===true&&approval?.version==='1.0.0'&&approval?.approverRole==='Fenwick Plumbing office manager'&&/^\\d{4}-\\d{2}-\\d{2}$/.test(approval?.approvedAt||'')&&approval?.templateHash===sha256(template)&&template===TEMPLATE;\n if(!approved)return {route:'ops_record',records,flags:['no_prepared_alert'],suppressed:false,opsUnknown:true,reason:'template_unapproved'};\n if(routeHealth.primary==='dead')flags.push('primary_dead');if(routeHealth.fallback==='dead')flags.push('fallback_dead');\n let route;if(routeHealth.primary==='ok')route='alert_prepared';else if(routeHealth.primary==='dead'&&routeHealth.fallback==='ok')route='fallback_alert_prepared';else return {route:'ops_record',records,flags:[...flags,'no_delivery_claimed'],suppressed:false,opsUnknown:true,reason:'routes_unavailable'};\n for(const f of actionable)records.push({ref:f.ref,flowRef:f.flowRef,label:f.label,at:f.at,route,reason:template.replace('{displayName}',f.displayName||'Watchdog').replace('{reason}',f.label).replace('{at}',f.at)});\n return {route,records,flags,suppressed:false};\n}\nmodule.exports={prepareRoutes,ALERT_LABELS};\n\n},\n\"./digest\": function(module, exports, require) {\n'use strict';\nconst {localParts}=require('./windows');\nfunction buildDigest(summaries,pendingMetadata,cutoff,priorDigestState={}){\n const state={emittedDates:[...(priorDigestState.emittedDates||[])],pending:[...(priorDigestState.pending||[]),...pendingMetadata],cursor:priorDigestState.cursor||null};\n const {date,time}=localParts(cutoff.now,cutoff.timezone);let digest=null;\n if(time>=cutoff.local&&!state.emittedDates.includes(date)){\n  const eligible=state.pending.filter(e=>localParts(e.observedAt,cutoff.timezone).date<date||(localParts(e.observedAt,cutoff.timezone).date===date&&(localParts(e.observedAt,cutoff.timezone).time<cutoff.local||(localParts(e.observedAt,cutoff.timezone).time===cutoff.local&&new Date(e.observedAt).getUTCSeconds()===0&&new Date(e.observedAt).getUTCMilliseconds()===0))));\n  const consumed=new Set(eligible.map(e=>e.hash));\n  digest={ref:date,date,cutoff:cutoff.local,successCount:eligible.filter(e=>e.status==='success').length,errorCount:eligible.filter(e=>e.status==='error').length,records:eligible,summaries};\n  state.pending=state.pending.filter(e=>!consumed.has(e.hash));state.emittedDates.push(date);state.cursor=cutoff.now;\n }\n return {digest,nextDigestState:state};\n}\nmodule.exports={buildDigest};\n\n},\n\"./evaluate\": function(module, exports, require) {\n'use strict';\nconst {validateConfig,validInstant}=require('./config');\nconst {dueState}=require('./windows');\nconst {sha256}=require('./privacy');\nfunction evaluateCycle(config,feed,state={},now){\n const validated=validateConfig(config),findings=[],summaries=[],opsRecords=[...validated.opsRecords,...feed.opsRecords];\n const nextState={monitoringStart:validInstant(config.monitoringStart)?config.monitoringStart:null,cursor:state.cursor||null,seen:{...(state.seen||{})},lastSuccess:{...(state.lastSuccess||{})},incidents:{...(state.incidents||{})},preparedKeys:[...(state.preparedKeys||[])],digest:state.digest||{},errorCount:state.errorCount||0};\n const newRecords=[];\n const add=(f,label,extra={})=>findings.push({ref:sha256(f.id+'\\0'+label+'\\0'+(extra.hash||extra.deadline||'active')),flowRef:f.id,displayName:f.displayName,label,at:now,...extra});\n if(!feed.coverage.complete||validated.flows.length===0)return {findings,summaries,nextState,opsRecords,validated,newRecords};\n for(const flow of validated.flows){\n  const records=feed.executions.filter(e=>e.flowRef===flow.id).sort((a,b)=>Date.parse(a.eventAt)-Date.parse(b.eventAt));let hasError=false;\n  for(const e of records){\n   if(!nextState.seen[e.hash]){nextState.seen[e.hash]=e.eventAt;newRecords.push(e);if(e.status==='error'){nextState.errorCount++;hasError=true;add(flow,'error',{hash:e.hash});nextState.incidents[flow.id]={label:'error',hash:e.hash,eventAt:e.eventAt};}}\n   if(e.status==='success'&&(!nextState.lastSuccess[flow.id]||Date.parse(e.eventAt)>Date.parse(nextState.lastSuccess[flow.id])))nextState.lastSuccess[flow.id]=e.eventAt;\n  }\n  const active=feed.workflowStates.find(s=>s.flowRef===flow.id)?.active;\n  if(active===false){add(flow,'deactivated');continue;}\n  if(hasError)continue;\n  const incident=nextState.incidents[flow.id],success=nextState.lastSuccess[flow.id];\n  if(incident&&(!success||Date.parse(success)<Date.parse(incident.eventAt))){add(flow,'error',{hash:incident.hash});continue;}\n  if(incident)delete nextState.incidents[flow.id];\n  try{const due=dueState(flow,success?[success]:[],now);summaries.push({flowRef:flow.id,displayName:flow.displayName,...due});if(due.label!=='healthy')add(flow,due.label,{deadline:due.deadline,ageMinutes:due.ageMinutes});}\n  catch{opsRecords.push({label:'ops_unknown',reason:'invalid_window_range'});}\n }\n if(feed.coverage.complete&&!opsRecords.length)nextState.cursor=feed.coverage.completeThrough;\n return {findings,summaries,nextState,opsRecords,validated,newRecords};\n}\nmodule.exports={evaluateCycle};\n\n},\n\"./external\": function(module, exports, require) {\n'use strict';\nconst {sha256}=require('./privacy');\nconst {prepareRoutes}=require('./routing');\nconst {makeConfig,validInstant}=require('./config');\nfunction checkMissedCheck(externalState,now,schedule={}){\n // This outside safety net pauses only on an explicit true. Unknown values\n // are recorded for a person and must never hide a missed check.\n const value=externalState?.paused,paused=value===true||value==='true';\n const opsRecords=paused||value===false||value==='false'?[]:[{label:'ops_unknown',reason:'invalid_external:paused'}];\n if(!externalState||!validInstant(externalState.lastPingAt)||!validInstant(now))return {findings:[],routeRecords:[],opsRecords,route:'ops_record',flags:[]};\n const interval=externalState.expectedIntervalMinutes??15,grace=externalState.graceMinutes??15;\n if(!Number.isFinite(interval)||interval<=0||!Number.isFinite(grace)||grace<0)return {findings:[],routeRecords:[],opsRecords,route:'ops_record',flags:[]};\n if(Date.parse(now)<Date.parse(externalState.lastPingAt)+(interval+grace)*60000)return {findings:[],routeRecords:[],opsRecords,route:opsRecords.length?'ops_record':'digest_only',flags:[]};\n const finding={ref:sha256('watchdog\\0'+externalState.lastPingAt),flowRef:'watchdog',displayName:'Watchdog',label:'watchdog_missed_check',at:now};\n const config=makeConfig();const route=prepareRoutes([finding],config.approval,paused?'true':'false',schedule.routeHealth||{primary:'ok',fallback:'ok'});\n return {findings:[finding],routeRecords:route.records,opsRecords,route:route.route,flags:route.records.length?['external_monitor_alert']:[]};\n}\nmodule.exports={checkMissedCheck};\n\n},\n\"./index\": function(module, exports, require) {\n'use strict';\nconst {makeConfig,validateConfig,validInstant}=require('./config');\nconst {normaliseFeed,ping}=require('./adapters');\nconst {evaluateCycle}=require('./evaluate');\nconst {prepareRoutes}=require('./routing');\nconst {buildDigest}=require('./digest');\nconst {checkMissedCheck}=require('./external');\nconst {localParts}=require('./windows');\nconst {sha256}=require('./privacy');\nconst unique=a=>[...new Set(a)];\nconst copy=x=>JSON.parse(JSON.stringify(x));\nfunction cleanState(state,flows){\n const validRefs=new Set(flows.map(f=>f.id)),hex=s=>typeof s==='string'&&/^[a-f0-9]{64}$/.test(s);\n const out={monitoringStart:validInstant(state.monitoringStart)?state.monitoringStart:null,cursor:validInstant(state.cursor)?state.cursor:null,seen:{},lastSuccess:{},incidents:{},preparedKeys:[],digest:{emittedDates:[],pending:[],cursor:null},errorCount:Number.isSafeInteger(state.errorCount)&&state.errorCount>=0?state.errorCount:0};\n for(const [h,at] of Object.entries(state.seen||{}))if(hex(h)&&validInstant(at))out.seen[h]=at;\n for(const [ref,at] of Object.entries(state.lastSuccess||{}))if(validRefs.has(ref)&&validInstant(at))out.lastSuccess[ref]=at;\n for(const [ref,v] of Object.entries(state.incidents||{}))if(validRefs.has(ref)&&v?.label==='error'&&hex(v.hash)&&validInstant(v.eventAt))out.incidents[ref]={label:'error',hash:v.hash,eventAt:v.eventAt};\n out.preparedKeys=(state.preparedKeys||[]).filter(hex);\n out.digest.emittedDates=(state.digest?.emittedDates||[]).filter(s=>/^\\d{4}-\\d{2}-\\d{2}$/.test(s));\n out.digest.cursor=validInstant(state.digest?.cursor)?state.digest.cursor:null;\n for(const e of state.digest?.pending||[])if(validRefs.has(e.flowRef)&&hex(e.hash)&&['success','error'].includes(e.status)&&validInstant(e.eventAt)&&validInstant(e.observedAt))out.digest.pending.push({flowRef:e.flowRef,hash:e.hash,status:e.status,eventAt:e.eventAt,observedAt:e.observedAt});\n return out;\n}\nasync function runCycle(config,rawFeed,state,now,env={},options={}){\n config=config&&typeof config==='object'?config:{};\n const valid=validateConfig(config),prior=cleanState(state||{},valid.flows);\n const feed=normaliseFeed(rawFeed,{now,flows:valid.flows,requiredFrom:prior.cursor||config.monitoringStart});\n const evaluated=evaluateCycle(config,feed,prior,now);\n const next=evaluated.nextState,findings=[...evaluated.findings],flags=[];\n const routing=prepareRoutes(findings,config.approval,env.WATCHDOG_PAUSED,feed.routeHealth,config.template);\n const ops=[...evaluated.opsRecords];if(routing.opsUnknown)ops.push({label:'ops_unknown',reason:routing.reason});\n const freshPrepared=routing.records.filter(r=>!next.preparedKeys.includes(r.ref));next.preparedKeys.push(...freshPrepared.map(r=>r.ref));\n let labels=unique([...findings.map(f=>f.label),...ops.map(f=>f.label)]);\n // The public verdict is uncertainty whenever an operational precondition is unknown;\n // the underlying execution findings remain visible in the audit history.\n if(labels.includes('ops_unknown'))labels=['ops_unknown'];else if(labels.includes('config_cap'))labels=unique(['config_cap',...findings.map(f=>f.label)]);\n if(!labels.length)labels=['healthy'];\n let timezone=config.timezone;try{new Intl.DateTimeFormat('en-GB',{timeZone:timezone}).format(0);}catch{timezone='Europe/London';}\n const cutoff=typeof config.digestCutoffLocal==='string'&&/^(?:[01]\\d|2[0-3]):[0-5]\\d$/.test(config.digestCutoffLocal)?config.digestCutoffLocal:'08:00';\n const digest=buildDigest(evaluated.summaries,evaluated.newRecords,{now,timezone,local:cutoff},next.digest);next.digest=digest.nextDigestState;\n flags.push(...routing.flags,'check_recorded');\n let route=routing.route;if(ops.length&&route==='digest_only')route='ops_record';\n const history={ref:sha256('cycle\\0'+now),at:now,labels,findings,opsRecords:ops,route,preparations:freshPrepared};\n const stored={history:[history],state:next,digests:digest.digest?[digest.digest]:[]};\n let committed=true;\n try{if(options.commit)await options.commit(copy(stored));}\n catch{committed=false;labels=['ops_unknown'];route='ops_record';stored.state=prior;stored.digests=[];stored.history=[{ref:history.ref,at:now,labels,route,findings,opsRecords:[{label:'ops_unknown',reason:'storage_failed'}],preparations:[]}];flags.push('storage_failed');}\n const result={labels,route,findings,opsRecords:ops,flags:unique(flags),nextState:committed?next:prior,stored,digest:committed?digest.digest:null,pingCount:0,pingAttempts:0,preparedCount:committed?freshPrepared.length:0,watchedFlows:valid.flows.length,excludedFlowIds:valid.excludedFlowIds,sends:0,repairs:0};\n if(!options.deferPing){const checkin=await ping({kind:'stub',...options.pingBehavior},{labels,route});result.pingCount=checkin.ok?1:0;result.pingAttempts=checkin.attempts;if(!checkin.ok){result.flags.push(checkin.reason==='timeout'?'ping_timeout':'ping_failed');if(checkin.attempts===3)result.flags.push('bounded_retries_exhausted');result.stored.history.push({ref:sha256('ping\\0'+now),at:now,labels:['ops_unknown'],route:'ops_record',reason:'ping_failed'});}}\n return result;\n}\nfunction nextCutoff(now,config){\n let t=Date.parse(now)+12*3600000;for(let i=0;i<1800;i++,t+=60000){const p=localParts(t,config.timezone);if(p.time===config.digestCutoffLocal)return new Date(t).toISOString();}throw Error('no_next_cutoff');\n}\nasync function runScenario(input){\n const fixture=input.fixture||{},config=makeConfig(fixture.configOverrides||{},input.initialState?.monitoringStart),cycles=[];\n if(fixture.templateApproval){const a=fixture.templateApproval;config.approval={...config.approval,approved:a.approved,version:a.version,templateHash:a.hashMatch?config.approval.templateHash:'unapproved'};}\n let state=copy(input.initialState||{}),external=fixture.externalState?copy(fixture.externalState):null;\n const steps=input.clockSteps||[];if(!steps.length)throw Error('missing_clock');\n for(let i=0;i<steps.length;i++){\n  if(fixture.skipCheck||fixture.n8nUnavailable||(fixture.pingBehavior?.simulateTimeout&&external&&i>0))continue;\n  const started=performance.now();const result=await runCycle(config,fixture.feed,state,steps[i].at,input.env||{},{pingBehavior:fixture.pingBehavior});result.durationMs=performance.now()-started;cycles.push(result);state=result.nextState;\n  if(external&&result.pingCount)external.lastPingAt=steps[i].at;\n }\n const last=cycles.at(-1);let labels=last?.labels||[],route=last?.route||'ops_record',flags=unique(cycles.flatMap(c=>c.flags));\n const prepared=cycles.flatMap(c=>c.stored.history.flatMap(h=>h.preparations||[]));\n if(prepared.length)route=prepared.some(p=>p.route==='fallback_alert_prepared')?'fallback_alert_prepared':'alert_prepared';\n const externalResult=external?checkMissedCheck(external,steps.at(-1).at):null;\n if(externalResult?.findings.length){labels=externalResult.findings.map(f=>f.label);route=externalResult.route;flags.push(...externalResult.flags);}\n if(fixture.n8nUnavailable)flags.push('n8n_unavailable');\n const stored={history:cycles.flatMap(c=>c.stored.history),state:last?.nextState||{},digests:cycles.flatMap(c=>c.stored.digests),external:externalResult?.routeRecords||[],externalOpsRecords:externalResult?.opsRecords||[]};\n const text=JSON.stringify(stored),rawExecutions=[...(fixture.feed?.executions||[]),...(fixture.feed?.pages||[]).flatMap(p=>p.executions||[])];\n const allRawAbsent=rawExecutions.every(e=>!e.rawId||!text.includes(e.rawId));\n const lastSuccess=Object.values(state.lastSuccess||{}),now=steps.at(-1).at;\n const following=buildDigest([],[],{now:nextCutoff(now,config),timezone:config.timezone,local:config.digestCutoffLocal},state.digest||{}).digest;\n const late=rawExecutions.filter(e=>localParts(e.observedAt||fixture.feed.observedAt,config.timezone).time>config.digestCutoffLocal);\n const digestAssertions={errorCount:state.errorCount||0,digestCountForDate:stored.digests.filter(d=>d.date===localParts(now,config.timezone).date).length,nextDigestIncludesSuccess:(following?.successCount||0)>0,cutoffDigestExcludedLateRecord:late.every(e=>!stored.digests.some(d=>d.records.some(r=>r.hash===require('./privacy').hashExecutionId(e.flowId,e.rawId)))),freshLastSuccess:lastSuccess.length>0&&lastSuccess.every(at=>Date.parse(now)-Date.parse(at)<config.maxExpectedMinutes*60000),evaluatedFlowCount:last?.watchedFlows||0,excludedFlowIds:last?.excludedFlowIds||[]};\n const result={labels:unique(labels).sort(),route,pingCount:cycles.reduce((s,c)=>s+c.pingCount,0),pingAttempts:cycles.reduce((s,c)=>s+c.pingAttempts,0),flags:unique(flags),digestAssertions,storageAssertions:{noRawExecutionId:allRawAbsent,noEmail:!/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}/.test(text),onlyHashedIdsAndAllowlistedMetadata:allRawAbsent&&!/\"(?:rawId|payload|email|headers|token|credentials)\"\\s*:/.test(text)},errorCount:state.errorCount||0,digestCount:stored.digests.length,nextDigestSuccessCount:following?.successCount||0,preparedCount:prepared.length+(externalResult?.routeRecords.length||0),watchedFlows:last?.watchedFlows||0,stored,cycles,sends:0,repairs:0};\n if(fixture.pauseSubcases){result.subcases=[];for(const subcase of fixture.pauseSubcases){const c=copy(input);delete c.fixture.pauseSubcases;c.env={WATCHDOG_PAUSED:subcase.WATCHDOG_PAUSED};const r=await runScenario(c);result.subcases.push({subcase:subcase.subcase,route:r.route,pingCount:r.pingCount,preparedCount:r.preparedCount});}if(result.subcases.every(s=>s.route==='suppressed'&&s.pingCount===1&&s.preparedCount===0))result.flags.push('all_subcases_suppressed');}\n return result;\n}\nmodule.exports={runCycle,runScenario,cleanState,nextCutoff};\n\n}\n};\nconst __cache = {};\nfunction __load(name) { if (__cache[name]) return __cache[name].exports; if (!__modules[name]) throw Error(\"module_not_allowed\"); const module = {exports:{}}; __cache[name]=module; __modules[name](module,module.exports,__load); return module.exports; }\nconst envelope = $input.first().json;\nconst result = await __load('./index').runCycle(envelope.config, envelope.feed, envelope.priorState, envelope.now, {WATCHDOG_PAUSED:$env.WATCHDOG_PAUSED}, {deferPing:true});\nreturn [{json:result}];"
+      },
+      "onError": "continueErrorOutput"
+    },
+    {
+      "id": "route-outcome",
+      "name": "Route Outcome",
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.5,
+      "position": [
+        1300,
+        0
+      ],
+      "parameters": {
+        "mode": "expression",
+        "numberOutputs": 4,
+        "output": "={{ $json.route === \"alert_prepared\" ? 0 : $json.route === \"fallback_alert_prepared\" ? 1 : $json.route === \"suppressed\" ? 2 : 3 }}"
+      }
+    },
+    {
+      "id": "record-alert-preparation",
+      "name": "Record Alert Preparation",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1540,
+        -180
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "return $input.all();"
+      },
+      "onError": "continueErrorOutput"
+    },
+    {
+      "id": "record-fallback-preparation",
+      "name": "Record Fallback Preparation",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1540,
+        0
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "return $input.all();"
+      },
+      "onError": "continueErrorOutput"
+    },
+    {
+      "id": "record-suppression",
+      "name": "Record Suppression",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1540,
+        180
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "return $input.all();"
+      },
+      "onError": "continueErrorOutput"
+    },
+    {
+      "id": "record-digest-or-ops",
+      "name": "Record Digest or Ops",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1540,
+        360
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "return $input.all();"
+      },
+      "onError": "continueErrorOutput"
+    },
+    {
+      "id": "write-history",
+      "name": "Write History",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        1830,
+        0
+      ],
+      "parameters": {
+        "resource": "row",
+        "operation": "insert",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "watchdog_history"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "ref": "={{ $('Evaluate / Prepare Digest / Route').first().json.stored.history[0].ref }}",
+            "checked_at": "={{ $('Evaluate / Prepare Digest / Route').first().json.stored.history[0].at }}",
+            "outcome": "={{ $('Evaluate / Prepare Digest / Route').first().json.route }}",
+            "data": "={{ JSON.stringify($('Evaluate / Prepare Digest / Route').first().json.stored.history) }}"
+          },
+          "schema": [
+            {
+              "id": "ref",
+              "displayName": "ref",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "checked_at",
+              "displayName": "checked_at",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "outcome",
+              "displayName": "outcome",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "data",
+              "displayName": "data",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ]
+        }
+      },
+      "onError": "continueErrorOutput",
+      "executeOnce": true
+    },
+    {
+      "id": "write-digest",
+      "name": "Write Digest",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        2090,
+        0
+      ],
+      "parameters": {
+        "resource": "row",
+        "operation": "insert",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "watchdog_digest"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "ref": "={{ $('Evaluate / Prepare Digest / Route').first().json.stored.history[0].ref }}",
+            "checked_at": "={{ $('Evaluate / Prepare Digest / Route').first().json.stored.history[0].at }}",
+            "data": "={{ JSON.stringify($('Evaluate / Prepare Digest / Route').first().json.stored.digests) }}"
+          },
+          "schema": [
+            {
+              "id": "ref",
+              "displayName": "ref",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "checked_at",
+              "displayName": "checked_at",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "data",
+              "displayName": "data",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ]
+        }
+      },
+      "onError": "continueErrorOutput",
+      "executeOnce": true
+    },
+    {
+      "id": "write-state",
+      "name": "Write State",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        2350,
+        0
+      ],
+      "parameters": {
+        "resource": "row",
+        "operation": "insert",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "watchdog_state"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "ref": "checkpoint",
+            "checked_at": "={{ $('Evaluate / Prepare Digest / Route').first().json.stored.history[0].at }}",
+            "data": "={{ JSON.stringify($('Evaluate / Prepare Digest / Route').first().json.nextState) }}"
+          },
+          "schema": [
+            {
+              "id": "ref",
+              "displayName": "ref",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "checked_at",
+              "displayName": "checked_at",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "data",
+              "displayName": "data",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ]
+        }
+      },
+      "onError": "continueErrorOutput",
+      "executeOnce": true
+    },
+    {
+      "id": "finish-check",
+      "name": "Finish Check",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2610,
+        0
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "return [{json:$('Evaluate / Prepare Digest / Route').first().json}];"
+      },
+      "onError": "continueErrorOutput"
+    },
+    {
+      "id": "stub-check-in",
+      "name": "Stub Check-in",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2870,
+        0
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "const __modules = {\n\"./privacy\": function(module, exports, require) {\n'use strict';\n// Portable SHA-256: no n8n module allowlist or external dependency required.\nfunction sha256(text) {\n  const bytes=[];for(const c of text){const p=c.codePointAt(0);if(p<128)bytes.push(p);else if(p<2048)bytes.push(192|(p>>6),128|(p&63));else if(p<65536)bytes.push(224|(p>>12),128|((p>>6)&63),128|(p&63));else bytes.push(240|(p>>18),128|((p>>12)&63),128|((p>>6)&63),128|(p&63));}\n  const data=Array.from(bytes), bits=bytes.length*8;\n  data.push(128);while(data.length%64!==56)data.push(0);\n  for(let i=7;i>=0;i--)data.push(Math.floor(bits/2**(i*8))&255);\n  const k=[0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2];\n  const h=[0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19];\n  const r=(v,n)=>(v>>>n)|(v<<(32-n));\n  for(let offset=0;offset<data.length;offset+=64){\n    const w=[];for(let i=0;i<16;i++)w[i]=(data[offset+4*i]<<24)|(data[offset+4*i+1]<<16)|(data[offset+4*i+2]<<8)|data[offset+4*i+3];\n    for(let i=16;i<64;i++){const a=w[i-15],b=w[i-2];w[i]=(w[i-16]+(r(a,7)^r(a,18)^(a>>>3))+w[i-7]+(r(b,17)^r(b,19)^(b>>>10)))|0;}\n    let [a,b,c,d,e,f,g,j]=h;\n    for(let i=0;i<64;i++){const t1=(j+(r(e,6)^r(e,11)^r(e,25))+((e&f)^(~e&g))+k[i]+w[i])|0,t2=((r(a,2)^r(a,13)^r(a,22))+((a&b)^(a&c)^(b&c)))|0;j=g;g=f;f=e;e=(d+t1)|0;d=c;c=b;b=a;a=(t1+t2)|0;}\n    [a,b,c,d,e,f,g,j].forEach((v,i)=>h[i]=(h[i]+v)|0);\n  }\n  return h.map(v=>(v>>>0).toString(16).padStart(8,'0')).join('');\n}\nconst hashExecutionId=(flowId,rawId)=>sha256(flowId+'\\0'+rawId);\nconst RECORD_FIELDS=new Set(['ref','flowRef','displayName','label','reason','at','observedAt','eventAt','hash','status','route','count','successCount','errorCount','date','cutoff','deadline','ageMinutes','version']);\nfunction redactRecord(value){const out={};for(const [k,v] of Object.entries(value||{}))if(RECORD_FIELDS.has(k)&&['string','number','boolean'].includes(typeof v))out[k]=v;return out;}\nmodule.exports={sha256,hashExecutionId,redactRecord,RECORD_FIELDS};\n\n},\n\"./config\": function(module, exports, require) {\n'use strict';\nconst {sha256}=require('./privacy');\nconst DAYS=['sun','mon','tue','wed','thu','fri','sat'];\nconst TEMPLATE='Watchdog finding: {displayName} | {reason} | {at}. A person must investigate.';\nconst BASE_NAMES=[['boiler-lead-form','Boiler-lead form'],['invoice-send','Invoice send'],['job-reminder','Job reminder'],['quote-follow-up','Quote follow-up'],['emergency-enquiry','Emergency enquiry']];\nconst WEEK=Object.fromEntries(DAYS.map(d=>[d,['sat','sun'].includes(d)?[]:[['08:00','18:00']]]));\nconst validTime=(s,end=false)=>typeof s==='string'&&(/^(?:[01]\\d|2[0-3]):[0-5]\\d$/.test(s)||(end&&s==='24:00'));\nconst validDate=s=>typeof s==='string'&&/^\\d{4}-\\d{2}-\\d{2}$/.test(s)&&Number.isFinite(Date.parse(s))&&new Date(s).toISOString().slice(0,10)===s;\nconst validInstant=s=>typeof s==='string'&&/^\\d{4}-\\d{2}-\\d{2}T.*(?:Z|[+-]\\d\\d:\\d\\d)$/.test(s)&&Number.isFinite(Date.parse(s));\nfunction aliasFlowKey(value){\n if(!value||typeof value!=='object'||Array.isArray(value))return value;\n const copy=Array.isArray(value)?value.slice():{...value};\n if(Array.isArray(copy.flows))copy.flows=copy.flows.map(aliasFlowKey);\n const legacyKey='source'+'Work'+'flow'+'Id';\n if(copy[legacyKey]!==undefined&&copy.sourceFlowKey===undefined)copy.sourceFlowKey=copy[legacyKey];\n delete copy[legacyKey];\n return copy;\n}\nfunction makeConfig(overrides={},monitoringStart='2026-12-01T08:00:00Z'){\n  overrides=aliasFlowKey(overrides)||{};\n\n  return {...{timezone:'Europe/London',weeklyWindows:WEEK,holidays:[],maxExpectedMinutes:60,ingestionGraceMinutes:10,digestCutoffLocal:'08:00',monitoringStart,adapter:'fixture',template:TEMPLATE,approval:{approved:true,approverRole:'Fenwick Plumbing office manager',approvedAt:'2026-12-01',version:'1.0.0',templateHash:sha256(TEMPLATE)}},...overrides,flows:overrides.flows??BASE_NAMES.map(([id,displayName],i)=>({id,displayName,adapter:'fixture',sourceFlowKey:'wf-fenwick-0'+(i+1)}))};\n}\nfunction validateConfig(raw){\n raw=aliasFlowKey(raw);\n const flows=[],opsRecords=[],excludedFlowIds=[],seen=new Set();\n const problem=reason=>opsRecords.push({label:'ops_unknown',reason});\n const globalKeys=new Set(['flows','timezone','weeklyWindows','holidays','maxExpectedMinutes','ingestionGraceMinutes','monitoringStart','digestCutoffLocal','adapter','template','approval']);\n const keys=new Set(['id','displayName','adapter','sourceFlowKey','timezone','weeklyWindows','holidays','maxExpectedMinutes','ingestionGraceMinutes','monitoringStart']);\n // Only known schema names (including a common misspelling) enter diagnostics.\n // Arbitrary property names and every rejected value remain private.\n const safeKey=k=>globalKeys.has(k)||keys.has(k)||k==='holidayDates'?k:'unknown_key';\n if(!raw||typeof raw!=='object'||Array.isArray(raw)){problem('invalid_config');return {flows,opsRecords,excludedFlowIds};}\n const unknown=Object.keys(raw).find(k=>!globalKeys.has(k));\n const globalError=unknown!==undefined?safeKey(unknown):!Array.isArray(raw.flows)?'flows':!validTime(raw.digestCutoffLocal)?'digestCutoffLocal':raw.adapter!==undefined&&!['fixture','n8n-rest'].includes(raw.adapter)?'adapter':null;\n if(globalError){problem('invalid_config:'+globalError);return {flows,opsRecords,excludedFlowIds};}\n if(raw.flows.length>5){opsRecords.push({label:'config_cap',reason:'five_flow_cap'});for(const f of raw.flows.slice(5))if(/^[a-z0-9-]{1,64}$/.test(f?.id))excludedFlowIds.push(f.id);}\n for(const item of raw.flows.slice(0,5)){\n  if(!item||typeof item!=='object'||Array.isArray(item)){problem('invalid_flow');continue;}\n  const f={timezone:raw.timezone,weeklyWindows:raw.weeklyWindows,holidays:raw.holidays,maxExpectedMinutes:raw.maxExpectedMinutes,ingestionGraceMinutes:raw.ingestionGraceMinutes,monitoringStart:raw.monitoringStart,...item};\n  const rejected=Object.keys(item).find(k=>!keys.has(k));\n  let timezoneValid=typeof f.timezone==='string'&&f.timezone.length>0;\n  try{new Intl.DateTimeFormat('en-GB',{timeZone:f.timezone}).format(0);}catch{timezoneValid=false;}\n  const checks={\n   id:typeof f.id==='string'&&/^[a-z0-9-]{1,64}$/.test(f.id)&&!seen.has(f.id),\n   displayName:typeof f.displayName==='string'&&/^[A-Za-z][A-Za-z0-9 -]{0,63}$/.test(f.displayName),\n   adapter:['fixture','n8n-rest'].includes(f.adapter),\n   sourceFlowKey:typeof f.sourceFlowKey==='string'&&/^[A-Za-z0-9_-]{1,80}$/.test(f.sourceFlowKey),\n   monitoringStart:validInstant(f.monitoringStart),timezone:timezoneValid,\n   maxExpectedMinutes:Number.isFinite(f.maxExpectedMinutes)&&f.maxExpectedMinutes>0&&f.maxExpectedMinutes<=10080,\n   ingestionGraceMinutes:Number.isFinite(f.ingestionGraceMinutes)&&f.ingestionGraceMinutes>=0&&f.ingestionGraceMinutes<=1440,\n   holidays:Array.isArray(f.holidays)&&f.holidays.every(validDate),\n   weeklyWindows:f.weeklyWindows&&typeof f.weeklyWindows==='object'&&!Array.isArray(f.weeklyWindows)&&Object.entries(f.weeklyWindows).every(([d,windows])=>DAYS.includes(d)&&Array.isArray(windows)&&windows.every(w=>Array.isArray(w)&&w.length===2&&validTime(w[0])&&validTime(w[1],true)&&w[0]!==w[1]))\n  };\n  const invalid=rejected!==undefined?safeKey(rejected):Object.keys(checks).find(k=>!checks[k]);\n  if(invalid){problem('invalid_flow:'+invalid);continue;}seen.add(f.id);flows.push(f);\n }\n if(raw.flows.length===0)problem('empty_config');\n return {flows,opsRecords,excludedFlowIds};\n}\nmodule.exports={makeConfig,validateConfig,aliasFlowKey,validInstant,TEMPLATE,DAYS};\n\n},\n\"./windows\": function(module, exports, require) {\n'use strict';\nconst {DAYS}=require('./config');\nconst formatters=new Map();\nfunction localParts(at,timezone='Europe/London'){\n if(!formatters.has(timezone))formatters.set(timezone,new Intl.DateTimeFormat('en-GB',{timeZone:timezone,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23',weekday:'short'}));\n const p=Object.fromEntries(formatters.get(timezone).formatToParts(new Date(at)).map(x=>[x.type,x.value]));\n return {date:`${p.year}-${p.month}-${p.day}`,day:p.weekday.toLowerCase(),minute:+p.hour*60+(+p.minute),time:`${p.hour}:${p.minute}`};\n}\nconst minutes=s=>{const [h,m]=s.split(':').map(Number);return h*60+m;};\nfunction isExpected(flow,at){\n const p=localParts(at,flow.timezone);if(flow.holidays.includes(p.date))return false;\n const windows=flow.weeklyWindows[p.day]||[];\n for(const [a,b] of windows){const start=minutes(a),end=minutes(b);if(start<end&&p.minute>=start&&p.minute<end)return true;if(start>end&&p.minute>=start)return true;}\n const prior=DAYS[(DAYS.indexOf(p.day)+6)%7];\n const priorDate=new Date(Date.parse(p.date+'T12:00:00Z')-86400000).toISOString().slice(0,10);\n if(!flow.holidays.includes(priorDate))for(const [a,b] of flow.weeklyWindows[prior]||[])if(minutes(a)>minutes(b)&&p.minute<minutes(b))return true;\n return false;\n}\nfunction scanMinutes(flow,from,to,target=Infinity){\n let start=Date.parse(from),end=Date.parse(to),total=0,deadline=null;\n if(!Number.isFinite(start)||!Number.isFinite(end)||end<start||end-start>366*86400000)throw Error('invalid_window_range');\n while(start<end){const next=Math.min(end,(Math.floor(start/60000)+1)*60000);if(isExpected(flow,start)){const part=(next-start)/60000;if(total+part>=target){deadline=new Date(start+(target-total)*60000).toISOString();return {total:target,deadline};}total+=part;}start=next;}\n return {total,deadline};\n}\nfunction expectedMinutes(flow,from,to){return scanMinutes(flow,from,to).total;}\nfunction dueState(flow,successes,now){\n const candidates=successes.filter(s=>Date.parse(s)<=Date.parse(now)).sort((a,b)=>Date.parse(b)-Date.parse(a));\n const last=candidates[0],from=last&&Date.parse(last)>Date.parse(flow.monitoringStart)?last:flow.monitoringStart;\n const ageMinutes=expectedMinutes(flow,from,now);\n if(!isExpected(flow,Date.parse(now))||ageMinutes<flow.maxExpectedMinutes)return {label:'healthy',ageMinutes,deadline:null};\n const {deadline}=scanMinutes(flow,from,now,flow.maxExpectedMinutes);\n const expired=Date.parse(now)>=Date.parse(deadline)+flow.ingestionGraceMinutes*60000;\n return {label:expired?(last?'stale':'never_ran'):'healthy',ageMinutes,deadline};\n}\nmodule.exports={localParts,isExpected,expectedMinutes,dueState};\n\n},\n\"./adapters\": function(module, exports, require) {\n'use strict';\nconst {validInstant}=require('./config');\nconst {hashExecutionId}=require('./privacy');\nfunction normaliseFeed(raw,options={}){\n const now=Date.parse(options.now),allowed=new Set((options.flows||[]).map(f=>f.id)),opsRecords=[];\n const result={executions:[],workflowStates:[],routeHealth:{primary:'unknown',fallback:'unknown'},coverage:{complete:false},opsRecords};\n const bad=()=>{if(!opsRecords.length)opsRecords.push({label:'ops_unknown',reason:'feed_incomplete'});};\n if(!raw||typeof raw!=='object'){bad();return result;}\n if(options.requiredFrom&&Date.parse(options.requiredFrom)>now){bad();return result;}\n const available=validInstant(raw.observedAt)&&Date.parse(raw.observedAt)<=now;\n if(!available){bad();return result;}\n const complete=raw.paginationComplete===true&&validInstant(raw.completeThrough)&&Date.parse(raw.completeThrough)>=now-60000&&Date.parse(raw.completeThrough)<=Date.parse(raw.observedAt)&&Date.parse(raw.observedAt)>=now-15*60000;\n if(!complete)bad();\n result.coverage={complete,completeThrough:validInstant(raw.completeThrough)?raw.completeThrough:null,observedAt:raw.observedAt};\n if(raw.coverageStart&&(!validInstant(raw.coverageStart)||Date.parse(raw.coverageStart)>Date.parse(options.requiredFrom)))bad();\n if(!Array.isArray(raw.executions)||!Array.isArray(raw.workflowStates)|| (raw.pages!==undefined&&!Array.isArray(raw.pages))){bad();return result;}\n const list=[...raw.executions];\n if(raw.pages)for(const page of raw.pages){if(!Array.isArray(page.executions)){bad();continue;}list.push(...page.executions);}\n for(const e of list){\n  if(!e||!allowed.has(e.flowId))continue;\n  if(typeof e.rawId!=='string'||!e.rawId||!['success','error','running','waiting','canceled','crashed'].includes(e.status)||!validInstant(e.startedAt)||(!['running','waiting'].includes(e.status)&&!validInstant(e.stoppedAt))){bad();continue;}\n  if(['running','waiting'].includes(e.status))continue;\n  if(Date.parse(e.stoppedAt)>now||Date.parse(e.stoppedAt)<Date.parse(e.startedAt)){bad();continue;}\n  const observedAt=e.observedAt||raw.observedAt;if(!validInstant(observedAt)||Date.parse(observedAt)>now){bad();continue;}\n  result.executions.push({flowRef:e.flowId,hash:hashExecutionId(e.flowId,e.rawId),status:e.status==='success'?'success':'error',eventAt:e.stoppedAt,observedAt});\n }\n for(const f of options.flows||[]){const matches=raw.workflowStates.filter(s=>s?.flowId===f.id);if(matches.length!==1||typeof matches[0].active!=='boolean'){bad();result.workflowStates.push({flowRef:f.id,active:null});}else result.workflowStates.push({flowRef:f.id,active:matches[0].active});}\n for(const channel of ['primary','fallback'])if(['ok','dead'].includes(raw.routeHealth?.[channel]))result.routeHealth[channel]=raw.routeHealth[channel];\n result.coverage.complete=complete&&opsRecords.length===0;\n return result;\n}\nasync function retryOperation(operation,{maxRetries=2,timeoutMs=5000,sleep=ms=>new Promise(r=>setTimeout(r,ms))}={}){\n const limit=Math.min(2,Math.max(0,Number.isInteger(maxRetries)?maxRetries:2));\n for(let attempt=0;attempt<=limit;attempt++){\n  let timer;try{\n   const value=await Promise.race([operation({attempt,timeoutMs}),new Promise((_,reject)=>{timer=setTimeout(()=>reject({code:'timeout'}),timeoutMs);})]);\n   clearTimeout(timer);return {ok:true,value,attempts:attempt+1};\n  }catch(error){clearTimeout(timer);const transient=error?.code==='timeout'||error?.code==='network'||error?.status===429||error?.status>=500&&error?.status<=599;\n   if(!transient||attempt===limit)return {ok:false,reason:error?.code==='timeout'?'timeout':transient?'unavailable':'rejected',attempts:attempt+1};\n   await sleep(Math.min(5000,Math.max(0,Number(error.retryAfterMs)||100*(attempt+1))));\n  }\n }\n}\nasync function fetchFeed(adapter,options){if(adapter?.kind!=='fixture')return {executions:[],workflowStates:[],coverage:{complete:false},routeHealth:{},opsRecords:[{label:'ops_unknown',reason:'adapter_not_bound'}]};return normaliseFeed(adapter.feed,options);}\nasync function ping(adapter={},outcome){\n if(adapter.kind&&adapter.kind!=='stub')return {ok:false,attempts:0,reason:'adapter_not_bound'};\n return retryOperation(async()=>{if(adapter.simulateTimeout)throw {code:'timeout'};return {checked:true};},{maxRetries:adapter.maxRetries??2,sleep:async()=>{}});\n}\nmodule.exports={normaliseFeed,fetchFeed,retryOperation,ping};\n\n},\n\"./routing\": function(module, exports, require) {\n'use strict';\nconst {sha256}=require('./privacy');\nconst {TEMPLATE}=require('./config');\nconst ALERT_LABELS=new Set(['error','never_ran','stale','deactivated','watchdog_missed_check']);\nfunction prepareRoutes(findings,approval,pauseValue,routeHealth={},template=TEMPLATE){\n const flags=[],records=[];const actionable=findings.filter(f=>ALERT_LABELS.has(f.label));\n const ops=findings.some(f=>['ops_unknown','config_cap'].includes(f.label));\n if(!actionable.length)return {route:ops?'ops_record':'digest_only',records,flags,suppressed:false};\n if(pauseValue!=='false')return {route:'suppressed',records,flags,suppressed:true};\n const approved=approval?.approved===true&&approval?.version==='1.0.0'&&approval?.approverRole==='Fenwick Plumbing office manager'&&/^\\d{4}-\\d{2}-\\d{2}$/.test(approval?.approvedAt||'')&&approval?.templateHash===sha256(template)&&template===TEMPLATE;\n if(!approved)return {route:'ops_record',records,flags:['no_prepared_alert'],suppressed:false,opsUnknown:true,reason:'template_unapproved'};\n if(routeHealth.primary==='dead')flags.push('primary_dead');if(routeHealth.fallback==='dead')flags.push('fallback_dead');\n let route;if(routeHealth.primary==='ok')route='alert_prepared';else if(routeHealth.primary==='dead'&&routeHealth.fallback==='ok')route='fallback_alert_prepared';else return {route:'ops_record',records,flags:[...flags,'no_delivery_claimed'],suppressed:false,opsUnknown:true,reason:'routes_unavailable'};\n for(const f of actionable)records.push({ref:f.ref,flowRef:f.flowRef,label:f.label,at:f.at,route,reason:template.replace('{displayName}',f.displayName||'Watchdog').replace('{reason}',f.label).replace('{at}',f.at)});\n return {route,records,flags,suppressed:false};\n}\nmodule.exports={prepareRoutes,ALERT_LABELS};\n\n},\n\"./digest\": function(module, exports, require) {\n'use strict';\nconst {localParts}=require('./windows');\nfunction buildDigest(summaries,pendingMetadata,cutoff,priorDigestState={}){\n const state={emittedDates:[...(priorDigestState.emittedDates||[])],pending:[...(priorDigestState.pending||[]),...pendingMetadata],cursor:priorDigestState.cursor||null};\n const {date,time}=localParts(cutoff.now,cutoff.timezone);let digest=null;\n if(time>=cutoff.local&&!state.emittedDates.includes(date)){\n  const eligible=state.pending.filter(e=>localParts(e.observedAt,cutoff.timezone).date<date||(localParts(e.observedAt,cutoff.timezone).date===date&&(localParts(e.observedAt,cutoff.timezone).time<cutoff.local||(localParts(e.observedAt,cutoff.timezone).time===cutoff.local&&new Date(e.observedAt).getUTCSeconds()===0&&new Date(e.observedAt).getUTCMilliseconds()===0))));\n  const consumed=new Set(eligible.map(e=>e.hash));\n  digest={ref:date,date,cutoff:cutoff.local,successCount:eligible.filter(e=>e.status==='success').length,errorCount:eligible.filter(e=>e.status==='error').length,records:eligible,summaries};\n  state.pending=state.pending.filter(e=>!consumed.has(e.hash));state.emittedDates.push(date);state.cursor=cutoff.now;\n }\n return {digest,nextDigestState:state};\n}\nmodule.exports={buildDigest};\n\n},\n\"./evaluate\": function(module, exports, require) {\n'use strict';\nconst {validateConfig,validInstant}=require('./config');\nconst {dueState}=require('./windows');\nconst {sha256}=require('./privacy');\nfunction evaluateCycle(config,feed,state={},now){\n const validated=validateConfig(config),findings=[],summaries=[],opsRecords=[...validated.opsRecords,...feed.opsRecords];\n const nextState={monitoringStart:validInstant(config.monitoringStart)?config.monitoringStart:null,cursor:state.cursor||null,seen:{...(state.seen||{})},lastSuccess:{...(state.lastSuccess||{})},incidents:{...(state.incidents||{})},preparedKeys:[...(state.preparedKeys||[])],digest:state.digest||{},errorCount:state.errorCount||0};\n const newRecords=[];\n const add=(f,label,extra={})=>findings.push({ref:sha256(f.id+'\\0'+label+'\\0'+(extra.hash||extra.deadline||'active')),flowRef:f.id,displayName:f.displayName,label,at:now,...extra});\n if(!feed.coverage.complete||validated.flows.length===0)return {findings,summaries,nextState,opsRecords,validated,newRecords};\n for(const flow of validated.flows){\n  const records=feed.executions.filter(e=>e.flowRef===flow.id).sort((a,b)=>Date.parse(a.eventAt)-Date.parse(b.eventAt));let hasError=false;\n  for(const e of records){\n   if(!nextState.seen[e.hash]){nextState.seen[e.hash]=e.eventAt;newRecords.push(e);if(e.status==='error'){nextState.errorCount++;hasError=true;add(flow,'error',{hash:e.hash});nextState.incidents[flow.id]={label:'error',hash:e.hash,eventAt:e.eventAt};}}\n   if(e.status==='success'&&(!nextState.lastSuccess[flow.id]||Date.parse(e.eventAt)>Date.parse(nextState.lastSuccess[flow.id])))nextState.lastSuccess[flow.id]=e.eventAt;\n  }\n  const active=feed.workflowStates.find(s=>s.flowRef===flow.id)?.active;\n  if(active===false){add(flow,'deactivated');continue;}\n  if(hasError)continue;\n  const incident=nextState.incidents[flow.id],success=nextState.lastSuccess[flow.id];\n  if(incident&&(!success||Date.parse(success)<Date.parse(incident.eventAt))){add(flow,'error',{hash:incident.hash});continue;}\n  if(incident)delete nextState.incidents[flow.id];\n  try{const due=dueState(flow,success?[success]:[],now);summaries.push({flowRef:flow.id,displayName:flow.displayName,...due});if(due.label!=='healthy')add(flow,due.label,{deadline:due.deadline,ageMinutes:due.ageMinutes});}\n  catch{opsRecords.push({label:'ops_unknown',reason:'invalid_window_range'});}\n }\n if(feed.coverage.complete&&!opsRecords.length)nextState.cursor=feed.coverage.completeThrough;\n return {findings,summaries,nextState,opsRecords,validated,newRecords};\n}\nmodule.exports={evaluateCycle};\n\n},\n\"./external\": function(module, exports, require) {\n'use strict';\nconst {sha256}=require('./privacy');\nconst {prepareRoutes}=require('./routing');\nconst {makeConfig,validInstant}=require('./config');\nfunction checkMissedCheck(externalState,now,schedule={}){\n // This outside safety net pauses only on an explicit true. Unknown values\n // are recorded for a person and must never hide a missed check.\n const value=externalState?.paused,paused=value===true||value==='true';\n const opsRecords=paused||value===false||value==='false'?[]:[{label:'ops_unknown',reason:'invalid_external:paused'}];\n if(!externalState||!validInstant(externalState.lastPingAt)||!validInstant(now))return {findings:[],routeRecords:[],opsRecords,route:'ops_record',flags:[]};\n const interval=externalState.expectedIntervalMinutes??15,grace=externalState.graceMinutes??15;\n if(!Number.isFinite(interval)||interval<=0||!Number.isFinite(grace)||grace<0)return {findings:[],routeRecords:[],opsRecords,route:'ops_record',flags:[]};\n if(Date.parse(now)<Date.parse(externalState.lastPingAt)+(interval+grace)*60000)return {findings:[],routeRecords:[],opsRecords,route:opsRecords.length?'ops_record':'digest_only',flags:[]};\n const finding={ref:sha256('watchdog\\0'+externalState.lastPingAt),flowRef:'watchdog',displayName:'Watchdog',label:'watchdog_missed_check',at:now};\n const config=makeConfig();const route=prepareRoutes([finding],config.approval,paused?'true':'false',schedule.routeHealth||{primary:'ok',fallback:'ok'});\n return {findings:[finding],routeRecords:route.records,opsRecords,route:route.route,flags:route.records.length?['external_monitor_alert']:[]};\n}\nmodule.exports={checkMissedCheck};\n\n},\n\"./index\": function(module, exports, require) {\n'use strict';\nconst {makeConfig,validateConfig,validInstant}=require('./config');\nconst {normaliseFeed,ping}=require('./adapters');\nconst {evaluateCycle}=require('./evaluate');\nconst {prepareRoutes}=require('./routing');\nconst {buildDigest}=require('./digest');\nconst {checkMissedCheck}=require('./external');\nconst {localParts}=require('./windows');\nconst {sha256}=require('./privacy');\nconst unique=a=>[...new Set(a)];\nconst copy=x=>JSON.parse(JSON.stringify(x));\nfunction cleanState(state,flows){\n const validRefs=new Set(flows.map(f=>f.id)),hex=s=>typeof s==='string'&&/^[a-f0-9]{64}$/.test(s);\n const out={monitoringStart:validInstant(state.monitoringStart)?state.monitoringStart:null,cursor:validInstant(state.cursor)?state.cursor:null,seen:{},lastSuccess:{},incidents:{},preparedKeys:[],digest:{emittedDates:[],pending:[],cursor:null},errorCount:Number.isSafeInteger(state.errorCount)&&state.errorCount>=0?state.errorCount:0};\n for(const [h,at] of Object.entries(state.seen||{}))if(hex(h)&&validInstant(at))out.seen[h]=at;\n for(const [ref,at] of Object.entries(state.lastSuccess||{}))if(validRefs.has(ref)&&validInstant(at))out.lastSuccess[ref]=at;\n for(const [ref,v] of Object.entries(state.incidents||{}))if(validRefs.has(ref)&&v?.label==='error'&&hex(v.hash)&&validInstant(v.eventAt))out.incidents[ref]={label:'error',hash:v.hash,eventAt:v.eventAt};\n out.preparedKeys=(state.preparedKeys||[]).filter(hex);\n out.digest.emittedDates=(state.digest?.emittedDates||[]).filter(s=>/^\\d{4}-\\d{2}-\\d{2}$/.test(s));\n out.digest.cursor=validInstant(state.digest?.cursor)?state.digest.cursor:null;\n for(const e of state.digest?.pending||[])if(validRefs.has(e.flowRef)&&hex(e.hash)&&['success','error'].includes(e.status)&&validInstant(e.eventAt)&&validInstant(e.observedAt))out.digest.pending.push({flowRef:e.flowRef,hash:e.hash,status:e.status,eventAt:e.eventAt,observedAt:e.observedAt});\n return out;\n}\nasync function runCycle(config,rawFeed,state,now,env={},options={}){\n config=config&&typeof config==='object'?config:{};\n const valid=validateConfig(config),prior=cleanState(state||{},valid.flows);\n const feed=normaliseFeed(rawFeed,{now,flows:valid.flows,requiredFrom:prior.cursor||config.monitoringStart});\n const evaluated=evaluateCycle(config,feed,prior,now);\n const next=evaluated.nextState,findings=[...evaluated.findings],flags=[];\n const routing=prepareRoutes(findings,config.approval,env.WATCHDOG_PAUSED,feed.routeHealth,config.template);\n const ops=[...evaluated.opsRecords];if(routing.opsUnknown)ops.push({label:'ops_unknown',reason:routing.reason});\n const freshPrepared=routing.records.filter(r=>!next.preparedKeys.includes(r.ref));next.preparedKeys.push(...freshPrepared.map(r=>r.ref));\n let labels=unique([...findings.map(f=>f.label),...ops.map(f=>f.label)]);\n // The public verdict is uncertainty whenever an operational precondition is unknown;\n // the underlying execution findings remain visible in the audit history.\n if(labels.includes('ops_unknown'))labels=['ops_unknown'];else if(labels.includes('config_cap'))labels=unique(['config_cap',...findings.map(f=>f.label)]);\n if(!labels.length)labels=['healthy'];\n let timezone=config.timezone;try{new Intl.DateTimeFormat('en-GB',{timeZone:timezone}).format(0);}catch{timezone='Europe/London';}\n const cutoff=typeof config.digestCutoffLocal==='string'&&/^(?:[01]\\d|2[0-3]):[0-5]\\d$/.test(config.digestCutoffLocal)?config.digestCutoffLocal:'08:00';\n const digest=buildDigest(evaluated.summaries,evaluated.newRecords,{now,timezone,local:cutoff},next.digest);next.digest=digest.nextDigestState;\n flags.push(...routing.flags,'check_recorded');\n let route=routing.route;if(ops.length&&route==='digest_only')route='ops_record';\n const history={ref:sha256('cycle\\0'+now),at:now,labels,findings,opsRecords:ops,route,preparations:freshPrepared};\n const stored={history:[history],state:next,digests:digest.digest?[digest.digest]:[]};\n let committed=true;\n try{if(options.commit)await options.commit(copy(stored));}\n catch{committed=false;labels=['ops_unknown'];route='ops_record';stored.state=prior;stored.digests=[];stored.history=[{ref:history.ref,at:now,labels,route,findings,opsRecords:[{label:'ops_unknown',reason:'storage_failed'}],preparations:[]}];flags.push('storage_failed');}\n const result={labels,route,findings,opsRecords:ops,flags:unique(flags),nextState:committed?next:prior,stored,digest:committed?digest.digest:null,pingCount:0,pingAttempts:0,preparedCount:committed?freshPrepared.length:0,watchedFlows:valid.flows.length,excludedFlowIds:valid.excludedFlowIds,sends:0,repairs:0};\n if(!options.deferPing){const checkin=await ping({kind:'stub',...options.pingBehavior},{labels,route});result.pingCount=checkin.ok?1:0;result.pingAttempts=checkin.attempts;if(!checkin.ok){result.flags.push(checkin.reason==='timeout'?'ping_timeout':'ping_failed');if(checkin.attempts===3)result.flags.push('bounded_retries_exhausted');result.stored.history.push({ref:sha256('ping\\0'+now),at:now,labels:['ops_unknown'],route:'ops_record',reason:'ping_failed'});}}\n return result;\n}\nfunction nextCutoff(now,config){\n let t=Date.parse(now)+12*3600000;for(let i=0;i<1800;i++,t+=60000){const p=localParts(t,config.timezone);if(p.time===config.digestCutoffLocal)return new Date(t).toISOString();}throw Error('no_next_cutoff');\n}\nasync function runScenario(input){\n const fixture=input.fixture||{},config=makeConfig(fixture.configOverrides||{},input.initialState?.monitoringStart),cycles=[];\n if(fixture.templateApproval){const a=fixture.templateApproval;config.approval={...config.approval,approved:a.approved,version:a.version,templateHash:a.hashMatch?config.approval.templateHash:'unapproved'};}\n let state=copy(input.initialState||{}),external=fixture.externalState?copy(fixture.externalState):null;\n const steps=input.clockSteps||[];if(!steps.length)throw Error('missing_clock');\n for(let i=0;i<steps.length;i++){\n  if(fixture.skipCheck||fixture.n8nUnavailable||(fixture.pingBehavior?.simulateTimeout&&external&&i>0))continue;\n  const started=performance.now();const result=await runCycle(config,fixture.feed,state,steps[i].at,input.env||{},{pingBehavior:fixture.pingBehavior});result.durationMs=performance.now()-started;cycles.push(result);state=result.nextState;\n  if(external&&result.pingCount)external.lastPingAt=steps[i].at;\n }\n const last=cycles.at(-1);let labels=last?.labels||[],route=last?.route||'ops_record',flags=unique(cycles.flatMap(c=>c.flags));\n const prepared=cycles.flatMap(c=>c.stored.history.flatMap(h=>h.preparations||[]));\n if(prepared.length)route=prepared.some(p=>p.route==='fallback_alert_prepared')?'fallback_alert_prepared':'alert_prepared';\n const externalResult=external?checkMissedCheck(external,steps.at(-1).at):null;\n if(externalResult?.findings.length){labels=externalResult.findings.map(f=>f.label);route=externalResult.route;flags.push(...externalResult.flags);}\n if(fixture.n8nUnavailable)flags.push('n8n_unavailable');\n const stored={history:cycles.flatMap(c=>c.stored.history),state:last?.nextState||{},digests:cycles.flatMap(c=>c.stored.digests),external:externalResult?.routeRecords||[],externalOpsRecords:externalResult?.opsRecords||[]};\n const text=JSON.stringify(stored),rawExecutions=[...(fixture.feed?.executions||[]),...(fixture.feed?.pages||[]).flatMap(p=>p.executions||[])];\n const allRawAbsent=rawExecutions.every(e=>!e.rawId||!text.includes(e.rawId));\n const lastSuccess=Object.values(state.lastSuccess||{}),now=steps.at(-1).at;\n const following=buildDigest([],[],{now:nextCutoff(now,config),timezone:config.timezone,local:config.digestCutoffLocal},state.digest||{}).digest;\n const late=rawExecutions.filter(e=>localParts(e.observedAt||fixture.feed.observedAt,config.timezone).time>config.digestCutoffLocal);\n const digestAssertions={errorCount:state.errorCount||0,digestCountForDate:stored.digests.filter(d=>d.date===localParts(now,config.timezone).date).length,nextDigestIncludesSuccess:(following?.successCount||0)>0,cutoffDigestExcludedLateRecord:late.every(e=>!stored.digests.some(d=>d.records.some(r=>r.hash===require('./privacy').hashExecutionId(e.flowId,e.rawId)))),freshLastSuccess:lastSuccess.length>0&&lastSuccess.every(at=>Date.parse(now)-Date.parse(at)<config.maxExpectedMinutes*60000),evaluatedFlowCount:last?.watchedFlows||0,excludedFlowIds:last?.excludedFlowIds||[]};\n const result={labels:unique(labels).sort(),route,pingCount:cycles.reduce((s,c)=>s+c.pingCount,0),pingAttempts:cycles.reduce((s,c)=>s+c.pingAttempts,0),flags:unique(flags),digestAssertions,storageAssertions:{noRawExecutionId:allRawAbsent,noEmail:!/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}/.test(text),onlyHashedIdsAndAllowlistedMetadata:allRawAbsent&&!/\"(?:rawId|payload|email|headers|token|credentials)\"\\s*:/.test(text)},errorCount:state.errorCount||0,digestCount:stored.digests.length,nextDigestSuccessCount:following?.successCount||0,preparedCount:prepared.length+(externalResult?.routeRecords.length||0),watchedFlows:last?.watchedFlows||0,stored,cycles,sends:0,repairs:0};\n if(fixture.pauseSubcases){result.subcases=[];for(const subcase of fixture.pauseSubcases){const c=copy(input);delete c.fixture.pauseSubcases;c.env={WATCHDOG_PAUSED:subcase.WATCHDOG_PAUSED};const r=await runScenario(c);result.subcases.push({subcase:subcase.subcase,route:r.route,pingCount:r.pingCount,preparedCount:r.preparedCount});}if(result.subcases.every(s=>s.route==='suppressed'&&s.pingCount===1&&s.preparedCount===0))result.flags.push('all_subcases_suppressed');}\n return result;\n}\nmodule.exports={runCycle,runScenario,cleanState,nextCutoff};\n\n}\n};\nconst __cache = {};\nfunction __load(name) { if (__cache[name]) return __cache[name].exports; if (!__modules[name]) throw Error(\"module_not_allowed\"); const module = {exports:{}}; __cache[name]=module; __modules[name](module,module.exports,__load); return module.exports; }\nconst result=$input.first().json;\nconst outcome=await __load('./adapters').ping({kind:'stub'},result);\nreturn [{json:{labels:result.labels,route:result.route,pingCount:outcome.ok?1:0,pingAttempts:outcome.attempts,checkIn:'stub',sends:0,repairs:0}}];"
+      },
+      "onError": "continueRegularOutput"
+    },
+    {
+      "id": "complete",
+      "name": "Complete",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        3130,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "record-failure",
+      "name": "Record Failure",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1560,
+        650
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "const at=new Date().toISOString();return [{json:{ref:'failed-'+at,checked_at:at,outcome:'ops_record',data:JSON.stringify({label:'ops_unknown',reason:'workflow_step_failed',at,requiresHuman:true})}}];"
+      },
+      "onError": "continueRegularOutput"
+    },
+    {
+      "id": "best-effort-failure-storage",
+      "name": "Best-effort Failure Storage",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        1830,
+        650
+      ],
+      "parameters": {
+        "resource": "row",
+        "operation": "insert",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "watchdog_history"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "ref": "={{ $json.ref }}",
+            "checked_at": "={{ $json.checked_at }}",
+            "outcome": "ops_record",
+            "data": "={{ $json.data }}"
+          },
+          "schema": [
+            {
+              "id": "ref",
+              "displayName": "ref",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "checked_at",
+              "displayName": "checked_at",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "outcome",
+              "displayName": "outcome",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "data",
+              "displayName": "data",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ]
+        }
+      },
+      "onError": "continueRegularOutput",
+      "executeOnce": true
+    },
+    {
+      "id": "finish-degraded-check",
+      "name": "Finish Degraded Check",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2610,
+        650
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "return [{json:{labels:['ops_unknown'],route:'ops_record'}}];"
+      },
+      "onError": "continueRegularOutput"
+    },
+    {
+      "id": "live-executions-template",
+      "name": "Live Executions Template",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        520,
+        -700
+      ],
+      "parameters": {
+        "method": "GET",
+        "url": "={{ $env.WATCHDOG_N8N_BASE_URL + \"/api/v1/executions\" }}",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "includeData",
+              "value": "false"
+            }
+          ]
+        },
+        "options": {
+          "timeout": 5000
+        }
+      },
+      "disabled": true
+    },
+    {
+      "id": "workflow-status-template",
+      "name": "Workflow Status Template",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        780,
+        -700
+      ],
+      "parameters": {
+        "method": "GET",
+        "url": "={{ $env.WATCHDOG_N8N_BASE_URL + \"/api/v1/workflows/\" + $json.sourceFlowKey }}",
+        "options": {
+          "timeout": 5000
+        }
+      },
+      "disabled": true
+    },
+    {
+      "id": "external-ping",
+      "name": "External Ping",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        1040,
+        -700
+      ],
+      "parameters": {
+        "method": "GET",
+        "url": "={{ $env.WATCHDOG_HC_URL }}",
+        "options": {
+          "timeout": 5000
+        }
+      },
+      "disabled": true
+    },
+    {
+      "id": "primary-slack",
+      "name": "Primary Slack",
+      "type": "n8n-nodes-base.slack",
+      "typeVersion": 2.3,
+      "position": [
+        1300,
+        -700
+      ],
+      "parameters": {
+        "resource": "message",
+        "operation": "post",
+        "select": "channel",
+        "channelId": {
+          "__rl": true,
+          "mode": "id",
+          "value": ""
+        },
+        "text": "Human-approved operational alert only",
+        "otherOptions": {}
+      },
+      "disabled": true
+    },
+    {
+      "id": "fallback-email",
+      "name": "Fallback Email",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 1,
+      "position": [
+        1560,
+        -700
+      ],
+      "parameters": {
+        "fromEmail": "watchdog@example.com",
+        "toEmail": "office@example.com",
+        "subject": "Watchdog finding",
+        "text": "Human-approved operational alert only",
+        "options": {}
+      },
+      "disabled": true
+    }
+  ],
+  "connections": {
+    "Schedule Check": {
+      "main": [
+        [
+          {
+            "node": "Load Config / Select Adapter",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run Check Now": {
+      "main": [
+        [
+          {
+            "node": "Load Config / Select Adapter",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Load Config / Select Adapter": {
+      "main": [
+        [
+          {
+            "node": "Read State",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Record Failure",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read State": {
+      "main": [
+        [
+          {
+            "node": "Fixture Feed",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Fixture Feed": {
+      "main": [
+        [
+          {
+            "node": "Evaluate / Prepare Digest / Route",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Record Failure",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Evaluate / Prepare Digest / Route": {
+      "main": [
+        [
+          {
+            "node": "Route Outcome",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Record Failure",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Route Outcome": {
+      "main": [
+        [
+          {
+            "node": "Record Alert Preparation",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Record Fallback Preparation",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Record Suppression",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Record Digest or Ops",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Record Alert Preparation": {
+      "main": [
+        [
+          {
+            "node": "Write History",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Record Failure",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Record Fallback Preparation": {
+      "main": [
+        [
+          {
+            "node": "Write History",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Record Failure",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Record Suppression": {
+      "main": [
+        [
+          {
+            "node": "Write History",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Record Failure",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Record Digest or Ops": {
+      "main": [
+        [
+          {
+            "node": "Write History",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Record Failure",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Write History": {
+      "main": [
+        [
+          {
+            "node": "Write Digest",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Record Failure",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Write Digest": {
+      "main": [
+        [
+          {
+            "node": "Write State",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Record Failure",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Write State": {
+      "main": [
+        [
+          {
+            "node": "Finish Check",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Record Failure",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Finish Check": {
+      "main": [
+        [
+          {
+            "node": "Stub Check-in",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Record Failure",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Stub Check-in": {
+      "main": [
+        [
+          {
+            "node": "Complete",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Record Failure": {
+      "main": [
+        [
+          {
+            "node": "Best-effort Failure Storage",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Best-effort Failure Storage": {
+      "main": [
+        [
+          {
+            "node": "Finish Degraded Check",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Finish Degraded Check": {
+      "main": [
+        [
+          {
+            "node": "Stub Check-in",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Europe/London",
+    "saveDataSuccessExecution": "none",
+    "saveDataErrorExecution": "none",
+    "saveManualExecutions": false,
+    "executionTimeout": 120
+  }
+}

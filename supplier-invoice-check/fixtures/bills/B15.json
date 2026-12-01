@@ -1,0 +1,17 @@
+{
+  "billId": "B15",
+  "clientId": "client-harbour",
+  "supplierName": "Severn Valley Roasters Ltd",
+  "hasTextLayer": true,
+  "hashKeyPath": "config/fixture-hash-key.txt",
+  "email": {
+    "headers": {
+      "from": "accounts@severnroasters.example.com",
+      "to": "bills@merebrook.example.co.uk",
+      "subject": "Facture SVR-5015",
+      "date": "2026-11-10T09:15:00Z"
+    },
+    "body": "Bonjour, veuillez trouver ci-joint la facture SVR-5015 pour le mois de novembre. Merci de proceder au reglement."
+  },
+  "pdfText": "INVOICE\nFrom: Severn Valley Roasters Ltd\nBill To: Harbourside Cafe Ltd\nInvoice No: SVR-5015\nDate: 2026-11-10\nNet Amount: £250.00\nVAT (20%): £50.00\nTotal Due: £300.00\nAccount Name: Severn Valley Roasters Ltd\nSort Code: 04-00-04\nAccount Number: 00000003"
+}

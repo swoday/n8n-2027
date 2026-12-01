@@ -1,0 +1,122 @@
+[
+  {
+    "ref": "B01",
+    "inputRef": "fixtures/bills/B01.json"
+  },
+  {
+    "ref": "B02",
+    "inputRef": "fixtures/bills/B02.json"
+  },
+  {
+    "ref": "B03",
+    "inputRef": "fixtures/bills/B03.json"
+  },
+  {
+    "ref": "B04",
+    "inputRef": "fixtures/bills/B04.json"
+  },
+  {
+    "ref": "B05",
+    "inputRef": "fixtures/bills/B05.json"
+  },
+  {
+    "ref": "B06",
+    "inputRef": "fixtures/bills/B06.json"
+  },
+  {
+    "ref": "B07",
+    "inputRef": "fixtures/bills/B07.json"
+  },
+  {
+    "ref": "B08",
+    "inputRef": "fixtures/bills/B08.json"
+  },
+  {
+    "ref": "B09",
+    "inputRef": "fixtures/bills/B09.json"
+  },
+  {
+    "ref": "B10",
+    "inputRef": "fixtures/bills/B10.json"
+  },
+  {
+    "ref": "B11",
+    "inputRef": "fixtures/bills/B11.json"
+  },
+  {
+    "ref": "B12",
+    "inputRef": "fixtures/bills/B12.json"
+  },
+  {
+    "ref": "B13",
+    "inputRef": "fixtures/bills/B13.json"
+  },
+  {
+    "ref": "B14",
+    "inputRef": "fixtures/bills/B14.json"
+  },
+  {
+    "ref": "B15",
+    "inputRef": "fixtures/bills/B15.json"
+  },
+  {
+    "ref": "B16",
+    "inputRef": "fixtures/bills/B16.json"
+  },
+  {
+    "ref": "B17",
+    "inputRef": "fixtures/bills/B17.json"
+  },
+  {
+    "ref": "B18",
+    "inputRef": "fixtures/bills/B18.json"
+  },
+  {
+    "ref": "B19",
+    "inputRef": "fixtures/bills/B19.json"
+  },
+  {
+    "ref": "B20",
+    "inputRef": "fixtures/bills/B20.json"
+  },
+  {
+    "ref": "B21",
+    "inputRef": "fixtures/bills/B21.json"
+  },
+  {
+    "ref": "B22",
+    "inputRef": "fixtures/bills/B22.json"
+  },
+  {
+    "ref": "B23",
+    "inputRef": "fixtures/bills/B23.json"
+  },
+  {
+    "ref": "B24",
+    "inputRef": "fixtures/bills/B24.json"
+  },
+  {
+    "ref": "B25",
+    "inputRef": "fixtures/bills/B25.json"
+  },
+  {
+    "ref": "B26",
+    "inputRef": "fixtures/bills/B26.json"
+  },
+  {
+    "ref": "B27",
+    "inputRef": "fixtures/bills/B27.json"
+  },
+  {
+    "ref": "B28",
+    "inputRef": "fixtures/bills/B28.json"
+  },
+  {
+    "ref": "B29",
+    "inputRef": "fixtures/bills/B29.json"
+  },
+  {
+    "ref": "B30",
+    "inputRef": "fixtures/bills/B30.json"
+  }
+]

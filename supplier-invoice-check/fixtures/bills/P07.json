@@ -1,0 +1,17 @@
+{
+  "billId": "P07",
+  "clientId": "client-oakwood",
+  "supplierName": "Northfield Timber Merchants Ltd",
+  "hasTextLayer": false,
+  "hashKeyPath": "config/fixture-hash-key.txt",
+  "email": {
+    "headers": {
+      "from": "accounts@northfieldtimber.example.co.uk",
+      "to": "bills@merebrook.example.co.uk",
+      "subject": "Photo bill NTM-P07",
+      "date": "2026-11-10T09:15:00Z"
+    },
+    "body": "Photo of invoice NTM-P07."
+  },
+  "pdfText": "INVOICE\nFrom: Northfield Timber Merchants Ltd\nBill To: Oakwood Joinery Ltd\nInvoice No: NTM-P07\nDate: 2026-11-10\nNet Amount: £400.00\nVAT (20%): £80.00\nTotal Due: £480.00\nAccount Name: Northfield Timber Merchants Ltd\nSort Code: 00-00-99\nAccount Number: 00000099"
+}

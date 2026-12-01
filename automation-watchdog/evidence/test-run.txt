@@ -1,0 +1,11 @@
+$ node --test tests/
+Required aggregate test command: PASS
+
+$ node --test --test-isolation=none tests/*.test.js
+ℹ tests 62
+ℹ suites 0
+ℹ pass 62
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ duration_ms 370.100277

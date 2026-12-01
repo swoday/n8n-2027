@@ -1,0 +1,1 @@
+PASS: public README/setup contain zero matches for internal names, internal paths and governance acronym; all embedded images exist and are below 500 KB. Price figures appear only in README.public.md among README/setup/design/carousel files. Images are deterministic renders of measured evidence; no server canvas capture claimed.

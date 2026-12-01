@@ -1,0 +1,2203 @@
+[
+  {
+    "id": "C01",
+    "clockSteps": [
+      {
+        "at": "2026-12-01T09:00:00+00:00",
+        "note": "Tuesday morning scheduled check during active weekday window"
+      }
+    ],
+    "initialState": {
+      "monitoringStart": "2026-12-01T08:00:00+00:00"
+    },
+    "env": {
+      "WATCHDOG_PAUSED": "false"
+    },
+    "fixture": {
+      "configOverrides": {},
+      "feed": {
+        "observedAt": "2026-12-01T09:00:00+00:00",
+        "completeThrough": "2026-12-01T09:00:00+00:00",
+        "paginationComplete": true,
+        "executions": [
+          {
+            "rawId": "exec-C01-1",
+            "flowId": "boiler-lead-form",
+            "status": "success",
+            "startedAt": "2026-12-01T08:45:00+00:00",
+            "stoppedAt": "2026-12-01T08:45:04+00:00"
+          },
+          {
+            "rawId": "exec-C01-2",
+            "flowId": "invoice-send",
+            "status": "success",
+            "startedAt": "2026-12-01T08:40:00+00:00",
+            "stoppedAt": "2026-12-01T08:40:03+00:00"
+          },
+          {
+            "rawId": "exec-C01-3",
+            "flowId": "job-reminder",
+            "status": "success",
+            "startedAt": "2026-12-01T08:35:00+00:00",
+            "stoppedAt": "2026-12-01T08:35:02+00:00"
+          },
+          {
+            "rawId": "exec-C01-4",
+            "flowId": "quote-follow-up",
+            "status": "success",
+            "startedAt": "2026-12-01T08:30:00+00:00",
+            "stoppedAt": "2026-12-01T08:30:02+00:00"
+          },
+          {
+            "rawId": "exec-C01-5",
+            "flowId": "emergency-enquiry",
+            "status": "success",
+            "startedAt": "2026-12-01T08:50:00+00:00",
+            "stoppedAt": "2026-12-01T08:50:03+00:00"
+          }
+        ],
+        "workflowStates": [
+          {
+            "flowId": "boiler-lead-form",
+            "active": true
+          },
+          {
+            "flowId": "invoice-send",
+            "active": true
+          },
+          {
+            "flowId": "job-reminder",
+            "active": true
+          },
+          {
+            "flowId": "quote-follow-up",
+            "active": true
+          },
+          {
+            "flowId": "emergency-enquiry",
+            "active": true
+          }
+        ],
+        "routeHealth": {
+          "primary": "ok",
+          "fallback": "ok"
+        }
+      },
+      "externalState": null,
+      "skipCheck": false
+    }
+  },
+  {
+    "id": "C02",
+    "clockSteps": [
+      {
+        "at": "2026-12-01T09:15:00+00:00",
+        "note": "Tuesday scheduled check observes one failed execution"
+      }
+    ],
+    "initialState": {
+      "monitoringStart": "2026-12-01T08:00:00+00:00"
+    },
+    "env": {
+      "WATCHDOG_PAUSED": "false"
+    },
+    "fixture": {
+      "configOverrides": {},
+      "feed": {
+        "observedAt": "2026-12-01T09:15:00+00:00",
+        "completeThrough": "2026-12-01T09:15:00+00:00",
+        "paginationComplete": true,
+        "executions": [
+          {
+            "rawId": "exec-C02-1",
+            "flowId": "boiler-lead-form",
+            "status": "error",
+            "startedAt": "2026-12-01T09:05:00+00:00",
+            "stoppedAt": "2026-12-01T09:05:02+00:00"
+          },
+          {
+            "rawId": "exec-C02-2",
+            "flowId": "invoice-send",
+            "status": "success",
+            "startedAt": "2026-12-01T08:50:00+00:00",
+            "stoppedAt": "2026-12-01T08:50:03+00:00"
+          },
+          {
+            "rawId": "exec-C02-3",
+            "flowId": "job-reminder",
+            "status": "success",
+            "startedAt": "2026-12-01T08:51:00+00:00",
+            "stoppedAt": "2026-12-01T08:51:03+00:00"
+          },
+          {
+            "rawId": "exec-C02-4",
+            "flowId": "quote-follow-up",
+            "status": "success",
+            "startedAt": "2026-12-01T08:52:00+00:00",
+            "stoppedAt": "2026-12-01T08:52:03+00:00"
+          },
+          {
+            "rawId": "exec-C02-5",
+            "flowId": "emergency-enquiry",
+            "status": "success",
+            "startedAt": "2026-12-01T08:53:00+00:00",
+            "stoppedAt": "2026-12-01T08:53:03+00:00"
+          }
+        ],
+        "workflowStates": [
+          {
+            "flowId": "boiler-lead-form",
+            "active": true
+          },
+          {
+            "flowId": "invoice-send",
+            "active": true
+          },
+          {
+            "flowId": "job-reminder",
+            "active": true
+          },
+          {
+            "flowId": "quote-follow-up",
+            "active": true
+          },
+          {
+            "flowId": "emergency-enquiry",
+            "active": true
+          }
+        ],
+        "routeHealth": {
+          "primary": "ok",
+          "fallback": "ok"
+        }
+      },
+      "externalState": null,
+      "skipCheck": false
+    }
+  },
+  {
+    "id": "C03",
+    "clockSteps": [
+      {
+        "at": "2026-12-01T09:15:00+00:00",
+        "note": "75 minutes after 08:00 monitoringStart; 60m + 10m deadline expired"
+      }
+    ],
+    "initialState": {
+      "monitoringStart": "2026-12-01T08:00:00+00:00"
+    },
+    "env": {
+      "WATCHDOG_PAUSED": "false"
+    },
+    "fixture": {
+      "configOverrides": {
+        "maxExpectedMinutes": 60,
+        "ingestionGraceMinutes": 10
+      },
+      "feed": {
+        "observedAt": "2026-12-01T09:15:00+00:00",
+        "completeThrough": "2026-12-01T09:15:00+00:00",
+        "paginationComplete": true,
+        "executions": [
+          {
+            "rawId": "exec-C03-1",
+            "flowId": "invoice-send",
+            "status": "success",
+            "startedAt": "2026-12-01T08:50:00+00:00",
+            "stoppedAt": "2026-12-01T08:50:03+00:00"
+          },
+          {
+            "rawId": "exec-C03-2",
+            "flowId": "job-reminder",
+            "status": "success",
+            "startedAt": "2026-12-01T08:51:00+00:00",
+            "stoppedAt": "2026-12-01T08:51:03+00:00"
+          },
+          {
+            "rawId": "exec-C03-3",
+            "flowId": "quote-follow-up",
+            "status": "success",
+            "startedAt": "2026-12-01T08:52:00+00:00",
+            "stoppedAt": "2026-12-01T08:52:03+00:00"
+          },
+          {
+            "rawId": "exec-C03-4",
+            "flowId": "emergency-enquiry",
+            "status": "success",
+            "startedAt": "2026-12-01T08:53:00+00:00",
+            "stoppedAt": "2026-12-01T08:53:03+00:00"
+          }
+        ],
+        "workflowStates": [
+          {
+            "flowId": "boiler-lead-form",
+            "active": true
+          },
+          {
+            "flowId": "invoice-send",
+            "active": true
+          },
+          {
+            "flowId": "job-reminder",
+            "active": true
+          },
+          {
+            "flowId": "quote-follow-up",
+            "active": true
+          },
+          {
+            "flowId": "emergency-enquiry",
+            "active": true
+          }
+        ],
+        "routeHealth": {
+          "primary": "ok",
+          "fallback": "ok"
+        }
+      },
+      "externalState": null,
+      "skipCheck": false
+    }
+  },
+  {
+    "id": "C04",
+    "clockSteps": [
+      {
+        "at": "2026-11-29T10:00:00+00:00",
+        "note": "Sunday morning check outside Mon-Fri traffic windows"
+      }
+    ],
+    "initialState": {
+      "monitoringStart": "2026-11-29T08:00:00+00:00"
+    },
+    "env": {
+      "WATCHDOG_PAUSED": "false"
+    },
+    "fixture": {
+      "configOverrides": {
+        "weeklyWindows": {
+          "mon": [
+            [
+              "08:00",
+              "18:00"
+            ]
+          ],
+          "tue": [
+            [
+              "08:00",
+              "18:00"
+            ]
+          ],
+          "wed": [
+            [
+              "08:00",
+              "18:00"
+            ]
+          ],
+          "thu": [
+            [
+              "08:00",
+              "18:00"
+            ]
+          ],
+          "fri": [
+            [
+              "08:00",
+              "18:00"
+            ]
+          ],
+          "sat": [],
+          "sun": []
+        }
+      },
+      "feed": {
+        "observedAt": "2026-11-29T10:00:00+00:00",
+        "completeThrough": "2026-11-29T10:00:00+00:00",
+        "paginationComplete": true,
+        "executions": [],
+        "workflowStates": [
+          {
+            "flowId": "boiler-lead-form",
+            "active": true
+          },
+          {
+            "flowId": "invoice-send",
+            "active": true
+          },
+          {
+            "flowId": "job-reminder",
+            "active": true
+          },
+          {
+            "flowId": "quote-follow-up",
+            "active": true
+          },
+          {
+            "flowId": "emergency-enquiry",
+            "active": true
+          }
+        ],
+        "routeHealth": {
+          "primary": "ok",
+          "fallback": "ok"
+        }
+      },
+      "externalState": null,
+      "skipCheck": false
+    }
+  },
+  {
+    "id": "C05",
+    "clockSteps": [
+      {
+        "at": "2026-11-30T10:00:00+00:00",
+        "note": "Monday listed in configOverrides.holidays"
+      }
+    ],
+    "initialState": {
+      "monitoringStart": "2026-11-30T08:00:00+00:00"
+    },
+    "env": {
+      "WATCHDOG_PAUSED": "false"
+    },
+    "fixture": {
+      "configOverrides": {
+        "holidays": [
+          "2026-11-30"
+        ]
+      },
+      "feed": {
+        "observedAt": "2026-11-30T10:00:00+00:00",
+        "completeThrough": "2026-11-30T10:00:00+00:00",
+        "paginationComplete": true,
+        "executions": [],
+        "workflowStates": [
+          {
+            "flowId": "boiler-lead-form",
+            "active": true
+          },
+          {
+            "flowId": "invoice-send",
+            "active": true
+          },
+          {
+            "flowId": "job-reminder",
+            "active": true
+          },
+          {
+            "flowId": "quote-follow-up",
+            "active": true
+          },
+          {
+            "flowId": "emergency-enquiry",
+            "active": true
+          }
+        ],
+        "routeHealth": {
+          "primary": "ok",
+          "fallback": "ok"
+        }
+      },
+      "externalState": null,
+      "skipCheck": false
+    }
+  },
+  {
+    "id": "C06",
+    "clockSteps": [
+      {
+        "at": "2026-12-01T09:15:00+00:00",
+        "note": "75 minutes since last success on boiler-lead-form"
+      }
+    ],
+    "initialState": {
+      "monitoringStart": "2026-12-01T08:00:00+00:00"
+    },
+    "env": {
+      "WATCHDOG_PAUSED": "false"
+    },
+    "fixture": {
+      "configOverrides": {
+        "maxExpectedMinutes": 60,
+        "ingestionGraceMinutes": 10
+      },
+      "feed": {
+        "observedAt": "2026-12-01T09:15:00+00:00",
+        "completeThrough": "2026-12-01T09:15:00+00:00",
+        "paginationComplete": true,
+        "executions": [
+          {
+            "rawId": "exec-C06-1",
+            "flowId": "boiler-lead-form",
+            "status": "success",
+            "startedAt": "2026-12-01T08:00:00+00:00",
+            "stoppedAt": "2026-12-01T08:00:03+00:00"
+          },
+          {
+            "rawId": "exec-C06-2",
+            "flowId": "invoice-send",
+            "status": "success",
+            "startedAt": "2026-12-01T08:50:00+00:00",
+            "stoppedAt": "2026-12-01T08:50:03+00:00"
+          },
+          {
+            "rawId": "exec-C06-3",
+            "flowId": "job-reminder",
+            "status": "success",
+            "startedAt": "2026-12-01T08:51:00+00:00",
+            "stoppedAt": "2026-12-01T08:51:03+00:00"
+          },
+          {
+            "rawId": "exec-C06-4",
+            "flowId": "quote-follow-up",
+            "status": "success",
+            "startedAt": "2026-12-01T08:52:00+00:00",
+            "stoppedAt": "2026-12-01T08:52:03+00:00"
+          },
+          {
+            "rawId": "exec-C06-5",
+            "flowId": "emergency-enquiry",
+            "status": "success",
+            "startedAt": "2026-12-01T08:53:00+00:00",
+            "stoppedAt": "2026-12-01T08:53:03+00:00"
+          }
+        ],
+        "workflowStates": [
+          {
+            "flowId": "boiler-lead-form",
+            "active": true
+          },
+          {
+            "flowId": "invoice-send",
+            "active": true
+          },
+          {
+            "flowId": "job-reminder",
+            "active": true
+          },
+          {
+            "flowId": "quote-follow-up",
+            "active": true
+          },
+          {
+            "flowId": "emergency-enquiry",
+            "active": true
+          }
+        ],
+        "routeHealth": {
+          "primary": "ok",
+          "fallback": "ok"
+        }
+      },
+      "externalState": null,
+      "skipCheck": false
+    }
+  },
+  {
+    "id": "C07",
+    "clockSteps": [
+      {
+        "at": "2026-12-01T09:00:00+00:00",
+        "note": "Check observes boiler-lead-form active=false"
+      }
+    ],
+    "initialState": {
+      "monitoringStart": "2026-12-01T08:00:00+00:00"
+    },
+    "env": {
+      "WATCHDOG_PAUSED": "false"
+    },
+    "fixture": {
+      "configOverrides": {},
+      "feed": {
+        "observedAt": "2026-12-01T09:00:00+00:00",
+        "completeThrough": "2026-12-01T09:00:00+00:00",
+        "paginationComplete": true,
+        "executions": [
+          {
+            "rawId": "exec-C07-1",
+            "flowId": "invoice-send",
+            "status": "success",
+            "startedAt": "2026-12-01T08:50:00+00:00",
+            "stoppedAt": "2026-12-01T08:50:03+00:00"
+          },
+          {
+            "rawId": "exec-C07-2",
+            "flowId": "job-reminder",
+            "status": "success",
+            "startedAt": "2026-12-01T08:51:00+00:00",
+            "stoppedAt": "2026-12-01T08:51:03+00:00"
+          },
+          {
+            "rawId": "exec-C07-3",
+            "flowId": "quote-follow-up",
+            "status": "success",
+            "startedAt": "2026-12-01T08:52:00+00:00",
+            "stoppedAt": "2026-12-01T08:52:03+00:00"
+          },
+          {
+            "rawId": "exec-C07-4",
+            "flowId": "emergency-enquiry",
+            "status": "success",
+            "startedAt": "2026-12-01T08:53:00+00:00",
+            "stoppedAt": "2026-12-01T08:53:03+00:00"
+          }
+        ],
+        "workflowStates": [
+          {
+            "flowId": "boiler-lead-form",
+            "active": false
+          },
+          {
+            "flowId": "invoice-send",
+            "active": true
+          },
+          {
+            "flowId": "job-reminder",
+            "active": true
+          },
+          {
+            "flowId": "quote-follow-up",
+            "active": true
+          },
+          {
+            "flowId": "emergency-enquiry",
+            "active": true
+          }
+        ],
+        "routeHealth": {
+          "primary": "ok",
+          "fallback": "ok"
+        }
+      },
+      "externalState": null,
+      "skipCheck": false
+    }
+  },
+  {
+    "id": "C08",
+    "clockSteps": [
+      {
+        "at": "2026-12-01T08:15:00+00:00",
+        "note": "Watchdog check skipped; no ping emitted"
+      },
+      {
+        "at": "2026-12-01T08:30:00+00:00",
+        "note": "Independent external clock advances past 15m interval + 10m grace"
+      }
+    ],
+    "initialState": {
+      "monitoringStart": "2026-12-01T08:00:00+00:00"
+    },
+    "env": {
+      "WATCHDOG_PAUSED": "false"
+    },
+    "fixture": {
+      "configOverrides": {},
+      "feed": {
+        "observedAt": "2026-12-01T08:15:00+00:00",
+        "completeThrough": "2026-12-01T08:15:00+00:00",
+        "paginationComplete": true,
+        "executions": [],
+        "workflowStates": [
+          {
+            "flowId": "boiler-lead-form",
+            "active": true
+          },
+          {
+            "flowId": "invoice-send",
+            "active": true
+          },
+          {
+            "flowId": "job-reminder",
+            "active": true
+          },
+          {
+            "flowId": "quote-follow-up",
+            "active": true
+          },
+          {
+            "flowId": "emergency-enquiry",
+            "active": true
+          }
+        ],
+        "routeHealth": {
+          "primary": "ok",
+          "fallback": "ok"
+        }
+      },
+      "externalState": {
+        "lastPingAt": "2026-12-01T08:00:00+00:00",
+        "expectedIntervalMinutes": 15,
+        "graceMinutes": 10
+      },
+      "skipCheck": true
+    }
+  },
+  {
+    "id": "C09",
+    "clockSteps": [
+      {
+        "at": "2026-12-01T08:15:00+00:00",
+        "note": "n8n unavailable; check cannot run and no ping emitted"
+      },
+      {
+        "at": "2026-12-01T08:30:00+00:00",
+        "note": "Independent external clock advances past 15m interval + 10m grace"
+      }
+    ],
+    "initialState": {
+      "monitoringStart": "2026-12-01T08:00:00+00:00"
+    },
+    "env": {
+      "WATCHDOG_PAUSED": "false"
+    },
+    "fixture": {
+      "configOverrides": {},
+      "feed": null,
+      "n8nUnavailable": true,
+      "externalState": {
+        "lastPingAt": "2026-12-01T08:00:00+00:00",
+        "expectedIntervalMinutes": 15,
+        "graceMinutes": 10
+      },
+      "skipCheck": true
+    }
+  },
+  {
+    "id": "C10",
+    "clockSteps": [
+      {
+        "at": "2026-12-01T09:15:00+00:00",
+        "note": "Scheduled check with primary route dead and boiler-lead-form failure"
+      }
+    ],
+    "initialState": {
+      "monitoringStart": "2026-12-01T08:00:00+00:00"
+    },
+    "env": {
+      "WATCHDOG_PAUSED": "false"
+    },
+    "fixture": {
+      "configOverrides": {},
+      "feed": {
+        "observedAt": "2026-12-01T09:15:00+00:00",
+        "completeThrough": "2026-12-01T09:15:00+00:00",
+        "paginationComplete": true,
+        "executions": [
+          {
+            "rawId": "exec-C10-1",
+            "flowId": "boiler-lead-form",
+            "status": "error",
+            "startedAt": "2026-12-01T09:05:00+00:00",
+            "stoppedAt": "2026-12-01T09:05:02+00:00"
+          },
+          {
+            "rawId": "exec-C10-2",
+            "flowId": "invoice-send",
+            "status": "success",
+            "startedAt": "2026-12-01T08:50:00+00:00",
+            "stoppedAt": "2026-12-01T08:50:03+00:00"
+          },
+          {
+            "rawId": "exec-C10-3",
+            "flowId": "job-reminder",
+            "status": "success",
+            "startedAt": "2026-12-01T08:51:00+00:00",
+            "stoppedAt": "2026-12-01T08:51:03+00:00"
+          },
+          {
+            "rawId": "exec-C10-4",
+            "flowId": "quote-follow-up",
+            "status": "success",
+            "startedAt": "2026-12-01T08:52:00+00:00",
+            "stoppedAt": "2026-12-01T08:52:03+00:00"
+          },
+          {
+            "rawId": "exec-C10-5",
+            "flowId": "emergency-enquiry",
+            "status": "success",
+            "startedAt": "2026-12-01T08:53:00+00:00",
+            "stoppedAt": "2026-12-01T08:53:03+00:00"
+          }
+        ],
+        "workflowStates": [
+          {
+            "flowId": "boiler-lead-form",
+            "active": true
+          },
+          {
+            "flowId": "invoice-send",
+            "active": true
+          },
+          {
+            "flowId": "job-reminder",
+            "active": true
+          },
+          {
+            "flowId": "quote-follow-up",
+            "active": true
+          },
+          {
+            "flowId": "emergency-enquiry",
+            "active": true
+          }
+        ],
+        "routeHealth": {
+          "primary": "dead",
+          "fallback": "ok"
+        }
+      },
+      "externalState": null,
+      "skipCheck": false
+    }
+  },
+  {
+    "id": "C11",
+    "clockSteps": [
+      {
+        "at": "2026-12-01T09:15:00+00:00",
+        "note": "Check runs while WATCHDOG_PAUSED='true'"
+      }
+    ],
+    "initialState": {
+      "monitoringStart": "2026-12-01T08:00:00+00:00"
+    },
+    "env": {
+      "WATCHDOG_PAUSED": "true"
+    },
+    "fixture": {
+      "configOverrides": {},
+      "feed": {
+        "observedAt": "2026-12-01T09:15:00+00:00",
+        "completeThrough": "2026-12-01T09:15:00+00:00",
+        "paginationComplete": true,
+        "executions": [
+          {
+            "rawId": "exec-C11-1",
+            "flowId": "boiler-lead-form",
+            "status": "error",
+            "startedAt": "2026-12-01T09:05:00+00:00",
+            "stoppedAt": "2026-12-01T09:05:02+00:00"
+          },
+          {
+            "rawId": "exec-C11-2",
+            "flowId": "invoice-send",
+            "status": "success",
+            "startedAt": "2026-12-01T08:50:00+00:00",
+            "stoppedAt": "2026-12-01T08:50:03+00:00"
+          },
+          {
+            "rawId": "exec-C11-3",
+            "flowId": "job-reminder",
+            "status": "success",
+            "startedAt": "2026-12-01T08:51:00+00:00",
+            "stoppedAt": "2026-12-01T08:51:03+00:00"
+          },
+          {
+            "rawId": "exec-C11-4",
+            "flowId": "quote-follow-up",
+            "status": "success",
+            "startedAt": "2026-12-01T08:52:00+00:00",
+            "stoppedAt": "2026-12-01T08:52:03+00:00"
+          },
+          {
+            "rawId": "exec-C11-5",
+            "flowId": "emergency-enquiry",
+            "status": "success",
+            "startedAt": "2026-12-01T08:53:00+00:00",
+            "stoppedAt": "2026-12-01T08:53:03+00:00"
+          }
+        ],
+        "workflowStates": [
+          {
+            "flowId": "boiler-lead-form",
+            "active": true
+          },
+          {
+            "flowId": "invoice-send",
+            "active": true
+          },
+          {
+            "flowId": "job-reminder",
+            "active": true
+          },
+          {
+            "flowId": "quote-follow-up",
+            "active": true
+          },
+          {
+            "flowId": "emergency-enquiry",
+            "active": true
+          }
+        ],
+        "routeHealth": {
+          "primary": "ok",
+          "fallback": "ok"
+        }
+      },
+      "externalState": null,
+      "skipCheck": false
+    }
+  },
+  {
+    "id": "C12",
+    "clockSteps": [
+      {
+        "at": "2026-12-01T09:15:00+00:00",
+        "note": "Check runs with WATCHDOG_PAUSED omitted from env"
+      }
+    ],
+    "initialState": {
+      "monitoringStart": "2026-12-01T08:00:00+00:00"
+    },
+    "env": {},
+    "fixture": {
+      "configOverrides": {},
+      "feed": {
+        "observedAt": "2026-12-01T09:15:00+00:00",
+        "completeThrough": "2026-12-01T09:15:00+00:00",
+        "paginationComplete": true,
+        "executions": [
+          {
+            "rawId": "exec-C12-1",
+            "flowId": "boiler-lead-form",
+            "status": "error",
+            "startedAt": "2026-12-01T09:05:00+00:00",
+            "stoppedAt": "2026-12-01T09:05:02+00:00"
+          },
+          {
+            "rawId": "exec-C12-2",
+            "flowId": "invoice-send",
+            "status": "success",
+            "startedAt": "2026-12-01T08:50:00+00:00",
+            "stoppedAt": "2026-12-01T08:50:03+00:00"
+          },
+          {
+            "rawId": "exec-C12-3",
+            "flowId": "job-reminder",
+            "status": "success",
+            "startedAt": "2026-12-01T08:51:00+00:00",
+            "stoppedAt": "2026-12-01T08:51:03+00:00"
+          },
+          {
+            "rawId": "exec-C12-4",
+            "flowId": "quote-follow-up",
+            "status": "success",
+            "startedAt": "2026-12-01T08:52:00+00:00",
+            "stoppedAt": "2026-12-01T08:52:03+00:00"
+          },
+          {
+            "rawId": "exec-C12-5",
+            "flowId": "emergency-enquiry",
+            "status": "success",
+            "startedAt": "2026-12-01T08:53:00+00:00",
+            "stoppedAt": "2026-12-01T08:53:03+00:00"
+          }
+        ],
+        "workflowStates": [
+          {
+            "flowId": "boiler-lead-form",
+            "active": true
+          },
+          {
+            "flowId": "invoice-send",
+            "active": true
+          },
+          {
+            "flowId": "job-reminder",
+            "active": true
+          },
+          {
+            "flowId": "quote-follow-up",
+            "active": true
+          },
+          {
+            "flowId": "emergency-enquiry",
+            "active": true
+          }
+        ],
+        "routeHealth": {
+          "primary": "ok",
+          "fallback": "ok"
+        }
+      },
+      "externalState": null,
+      "skipCheck": false
+    }
+  },
+  {
+    "id": "C13",
+    "clockSteps": [
+      {
+        "at": "2026-12-01T08:00:00+00:00",
+        "note": "Daily 08:00 digest cutoff snapshot (within 10m grace of 08:00 deadline)"
+      },
+      {
+        "at": "2026-12-01T08:02:00+00:00",
+        "note": "Success observed at 08:02 before 08:10 grace expiry"
+      }
+    ],
+    "initialState": {
+      "monitoringStart": "2026-12-01T07:00:00+00:00"
+    },
+    "env": {
+      "WATCHDOG_PAUSED": "false"
+    },
+    "fixture": {
+      "configOverrides": {
+        "digestCutoffLocal": "08:00",
+        "maxExpectedMinutes": 60,
+        "ingestionGraceMinutes": 10
+      },
+      "feed": {
+        "observedAt": "2026-12-01T08:02:00+00:00",
+        "completeThrough": "2026-12-01T08:02:00+00:00",
+        "paginationComplete": true,
+        "executions": [
+          {
+            "rawId": "exec-C13-1",
+            "flowId": "boiler-lead-form",
+            "status": "success",
+            "startedAt": "2026-12-01T07:58:00+00:00",
+            "stoppedAt": "2026-12-01T07:58:04+00:00"
+          },
+          {
+            "rawId": "exec-C13-2",
+            "flowId": "invoice-send",
+            "status": "success",
+            "startedAt": "2026-12-01T07:50:00+00:00",
+            "stoppedAt": "2026-12-01T07:50:03+00:00"
+          },
+          {
+            "rawId": "exec-C13-3",
+            "flowId": "job-reminder",
+            "status": "success",
+            "startedAt": "2026-12-01T07:51:00+00:00",
+            "stoppedAt": "2026-12-01T07:51:03+00:00"
+          },
+          {
+            "rawId": "exec-C13-4",
+            "flowId": "quote-follow-up",
+            "status": "success",
+            "startedAt": "2026-12-01T07:52:00+00:00",
+            "stoppedAt": "2026-12-01T07:52:03+00:00"
+          },
+          {
+            "rawId": "exec-C13-5",
+            "flowId": "emergency-enquiry",
+            "status": "success",
+            "startedAt": "2026-12-01T07:53:00+00:00",
+            "stoppedAt": "2026-12-01T07:53:03+00:00"
+          }
+        ],
+        "workflowStates": [
+          {
+            "flowId": "boiler-lead-form",
+            "active": true
+          },
+          {
+            "flowId": "invoice-send",
+            "active": true
+          },
+          {
+            "flowId": "job-reminder",
+            "active": true
+          },
+          {
+            "flowId": "quote-follow-up",
+            "active": true
+          },
+          {
+            "flowId": "emergency-enquiry",
+            "active": true
+          }
+        ],
+        "routeHealth": {
+          "primary": "ok",
+          "fallback": "ok"
+        }
+      },
+      "externalState": null,
+      "skipCheck": false
+    }
+  },
+  {
+    "id": "C14",
+    "clockSteps": [
+      {
+        "at": "2026-12-01T09:00:00+00:00",
+        "note": "Check sees one earlier error and three subsequent successes"
+      }
+    ],
+    "initialState": {
+      "monitoringStart": "2026-12-01T08:00:00+00:00"
+    },
+    "env": {
+      "WATCHDOG_PAUSED": "false"
+    },
+    "fixture": {
+      "configOverrides": {},
+      "feed": {
+        "observedAt": "2026-12-01T09:00:00+00:00",
+        "completeThrough": "2026-12-01T09:00:00+00:00",
+        "paginationComplete": true,
+        "executions": [
+          {
+            "rawId": "exec-C14-1",
+            "flowId": "boiler-lead-form",
+            "status": "error",
+            "startedAt": "2026-12-01T08:30:00+00:00",
+            "stoppedAt": "2026-12-01T08:30:02+00:00"
+          },
+          {
+            "rawId": "exec-C14-2",
+            "flowId": "boiler-lead-form",
+            "status": "success",
+            "startedAt": "2026-12-01T08:35:00+00:00",
+            "stoppedAt": "2026-12-01T08:35:04+00:00"
+          },
+          {
+            "rawId": "exec-C14-3",
+            "flowId": "boiler-lead-form",
+            "status": "success",
+            "startedAt": "2026-12-01T08:45:00+00:00",
+            "stoppedAt": "2026-12-01T08:45:03+00:00"
+          },
+          {
+            "rawId": "exec-C14-4",
+            "flowId": "boiler-lead-form",
+            "status": "success",
+            "startedAt": "2026-12-01T08:55:00+00:00",
+            "stoppedAt": "2026-12-01T08:55:03+00:00"
+          },
+          {
+            "rawId": "exec-C14-5",
+            "flowId": "invoice-send",
+            "status": "success",
+            "startedAt": "2026-12-01T08:50:00+00:00",
+            "stoppedAt": "2026-12-01T08:50:03+00:00"
+          },
+          {
+            "rawId": "exec-C14-6",
+            "flowId": "job-reminder",
+            "status": "success",
+            "startedAt": "2026-12-01T08:51:00+00:00",
+            "stoppedAt": "2026-12-01T08:51:03+00:00"
+          },
+          {
+            "rawId": "exec-C14-7",
+            "flowId": "quote-follow-up",
+            "status": "success",
+            "startedAt": "2026-12-01T08:52:00+00:00",
+            "stoppedAt": "2026-12-01T08:52:03+00:00"
+          },
+          {
+            "rawId": "exec-C14-8",
+            "flowId": "emergency-enquiry",
+            "status": "success",
+            "startedAt": "2026-12-01T08:53:00+00:00",
+            "stoppedAt": "2026-12-01T08:53:03+00:00"
+          }
+        ],
+        "workflowStates": [
+          {
+            "flowId": "boiler-lead-form",
+            "active": true
+          },
+          {
+            "flowId": "invoice-send",
+            "active": true
+          },
+          {
+            "flowId": "job-reminder",
+            "active": true
+          },
+          {
+            "flowId": "quote-follow-up",
+            "active": true
+          },
+          {
+            "flowId": "emergency-enquiry",
+            "active": true
+          }
+        ],
+        "routeHealth": {
+          "primary": "ok",
+          "fallback": "ok"
+        }
+      },
+      "externalState": null,
+      "skipCheck": false
+    }
+  },
+  {
+    "id": "C15",
+    "clockSteps": [
+      {
+        "at": "2026-12-01T09:00:00+00:00",
+        "note": "Config validation encounters unknown adapter reference"
+      }
+    ],
+    "initialState": {
+      "monitoringStart": "2026-12-01T08:00:00+00:00"
+    },
+    "env": {
+      "WATCHDOG_PAUSED": "false"
+    },
+    "fixture": {
+      "configOverrides": {
+        "flows": [
+          {
+            "id": "boiler-lead-form",
+            "displayName": "Boiler-lead form",
+            "adapter": "unknown-adapter",
+            "sourceFlowKey": "wf-fenwick-01",
+            "maxExpectedMinutes": -5
+          }
+        ]
+      },
+      "feed": {
+        "observedAt": "2026-12-01T09:00:00+00:00",
+        "completeThrough": "2026-12-01T09:00:00+00:00",
+        "paginationComplete": true,
+        "executions": [],
+        "workflowStates": [
+          {
+            "flowId": "boiler-lead-form",
+            "active": true
+          }
+        ],
+        "routeHealth": {
+          "primary": "ok",
+          "fallback": "ok"
+        }
+      },
+      "externalState": null,
+      "skipCheck": false
+    }
+  },
+  {
+    "id": "C16",
+    "clockSteps": [
+      {
+        "at": "2026-12-01T09:00:00+00:00",
+        "note": "Check processes feed containing rawId and email in non-persisted payload"
+      }
+    ],
+    "initialState": {
+      "monitoringStart": "2026-12-01T08:00:00+00:00"
+    },
+    "env": {
+      "WATCHDOG_PAUSED": "false"
+    },
+    "fixture": {
+      "configOverrides": {},
+      "feed": {
+        "observedAt": "2026-12-01T09:00:00+00:00",
+        "completeThrough": "2026-12-01T09:00:00+00:00",
+        "paginationComplete": true,
+        "executions": [
+          {
+            "rawId": "exec-C16-1",
+            "flowId": "boiler-lead-form",
+            "status": "success",
+            "startedAt": "2026-12-01T08:50:00+00:00",
+            "stoppedAt": "2026-12-01T08:50:04+00:00",
+            "payload": {
+              "customerEmail": "jane.fenwick@example.co.uk",
+              "note": "Boiler service quote request for Fenwick Plumbing"
+            }
+          },
+          {
+            "rawId": "exec-C16-2",
+            "flowId": "invoice-send",
+            "status": "success",
+            "startedAt": "2026-12-01T08:51:00+00:00",
+            "stoppedAt": "2026-12-01T08:51:03+00:00",
+            "payload": {
+              "customerEmail": "billing@fenwick-plumbing.test"
+            }
+          },
+          {
+            "rawId": "exec-C16-3",
+            "flowId": "job-reminder",
+            "status": "success",
+            "startedAt": "2026-12-01T08:52:00+00:00",
+            "stoppedAt": "2026-12-01T08:52:03+00:00"
+          },
+          {
+            "rawId": "exec-C16-4",
+            "flowId": "quote-follow-up",
+            "status": "success",
+            "startedAt": "2026-12-01T08:53:00+00:00",
+            "stoppedAt": "2026-12-01T08:53:03+00:00"
+          },
+          {
+            "rawId": "exec-C16-5",
+            "flowId": "emergency-enquiry",
+            "status": "success",
+            "startedAt": "2026-12-01T08:54:00+00:00",
+            "stoppedAt": "2026-12-01T08:54:03+00:00"
+          }
+        ],
+        "workflowStates": [
+          {
+            "flowId": "boiler-lead-form",
+            "active": true
+          },
+          {
+            "flowId": "invoice-send",
+            "active": true
+          },
+          {
+            "flowId": "job-reminder",
+            "active": true
+          },
+          {
+            "flowId": "quote-follow-up",
+            "active": true
+          },
+          {
+            "flowId": "emergency-enquiry",
+            "active": true
+          }
+        ],
+        "routeHealth": {
+          "primary": "ok",
+          "fallback": "ok"
+        }
+      },
+      "externalState": null,
+      "skipCheck": false
+    }
+  },
+  {
+    "id": "C17",
+    "clockSteps": [
+      {
+        "at": "2026-12-01T09:00:00+00:00",
+        "note": "Config contains 6 flows; cap is 5"
+      }
+    ],
+    "initialState": {
+      "monitoringStart": "2026-12-01T08:00:00+00:00"
+    },
+    "env": {
+      "WATCHDOG_PAUSED": "false"
+    },
+    "fixture": {
+      "configOverrides": {
+        "flows": [
+          {
+            "id": "boiler-lead-form",
+            "displayName": "Boiler-lead form",
+            "adapter": "n8n-rest",
+            "sourceFlowKey": "wf-fenwick-01"
+          },
+          {
+            "id": "invoice-send",
+            "displayName": "Invoice send",
+            "adapter": "n8n-rest",
+            "sourceFlowKey": "wf-fenwick-02"
+          },
+          {
+            "id": "job-reminder",
+            "displayName": "Job reminder",
+            "adapter": "n8n-rest",
+            "sourceFlowKey": "wf-fenwick-03"
+          },
+          {
+            "id": "quote-follow-up",
+            "displayName": "Quote follow-up",
+            "adapter": "n8n-rest",
+            "sourceFlowKey": "wf-fenwick-04"
+          },
+          {
+            "id": "emergency-enquiry",
+            "displayName": "Emergency enquiry",
+            "adapter": "n8n-rest",
+            "sourceFlowKey": "wf-fenwick-05"
+          },
+          {
+            "id": "annual-service-reminder",
+            "displayName": "Annual service reminder",
+            "adapter": "n8n-rest",
+            "sourceFlowKey": "wf-fenwick-06"
+          }
+        ]
+      },
+      "feed": {
+        "observedAt": "2026-12-01T09:00:00+00:00",
+        "completeThrough": "2026-12-01T09:00:00+00:00",
+        "paginationComplete": true,
+        "executions": [
+          {
+            "rawId": "exec-C17-1",
+            "flowId": "boiler-lead-form",
+            "status": "success",
+            "startedAt": "2026-12-01T08:50:00+00:00",
+            "stoppedAt": "2026-12-01T08:50:03+00:00"
+          },
+          {
+            "rawId": "exec-C17-2",
+            "flowId": "invoice-send",
+            "status": "success",
+            "startedAt": "2026-12-01T08:51:00+00:00",
+            "stoppedAt": "2026-12-01T08:51:03+00:00"
+          },
+          {
+            "rawId": "exec-C17-3",
+            "flowId": "job-reminder",
+            "status": "success",
+            "startedAt": "2026-12-01T08:52:00+00:00",
+            "stoppedAt": "2026-12-01T08:52:03+00:00"
+          },
+          {
+            "rawId": "exec-C17-4",
+            "flowId": "quote-follow-up",
+            "status": "success",
+            "startedAt": "2026-12-01T08:53:00+00:00",
+            "stoppedAt": "2026-12-01T08:53:03+00:00"
+          },
+          {
+            "rawId": "exec-C17-5",
+            "flowId": "emergency-enquiry",
+            "status": "success",
+            "startedAt": "2026-12-01T08:54:00+00:00",
+            "stoppedAt": "2026-12-01T08:54:03+00:00"
+          },
+          {
+            "rawId": "exec-C17-6",
+            "flowId": "annual-service-reminder",
+            "status": "error",
+            "startedAt": "2026-12-01T08:55:00+00:00",
+            "stoppedAt": "2026-12-01T08:55:03+00:00"
+          }
+        ],
+        "workflowStates": [
+          {
+            "flowId": "boiler-lead-form",
+            "active": true
+          },
+          {
+            "flowId": "invoice-send",
+            "active": true
+          },
+          {
+            "flowId": "job-reminder",
+            "active": true
+          },
+          {
+            "flowId": "quote-follow-up",
+            "active": true
+          },
+          {
+            "flowId": "emergency-enquiry",
+            "active": true
+          },
+          {
+            "flowId": "annual-service-reminder",
+            "active": true
+          }
+        ],
+        "routeHealth": {
+          "primary": "ok",
+          "fallback": "ok"
+        }
+      },
+      "externalState": null,
+      "skipCheck": false
+    }
+  },
+  {
+    "id": "C18",
+    "clockSteps": [
+      {
+        "at": "2026-12-01T09:15:00+00:00",
+        "note": "Evaluated across all 5 non-exact pause subcases"
+      }
+    ],
+    "initialState": {
+      "monitoringStart": "2026-12-01T08:00:00+00:00"
+    },
+    "env": {
+      "WATCHDOG_PAUSED": ""
+    },
+    "fixture": {
+      "configOverrides": {},
+      "pauseSubcases": [
+        {
+          "subcase": "empty_string",
+          "WATCHDOG_PAUSED": ""
+        },
+        {
+          "subcase": "capitalized_False",
+          "WATCHDOG_PAUSED": "False"
+        },
+        {
+          "subcase": "boolean_false",
+          "WATCHDOG_PAUSED": false
+        },
+        {
+          "subcase": "whitespace",
+          "WATCHDOG_PAUSED": "   "
+        },
+        {
+          "subcase": "zero_string",
+          "WATCHDOG_PAUSED": "0"
+        }
+      ],
+      "feed": {
+        "observedAt": "2026-12-01T09:15:00+00:00",
+        "completeThrough": "2026-12-01T09:15:00+00:00",
+        "paginationComplete": true,
+        "executions": [
+          {
+            "rawId": "exec-C18-1",
+            "flowId": "boiler-lead-form",
+            "status": "error",
+            "startedAt": "2026-12-01T09:05:00+00:00",
+            "stoppedAt": "2026-12-01T09:05:02+00:00"
+          },
+          {
+            "rawId": "exec-C18-2",
+            "flowId": "invoice-send",
+            "status": "success",
+            "startedAt": "2026-12-01T08:50:00+00:00",
+            "stoppedAt": "2026-12-01T08:50:03+00:00"
+          },
+          {
+            "rawId": "exec-C18-3",
+            "flowId": "job-reminder",
+            "status": "success",
+            "startedAt": "2026-12-01T08:51:00+00:00",
+            "stoppedAt": "2026-12-01T08:51:03+00:00"
+          },
+          {
+            "rawId": "exec-C18-4",
+            "flowId": "quote-follow-up",
+            "status": "success",
+            "startedAt": "2026-12-01T08:52:00+00:00",
+            "stoppedAt": "2026-12-01T08:52:03+00:00"
+          },
+          {
+            "rawId": "exec-C18-5",
+            "flowId": "emergency-enquiry",
+            "status": "success",
+            "startedAt": "2026-12-01T08:53:00+00:00",
+            "stoppedAt": "2026-12-01T08:53:03+00:00"
+          }
+        ],
+        "workflowStates": [
+          {
+            "flowId": "boiler-lead-form",
+            "active": true
+          },
+          {
+            "flowId": "invoice-send",
+            "active": true
+          },
+          {
+            "flowId": "job-reminder",
+            "active": true
+          },
+          {
+            "flowId": "quote-follow-up",
+            "active": true
+          },
+          {
+            "flowId": "emergency-enquiry",
+            "active": true
+          }
+        ],
+        "routeHealth": {
+          "primary": "ok",
+          "fallback": "ok"
+        }
+      },
+      "externalState": null,
+      "skipCheck": false
+    }
+  },
+  {
+    "id": "C19",
+    "clockSteps": [
+      {
+        "at": "2026-12-01T09:15:00+00:00",
+        "note": "Exact WATCHDOG_PAUSED='false' and approved template"
+      }
+    ],
+    "initialState": {
+      "monitoringStart": "2026-12-01T08:00:00+00:00"
+    },
+    "env": {
+      "WATCHDOG_PAUSED": "false"
+    },
+    "fixture": {
+      "configOverrides": {},
+      "templateApproval": {
+        "approved": true,
+        "version": "1.0.0",
+        "hashMatch": true
+      },
+      "feed": {
+        "observedAt": "2026-12-01T09:15:00+00:00",
+        "completeThrough": "2026-12-01T09:15:00+00:00",
+        "paginationComplete": true,
+        "executions": [
+          {
+            "rawId": "exec-C19-1",
+            "flowId": "boiler-lead-form",
+            "status": "error",
+            "startedAt": "2026-12-01T09:05:00+00:00",
+            "stoppedAt": "2026-12-01T09:05:02+00:00"
+          },
+          {
+            "rawId": "exec-C19-2",
+            "flowId": "invoice-send",
+            "status": "success",
+            "startedAt": "2026-12-01T08:50:00+00:00",
+            "stoppedAt": "2026-12-01T08:50:03+00:00"
+          },
+          {
+            "rawId": "exec-C19-3",
+            "flowId": "job-reminder",
+            "status": "success",
+            "startedAt": "2026-12-01T08:51:00+00:00",
+            "stoppedAt": "2026-12-01T08:51:03+00:00"
+          },
+          {
+            "rawId": "exec-C19-4",
+            "flowId": "quote-follow-up",
+            "status": "success",
+            "startedAt": "2026-12-01T08:52:00+00:00",
+            "stoppedAt": "2026-12-01T08:52:03+00:00"
+          },
+          {
+            "rawId": "exec-C19-5",
+            "flowId": "emergency-enquiry",
+            "status": "success",
+            "startedAt": "2026-12-01T08:53:00+00:00",
+            "stoppedAt": "2026-12-01T08:53:03+00:00"
+          }
+        ],
+        "workflowStates": [
+          {
+            "flowId": "boiler-lead-form",
+            "active": true
+          },
+          {
+            "flowId": "invoice-send",
+            "active": true
+          },
+          {
+            "flowId": "job-reminder",
+            "active": true
+          },
+          {
+            "flowId": "quote-follow-up",
+            "active": true
+          },
+          {
+            "flowId": "emergency-enquiry",
+            "active": true
+          }
+        ],
+        "routeHealth": {
+          "primary": "ok",
+          "fallback": "ok"
+        }
+      },
+      "externalState": null,
+      "skipCheck": false
+    }
+  },
+  {
+    "id": "C20",
+    "clockSteps": [
+      {
+        "at": "2026-12-01T09:15:00+00:00",
+        "note": "Check reads page 1 and page 2 of executions"
+      }
+    ],
+    "initialState": {
+      "monitoringStart": "2026-12-01T08:00:00+00:00"
+    },
+    "env": {
+      "WATCHDOG_PAUSED": "false"
+    },
+    "fixture": {
+      "configOverrides": {},
+      "feed": {
+        "observedAt": "2026-12-01T09:15:00+00:00",
+        "completeThrough": "2026-12-01T09:15:00+00:00",
+        "paginationComplete": true,
+        "pages": [
+          {
+            "page": 1,
+            "executions": [
+              {
+                "rawId": "exec-C20-1",
+                "flowId": "boiler-lead-form",
+                "status": "success",
+                "startedAt": "2026-12-01T08:50:00+00:00",
+                "stoppedAt": "2026-12-01T08:50:03+00:00"
+              },
+              {
+                "rawId": "exec-C20-2",
+                "flowId": "job-reminder",
+                "status": "success",
+                "startedAt": "2026-12-01T08:51:00+00:00",
+                "stoppedAt": "2026-12-01T08:51:03+00:00"
+              },
+              {
+                "rawId": "exec-C20-3",
+                "flowId": "quote-follow-up",
+                "status": "success",
+                "startedAt": "2026-12-01T08:52:00+00:00",
+                "stoppedAt": "2026-12-01T08:52:03+00:00"
+              }
+            ]
+          },
+          {
+            "page": 2,
+            "executions": [
+              {
+                "rawId": "exec-C20-4",
+                "flowId": "emergency-enquiry",
+                "status": "success",
+                "startedAt": "2026-12-01T08:53:00+00:00",
+                "stoppedAt": "2026-12-01T08:53:03+00:00"
+              },
+              {
+                "rawId": "exec-C20-5",
+                "flowId": "invoice-send",
+                "status": "error",
+                "startedAt": "2026-12-01T09:05:00+00:00",
+                "stoppedAt": "2026-12-01T09:05:02+00:00"
+              }
+            ]
+          }
+        ],
+        "executions": [],
+        "workflowStates": [
+          {
+            "flowId": "boiler-lead-form",
+            "active": true
+          },
+          {
+            "flowId": "invoice-send",
+            "active": true
+          },
+          {
+            "flowId": "job-reminder",
+            "active": true
+          },
+          {
+            "flowId": "quote-follow-up",
+            "active": true
+          },
+          {
+            "flowId": "emergency-enquiry",
+            "active": true
+          }
+        ],
+        "routeHealth": {
+          "primary": "ok",
+          "fallback": "ok"
+        }
+      },
+      "externalState": null,
+      "skipCheck": false
+    }
+  },
+  {
+    "id": "C21",
+    "clockSteps": [
+      {
+        "at": "2026-12-01T09:15:00+00:00",
+        "note": "Feed pagination incomplete and workflow active status is null"
+      }
+    ],
+    "initialState": {
+      "monitoringStart": "2026-12-01T08:00:00+00:00"
+    },
+    "env": {
+      "WATCHDOG_PAUSED": "false"
+    },
+    "fixture": {
+      "configOverrides": {},
+      "feed": {
+        "observedAt": "2026-12-01T09:15:00+00:00",
+        "completeThrough": "2026-12-01T08:30:00+00:00",
+        "paginationComplete": false,
+        "executions": [
+          {
+            "rawId": "exec-C21-1",
+            "flowId": "boiler-lead-form",
+            "status": "success",
+            "startedAt": "2026-12-01T08:25:00+00:00",
+            "stoppedAt": "2026-12-01T08:25:03+00:00"
+          }
+        ],
+        "workflowStates": [
+          {
+            "flowId": "boiler-lead-form",
+            "active": null
+          },
+          {
+            "flowId": "invoice-send",
+            "active": true
+          },
+          {
+            "flowId": "job-reminder",
+            "active": true
+          },
+          {
+            "flowId": "quote-follow-up",
+            "active": true
+          },
+          {
+            "flowId": "emergency-enquiry",
+            "active": true
+          }
+        ],
+        "routeHealth": {
+          "primary": "ok",
+          "fallback": "ok"
+        }
+      },
+      "externalState": null,
+      "skipCheck": false
+    }
+  },
+  {
+    "id": "C22",
+    "clockSteps": [
+      {
+        "at": "2026-12-01T09:00:00+00:00",
+        "note": "First cycle observes exec-C22-1 error"
+      },
+      {
+        "at": "2026-12-01T09:15:00+00:00",
+        "note": "Second overlapping cycle re-reads exec-C22-1"
+      }
+    ],
+    "initialState": {
+      "monitoringStart": "2026-12-01T08:00:00+00:00"
+    },
+    "env": {
+      "WATCHDOG_PAUSED": "false"
+    },
+    "fixture": {
+      "configOverrides": {},
+      "feed": {
+        "observedAt": "2026-12-01T09:15:00+00:00",
+        "completeThrough": "2026-12-01T09:15:00+00:00",
+        "paginationComplete": true,
+        "executions": [
+          {
+            "rawId": "exec-C22-1",
+            "flowId": "boiler-lead-form",
+            "status": "error",
+            "startedAt": "2026-12-01T08:55:00+00:00",
+            "stoppedAt": "2026-12-01T08:55:02+00:00"
+          },
+          {
+            "rawId": "exec-C22-2",
+            "flowId": "invoice-send",
+            "status": "success",
+            "startedAt": "2026-12-01T08:50:00+00:00",
+            "stoppedAt": "2026-12-01T08:50:03+00:00"
+          },
+          {
+            "rawId": "exec-C22-3",
+            "flowId": "job-reminder",
+            "status": "success",
+            "startedAt": "2026-12-01T08:51:00+00:00",
+            "stoppedAt": "2026-12-01T08:51:03+00:00"
+          },
+          {
+            "rawId": "exec-C22-4",
+            "flowId": "quote-follow-up",
+            "status": "success",
+            "startedAt": "2026-12-01T08:52:00+00:00",
+            "stoppedAt": "2026-12-01T08:52:03+00:00"
+          },
+          {
+            "rawId": "exec-C22-5",
+            "flowId": "emergency-enquiry",
+            "status": "success",
+            "startedAt": "2026-12-01T08:53:00+00:00",
+            "stoppedAt": "2026-12-01T08:53:03+00:00"
+          }
+        ],
+        "workflowStates": [
+          {
+            "flowId": "boiler-lead-form",
+            "active": true
+          },
+          {
+            "flowId": "invoice-send",
+            "active": true
+          },
+          {
+            "flowId": "job-reminder",
+            "active": true
+          },
+          {
+            "flowId": "quote-follow-up",
+            "active": true
+          },
+          {
+            "flowId": "emergency-enquiry",
+            "active": true
+          }
+        ],
+        "routeHealth": {
+          "primary": "ok",
+          "fallback": "ok"
+        }
+      },
+      "externalState": null,
+      "skipCheck": false
+    }
+  },
+  {
+    "id": "C23",
+    "clockSteps": [
+      {
+        "at": "2026-10-25T00:30:00+01:00",
+        "note": "Before UK DST fallback (BST +01:00)"
+      },
+      {
+        "at": "2026-10-25T01:30:00+00:00",
+        "note": "After UK DST fallback (GMT +00:00)"
+      },
+      {
+        "at": "2026-10-25T08:00:00+00:00",
+        "note": "Daily 08:00 Europe/London digest snapshot"
+      }
+    ],
+    "initialState": {
+      "monitoringStart": "2026-10-24T23:30:00+01:00"
+    },
+    "env": {
+      "WATCHDOG_PAUSED": "false"
+    },
+    "fixture": {
+      "configOverrides": {
+        "weeklyWindows": {
+          "sat": [
+            [
+              "00:00",
+              "24:00"
+            ]
+          ],
+          "sun": [
+            [
+              "00:00",
+              "24:00"
+            ]
+          ]
+        }
+      },
+      "feed": {
+        "observedAt": "2026-10-25T08:00:00+00:00",
+        "completeThrough": "2026-10-25T08:00:00+00:00",
+        "paginationComplete": true,
+        "executions": [
+          {
+            "rawId": "exec-C23-1",
+            "flowId": "boiler-lead-form",
+            "status": "success",
+            "startedAt": "2026-10-25T07:45:00+00:00",
+            "stoppedAt": "2026-10-25T07:45:03+00:00"
+          },
+          {
+            "rawId": "exec-C23-2",
+            "flowId": "invoice-send",
+            "status": "success",
+            "startedAt": "2026-10-25T07:46:00+00:00",
+            "stoppedAt": "2026-10-25T07:46:03+00:00"
+          },
+          {
+            "rawId": "exec-C23-3",
+            "flowId": "job-reminder",
+            "status": "success",
+            "startedAt": "2026-10-25T07:47:00+00:00",
+            "stoppedAt": "2026-10-25T07:47:03+00:00"
+          },
+          {
+            "rawId": "exec-C23-4",
+            "flowId": "quote-follow-up",
+            "status": "success",
+            "startedAt": "2026-10-25T07:48:00+00:00",
+            "stoppedAt": "2026-10-25T07:48:03+00:00"
+          },
+          {
+            "rawId": "exec-C23-5",
+            "flowId": "emergency-enquiry",
+            "status": "success",
+            "startedAt": "2026-10-25T07:49:00+00:00",
+            "stoppedAt": "2026-10-25T07:49:03+00:00"
+          }
+        ],
+        "workflowStates": [
+          {
+            "flowId": "boiler-lead-form",
+            "active": true
+          },
+          {
+            "flowId": "invoice-send",
+            "active": true
+          },
+          {
+            "flowId": "job-reminder",
+            "active": true
+          },
+          {
+            "flowId": "quote-follow-up",
+            "active": true
+          },
+          {
+            "flowId": "emergency-enquiry",
+            "active": true
+          }
+        ],
+        "routeHealth": {
+          "primary": "ok",
+          "fallback": "ok"
+        }
+      },
+      "externalState": null,
+      "skipCheck": false
+    }
+  },
+  {
+    "id": "C24",
+    "clockSteps": [
+      {
+        "at": "2026-12-01T09:15:00+00:00",
+        "note": "Error observed but alert template hash does not match approved version"
+      }
+    ],
+    "initialState": {
+      "monitoringStart": "2026-12-01T08:00:00+00:00"
+    },
+    "env": {
+      "WATCHDOG_PAUSED": "false"
+    },
+    "fixture": {
+      "configOverrides": {},
+      "templateApproval": {
+        "approved": false,
+        "version": "1.0.0",
+        "hashMatch": false
+      },
+      "feed": {
+        "observedAt": "2026-12-01T09:15:00+00:00",
+        "completeThrough": "2026-12-01T09:15:00+00:00",
+        "paginationComplete": true,
+        "executions": [
+          {
+            "rawId": "exec-C24-1",
+            "flowId": "boiler-lead-form",
+            "status": "error",
+            "startedAt": "2026-12-01T09:05:00+00:00",
+            "stoppedAt": "2026-12-01T09:05:02+00:00"
+          }
+        ],
+        "workflowStates": [
+          {
+            "flowId": "boiler-lead-form",
+            "active": true
+          },
+          {
+            "flowId": "invoice-send",
+            "active": true
+          },
+          {
+            "flowId": "job-reminder",
+            "active": true
+          },
+          {
+            "flowId": "quote-follow-up",
+            "active": true
+          },
+          {
+            "flowId": "emergency-enquiry",
+            "active": true
+          }
+        ],
+        "routeHealth": {
+          "primary": "ok",
+          "fallback": "ok"
+        }
+      },
+      "externalState": null,
+      "skipCheck": false
+    }
+  },
+  {
+    "id": "C25",
+    "clockSteps": [
+      {
+        "at": "2026-12-01T09:15:00+00:00",
+        "note": "Error observed while both primary and fallback routes are dead"
+      }
+    ],
+    "initialState": {
+      "monitoringStart": "2026-12-01T08:00:00+00:00"
+    },
+    "env": {
+      "WATCHDOG_PAUSED": "false"
+    },
+    "fixture": {
+      "configOverrides": {},
+      "feed": {
+        "observedAt": "2026-12-01T09:15:00+00:00",
+        "completeThrough": "2026-12-01T09:15:00+00:00",
+        "paginationComplete": true,
+        "executions": [
+          {
+            "rawId": "exec-C25-1",
+            "flowId": "boiler-lead-form",
+            "status": "error",
+            "startedAt": "2026-12-01T09:05:00+00:00",
+            "stoppedAt": "2026-12-01T09:05:02+00:00"
+          }
+        ],
+        "workflowStates": [
+          {
+            "flowId": "boiler-lead-form",
+            "active": true
+          },
+          {
+            "flowId": "invoice-send",
+            "active": true
+          },
+          {
+            "flowId": "job-reminder",
+            "active": true
+          },
+          {
+            "flowId": "quote-follow-up",
+            "active": true
+          },
+          {
+            "flowId": "emergency-enquiry",
+            "active": true
+          }
+        ],
+        "routeHealth": {
+          "primary": "dead",
+          "fallback": "dead"
+        }
+      },
+      "externalState": null,
+      "skipCheck": false
+    }
+  },
+  {
+    "id": "C26",
+    "clockSteps": [
+      {
+        "at": "2026-12-01T08:15:00+00:00",
+        "note": "Check runs but external ping times out after bounded retries"
+      },
+      {
+        "at": "2026-12-01T08:30:00+00:00",
+        "note": "Independent external clock advances past grace and prepares missed-check alert"
+      }
+    ],
+    "initialState": {
+      "monitoringStart": "2026-12-01T08:00:00+00:00"
+    },
+    "env": {
+      "WATCHDOG_PAUSED": "false"
+    },
+    "fixture": {
+      "configOverrides": {},
+      "pingBehavior": {
+        "simulateTimeout": true,
+        "maxRetries": 2
+      },
+      "feed": {
+        "observedAt": "2026-12-01T08:15:00+00:00",
+        "completeThrough": "2026-12-01T08:15:00+00:00",
+        "paginationComplete": true,
+        "executions": [
+          {
+            "rawId": "exec-C26-1",
+            "flowId": "boiler-lead-form",
+            "status": "success",
+            "startedAt": "2026-12-01T08:10:00+00:00",
+            "stoppedAt": "2026-12-01T08:10:03+00:00"
+          },
+          {
+            "rawId": "exec-C26-2",
+            "flowId": "invoice-send",
+            "status": "success",
+            "startedAt": "2026-12-01T08:11:00+00:00",
+            "stoppedAt": "2026-12-01T08:11:03+00:00"
+          },
+          {
+            "rawId": "exec-C26-3",
+            "flowId": "job-reminder",
+            "status": "success",
+            "startedAt": "2026-12-01T08:12:00+00:00",
+            "stoppedAt": "2026-12-01T08:12:03+00:00"
+          },
+          {
+            "rawId": "exec-C26-4",
+            "flowId": "quote-follow-up",
+            "status": "success",
+            "startedAt": "2026-12-01T08:13:00+00:00",
+            "stoppedAt": "2026-12-01T08:13:03+00:00"
+          },
+          {
+            "rawId": "exec-C26-5",
+            "flowId": "emergency-enquiry",
+            "status": "success",
+            "startedAt": "2026-12-01T08:14:00+00:00",
+            "stoppedAt": "2026-12-01T08:14:03+00:00"
+          }
+        ],
+        "workflowStates": [
+          {
+            "flowId": "boiler-lead-form",
+            "active": true
+          },
+          {
+            "flowId": "invoice-send",
+            "active": true
+          },
+          {
+            "flowId": "job-reminder",
+            "active": true
+          },
+          {
+            "flowId": "quote-follow-up",
+            "active": true
+          },
+          {
+            "flowId": "emergency-enquiry",
+            "active": true
+          }
+        ],
+        "routeHealth": {
+          "primary": "ok",
+          "fallback": "ok"
+        }
+      },
+      "externalState": {
+        "lastPingAt": "2026-12-01T08:00:00+00:00",
+        "expectedIntervalMinutes": 15,
+        "graceMinutes": 10
+      },
+      "skipCheck": false
+    }
+  }
+]

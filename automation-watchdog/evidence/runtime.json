@@ -1,0 +1,223 @@
+{
+  "unit": "watchdog check cycles",
+  "measuredAt": "2026-12-01T15:38:59.096Z",
+  "node": "v24.22.1",
+  "platform": "linux",
+  "arch": "x64",
+  "cpu": "Intel(R) Xeon(R) Processor",
+  "samples": 28,
+  "meanMs": 2.3767877500000005,
+  "p95Ms": 4.9268730000000005,
+  "modelCostGbp": 0,
+  "apiCostGbp": 0,
+  "hosting": {
+    "computeGbpPerHour": 0.02,
+    "fixedMonthlyGbp": 5,
+    "monthlyCycles": 2976,
+    "month": "December 2026",
+    "description": "Illustrative hosting allocation, not a supplier quote: £0.02 per compute hour plus £5 fixed per month; independent monitor included in assumed fixed allocation."
+  },
+  "variableGbpPerCycle": 1.3204376388888891e-8,
+  "allocatedGbpPerCycle": 0.0016801207312581094,
+  "monthlyEstimateGbp": 5.000039296224133,
+  "rangeFloorGbp": 5,
+  "rangeCeilingGbp": 7.000055014713786,
+  "cycles": [
+    {
+      "case": "C01",
+      "cycle": 1,
+      "durationMs": 17.461469,
+      "modelCostGbp": 0,
+      "apiCostGbp": 0
+    },
+    {
+      "case": "C02",
+      "cycle": 1,
+      "durationMs": 2.2347520000000003,
+      "modelCostGbp": 0,
+      "apiCostGbp": 0
+    },
+    {
+      "case": "C03",
+      "cycle": 1,
+      "durationMs": 2.910235,
+      "modelCostGbp": 0,
+      "apiCostGbp": 0
+    },
+    {
+      "case": "C04",
+      "cycle": 1,
+      "durationMs": 4.9268730000000005,
+      "modelCostGbp": 0,
+      "apiCostGbp": 0
+    },
+    {
+      "case": "C05",
+      "cycle": 1,
+      "durationMs": 3.7343549999999937,
+      "modelCostGbp": 0,
+      "apiCostGbp": 0
+    },
+    {
+      "case": "C06",
+      "cycle": 1,
+      "durationMs": 2.4058840000000004,
+      "modelCostGbp": 0,
+      "apiCostGbp": 0
+    },
+    {
+      "case": "C07",
+      "cycle": 1,
+      "durationMs": 1.2051510000000007,
+      "modelCostGbp": 0,
+      "apiCostGbp": 0
+    },
+    {
+      "case": "C10",
+      "cycle": 1,
+      "durationMs": 1.9067850000000135,
+      "modelCostGbp": 0,
+      "apiCostGbp": 0
+    },
+    {
+      "case": "C11",
+      "cycle": 1,
+      "durationMs": 1.956750999999997,
+      "modelCostGbp": 0,
+      "apiCostGbp": 0
+    },
+    {
+      "case": "C12",
+      "cycle": 1,
+      "durationMs": 1.7288970000000035,
+      "modelCostGbp": 0,
+      "apiCostGbp": 0
+    },
+    {
+      "case": "C13",
+      "cycle": 1,
+      "durationMs": 0.9423290000000009,
+      "modelCostGbp": 0,
+      "apiCostGbp": 0
+    },
+    {
+      "case": "C13",
+      "cycle": 2,
+      "durationMs": 1.4973480000000023,
+      "modelCostGbp": 0,
+      "apiCostGbp": 0
+    },
+    {
+      "case": "C14",
+      "cycle": 1,
+      "durationMs": 1.6834339999999912,
+      "modelCostGbp": 0,
+      "apiCostGbp": 0
+    },
+    {
+      "case": "C15",
+      "cycle": 1,
+      "durationMs": 0.3751630000000006,
+      "modelCostGbp": 0,
+      "apiCostGbp": 0
+    },
+    {
+      "case": "C16",
+      "cycle": 1,
+      "durationMs": 1.1970850000000013,
+      "modelCostGbp": 0,
+      "apiCostGbp": 0
+    },
+    {
+      "case": "C17",
+      "cycle": 1,
+      "durationMs": 1.1534210000000087,
+      "modelCostGbp": 0,
+      "apiCostGbp": 0
+    },
+    {
+      "case": "C18",
+      "cycle": 1,
+      "durationMs": 1.5677709999999934,
+      "modelCostGbp": 0,
+      "apiCostGbp": 0
+    },
+    {
+      "case": "C19",
+      "cycle": 1,
+      "durationMs": 1.498831999999993,
+      "modelCostGbp": 0,
+      "apiCostGbp": 0
+    },
+    {
+      "case": "C20",
+      "cycle": 1,
+      "durationMs": 1.6728259999999864,
+      "modelCostGbp": 0,
+      "apiCostGbp": 0
+    },
+    {
+      "case": "C21",
+      "cycle": 1,
+      "durationMs": 0.8500939999999844,
+      "modelCostGbp": 0,
+      "apiCostGbp": 0
+    },
+    {
+      "case": "C22",
+      "cycle": 1,
+      "durationMs": 0.9378250000000037,
+      "modelCostGbp": 0,
+      "apiCostGbp": 0
+    },
+    {
+      "case": "C22",
+      "cycle": 2,
+      "durationMs": 1.6057549999999878,
+      "modelCostGbp": 0,
+      "apiCostGbp": 0
+    },
+    {
+      "case": "C23",
+      "cycle": 1,
+      "durationMs": 0.896884,
+      "modelCostGbp": 0,
+      "apiCostGbp": 0
+    },
+    {
+      "case": "C23",
+      "cycle": 2,
+      "durationMs": 0.6225949999999898,
+      "modelCostGbp": 0,
+      "apiCostGbp": 0
+    },
+    {
+      "case": "C23",
+      "cycle": 3,
+      "durationMs": 1.2842150000000174,
+      "modelCostGbp": 0,
+      "apiCostGbp": 0
+    },
+    {
+      "case": "C24",
+      "cycle": 1,
+      "durationMs": 3.8318399999999997,
+      "modelCostGbp": 0,
+      "apiCostGbp": 0
+    },
+    {
+      "case": "C25",
+      "cycle": 1,
+      "durationMs": 3.2369420000000275,
+      "modelCostGbp": 0,
+      "apiCostGbp": 0
+    },
+    {
+      "case": "C26",
+      "cycle": 1,
+      "durationMs": 1.2245460000000037,
+      "modelCostGbp": 0,
+      "apiCostGbp": 0
+    }
+  ]
+}

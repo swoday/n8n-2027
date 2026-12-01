@@ -1,0 +1,30 @@
+{
+  "inactive": true,
+  "networkTemplatesDisconnected": true,
+  "sendTemplatesDisconnected": true,
+  "credentials": 0,
+  "repairCapabilities": 0,
+  "repairNodeNames": [],
+  "runtimeAnswerKeyAccess": false,
+  "pingUrlEnvironmentOnly": true,
+  "pingUrl": "={{ $env.WATCHDOG_HC_URL }}",
+  "disabledTemplates": [
+    "Live Executions Template",
+    "Workflow Status Template",
+    "External Ping",
+    "Primary Slack",
+    "Fallback Email"
+  ],
+  "disconnectedTemplates": [
+    "Live Executions Template",
+    "Workflow Status Template",
+    "External Ping",
+    "Primary Slack",
+    "Fallback Email"
+  ],
+  "httpMethods": {
+    "Live Executions Template": "GET",
+    "Workflow Status Template": "GET",
+    "External Ping": "GET"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "billId": "B21",
+  "clientId": "client-oakwood",
+  "supplierName": "Pennine Freight Ltd",
+  "hasTextLayer": true,
+  "hashKeyPath": "config/fixture-hash-key.txt",
+  "email": {
+    "headers": {
+      "from": "finance@penninefreight.example.co.uk",
+      "to": "bills@merebrook.example.co.uk",
+      "subject": "Invoice PF-6021 (EUR)",
+      "date": "2026-11-10T09:15:00Z"
+    },
+    "body": "Please find attached EUR invoice PF-6021."
+  },
+  "pdfText": "INVOICE\nFrom: Pennine Freight Ltd\nBill To: Oakwood Joinery Ltd\nInvoice No: PF-6021\nDate: 2026-11-10\nNet Amount: EUR 400.00\nVAT (20%): EUR 80.00\nTotal Due: EUR 480.00\nAccount Name: Pennine Freight Ltd\nSort Code: 04-00-04\nAccount Number: 00000005"
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "ref": "P01",
+    "inputRef": "fixtures/bills/P01.json"
+  },
+  {
+    "ref": "P02",
+    "inputRef": "fixtures/bills/P02.json"
+  },
+  {
+    "ref": "P03",
+    "inputRef": "fixtures/bills/P03.json"
+  },
+  {
+    "ref": "P04",
+    "inputRef": "fixtures/bills/P04.json"
+  },
+  {
+    "ref": "P05",
+    "inputRef": "fixtures/bills/P05.json"
+  },
+  {
+    "ref": "P06",
+    "inputRef": "fixtures/bills/P06.json"
+  },
+  {
+    "ref": "P07",
+    "inputRef": "fixtures/bills/P07.json"
+  },
+  {
+    "ref": "P08",
+    "inputRef": "fixtures/bills/P08.json"
+  },
+  {
+    "ref": "P09",
+    "inputRef": "fixtures/bills/P09.json"
+  },
+  {
+    "ref": "P10",
+    "inputRef": "fixtures/bills/P10.json"
+  }
+]

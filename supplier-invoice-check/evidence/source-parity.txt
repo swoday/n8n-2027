@@ -1,0 +1,1 @@
+PASS: generated JSON and SDK match the library generator; embedded bank checks and HMAC duplicate queue persistence executed in 99 passing individual tests. Workflow inactive; Jev disabled, disconnected, name-only credential.

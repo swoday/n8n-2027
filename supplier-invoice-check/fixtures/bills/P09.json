@@ -1,0 +1,17 @@
+{
+  "billId": "P09",
+  "clientId": "client-oakwood",
+  "supplierName": "Pennine Freight Ltd",
+  "hasTextLayer": false,
+  "hashKeyPath": "config/fixture-hash-key.txt",
+  "email": {
+    "headers": {
+      "from": "finance@penninefreight.example.co.uk",
+      "to": "bills@merebrook.example.co.uk",
+      "subject": "Photo bill PF-P09",
+      "date": "2026-11-10T09:15:00Z"
+    },
+    "body": "Photo of invoice PF-P09."
+  },
+  "pdfText": "INVOICE\nFrom: Pennine Freight Ltd\nBill To: Oakwood Joinery Ltd\nInvoice No: PF-P09\nDate: 2026-11-10\nNet Amount: £300.00\nVAT (20%): £60.00\nAccount Name: Pennine Freight Ltd\nSort Code: 04-00-04\nAccount Number: 00000005"
+}

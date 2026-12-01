@@ -1,0 +1,17 @@
+{
+  "billId": "B30",
+  "clientId": "client-thistle",
+  "supplierName": "Kestrel Hosting Ltd",
+  "hasTextLayer": true,
+  "hashKeyPath": "config/fixture-hash-key.txt",
+  "email": {
+    "headers": {
+      "from": "billing@kestrelhosting.test",
+      "to": "bills@merebrook.example.co.uk",
+      "subject": "Invoice KH-7030",
+      "date": "2026-11-10T09:15:00Z"
+    },
+    "body": "Attached zero-rated invoice KH-7030 for Thistle Tech Services Ltd."
+  },
+  "pdfText": "INVOICE\nFrom: Kestrel Hosting Ltd\nBill To: Thistle Tech Services Ltd\nInvoice No: KH-7030\nDate: 2026-11-10\nNet Amount: £120.00\nVAT (0%): £0.00\nTotal Due: £120.00\nAccount Name: Kestrel Hosting Ltd\nIBAN: GB00 TEST 0000 0000 0000 30"
+}

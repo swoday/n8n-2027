@@ -1,0 +1,17 @@
+{
+  "billId": "P04",
+  "clientId": "client-oakwood",
+  "supplierName": "Pennine Freight Ltd",
+  "hasTextLayer": false,
+  "hashKeyPath": "config/fixture-hash-key.txt",
+  "email": {
+    "headers": {
+      "from": "finance@penninefreight.example.co.uk",
+      "to": "bills@merebrook.example.co.uk",
+      "subject": "Photo bill PF-P04",
+      "date": "2026-11-10T09:15:00Z"
+    },
+    "body": "Rotated scan of invoice PF-P04."
+  },
+  "pdfText": "PF-6024 Invoice No:\nPennine Freight Ltd\n£200.00 Net Amount:\n£40.00 VAT (20%):\n£240.00 Total Due:\n2026-11-10 Date:\n04-00-04 Sort Code:\n00000005 Account Number:"
+}
