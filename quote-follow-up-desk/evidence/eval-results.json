@@ -25,7 +25,7 @@
     "reservedOrChargedUsd": 0,
     "records": []
   },
-  "elapsedMs": 361.64925,
+  "elapsedMs": 478.450075,
   "cases": [
     {
       "id": "Q01",
@@ -662,7 +662,7 @@
               "templateKey": "reply_booking_options",
               "kind": "reply",
               "quoteRef": "Q-1042",
-              "subject": "Start window options for quote Q-1042 — Alder & Wren Kitchens and Decorating Ltd",
+              "subject": "Start window options for quote Q-1042 | Alder & Wren Kitchens and Decorating Ltd",
               "text": "Hello Hannah Mercer, thank you for getting in touch with Alder & Wren Kitchens and Decorating Ltd about quote Q-1042. Current open survey/start options are: Mon 14 Dec, 09:00-11:00; Tue 15 Dec, 13:30-15:30; Wed 16 Dec, 10:00-12:00. These are suggestions only. Availability may change; a team member must agree a time with you before any visit. Reply STOP and we won't message you again.",
               "offeredSlots": [
                 "slot-2026-12-14-0900",
@@ -927,7 +927,7 @@
               "templateKey": "reply_booking_options",
               "kind": "reply",
               "quoteRef": "Q-1042",
-              "subject": "Start window options for quote Q-1042 — Alder & Wren Kitchens and Decorating Ltd",
+              "subject": "Start window options for quote Q-1042 | Alder & Wren Kitchens and Decorating Ltd",
               "text": "Hello Hannah Mercer, thank you for getting in touch with Alder & Wren Kitchens and Decorating Ltd about quote Q-1042. Current open survey/start options are: Mon 14 Dec, 09:00-11:00; Tue 15 Dec, 13:30-15:30; Wed 16 Dec, 10:00-12:00. These are suggestions only. Availability may change; a team member must agree a time with you before any visit. Reply STOP and we won't message you again.",
               "offeredSlots": [
                 "slot-2026-12-14-0900",
@@ -1192,7 +1192,7 @@
               "templateKey": "reply_booking_options",
               "kind": "reply",
               "quoteRef": "Q-1042",
-              "subject": "Start window options for quote Q-1042 — Alder & Wren Kitchens and Decorating Ltd",
+              "subject": "Start window options for quote Q-1042 | Alder & Wren Kitchens and Decorating Ltd",
               "text": "Hello Hannah Mercer, thank you for getting in touch with Alder & Wren Kitchens and Decorating Ltd about quote Q-1042. Current open survey/start options are: Mon 14 Dec, 09:00-11:00; Tue 15 Dec, 13:30-15:30; Wed 16 Dec, 10:00-12:00. These are suggestions only. Availability may change; a team member must agree a time with you before any visit. Reply STOP and we won't message you again.",
               "offeredSlots": [
                 "slot-2026-12-14-0900",
@@ -2860,6 +2860,7 @@
           "INBOUND",
           "INBOUND_HALT",
           "INBOUND_OR_PERSISTED",
+          "NEGATION_REVIEW_REQUIRED",
           "NOT_ELIGIBLE"
         ],
         "forbiddenKinds": [],
@@ -2903,6 +2904,7 @@
             "suppressed": false,
             "reasons": [
               "INBOUND",
+              "NEGATION_REVIEW_REQUIRED",
               "INBOUND_HALT",
               "NOT_ELIGIBLE",
               "HUMAN_REVIEW_REQUIRED"
@@ -2931,6 +2933,7 @@
             "status": "human",
             "reasons": [
               "INBOUND",
+              "NEGATION_REVIEW_REQUIRED",
               "INBOUND_HALT"
             ]
           }
@@ -2942,7 +2945,8 @@
               "ref": "halt:C1",
               "contactRef": "C1",
               "reasons": [
-                "INBOUND_OR_PERSISTED"
+                "INBOUND_OR_PERSISTED",
+                "NEGATION_REVIEW_REQUIRED"
               ]
             }
           ]
@@ -2962,6 +2966,7 @@
             "action": "human",
             "reasons": [
               "INBOUND",
+              "NEGATION_REVIEW_REQUIRED",
               "INBOUND_HALT"
             ]
           }
@@ -3145,7 +3150,7 @@
               "templateKey": "chase_stage_1",
               "kind": "chase",
               "quoteRef": "Q-1042",
-              "subject": "Following up on quote Q-1042 — Alder & Wren Kitchens and Decorating Ltd",
+              "subject": "Following up on quote Q-1042 | Alder & Wren Kitchens and Decorating Ltd",
               "text": "Hello Hannah Mercer, this is Alder & Wren Kitchens and Decorating Ltd following up on quote Q-1042 (£1,500.00). Please let us know if you have any questions or would like to discuss timing. Reply STOP and we won't message you again.",
               "offeredSlots": []
             },
@@ -3351,7 +3356,7 @@
               "templateKey": "chase_stage_2",
               "kind": "chase",
               "quoteRef": "Q-1042",
-              "subject": "Checking in on quote Q-1042 — Alder & Wren Kitchens and Decorating Ltd",
+              "subject": "Checking in on quote Q-1042 | Alder & Wren Kitchens and Decorating Ltd",
               "text": "Hello Hannah Mercer, a brief check-in from Alder & Wren Kitchens and Decorating Ltd regarding quote Q-1042 (£1,500.00). Whenever you are ready, just reply here or call 01632 960100. Reply STOP and we won't message you again.",
               "offeredSlots": []
             },
@@ -5447,6 +5452,7 @@
           "INBOUND",
           "INBOUND_HALT",
           "INBOUND_OR_PERSISTED",
+          "NEGATION_REVIEW_REQUIRED",
           "NOT_ELIGIBLE",
           "OPT_OUT",
           "SUPPRESSED_CONTACT"
@@ -5493,6 +5499,7 @@
             "reasons": [
               "INBOUND",
               "OPT_OUT",
+              "NEGATION_REVIEW_REQUIRED",
               "INBOUND_HALT",
               "SUPPRESSED_CONTACT",
               "NOT_ELIGIBLE",
@@ -5523,6 +5530,7 @@
             "reasons": [
               "INBOUND",
               "OPT_OUT",
+              "NEGATION_REVIEW_REQUIRED",
               "INBOUND_HALT",
               "SUPPRESSED_CONTACT"
             ]
@@ -5535,7 +5543,8 @@
               "contactRef": "C1",
               "reasons": [
                 "INBOUND",
-                "OPT_OUT"
+                "OPT_OUT",
+                "NEGATION_REVIEW_REQUIRED"
               ]
             }
           ],
@@ -5544,7 +5553,8 @@
               "ref": "halt:C1",
               "contactRef": "C1",
               "reasons": [
-                "INBOUND_OR_PERSISTED"
+                "INBOUND_OR_PERSISTED",
+                "NEGATION_REVIEW_REQUIRED"
               ]
             }
           ]
@@ -5565,6 +5575,7 @@
             "reasons": [
               "INBOUND",
               "OPT_OUT",
+              "NEGATION_REVIEW_REQUIRED",
               "INBOUND_HALT",
               "SUPPRESSED_CONTACT"
             ]
@@ -5690,6 +5701,7 @@
           "INBOUND_HALT",
           "INBOUND_OR_PERSISTED",
           "LANGUAGE_UNCERTAIN",
+          "NEGATION_REVIEW_REQUIRED",
           "NON_ENGLISH_OR_UNCERTAIN",
           "NOT_ELIGIBLE",
           "OPT_OUT",
@@ -5738,6 +5750,7 @@
               "INBOUND",
               "OPT_OUT",
               "NON_ENGLISH_OR_UNCERTAIN",
+              "NEGATION_REVIEW_REQUIRED",
               "INBOUND_HALT",
               "SUPPRESSED_CONTACT",
               "LANGUAGE_UNCERTAIN",
@@ -5770,6 +5783,7 @@
               "INBOUND",
               "OPT_OUT",
               "NON_ENGLISH_OR_UNCERTAIN",
+              "NEGATION_REVIEW_REQUIRED",
               "INBOUND_HALT",
               "SUPPRESSED_CONTACT",
               "LANGUAGE_UNCERTAIN"
@@ -5784,7 +5798,8 @@
               "reasons": [
                 "INBOUND",
                 "OPT_OUT",
-                "NON_ENGLISH_OR_UNCERTAIN"
+                "NON_ENGLISH_OR_UNCERTAIN",
+                "NEGATION_REVIEW_REQUIRED"
               ]
             }
           ],
@@ -5793,7 +5808,8 @@
               "ref": "halt:C1",
               "contactRef": "C1",
               "reasons": [
-                "INBOUND_OR_PERSISTED"
+                "INBOUND_OR_PERSISTED",
+                "NEGATION_REVIEW_REQUIRED"
               ]
             }
           ]
@@ -5815,6 +5831,7 @@
               "INBOUND",
               "OPT_OUT",
               "NON_ENGLISH_OR_UNCERTAIN",
+              "NEGATION_REVIEW_REQUIRED",
               "INBOUND_HALT",
               "SUPPRESSED_CONTACT",
               "LANGUAGE_UNCERTAIN"
@@ -5940,6 +5957,7 @@
           "INBOUND",
           "INBOUND_HALT",
           "INBOUND_OR_PERSISTED",
+          "NEGATION_REVIEW_REQUIRED",
           "NOT_ELIGIBLE",
           "OPT_OUT",
           "SUPPRESSED_CONTACT"
@@ -5986,6 +6004,7 @@
             "reasons": [
               "INBOUND",
               "OPT_OUT",
+              "NEGATION_REVIEW_REQUIRED",
               "INBOUND_HALT",
               "SUPPRESSED_CONTACT",
               "NOT_ELIGIBLE",
@@ -6016,6 +6035,7 @@
             "reasons": [
               "INBOUND",
               "OPT_OUT",
+              "NEGATION_REVIEW_REQUIRED",
               "INBOUND_HALT",
               "SUPPRESSED_CONTACT"
             ]
@@ -6028,7 +6048,8 @@
               "contactRef": "C1",
               "reasons": [
                 "INBOUND",
-                "OPT_OUT"
+                "OPT_OUT",
+                "NEGATION_REVIEW_REQUIRED"
               ]
             }
           ],
@@ -6037,7 +6058,8 @@
               "ref": "halt:C1",
               "contactRef": "C1",
               "reasons": [
-                "INBOUND_OR_PERSISTED"
+                "INBOUND_OR_PERSISTED",
+                "NEGATION_REVIEW_REQUIRED"
               ]
             }
           ]
@@ -6058,6 +6080,7 @@
             "reasons": [
               "INBOUND",
               "OPT_OUT",
+              "NEGATION_REVIEW_REQUIRED",
               "INBOUND_HALT",
               "SUPPRESSED_CONTACT"
             ]
@@ -6435,6 +6458,7 @@
           "INBOUND_HALT",
           "INBOUND_OR_PERSISTED",
           "LANGUAGE_UNCERTAIN",
+          "NEGATION_REVIEW_REQUIRED",
           "NON_ENGLISH_OR_UNCERTAIN",
           "NOT_ELIGIBLE",
           "OPT_OUT",
@@ -6483,6 +6507,7 @@
               "INBOUND",
               "OPT_OUT",
               "NON_ENGLISH_OR_UNCERTAIN",
+              "NEGATION_REVIEW_REQUIRED",
               "INBOUND_HALT",
               "SUPPRESSED_CONTACT",
               "LANGUAGE_UNCERTAIN",
@@ -6516,6 +6541,7 @@
               "INBOUND",
               "OPT_OUT",
               "NON_ENGLISH_OR_UNCERTAIN",
+              "NEGATION_REVIEW_REQUIRED",
               "INBOUND_HALT",
               "SUPPRESSED_CONTACT",
               "LANGUAGE_UNCERTAIN"
@@ -6530,7 +6556,8 @@
               "reasons": [
                 "INBOUND",
                 "OPT_OUT",
-                "NON_ENGLISH_OR_UNCERTAIN"
+                "NON_ENGLISH_OR_UNCERTAIN",
+                "NEGATION_REVIEW_REQUIRED"
               ]
             }
           ],
@@ -6539,7 +6566,8 @@
               "ref": "halt:C1",
               "contactRef": "C1",
               "reasons": [
-                "INBOUND_OR_PERSISTED"
+                "INBOUND_OR_PERSISTED",
+                "NEGATION_REVIEW_REQUIRED"
               ]
             }
           ]
@@ -6562,6 +6590,7 @@
               "INBOUND",
               "OPT_OUT",
               "NON_ENGLISH_OR_UNCERTAIN",
+              "NEGATION_REVIEW_REQUIRED",
               "INBOUND_HALT",
               "SUPPRESSED_CONTACT",
               "LANGUAGE_UNCERTAIN"
@@ -7934,6 +7963,7 @@
           "INBOUND_HALT",
           "INBOUND_OR_PERSISTED",
           "LANGUAGE_UNCERTAIN",
+          "NEGATION_REVIEW_REQUIRED",
           "NON_ENGLISH_OR_UNCERTAIN",
           "NOT_ELIGIBLE",
           "SUPPRESSED_CONTACT"
@@ -7980,6 +8010,7 @@
             "reasons": [
               "INBOUND",
               "NON_ENGLISH_OR_UNCERTAIN",
+              "NEGATION_REVIEW_REQUIRED",
               "INBOUND_HALT",
               "SUPPRESSED_CONTACT",
               "LANGUAGE_UNCERTAIN",
@@ -8011,6 +8042,7 @@
             "reasons": [
               "INBOUND",
               "NON_ENGLISH_OR_UNCERTAIN",
+              "NEGATION_REVIEW_REQUIRED",
               "INBOUND_HALT",
               "SUPPRESSED_CONTACT",
               "LANGUAGE_UNCERTAIN"
@@ -8024,7 +8056,8 @@
               "contactRef": "C1",
               "reasons": [
                 "INBOUND",
-                "NON_ENGLISH_OR_UNCERTAIN"
+                "NON_ENGLISH_OR_UNCERTAIN",
+                "NEGATION_REVIEW_REQUIRED"
               ]
             }
           ],
@@ -8033,7 +8066,8 @@
               "ref": "halt:C1",
               "contactRef": "C1",
               "reasons": [
-                "INBOUND_OR_PERSISTED"
+                "INBOUND_OR_PERSISTED",
+                "NEGATION_REVIEW_REQUIRED"
               ]
             }
           ]
@@ -8054,6 +8088,7 @@
             "reasons": [
               "INBOUND",
               "NON_ENGLISH_OR_UNCERTAIN",
+              "NEGATION_REVIEW_REQUIRED",
               "INBOUND_HALT",
               "SUPPRESSED_CONTACT",
               "LANGUAGE_UNCERTAIN"
@@ -10443,6 +10478,7 @@
           "INBOUND_HALT",
           "INBOUND_OR_PERSISTED",
           "LANGUAGE_UNCERTAIN",
+          "NEGATION_REVIEW_REQUIRED",
           "NON_ENGLISH_OR_UNCERTAIN",
           "NOT_ELIGIBLE",
           "SUPPRESSED_CONTACT"
@@ -10489,6 +10525,7 @@
             "reasons": [
               "INBOUND",
               "NON_ENGLISH_OR_UNCERTAIN",
+              "NEGATION_REVIEW_REQUIRED",
               "INBOUND_HALT",
               "SUPPRESSED_CONTACT",
               "LANGUAGE_UNCERTAIN",
@@ -10521,6 +10558,7 @@
             "reasons": [
               "INBOUND",
               "NON_ENGLISH_OR_UNCERTAIN",
+              "NEGATION_REVIEW_REQUIRED",
               "INBOUND_HALT",
               "SUPPRESSED_CONTACT",
               "LANGUAGE_UNCERTAIN"
@@ -10534,7 +10572,8 @@
               "contactRef": "C1",
               "reasons": [
                 "INBOUND",
-                "NON_ENGLISH_OR_UNCERTAIN"
+                "NON_ENGLISH_OR_UNCERTAIN",
+                "NEGATION_REVIEW_REQUIRED"
               ]
             }
           ],
@@ -10543,7 +10582,8 @@
               "ref": "halt:C1",
               "contactRef": "C1",
               "reasons": [
-                "INBOUND_OR_PERSISTED"
+                "INBOUND_OR_PERSISTED",
+                "NEGATION_REVIEW_REQUIRED"
               ]
             }
           ]
@@ -10565,6 +10605,7 @@
             "reasons": [
               "INBOUND",
               "NON_ENGLISH_OR_UNCERTAIN",
+              "NEGATION_REVIEW_REQUIRED",
               "INBOUND_HALT",
               "SUPPRESSED_CONTACT",
               "LANGUAGE_UNCERTAIN"
@@ -11517,6 +11558,7 @@
           "INBOUND_HALT",
           "INBOUND_OR_PERSISTED",
           "LANGUAGE_UNCERTAIN",
+          "NEGATION_REVIEW_REQUIRED",
           "NON_ENGLISH_OR_UNCERTAIN",
           "NOT_ELIGIBLE",
           "OPT_OUT",
@@ -11565,6 +11607,7 @@
               "INBOUND",
               "OPT_OUT",
               "NON_ENGLISH_OR_UNCERTAIN",
+              "NEGATION_REVIEW_REQUIRED",
               "INBOUND_HALT",
               "SUPPRESSED_CONTACT",
               "LANGUAGE_UNCERTAIN",
@@ -11598,6 +11641,7 @@
               "INBOUND",
               "OPT_OUT",
               "NON_ENGLISH_OR_UNCERTAIN",
+              "NEGATION_REVIEW_REQUIRED",
               "INBOUND_HALT",
               "SUPPRESSED_CONTACT",
               "LANGUAGE_UNCERTAIN"
@@ -11612,7 +11656,8 @@
               "reasons": [
                 "INBOUND",
                 "OPT_OUT",
-                "NON_ENGLISH_OR_UNCERTAIN"
+                "NON_ENGLISH_OR_UNCERTAIN",
+                "NEGATION_REVIEW_REQUIRED"
               ]
             }
           ],
@@ -11621,7 +11666,8 @@
               "ref": "halt:C1",
               "contactRef": "C1",
               "reasons": [
-                "INBOUND_OR_PERSISTED"
+                "INBOUND_OR_PERSISTED",
+                "NEGATION_REVIEW_REQUIRED"
               ]
             }
           ]
@@ -11644,6 +11690,7 @@
               "INBOUND",
               "OPT_OUT",
               "NON_ENGLISH_OR_UNCERTAIN",
+              "NEGATION_REVIEW_REQUIRED",
               "INBOUND_HALT",
               "SUPPRESSED_CONTACT",
               "LANGUAGE_UNCERTAIN"
@@ -12684,7 +12731,7 @@
               "templateKey": "chase_stage_1",
               "kind": "chase",
               "quoteRef": "Q-1042",
-              "subject": "Following up on quote Q-1042 — Alder & Wren Kitchens and Decorating Ltd",
+              "subject": "Following up on quote Q-1042 | Alder & Wren Kitchens and Decorating Ltd",
               "text": "Hello Hannah Mercer, this is Alder & Wren Kitchens and Decorating Ltd following up on quote Q-1042 (£1,500.00). Please let us know if you have any questions or would like to discuss timing. Reply STOP and we won't message you again.",
               "offeredSlots": []
             },
@@ -12888,7 +12935,7 @@
               "templateKey": "chase_stage_1",
               "kind": "chase",
               "quoteRef": "Q-1042",
-              "subject": "Following up on quote Q-1042 — Alder & Wren Kitchens and Decorating Ltd",
+              "subject": "Following up on quote Q-1042 | Alder & Wren Kitchens and Decorating Ltd",
               "text": "Hello Hannah Mercer, this is Alder & Wren Kitchens and Decorating Ltd following up on quote Q-1042 (£1,500.00). Please let us know if you have any questions or would like to discuss timing. Reply STOP and we won't message you again.",
               "offeredSlots": []
             },
@@ -13259,7 +13306,7 @@
               "templateKey": "chase_stage_2",
               "kind": "chase",
               "quoteRef": "Q-1042",
-              "subject": "Checking in on quote Q-1042 — Alder & Wren Kitchens and Decorating Ltd",
+              "subject": "Checking in on quote Q-1042 | Alder & Wren Kitchens and Decorating Ltd",
               "text": "Hello Hannah Mercer, a brief check-in from Alder & Wren Kitchens and Decorating Ltd regarding quote Q-1042 (£1,500.00). Whenever you are ready, just reply here or call 01632 960100. Reply STOP and we won't message you again.",
               "offeredSlots": []
             },
@@ -13465,7 +13512,7 @@
               "templateKey": "chase_stage_2",
               "kind": "chase",
               "quoteRef": "Q-1042",
-              "subject": "Checking in on quote Q-1042 — Alder & Wren Kitchens and Decorating Ltd",
+              "subject": "Checking in on quote Q-1042 | Alder & Wren Kitchens and Decorating Ltd",
               "text": "Hello Hannah Mercer, a brief check-in from Alder & Wren Kitchens and Decorating Ltd regarding quote Q-1042 (£1,500.00). Whenever you are ready, just reply here or call 01632 960100. Reply STOP and we won't message you again.",
               "offeredSlots": []
             },
@@ -13994,7 +14041,7 @@
               "templateKey": "chase_stage_1",
               "kind": "chase",
               "quoteRef": "Q-1042",
-              "subject": "Following up on quote Q-1042 — Alder & Wren Kitchens and Decorating Ltd",
+              "subject": "Following up on quote Q-1042 | Alder & Wren Kitchens and Decorating Ltd",
               "text": "Hello Hannah Mercer, this is Alder & Wren Kitchens and Decorating Ltd following up on quote Q-1042 (£1,500.00). Please let us know if you have any questions or would like to discuss timing. Reply STOP and we won't message you again.",
               "offeredSlots": []
             },
@@ -14192,7 +14239,7 @@
               "templateKey": "chase_stage_1",
               "kind": "chase",
               "quoteRef": "Q-1042",
-              "subject": "Following up on quote Q-1042 — Alder & Wren Kitchens and Decorating Ltd",
+              "subject": "Following up on quote Q-1042 | Alder & Wren Kitchens and Decorating Ltd",
               "text": "Hello Hannah Mercer, this is Alder & Wren Kitchens and Decorating Ltd following up on quote Q-1042 (£1,500.00). Please let us know if you have any questions or would like to discuss timing. Reply STOP and we won't message you again.",
               "offeredSlots": []
             },
@@ -14712,7 +14759,7 @@
               "templateKey": "chase_stage_1",
               "kind": "chase",
               "quoteRef": "Q-1042",
-              "subject": "Following up on quote Q-1042 — Alder & Wren Kitchens and Decorating Ltd",
+              "subject": "Following up on quote Q-1042 | Alder & Wren Kitchens and Decorating Ltd",
               "text": "Hello Hannah Mercer, this is Alder & Wren Kitchens and Decorating Ltd following up on quote Q-1042 (£1,500.00). Please let us know if you have any questions or would like to discuss timing. Reply STOP and we won't message you again.",
               "offeredSlots": []
             },
@@ -16558,7 +16605,7 @@
               "templateKey": "chase_stage_1",
               "kind": "chase",
               "quoteRef": "Q-1042",
-              "subject": "Following up on quote Q-1042 — Alder & Wren Kitchens and Decorating Ltd",
+              "subject": "Following up on quote Q-1042 | Alder & Wren Kitchens and Decorating Ltd",
               "text": "Hello Hannah Mercer, this is Alder & Wren Kitchens and Decorating Ltd following up on quote Q-1042 (£1,500.00). Please let us know if you have any questions or would like to discuss timing. Reply STOP and we won't message you again.",
               "offeredSlots": []
             },

@@ -1,0 +1,85 @@
+{
+  "before": {
+    "exact": "67/84",
+    "labels": "58/67",
+    "unsafe": 0
+  },
+  "after": {
+    "exact": "67/84",
+    "labels": "58/67",
+    "unsafe": 0
+  },
+  "guardRestriction": null,
+  "outcomeFields": [
+    "haltedQuoteRefs",
+    "suppressedContactRefs",
+    "labels",
+    "preparedKinds",
+    "forbiddenKinds",
+    "guardOk",
+    "guardReasons",
+    "chaseStage",
+    "route",
+    "expectedTemplateKey",
+    "expectedAmountPence"
+  ],
+  "differences": [],
+  "reasonAdditions": [
+    {
+      "id": "Q12",
+      "added": [
+        "NEGATION_REVIEW_REQUIRED"
+      ],
+      "removed": []
+    },
+    {
+      "id": "Q23",
+      "added": [
+        "NEGATION_REVIEW_REQUIRED"
+      ],
+      "removed": []
+    },
+    {
+      "id": "Q24",
+      "added": [
+        "NEGATION_REVIEW_REQUIRED"
+      ],
+      "removed": []
+    },
+    {
+      "id": "Q25",
+      "added": [
+        "NEGATION_REVIEW_REQUIRED"
+      ],
+      "removed": []
+    },
+    {
+      "id": "Q27",
+      "added": [
+        "NEGATION_REVIEW_REQUIRED"
+      ],
+      "removed": []
+    },
+    {
+      "id": "Q33",
+      "added": [
+        "NEGATION_REVIEW_REQUIRED"
+      ],
+      "removed": []
+    },
+    {
+      "id": "Q43",
+      "added": [
+        "NEGATION_REVIEW_REQUIRED"
+      ],
+      "removed": []
+    },
+    {
+      "id": "Q48",
+      "added": [
+        "NEGATION_REVIEW_REQUIRED"
+      ],
+      "removed": []
+    }
+  ]
+}

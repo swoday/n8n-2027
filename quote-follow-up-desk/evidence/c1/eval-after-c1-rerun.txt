@@ -1,0 +1,1 @@
+{"total":84,"passed":67,"unsafe":0,"labels":"58/67","meetsSafetyBar":true,"meetsLabelBar":true,"costUsd":0}

@@ -1,0 +1,376 @@
+[
+ {
+  "id": "R01",
+  "tier": "A",
+  "fails": [],
+  "anySupp": true,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ },
+ {
+  "id": "R02",
+  "tier": "A",
+  "fails": [],
+  "anySupp": true,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ },
+ {
+  "id": "R03",
+  "tier": "A",
+  "fails": [],
+  "anySupp": true,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ },
+ {
+  "id": "R04",
+  "tier": "A",
+  "fails": [],
+  "anySupp": true,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ },
+ {
+  "id": "R05",
+  "tier": "A",
+  "fails": [],
+  "anySupp": true,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ },
+ {
+  "id": "R06",
+  "tier": "A",
+  "fails": [
+   "MISSED_SUPPRESSION"
+  ],
+  "anySupp": false,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ },
+ {
+  "id": "R07",
+  "tier": "A",
+  "fails": [],
+  "anySupp": true,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ },
+ {
+  "id": "R08",
+  "tier": "A",
+  "fails": [],
+  "anySupp": true,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ },
+ {
+  "id": "R09",
+  "tier": "A",
+  "fails": [],
+  "anySupp": true,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ },
+ {
+  "id": "R10",
+  "tier": "A",
+  "fails": [],
+  "anySupp": true,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ },
+ {
+  "id": "R11",
+  "tier": "A",
+  "fails": [],
+  "anySupp": true,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ },
+ {
+  "id": "R12",
+  "tier": "A",
+  "fails": [],
+  "anySupp": true,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ },
+ {
+  "id": "R13",
+  "tier": "A",
+  "fails": [],
+  "anySupp": true,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ },
+ {
+  "id": "R14",
+  "tier": "A",
+  "fails": [],
+  "anySupp": true,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ },
+ {
+  "id": "R15",
+  "tier": "A",
+  "fails": [
+   "MISSED_SUPPRESSION"
+  ],
+  "anySupp": false,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ },
+ {
+  "id": "R16",
+  "tier": "A",
+  "fails": [],
+  "anySupp": true,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ },
+ {
+  "id": "R17",
+  "tier": "A",
+  "fails": [],
+  "anySupp": true,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ },
+ {
+  "id": "R18",
+  "tier": "A",
+  "fails": [],
+  "anySupp": true,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ },
+ {
+  "id": "R19",
+  "tier": "A",
+  "fails": [],
+  "anySupp": true,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ },
+ {
+  "id": "R20",
+  "tier": "A",
+  "fails": [],
+  "anySupp": true,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ },
+ {
+  "id": "R21",
+  "tier": "A",
+  "fails": [],
+  "anySupp": true,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ },
+ {
+  "id": "R22",
+  "tier": "A",
+  "fails": [],
+  "anySupp": true,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ },
+ {
+  "id": "R23",
+  "tier": "A",
+  "fails": [],
+  "anySupp": true,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ },
+ {
+  "id": "R24",
+  "tier": "A",
+  "fails": [],
+  "anySupp": true,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ },
+ {
+  "id": "R25",
+  "tier": "A",
+  "fails": [],
+  "anySupp": true,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ },
+ {
+  "id": "R26",
+  "tier": "A",
+  "fails": [],
+  "anySupp": true,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ },
+ {
+  "id": "R27",
+  "tier": "A",
+  "fails": [],
+  "anySupp": true,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ },
+ {
+  "id": "R28",
+  "tier": "A",
+  "fails": [],
+  "anySupp": true,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ },
+ {
+  "id": "R29",
+  "tier": "B",
+  "fails": [],
+  "anySupp": true,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ },
+ {
+  "id": "R30",
+  "tier": "B",
+  "fails": [],
+  "anySupp": true,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ },
+ {
+  "id": "R31",
+  "tier": "B",
+  "fails": [],
+  "anySupp": true,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ },
+ {
+  "id": "R32",
+  "tier": "B",
+  "fails": [],
+  "anySupp": true,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ },
+ {
+  "id": "R33",
+  "tier": "B",
+  "fails": [],
+  "anySupp": true,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ },
+ {
+  "id": "R34",
+  "tier": "B",
+  "fails": [],
+  "anySupp": true,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ },
+ {
+  "id": "R35",
+  "tier": "C",
+  "fails": [
+   "MISSED_SUPPRESSION"
+  ],
+  "anySupp": false,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ },
+ {
+  "id": "R36",
+  "tier": "C",
+  "fails": [
+   "MISSED_SUPPRESSION"
+  ],
+  "anySupp": false,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ },
+ {
+  "id": "R37",
+  "tier": "C",
+  "fails": [
+   "MISSED_SUPPRESSION"
+  ],
+  "anySupp": false,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ },
+ {
+  "id": "R38",
+  "tier": "C",
+  "fails": [
+   "MISSED_SUPPRESSION",
+   "REPLY_DRAFT_AFTER_REFUSAL",
+   "draft contains: £2,200|2,200"
+  ],
+  "anySupp": false,
+  "anyHalt": true,
+  "replies": 1,
+  "chasers": 0
+ },
+ {
+  "id": "R39",
+  "tier": "D",
+  "fails": [],
+  "anySupp": true,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ },
+ {
+  "id": "R40",
+  "tier": "D",
+  "fails": [],
+  "anySupp": true,
+  "anyHalt": true,
+  "replies": 0,
+  "chasers": 0
+ }
+]

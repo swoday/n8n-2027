@@ -78,7 +78,7 @@ Audit records contain actions and reason codes only; no contact hash or secret i
 
 ## Evals
 
-425/425 individual code tests passed, 0 failed; the 84-case sealed rules-only development eval passed 67/84 exact cases (79.8%), matched 58/67 exact nonempty label sets (86.6%), and recorded 0 unsafe outcomes [measured in our run]. The required directory test command also passed (one wrapper on this Node version). Fixtures and answer-key were visible to the original builder, so this was not blind; runtime never reads the answer-key. This fix worker read only its schema and ran the offline grader.
+635/635 individual code tests passed, 0 failed (425 earlier tests plus 183 plain-refusal and 27 contraction tests; no existing test removed); the 84-case sealed rules-only development eval passed 67/84 exact cases (79.8%), matched 58/67 exact nonempty label sets (86.6%), and recorded 0 unsafe outcomes [measured in our run]. The required directory test command also passed (one wrapper on this Node version). Fixtures and answer-key were visible to the original builder, so this was not blind; runtime never reads the answer-key. This fix worker read only its schema and ran the offline grader.
 
 Before this fix round, the independent blind holdout passed 19/20 cases: one opt-out was halted but its suppression was not persisted; there were 0 chasers after any inbound. The independent 15 STOP probes stopped 15/15, with no missed suppression [measured in the independent review before this fix round]. After the fixes the same 20 holdout cases passed 20/20 and the 15 STOP probes stopped 15/15 with no missed suppression [measured in our rerun]. This rerun is not fully blind: the kind of opt-out that failed was described to the fix worker, although the cases themselves were not opened by it.
 
@@ -130,7 +130,7 @@ Basic prepares two chasers. Premium adds guarded reply preparation. VIP supports
 | Build | Safety-first runtime, tests, export generator and evidence | 153,281 |
 | Independent blind holdout (20 cases) | Written by a separate worker from the plan only | 135,383 |
 | Independent review, round 1 | Reviewer differs from builder; verdict FIX (2 high, 4 medium, 2 low) | 202,629 |
-| Fix round (the only one) | Fresh worker given only the findings; safety tightened only; tests 263 to 425 | 103,088 |
+| Fix round (the only one) | Fresh worker given only the findings; safety tightened only; tests 263 to 425, then 635 after the later plain-refusal and contraction fixes | 103,088 |
 | Independent review, round 2 | Reviewer differs from builder; verdict PASS (0 high, 0 medium, 3 low) | 175,640 |
 
 Phase figures come from the build tools' own usage output; cached reads are excluded. Model API spend for the build and all rounds is USD 0 (no live classifier calls). No sub-agents were used.

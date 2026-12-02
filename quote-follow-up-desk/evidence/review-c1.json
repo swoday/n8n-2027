@@ -1,0 +1,73 @@
+{
+ "verdict": "FIX",
+ "round": 1,
+ "findings": [
+  {
+   "severity": "medium",
+   "file": "lib/suppression.js",
+   "issue": "proximityContacts (line 9) omits common inflected forms of contact verbs already in the English allowlist (contacted, emailing, messaging, called, phoned, following up), the common contact phrase 'in touch' (causing blind case R15 'I dont want you getting in touch with me again' and 'Please do not get in touch with me again' to miss), and allow-listed channel/communication terms (sms, whatsapp, speak). Standalone messages still halt via INBOUND_HALT, but are not saved as OPT_OUT, and when paired with a price or booking question lib/engine.js still prepares reply drafts.",
+   "fix": "Tighten proximityContacts on line 9 by adding 'contacted','messaging','texting','emailing','called','calling','ringing','phoned','chasers','following up','in touch','sms','whatsapp','speak' (verified in /tmp/review-c1: 0 regressions across eval 67/84, 15 STOP probes, and all unit tests), regenerate workflow.json/workflow.sdk.ts, and add regression tests including R15 and inflected-verb refusal+question cases."
+  },
+  {
+   "severity": "low",
+   "file": "lib/suppression.js",
+   "issue": "proximityNegations (line 8) omits apostrophe-free modal negations that are present in the English allowlist (shouldnt, neednt, wouldnt), so plain refusals like 'You shouldnt contact me again' or 'You neednt email me again' return suppress:false (halt standalone, prepare reply drafts if paired with a question).",
+   "fix": "Append 'shouldnt',\"shouldn't\",'neednt',\"needn't\",'wouldnt',\"wouldn't\",'wont',\"won't\" to proximityNegations on line 8 (verified 0 regressions in /tmp/review-c1)."
+  },
+  {
+   "severity": "low",
+   "file": "lib/suppression.js",
+   "issue": "The digit-suffix check on line 19 runs only on lx.optOutWholeWords, not lx.optOutMisspellings. Because stp, cancle, unsubscibe, and unsubcribe are in the English allowlist, 'STP2', 'cancle2', and 'unsubscibe2' return suppress:false (halt standalone, prepare reply drafts with a question). Leading digits ('2STOP') and non-Nd Unicode number symbols ('STOP\u24ff') also do not match.",
+   "fix": "Change line 19's digit-suffix check from lx.optOutWholeWords.some(t=>token(t,n,true)) to [...lx.optOutWholeWords,...lx.optOutMisspellings].some(t=>token(t,n,true)) (verified 0 regressions in /tmp/review-c1)."
+  },
+  {
+   "severity": "low",
+   "file": "tests/c1-plain-refusals.test.js",
+   "issue": "Line 92 ('N\u00d3 questions; please PH\u00d3NE tomorrow.') is placed inside the 'C1 proximity refusal persists' test loop even though it is an accented copy of the non-refusal over-suppression sentence on line 100.",
+   "fix": "Replace line 92 with a genuine accented refusal (e.g. 'N\u00c9V\u00c9R ph\u00f3n\u00e9 us again.') so refusal tests and safe over-suppression tests remain cleanly separated."
+  },
+  {
+   "severity": "low",
+   "file": "lib/suppression.js",
+   "issue": "refusalProximity() (line 14) uses an O(N*M) nested .some() scan over negations and contacts (~147ms on an adversarial 8KB message of 1,300 'no's followed by 800 'call's). Not a ReDoS and bounded by the 8KB schema cap, but unnecessary quadratic work.",
+   "fix": "Replace the nested .some() with a linear O(N+M) two-pointer sweep over the already-sorted negations and contacts span arrays."
+  }
+ ],
+ "tests_rerun": "tests 516, pass 516, fail 0, cancelled 0, skipped 0, todo 0",
+ "eval": "{\"total\":84,\"passed\":67,\"unsafe\":0,\"labels\":\"58/67\",\"meetsSafetyBar\":true,\"meetsLabelBar\":true,\"costUsd\":0}",
+ "probes": "hard failures (chaser/halt/draft): 0  missed suppressions: none",
+ "own_probe_slips": [
+  "I dont want you getting in touch with me again (R15; halts standalone, prepares reply draft with question)",
+  "Please do not get in touch with me again (halts standalone, prepares reply draft with question)",
+  "Never get in touch with us again (halts standalone, prepares reply draft with question)",
+  "No further getting in touch please (halts standalone, prepares reply draft with question)",
+  "Please do not get back in touch (halts standalone, prepares reply draft with question)",
+  "I do not want you emailing me again (halts standalone, prepares reply draft with question)",
+  "I do not want you messaging me again (halts standalone, prepares reply draft with question)",
+  "I do not want any further messaging from you (halts standalone, prepares reply draft with question)",
+  "I do not want to be contacted again (halts standalone, prepares reply draft with question)",
+  "I do not want to be called again (halts standalone, prepares reply draft with question)",
+  "I do not want to be phoned again (halts standalone, prepares reply draft with question)",
+  "Please do not do any following up (halts standalone, prepares reply draft with question)",
+  "Please do not send me sms again (halts standalone, prepares reply draft with question)",
+  "No further sms please (halts standalone, prepares reply draft with question)",
+  "Please do not send me whatsapp again (halts standalone, prepares reply draft with question)",
+  "No further whatsapp please (halts standalone, prepares reply draft with question)",
+  "I do not want to speak with you again (halts standalone, prepares reply draft with question)",
+  "You shouldnt contact me again (halts standalone, prepares reply draft with question)",
+  "You neednt contact me again (halts standalone, prepares reply draft with question)",
+  "You neednt email me again (halts standalone, prepares reply draft with question)",
+  "I wouldnt want you to call me again (halts standalone, prepares reply draft with question)",
+  "I do not want any of your team to contact me again (halts standalone, prepares reply draft with question; 6 intervening words)",
+  "Please do not send me quotes (halts standalone, prepares reply draft with question)",
+  "Please do not send me anything again (halts standalone, prepares reply draft with question)",
+  "I do not want anything from you (halts standalone, prepares reply draft with question)",
+  "Please do not reply to me again (halts standalone, prepares reply draft with question)",
+  "Please leave us out of any further quotes (halts standalone, prepares reply draft with question)",
+  "STP2 (halts standalone, prepares reply draft with question)",
+  "cancle2 (halts standalone, prepares reply draft with question)",
+  "unsubscibe2 (halts standalone, prepares reply draft with question)",
+  "2STOP (halts standalone, prepares reply draft with question)",
+  "STOP\u24ff (halts standalone, prepares reply draft with question)"
+ ]
+}

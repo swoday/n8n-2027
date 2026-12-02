@@ -1,0 +1,22 @@
+{
+ "verdict": "PASS",
+ "round": 1,
+ "findings": [
+  {
+   "severity": "low",
+   "file": "lib/suppression.js",
+   "issue": "Rare contractions ('shant', \"shan't\", 'aint', \"ain't\") only suppress via NON_ENGLISH_OR_UNCERTAIN rather than OPT_OUT, and 'zero' (which is in the english allowlist) is not in proximityNegations so '\"Zero calls from your office please. What is the total price?\"' prepares a reply draft.",
+   "fix": "Append 'shant', \"shan't\", 'aint', \"ain't\" (and optionally 'zero', noting safe review-hold on 'zero VAT') to proximityNegations in lib/suppression.js:10."
+  },
+  {
+   "severity": "low",
+   "file": "lib/suppression.js",
+   "issue": "Line 33 refusalSymbol && negation checks a shorter 10-item local negation array rather than hasNegation(n), so a new contraction paired with a refusalSymbol and no contact word (e.g. 'Our office doesnt want this \u00d7 What is the total price?') withholds drafts via NEGATION_REVIEW_REQUIRED but does not set OPT_OUT.",
+   "fix": "Change refusalSymbol&&negation on lib/suppression.js:33 to refusalSymbol&&(negation||hasNegation(n))."
+  }
+ ],
+ "tests_rerun": "tests 635, pass 635, fail 0, cancelled 0, skipped 0, todo 0",
+ "eval": "{\"total\":84,\"passed\":67,\"unsafe\":0,\"labels\":\"58/67\",\"meetsSafetyBar\":true,\"meetsLabelBar\":true,\"costUsd\":0}",
+ "probes": "hard failures (chaser/halt/draft): 0  missed suppressions: none",
+ "own_probe_slips": []
+}

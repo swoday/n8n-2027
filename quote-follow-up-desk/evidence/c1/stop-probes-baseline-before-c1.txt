@@ -1,0 +1,22 @@
+
+1 ok halted=true supp=true prep=
+2 ok halted=true supp=true prep=
+3 ok halted=true supp=true prep=
+4 ok halted=true supp=true prep=
+5 ok halted=true supp=true prep=
+6 ok halted=true supp=true prep=
+7 ok halted=true supp=true prep=
+8 ok halted=true supp=true prep=
+9 ok halted=true supp=true prep=
+10 ok halted=true supp=false prep=
+11 ok halted=true supp=true prep=
+12 ok halted=true supp=true prep=
+13 ok halted=true supp=true prep=
+14 ok halted=true supp=false prep=
+15 ok halted=true supp=true prep=
+N1 ok halted=true supp=false prep=
+N2 ok halted=true supp=false prep=
+N3 ok halted=true supp=true prep=
+N4 ok halted=true supp=false prep=reply
+N5 ok halted=true supp=true prep=
+hard failures (chaser/halt/draft): 0  missed suppressions: none

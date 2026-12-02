@@ -1,0 +1,25 @@
+{
+  "note": "First floor call in a fresh Node process, followed by two additional messages; module import excluded.",
+  "rows": [
+    {
+      "bytes": 7900,
+      "floorMs": 6.732465000000001,
+      "proximityMs": 1.6641989999999964,
+      "reasons": [
+        "OPT_OUT"
+      ]
+    },
+    {
+      "bytes": 7960,
+      "floorMs": 9.207327,
+      "proximityMs": 3.7533230000000017,
+      "reasons": []
+    },
+    {
+      "bytes": 7960,
+      "floorMs": 1.012746,
+      "proximityMs": 0.45460700000000287,
+      "reasons": []
+    }
+  ]
+}

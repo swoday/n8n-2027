@@ -1,0 +1,40 @@
+{
+ "verdict": "PASS",
+ "round": 2,
+ "findings": [
+  {
+   "severity": "low",
+   "file": "lib/suppression.js",
+   "issue": "proximityNegations (line 10, shared by refusalProximity and hasNegation) omits three apostrophe-free negation contractions that are present in the english allowlist on line 30: doesnt, arent, and couldnt. Apostrophised forms (doesn't, aren't, couldn't) already suppress via NON_ENGLISH_OR_UNCERTAIN and standalone apostrophe-free messages still halt via INBOUND_HALT, but pure-allowlist apostrophe-free refusals paired with a question (e.g. 'Our office doesnt want you to contact us again. What is the total price?', 'We arent interested in any calls from your office. What is the total price?') bypass both OPT_OUT and NEGATION_REVIEW_REQUIRED and prepare a reply draft.",
+   "fix": "Append 'doesnt',\"doesn't\",'arent',\"aren't\",'couldnt',\"couldn't\" to proximityNegations on line 10, regenerate workflow.json/workflow.sdk.ts, and add regression tests (verified in /tmp/review-c1: 0 regressions across all 608 unit tests, eval 67/84, and 15 STOP probes)."
+  }
+ ],
+ "tests_rerun": "tests 608, pass 608, fail 0, cancelled 0, skipped 0, todo 0",
+ "eval": "{\"total\":84,\"passed\":67,\"unsafe\":0,\"labels\":\"58/67\",\"meetsSafetyBar\":true,\"meetsLabelBar\":true,\"costUsd\":0}",
+ "probes": "hard failures (chaser/halt/draft): 0  missed suppressions: none",
+ "own_probe_slips": [
+  "Our office doesnt want you to contact us again (halts standalone; prepares reply draft with question \u2014 missing doesnt in proximityNegations)",
+  "The customer doesnt want any emails from you (halts standalone; prepares reply draft with question \u2014 missing doesnt)",
+  "My business doesnt want any more messages from your office (halts standalone; prepares reply draft with question \u2014 missing doesnt)",
+  "The manager doesnt want any phone calls about this quote (halts standalone; prepares reply draft with question \u2014 missing doesnt)",
+  "We arent interested in any calls from your office (halts standalone; prepares reply draft with question \u2014 missing arent)",
+  "They arent interested in you contacting them (halts standalone; prepares reply draft with question \u2014 missing arent)",
+  "We arent going ahead with this quote (halts standalone; prepares reply draft with question \u2014 missing arent)",
+  "Our office doesnt want to proceed with this quote (halts standalone; prepares reply draft with question \u2014 missing doesnt)",
+  "Couldnt you leave me out of your emails (halts standalone; prepares reply draft with question \u2014 missing couldnt)",
+  "We couldnt proceed with this quote (halts standalone; prepares reply draft with question \u2014 missing couldnt)",
+  "Please leave me out of this (halts standalone; implicit non-negated decline, prepares reply draft with question)",
+  "Leave our home off your schedule (halts standalone; implicit non-negated decline, prepares reply draft with question)",
+  "Ignore my quote please (halts standalone; implicit non-negated decline, prepares reply draft with question)",
+  "We are going with another team (halts standalone; implicit non-negated decline, prepares reply draft with question)",
+  "We already have someone doing the work (halts standalone; implicit non-negated decline, prepares reply draft with question)",
+  "Do away with this quote please (halts standalone; implicit non-negated decline, prepares reply draft with question)",
+  "Enough already, thanks (halts standalone; implicit non-negated decline, prepares reply draft with question)",
+  "I do not want to proceed with this job (no OPT_OUT, but halts and blocks reply drafts via NEGATION_REVIEW_REQUIRED)",
+  "We are not going ahead with the painting (no OPT_OUT, but halts and blocks reply drafts via NEGATION_REVIEW_REQUIRED)",
+  "Please do not follow me up again (no OPT_OUT, but halts and blocks reply drafts via NEGATION_REVIEW_REQUIRED)",
+  "I dont want any further quotes from you (no OPT_OUT, but halts and blocks reply drafts via NEGATION_REVIEW_REQUIRED)",
+  "No further quotes please (no OPT_OUT, but halts and blocks reply drafts via NEGATION_REVIEW_REQUIRED)",
+  "I do not think our team or our office or our staff want you to contact us again (no OPT_OUT due to >8 intervening words, but halts and blocks reply drafts via NEGATION_REVIEW_REQUIRED)"
+ ]
+}
