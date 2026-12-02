@@ -1,0 +1,5 @@
+'use strict';
+function slotLabel(s){const d=new Date(s.start),e=new Date(s.end);const day=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',weekday:'short',day:'numeric',month:'short'}).format(d).replace(/,/g,'');const time=x=>new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(x);return `${day}, ${time(d)}-${time(e)}`;}
+function read(calendar,now){const seen=new Set();return (calendar?.freeSlots||[]).filter(s=>s&&typeof s.slotRef==='string'&&/^[-\w]{1,100}$/.test(s.slotRef)&&!seen.has(s.slotRef)&&Date.parse(s.start)>Date.parse(now)&&Date.parse(s.end)>Date.parse(s.start)&&s.free!==false&&s.available!==false&&s.status!=='busy'&&(seen.add(s.slotRef),true)).map(s=>({...s,label:slotLabel(s)}));}
+class MemoryRepository{constructor(state={}){this.state=structuredClone({suppressions:[],halts:[],queue:[],...state});this.busy=false;}async load(){return structuredClone(this.state);}async save(state){this.state=structuredClone(state);}}
+module.exports={calendar:{read},read,slotLabel,MemoryRepository};

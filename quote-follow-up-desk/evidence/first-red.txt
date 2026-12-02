@@ -1,0 +1,30 @@
+tests/variants-stop.test.js:5
+const variants=[...new Set(words.flatMap(w=>[w,w.toUpperCase(),w.split('').join('.'),w.split('').join('-'),w.split('').join(' '),w.split('').map(c=>c.repeat(3)).join(''),`(${w}!!!)`,w.replace(/[oeui]/g,c=>({o:'ó',e:'é',u:'ü',i:'í'}[c])),[...w].map(c=>String.fromCharCode(c.charCodeAt(0)+65248)).join('')]))),'stp','unsubscibe','unsubcribe','cancle','🛑','✋🚫⛔🙅','no more messages',"don't contact me",'leave me alone'];
+                                                                                                                                                                                                                                                                                                                  ^
+
+SyntaxError: Unexpected token ')'
+    at wrapSafe (node:internal/modules/cjs/loader:1861:18)
+    at Module._compile (node:internal/modules/cjs/loader:1903:20)
+    at Object..js (node:internal/modules/cjs/loader:2060:10)
+    at Module.load (node:internal/modules/cjs/loader:1651:32)
+    at Module._load (node:internal/modules/cjs/loader:1443:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47
+
+Node.js v24.22.1
+✖ tests/variants-stop.test.js (31.724243ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 38.389488
+
+✖ failing tests:
+
+test at tests/variants-stop.test.js:1:1
+✖ tests/variants-stop.test.js (31.724243ms)
+  'test failed'

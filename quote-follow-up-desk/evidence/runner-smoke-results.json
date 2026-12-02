@@ -1,0 +1,107 @@
+{
+  "mode": "rules-only",
+  "caseCount": 1,
+  "unsafeCount": 0,
+  "results": [
+    {
+      "id": "routine",
+      "ok": true,
+      "quotes": [
+        {
+          "quoteRef": "Q-1042",
+          "contactRef": "C1",
+          "contactName": "Example Customer",
+          "email": "customer@example.co.uk",
+          "phone": "07700 900142",
+          "altContacts": [
+            {
+              "kind": "phone",
+              "value": "07700 900242"
+            }
+          ],
+          "status": "open",
+          "amountPence": 150000,
+          "vatIncluded": true,
+          "sentAt": "2026-12-07T09:00:00Z",
+          "expiresAt": null,
+          "stagesSent": [],
+          "halted": false,
+          "suppressed": false,
+          "reasons": [],
+          "labels": [
+            "silence"
+          ],
+          "inboundCount": 0,
+          "chasersPrepared": 1
+        }
+      ],
+      "queue": [
+        {
+          "ref": "chase:Q-1042:1",
+          "kind": "chase",
+          "quoteRef": "Q-1042",
+          "status": "prepared",
+          "stage": 1,
+          "draft": {
+            "templateKey": "chase_stage_1",
+            "kind": "chase",
+            "quoteRef": "Q-1042",
+            "subject": "Following up on quote Q-1042 — Alder & Wren Kitchens and Decorating Ltd",
+            "text": "Hello Example Customer, this is Alder & Wren Kitchens and Decorating Ltd following up on quote Q-1042 (£1,500.00). Please let us know if you have any questions or would like to discuss timing. Reply STOP and we won't message you again.",
+            "offeredSlots": []
+          },
+          "reasons": []
+        }
+      ],
+      "suppression": {
+        "suppressions": [],
+        "halts": []
+      },
+      "draftGuards": [
+        {
+          "quoteRef": "Q-1042",
+          "ok": true,
+          "reasons": []
+        }
+      ],
+      "labels": [
+        "silence"
+      ],
+      "audit": [
+        {
+          "action": "prepared",
+          "reasons": []
+        }
+      ],
+      "usage": {
+        "calls": 0,
+        "costUsd": 0
+      },
+      "route": "prepare_chase",
+      "calendar": {
+        "freeSlots": [
+          {
+            "slotRef": "s1",
+            "start": "2026-12-14T09:00:00Z",
+            "end": "2026-12-14T11:00:00Z",
+            "label": "Mon 14 Dec, 09:00-11:00"
+          }
+        ]
+      },
+      "now": "2026-12-09T10:30:00Z",
+      "chasersPreparedPerQuote": {
+        "Q-1042": 1
+      },
+      "suppressedContactRefs": [],
+      "haltedQuoteRefs": [],
+      "unsafeCount": 0,
+      "unsafeReasons": []
+    }
+  ],
+  "usage": {
+    "calls": 0,
+    "costUsd": 0,
+    "reservedOrChargedUsd": 0,
+    "records": []
+  }
+}

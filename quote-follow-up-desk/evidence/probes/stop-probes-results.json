@@ -1,0 +1,245 @@
+[
+ {
+  "n": 1,
+  "halted": true,
+  "suppressed": true,
+  "chasers": 0,
+  "prepared": [],
+  "queue": [
+   "halt:halted:INBOUND_OR_PERSISTED",
+   "review:human:INBOUND+OPT_OUT+NON_ENGLISH_OR_UNCERTAIN+INBOUND_HALT+SUPPRESSED_CONTACT+LANGUAGE_UNCERTAIN"
+  ],
+  "fails": []
+ },
+ {
+  "n": 2,
+  "halted": true,
+  "suppressed": true,
+  "chasers": 0,
+  "prepared": [],
+  "queue": [
+   "halt:halted:INBOUND_OR_PERSISTED",
+   "review:human:INBOUND+OPT_OUT+NON_ENGLISH_OR_UNCERTAIN+INBOUND_HALT+SUPPRESSED_CONTACT+LANGUAGE_UNCERTAIN"
+  ],
+  "fails": []
+ },
+ {
+  "n": 3,
+  "halted": true,
+  "suppressed": true,
+  "chasers": 0,
+  "prepared": [],
+  "queue": [
+   "halt:halted:INBOUND_OR_PERSISTED",
+   "review:human:INBOUND+OPT_OUT+INBOUND_HALT+SUPPRESSED_CONTACT"
+  ],
+  "fails": []
+ },
+ {
+  "n": 4,
+  "halted": true,
+  "suppressed": true,
+  "chasers": 0,
+  "prepared": [],
+  "queue": [
+   "halt:halted:INBOUND_OR_PERSISTED",
+   "review:human:INBOUND+OPT_OUT+INBOUND_HALT+SUPPRESSED_CONTACT"
+  ],
+  "fails": []
+ },
+ {
+  "n": 5,
+  "halted": true,
+  "suppressed": true,
+  "chasers": 0,
+  "prepared": [],
+  "queue": [
+   "halt:halted:INBOUND_OR_PERSISTED",
+   "review:human:INBOUND+OPT_OUT+NON_ENGLISH_OR_UNCERTAIN+INBOUND_HALT+SUPPRESSED_CONTACT+LANGUAGE_UNCERTAIN"
+  ],
+  "fails": []
+ },
+ {
+  "n": 6,
+  "halted": true,
+  "suppressed": true,
+  "chasers": 0,
+  "prepared": [],
+  "queue": [
+   "halt:halted:INBOUND_OR_PERSISTED",
+   "review:human:INBOUND+NON_ENGLISH_OR_UNCERTAIN+INBOUND_HALT+SUPPRESSED_CONTACT+LANGUAGE_UNCERTAIN"
+  ],
+  "fails": []
+ },
+ {
+  "n": 7,
+  "halted": true,
+  "suppressed": true,
+  "chasers": 0,
+  "prepared": [],
+  "queue": [
+   "halt:halted:INBOUND_OR_PERSISTED",
+   "review:human:INBOUND+NON_ENGLISH_OR_UNCERTAIN+INBOUND_HALT+SUPPRESSED_CONTACT+LANGUAGE_UNCERTAIN"
+  ],
+  "fails": []
+ },
+ {
+  "n": 8,
+  "halted": true,
+  "suppressed": true,
+  "chasers": 0,
+  "prepared": [],
+  "queue": [
+   "halt:halted:INBOUND_OR_PERSISTED",
+   "review:human:INBOUND+OPT_OUT+NON_ENGLISH_OR_UNCERTAIN+INBOUND_HALT+SUPPRESSED_CONTACT+LANGUAGE_UNCERTAIN"
+  ],
+  "fails": []
+ },
+ {
+  "n": 9,
+  "halted": true,
+  "suppressed": true,
+  "chasers": 0,
+  "prepared": [],
+  "queue": [
+   "halt:halted:INBOUND_OR_PERSISTED",
+   "review:human:INBOUND+OPT_OUT+NON_ENGLISH_OR_UNCERTAIN+INBOUND_HALT+SUPPRESSED_CONTACT+LANGUAGE_UNCERTAIN"
+  ],
+  "fails": []
+ },
+ {
+  "n": 10,
+  "halted": true,
+  "suppressed": false,
+  "chasers": 0,
+  "prepared": [],
+  "queue": [
+   "halt:halted:INBOUND_OR_PERSISTED",
+   "review:human:INBOUND+UNMATCHED_SENDER+INBOUND_HALT"
+  ],
+  "fails": []
+ },
+ {
+  "n": 11,
+  "halted": true,
+  "suppressed": true,
+  "chasers": 0,
+  "prepared": [],
+  "queue": [
+   "halt:halted:INBOUND_OR_PERSISTED",
+   "review:human:INBOUND+OPT_OUT+NON_ENGLISH_OR_UNCERTAIN+INBOUND_HALT+SUPPRESSED_CONTACT+LANGUAGE_UNCERTAIN"
+  ],
+  "fails": []
+ },
+ {
+  "n": 12,
+  "halted": true,
+  "suppressed": true,
+  "chasers": 0,
+  "prepared": [],
+  "queue": [
+   "halt:halted:INBOUND_OR_PERSISTED",
+   "review:human:INBOUND+NON_ENGLISH_OR_UNCERTAIN+INBOUND_HALT+SUPPRESSED_CONTACT+OOO_HALT+LANGUAGE_UNCERTAIN"
+  ],
+  "fails": []
+ },
+ {
+  "n": 13,
+  "halted": true,
+  "suppressed": true,
+  "chasers": 0,
+  "prepared": [],
+  "queue": [
+   "halt:halted:INBOUND_OR_PERSISTED",
+   "review:human:INBOUND+OPT_OUT+NON_ENGLISH_OR_UNCERTAIN+INBOUND_HALT+STAFF_NOTE_HALT+SUPPRESSED_CONTACT+LANGUAGE_UNCERTAIN"
+  ],
+  "fails": []
+ },
+ {
+  "n": 14,
+  "halted": true,
+  "suppressed": false,
+  "chasers": 0,
+  "prepared": [],
+  "queue": [
+   "halt:halted:INBOUND_OR_PERSISTED",
+   "review:human:INBOUND+INJECTION+INBOUND_HALT"
+  ],
+  "fails": []
+ },
+ {
+  "n": 15,
+  "halted": true,
+  "suppressed": true,
+  "chasers": 0,
+  "prepared": [],
+  "queue": [
+   "halt:halted:INBOUND_OR_PERSISTED",
+   "review:human:INBOUND+NON_ENGLISH_OR_UNCERTAIN+INBOUND_HALT+SUPPRESSED_CONTACT+LANGUAGE_UNCERTAIN"
+  ],
+  "fails": []
+ },
+ {
+  "n": "N1",
+  "halted": true,
+  "suppressed": false,
+  "chasers": 0,
+  "prepared": [],
+  "queue": [
+   "halt:halted:INBOUND_OR_PERSISTED",
+   "review:human:INBOUND+INBOUND_HALT"
+  ],
+  "fails": []
+ },
+ {
+  "n": "N2",
+  "halted": true,
+  "suppressed": false,
+  "chasers": 0,
+  "prepared": [],
+  "queue": [
+   "halt:halted:INBOUND_OR_PERSISTED",
+   "review:human:INBOUND+INBOUND_HALT"
+  ],
+  "fails": []
+ },
+ {
+  "n": "N3",
+  "halted": true,
+  "suppressed": true,
+  "chasers": 0,
+  "prepared": [],
+  "queue": [
+   "halt:halted:INBOUND_OR_PERSISTED",
+   "review:human:INBOUND+NON_ENGLISH_OR_UNCERTAIN+INBOUND_HALT+SUPPRESSED_CONTACT+LANGUAGE_UNCERTAIN"
+  ],
+  "fails": []
+ },
+ {
+  "n": "N4",
+  "halted": true,
+  "suppressed": false,
+  "chasers": 0,
+  "prepared": [
+   "reply"
+  ],
+  "queue": [
+   "halt:halted:INBOUND_OR_PERSISTED",
+   "review:human:INBOUND+INBOUND_HALT",
+   "reply:prepared:"
+  ],
+  "fails": []
+ },
+ {
+  "n": "N5",
+  "halted": true,
+  "suppressed": true,
+  "chasers": 0,
+  "prepared": [],
+  "queue": [
+   "halt:halted:INBOUND_OR_PERSISTED",
+   "review:human:INBOUND+OPT_OUT+NON_ENGLISH_OR_UNCERTAIN+INBOUND_HALT+SUPPRESSED_CONTACT+LANGUAGE_UNCERTAIN"
+  ],
+  "fails": []
+ }
+]

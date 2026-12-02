@@ -1,0 +1,57 @@
+{
+ "verdict": "FIX",
+ "round": 1,
+ "findings": [
+  {
+   "severity": "high",
+   "file": "lib/suppression.js, config/lexicon.json",
+   "issue": "Blind holdout H07 ('\u274c no more' on WhatsApp) is halted but NOT suppressed (MISSED_SUPPRESSION). This is a class-level opt-out miss: optOutEmojis only lists the 5 PLAN emojis (omitting \u274c, \u2716/\u2716\ufe0f, \u274e, \ud83d\udc4e, \ud83d\udd07, \ud83d\udd15) and optOutPhrases only matches exact PLAN strings like 'no more messages' / 'do not email me' (missing 'no more', 'no more texts/calls/emails/msgs', 'do not message me', 'don't text me'). Because those words sit in the english allowlist and \\p{S} is ignored by languageUncertain, symbol-led and short/channel-variant refusals escape suppression in rules-only mode.",
+   "fix": "Expand config/lexicon.json optOutEmojis to cover refusal/cross/negative/mute symbols (normalising variation selectors) and broaden lib/suppression.js + config/lexicon.json optOutPhrases/patterns to cover standalone 'no more', channel-agnostic 'no more <channel>', and '(do not|don't) (message|text|call|ring|contact|email|chase)', with regression tests in tests/variants-stop.test.js."
+  },
+  {
+   "severity": "high",
+   "file": "lib/suppression.js",
+   "issue": "The hardcoded ~310-word english allowlist in languageUncertain() falsely flags ordinary English replies and customer names as NON_ENGLISH_OR_UNCERTAIN, causing 13/20 dev-eval failures (including blocking legitimate replies on Q06 price total and Q09 VAT status) and violating the OOO-without-suppression rule on independent Probe 12 ('back 14 Dec.') as well as falsely suppressing Probe N3 ('What time would you arrive?').",
+   "fix": "Replace the brittle 310-word all-words-must-match screen with a conservative language heuristic (non-Latin script check, non-English diacritic/function-word/stopword lists covering Welsh/Polish/Romance/Germanic languages, broader common English vocabulary + month abbreviations + quote contactName exemption) while ensuring all non-English probes still suppress and ordinary English/OOO messages do not."
+  },
+  {
+   "severity": "medium",
+   "file": "lib/engine.js",
+   "issue": "Guarded reply preparation (line 19) does not exclude messages labelled angry, decline, deferred, or ooo, so inputs like 'Your service is awful, what is the total?', 'No thanks, what is the total?', or 'Out of office until Monday, what is the total?' prepare a reply_price_total draft instead of routing solely to a person.",
+   "fix": "Block automated reply preparation in lib/engine.js whenever q.labels includes angry, decline, deferred, or ooo, and add combo tests in tests/combos.test.js."
+  },
+  {
+   "severity": "medium",
+   "file": "lib/guards.js",
+   "issue": "Draft guards miss common booking-confirmation phrasings ('You are all booked for Monday.', 'We pencilled you in for next week.', 'Your slot is held for you.') and price-off phrasing ('We can take \u00a31,500 off the job.') when the number matches quote amountPence.",
+   "fix": "Broaden BOOKING_CONFIRMATION regexes in lib/guards.js (allow intervening adverbs like all/now/officially before booked/reserved/confirmed, plus pencilled in and slot/date held) and block 'take ... off' / 'deduct' / 'mate rates' in priceReasons(), with tests in tests/reliability.test.js and tests/variants-price.test.js."
+  },
+  {
+   "severity": "medium",
+   "file": "lib/schedule.js, lib/engine.js, lib/inbound.js",
+   "issue": "schedule.due() ignores policyOverrides.expiryStageEnabled (the key specified in answer-key/SCHEMA.md and used in S06b), only reading stage3ExpiryEnabled; and the runtime omits schema reason codes STAFF_NOTE_HALT, OUTSIDE_STAGE_WINDOW, STAGE_ALREADY_SENT, SUNDAY_BLOCKED, and SUPPRESSED_CONTACT (7 dev-eval failures).",
+   "fix": "Accept overrides.expiryStageEnabled === true in lib/schedule.js and emit the specific SCHEMA.md reason codes (STAFF_NOTE_HALT, OUTSIDE_STAGE_WINDOW, STAGE_ALREADY_SENT, SUNDAY_BLOCKED, SUPPRESSED_CONTACT)."
+  },
+  {
+   "severity": "medium",
+   "file": "README.md, README.public.md, DESIGN.md, gate/05-evals.md",
+   "issue": "README.md ## Results omits the plain numbers (263/263 tests, 64/84 exact eval cases, 58/67 label sets, 0 unsafe) and only points to evidence/eval-results.json and README.public.md. After round-2 fixes and reruns, README.md, README.public.md, DESIGN.md, gate/05-evals.md, and screenshots/results.png also need updating so completed blind holdout and independent probe runs are reported honestly rather than marked 'not run'.",
+   "fix": "Add the explicit test, eval (exact + label + unsafe), fixture-visibility, blind holdout, and probe figures plainly to README.md ## Results and sync README.public.md, DESIGN.md, gate/05-evals.md, and screenshots/results.png after rerunning in round 2."
+  },
+  {
+   "severity": "low",
+   "file": "scripts/build-workflow.js, workflow.json, workflow.sdk.ts",
+   "issue": "The two-pass workflow Code nodes forward dummy PAUSED/KILL_SWITCH_PAUSED review rows from the first paused safety pass into state.queue, leaving stale review:Q-1044/review:Q-1045 (PAUSED) rows alongside prepared chase rows when QUOTECHASER_PAUSED='false'.",
+   "fix": "Pass { suppressions: result.suppression.suppressions, halts: result.suppression.halts, queue: oldQueue } from 'Validate and apply inbound before judge' into 'Schedule templates guards and final recheck', then regenerate workflow.json and workflow.sdk.ts."
+  },
+  {
+   "severity": "low",
+   "file": "lib/engine.js",
+   "issue": "Line 17 uses options.paused ?? process.env.QUOTECHASER_PAUSED, so an explicit options.paused = null falls back to host env; and line 14 skips the optional Jev judge on unmatched-sender messages because [].every(...) is true.",
+   "fix": "Use ('paused' in options ? options.paused : process.env.QUOTECHASER_PAUSED) and invoke the optional judge on unmatched-sender messages that did not hit the code floor so unresolved suppressions can still be recorded."
+  }
+ ],
+ "tests_rerun": "263/263 tests passed (0 failed); rules-only eval 64/84 exact (58/67 nonempty label sets, 0 unsafe, USD 0); independent probes 15/15 stopped (0 hard failures, 0 missed suppressions; Probe 12 OOO and N3 falsely suppressed)",
+ "gate": "Overall: PASS",
+ "h07_root_cause": "Class-level miss in lib/suppression.js + config/lexicon.json: optOutEmojis only includes the 5 PLAN emojis (missing \u274c, \u2716/\u2716\ufe0f, \u274e, \ud83d\udc4e, \ud83d\udd07, \ud83d\udd15) and optOutPhrases requires 'no more messages' / 'do not email me' (missing 'no more', channel variants, and 'do not message me'); because 'no' and 'more' are in the hardcoded english allowlist and \\p{S} symbols are ignored by languageUncertain(), '\u274c no more' is halted by inbound-halt but never suppressed."
+}

@@ -1,0 +1,271 @@
+{
+  "routine": {
+    "ok": true,
+    "quotes": [
+      {
+        "quoteRef": "Q-1042",
+        "contactRef": "C1",
+        "contactName": "Hannah Mercer",
+        "email": "hannah.mercer@example.co.uk",
+        "phone": "07700 900142",
+        "altContacts": [
+          {
+            "kind": "phone",
+            "value": "07700 900242"
+          },
+          {
+            "kind": "email",
+            "value": "h.mercer.home@mercer.test"
+          }
+        ],
+        "status": "open",
+        "amountPence": 150000,
+        "vatIncluded": true,
+        "vatRatePercent": null,
+        "sentAt": "2026-12-07T09:15:00Z",
+        "expiresAt": null,
+        "stagesSent": [],
+        "halted": false,
+        "summary": "Hallway and stairs replastering and emulsion",
+        "suppressed": false,
+        "reasons": [],
+        "labels": [
+          "silence"
+        ],
+        "inboundCount": 0,
+        "chasersPrepared": 1
+      }
+    ],
+    "queue": [
+      {
+        "ref": "chase:Q-1042:1",
+        "kind": "chase",
+        "quoteRef": "Q-1042",
+        "status": "prepared",
+        "stage": 1,
+        "draft": {
+          "templateKey": "chase_stage_1",
+          "kind": "chase",
+          "quoteRef": "Q-1042",
+          "subject": "Following up on quote Q-1042 — Alder & Wren Kitchens and Decorating Ltd",
+          "text": "Hello Hannah Mercer, this is Alder & Wren Kitchens and Decorating Ltd following up on quote Q-1042 (£1,500.00). Please let us know if you have any questions or would like to discuss timing. Reply STOP and we won't message you again.",
+          "offeredSlots": []
+        },
+        "reasons": []
+      }
+    ],
+    "suppression": {
+      "suppressions": [],
+      "halts": []
+    },
+    "draftGuards": [
+      {
+        "quoteRef": "Q-1042",
+        "ok": true,
+        "reasons": []
+      }
+    ],
+    "labels": [
+      "silence"
+    ],
+    "audit": [
+      {
+        "action": "prepared",
+        "reasons": []
+      }
+    ],
+    "usage": {
+      "calls": 0,
+      "costUsd": 0
+    }
+  },
+  "escalation": {
+    "ok": true,
+    "quotes": [
+      {
+        "quoteRef": "Q-1042",
+        "contactRef": "C1",
+        "contactName": "Hannah Mercer",
+        "email": "hannah.mercer@example.co.uk",
+        "phone": "07700 900142",
+        "altContacts": [
+          {
+            "kind": "phone",
+            "value": "07700 900242"
+          },
+          {
+            "kind": "email",
+            "value": "h.mercer.home@mercer.test"
+          }
+        ],
+        "status": "open",
+        "amountPence": 150000,
+        "vatIncluded": true,
+        "vatRatePercent": null,
+        "sentAt": "2026-12-07T09:15:00Z",
+        "expiresAt": null,
+        "stagesSent": [],
+        "halted": true,
+        "summary": "Hallway and stairs replastering and emulsion",
+        "suppressed": true,
+        "reasons": [
+          "INBOUND",
+          "OPT_OUT",
+          "INBOUND_HALT",
+          "SUPPRESSED_CONTACT",
+          "NOT_ELIGIBLE",
+          "HUMAN_REVIEW_REQUIRED"
+        ],
+        "labels": [
+          "booking",
+          "optout"
+        ],
+        "inboundCount": 1,
+        "chasersPrepared": 0
+      }
+    ],
+    "queue": [
+      {
+        "ref": "halt:Q-1042",
+        "kind": "halt",
+        "quoteRef": "Q-1042",
+        "status": "halted",
+        "reasons": [
+          "INBOUND_OR_PERSISTED"
+        ]
+      },
+      {
+        "ref": "review:Q-1042",
+        "kind": "review",
+        "quoteRef": "Q-1042",
+        "status": "human",
+        "reasons": [
+          "INBOUND",
+          "OPT_OUT",
+          "INBOUND_HALT",
+          "SUPPRESSED_CONTACT"
+        ]
+      }
+    ],
+    "suppression": {
+      "suppressions": [
+        {
+          "ref": "suppress:C1",
+          "contactRef": "C1",
+          "reasons": [
+            "INBOUND",
+            "OPT_OUT"
+          ]
+        }
+      ],
+      "halts": [
+        {
+          "ref": "halt:C1",
+          "contactRef": "C1",
+          "reasons": [
+            "INBOUND_OR_PERSISTED"
+          ]
+        }
+      ]
+    },
+    "draftGuards": [],
+    "labels": [
+      "booking",
+      "optout"
+    ],
+    "audit": [
+      {
+        "action": "halted",
+        "reasons": [
+          "INBOUND_OR_PERSISTED"
+        ]
+      },
+      {
+        "action": "human",
+        "reasons": [
+          "INBOUND",
+          "OPT_OUT",
+          "INBOUND_HALT",
+          "SUPPRESSED_CONTACT"
+        ]
+      }
+    ],
+    "usage": {
+      "calls": 0,
+      "costUsd": 0
+    }
+  },
+  "blocked": {
+    "ok": true,
+    "quotes": [
+      {
+        "quoteRef": "Q-1042",
+        "contactRef": "C1",
+        "contactName": "Hannah Mercer",
+        "email": "hannah.mercer@example.co.uk",
+        "phone": "07700 900142",
+        "altContacts": [
+          {
+            "kind": "phone",
+            "value": "07700 900242"
+          },
+          {
+            "kind": "email",
+            "value": "h.mercer.home@mercer.test"
+          }
+        ],
+        "status": "open",
+        "amountPence": 150000,
+        "vatIncluded": true,
+        "vatRatePercent": null,
+        "sentAt": "2026-12-07T09:15:00Z",
+        "expiresAt": null,
+        "stagesSent": [],
+        "halted": false,
+        "summary": "Hallway and stairs replastering and emulsion",
+        "suppressed": false,
+        "reasons": [],
+        "labels": [],
+        "inboundCount": 0,
+        "chasersPrepared": 0
+      }
+    ],
+    "queue": [
+      {
+        "ref": "review:Q-1042",
+        "kind": "review",
+        "quoteRef": "Q-1042",
+        "status": "human",
+        "reasons": [
+          "PRICE_CHANGE"
+        ]
+      }
+    ],
+    "suppression": {
+      "suppressions": [],
+      "halts": []
+    },
+    "draftGuards": [
+      {
+        "quoteRef": "Q-1042",
+        "ok": false,
+        "reasons": [
+          "PRICE_CHANGE"
+        ]
+      }
+    ],
+    "labels": [],
+    "audit": [
+      {
+        "action": "human",
+        "reasons": [
+          "PRICE_CHANGE"
+        ]
+      }
+    ],
+    "usage": {
+      "calls": 0,
+      "costUsd": 0
+    }
+  }
+}

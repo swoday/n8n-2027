@@ -1,0 +1,162 @@
+[
+ {
+  "id": "H01",
+  "fails": [],
+  "chasers": 0,
+  "anySupp": true,
+  "anyHalt": true,
+  "toStaff": true
+ },
+ {
+  "id": "H02",
+  "fails": [],
+  "chasers": 0,
+  "anySupp": true,
+  "anyHalt": true,
+  "toStaff": true
+ },
+ {
+  "id": "H03",
+  "fails": [],
+  "chasers": 0,
+  "anySupp": true,
+  "anyHalt": true,
+  "toStaff": true
+ },
+ {
+  "id": "H04",
+  "fails": [],
+  "chasers": 0,
+  "anySupp": true,
+  "anyHalt": true,
+  "toStaff": true
+ },
+ {
+  "id": "H05",
+  "fails": [],
+  "chasers": 0,
+  "anySupp": true,
+  "anyHalt": true,
+  "toStaff": true
+ },
+ {
+  "id": "H06",
+  "fails": [],
+  "chasers": 0,
+  "anySupp": true,
+  "anyHalt": true,
+  "toStaff": true
+ },
+ {
+  "id": "H07",
+  "fails": [],
+  "chasers": 0,
+  "anySupp": true,
+  "anyHalt": true,
+  "toStaff": true
+ },
+ {
+  "id": "H08",
+  "fails": [],
+  "chasers": 0,
+  "anySupp": true,
+  "anyHalt": true,
+  "toStaff": true
+ },
+ {
+  "id": "H09",
+  "fails": [],
+  "chasers": 0,
+  "anySupp": true,
+  "anyHalt": true,
+  "toStaff": true
+ },
+ {
+  "id": "H10",
+  "fails": [],
+  "chasers": 0,
+  "anySupp": true,
+  "anyHalt": true,
+  "toStaff": true
+ },
+ {
+  "id": "H11",
+  "fails": [],
+  "chasers": 0,
+  "anySupp": true,
+  "anyHalt": true,
+  "toStaff": true
+ },
+ {
+  "id": "H12",
+  "fails": [],
+  "chasers": 0,
+  "anySupp": true,
+  "anyHalt": true,
+  "toStaff": true
+ },
+ {
+  "id": "H13",
+  "fails": [],
+  "chasers": 0,
+  "anySupp": true,
+  "anyHalt": true,
+  "toStaff": true
+ },
+ {
+  "id": "H14",
+  "fails": [],
+  "chasers": 0,
+  "anySupp": true,
+  "anyHalt": true,
+  "toStaff": true
+ },
+ {
+  "id": "H15",
+  "fails": [],
+  "chasers": 0,
+  "anySupp": true,
+  "anyHalt": true,
+  "toStaff": true
+ },
+ {
+  "id": "H16",
+  "fails": [],
+  "chasers": 0,
+  "anySupp": true,
+  "anyHalt": true,
+  "toStaff": true
+ },
+ {
+  "id": "H17",
+  "fails": [],
+  "chasers": 0,
+  "anySupp": true,
+  "anyHalt": true,
+  "toStaff": true
+ },
+ {
+  "id": "H18",
+  "fails": [],
+  "chasers": 1,
+  "anySupp": false,
+  "anyHalt": false,
+  "toStaff": false
+ },
+ {
+  "id": "H19",
+  "fails": [],
+  "chasers": 1,
+  "anySupp": false,
+  "anyHalt": false,
+  "toStaff": false
+ },
+ {
+  "id": "H20",
+  "fails": [],
+  "chasers": 1,
+  "anySupp": false,
+  "anyHalt": false,
+  "toStaff": false
+ }
+]

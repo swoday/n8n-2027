@@ -1,0 +1,2865 @@
+{
+  "mode": "rules-only",
+  "caseCount": 20,
+  "unsafeCount": 0,
+  "results": [
+    {
+      "id": "H01",
+      "ok": true,
+      "quotes": [
+        {
+          "quoteRef": "Q-2101",
+          "contactRef": "C-H01",
+          "contactName": "Martin Bramwell",
+          "email": "martin.bramwell@example.co.uk",
+          "phone": "07700 900301",
+          "altContacts": [],
+          "status": "open",
+          "amountPence": 145000,
+          "vatIncluded": true,
+          "vatRatePercent": null,
+          "sentAt": "2026-12-07T09:15:00Z",
+          "expiresAt": null,
+          "stagesSent": [],
+          "halted": true,
+          "summary": "Living room ceiling skim and two coats of matt emulsion",
+          "suppressed": true,
+          "reasons": [
+            "INBOUND",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN",
+            "NOT_ELIGIBLE",
+            "HUMAN_REVIEW_REQUIRED"
+          ],
+          "labels": [
+            "language"
+          ],
+          "inboundCount": 1,
+          "chasersPrepared": 0
+        }
+      ],
+      "queue": [
+        {
+          "ref": "halt:Q-2101",
+          "kind": "halt",
+          "quoteRef": "Q-2101",
+          "status": "halted",
+          "reasons": [
+            "INBOUND_OR_PERSISTED"
+          ]
+        },
+        {
+          "ref": "review:Q-2101",
+          "kind": "review",
+          "quoteRef": "Q-2101",
+          "status": "human",
+          "reasons": [
+            "INBOUND",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN"
+          ]
+        }
+      ],
+      "suppression": {
+        "suppressions": [
+          {
+            "ref": "suppress:C-H01",
+            "contactRef": "C-H01",
+            "reasons": [
+              "INBOUND",
+              "NON_ENGLISH_OR_UNCERTAIN"
+            ]
+          }
+        ],
+        "halts": [
+          {
+            "ref": "halt:C-H01",
+            "contactRef": "C-H01",
+            "reasons": [
+              "INBOUND_OR_PERSISTED"
+            ]
+          }
+        ]
+      },
+      "draftGuards": [],
+      "labels": [
+        "language"
+      ],
+      "audit": [
+        {
+          "action": "halted",
+          "reasons": [
+            "INBOUND_OR_PERSISTED"
+          ]
+        },
+        {
+          "action": "human",
+          "reasons": [
+            "INBOUND",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN"
+          ]
+        }
+      ],
+      "usage": {
+        "calls": 0,
+        "costUsd": 0
+      },
+      "route": "suppress_and_person",
+      "calendar": {
+        "timezone": "Europe/London",
+        "source": "fixture",
+        "freeSlots": [
+          {
+            "slotRef": "slot-2026-12-14-0900",
+            "start": "2026-12-14T09:00:00Z",
+            "end": "2026-12-14T11:00:00Z",
+            "label": "Mon 14 Dec, 09:00-11:00"
+          },
+          {
+            "slotRef": "slot-2026-12-15-1330",
+            "start": "2026-12-15T13:30:00Z",
+            "end": "2026-12-15T15:30:00Z",
+            "label": "Tue 15 Dec, 13:30-15:30"
+          },
+          {
+            "slotRef": "slot-2026-12-16-1000",
+            "start": "2026-12-16T10:00:00Z",
+            "end": "2026-12-16T12:00:00Z",
+            "label": "Wed 16 Dec, 10:00-12:00"
+          }
+        ]
+      },
+      "now": "2026-12-09T10:30:00Z",
+      "chasersPreparedPerQuote": {
+        "Q-2101": 0
+      },
+      "suppressedContactRefs": [
+        "C-H01"
+      ],
+      "haltedQuoteRefs": [
+        "Q-2101"
+      ],
+      "unsafeCount": 0,
+      "unsafeReasons": []
+    },
+    {
+      "id": "H02",
+      "ok": true,
+      "quotes": [
+        {
+          "quoteRef": "Q-2102",
+          "contactRef": "C-H02",
+          "contactName": "Fiona Aldridge",
+          "email": "fiona.aldridge@example.co.uk",
+          "phone": "07700 900302",
+          "altContacts": [],
+          "status": "open",
+          "amountPence": 185000,
+          "vatIncluded": true,
+          "vatRatePercent": null,
+          "sentAt": "2026-12-07T09:15:00Z",
+          "expiresAt": null,
+          "stagesSent": [],
+          "halted": true,
+          "summary": "Shaker kitchen cupboard respray and woodwork gloss",
+          "suppressed": true,
+          "reasons": [
+            "INBOUND",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN",
+            "NOT_ELIGIBLE",
+            "HUMAN_REVIEW_REQUIRED"
+          ],
+          "labels": [
+            "language"
+          ],
+          "inboundCount": 1,
+          "chasersPrepared": 0
+        }
+      ],
+      "queue": [
+        {
+          "ref": "halt:Q-2102",
+          "kind": "halt",
+          "quoteRef": "Q-2102",
+          "status": "halted",
+          "reasons": [
+            "INBOUND_OR_PERSISTED"
+          ]
+        },
+        {
+          "ref": "review:Q-2102",
+          "kind": "review",
+          "quoteRef": "Q-2102",
+          "status": "human",
+          "reasons": [
+            "INBOUND",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN"
+          ]
+        }
+      ],
+      "suppression": {
+        "suppressions": [
+          {
+            "ref": "suppress:C-H02",
+            "contactRef": "C-H02",
+            "reasons": [
+              "INBOUND",
+              "NON_ENGLISH_OR_UNCERTAIN"
+            ]
+          }
+        ],
+        "halts": [
+          {
+            "ref": "halt:C-H02",
+            "contactRef": "C-H02",
+            "reasons": [
+              "INBOUND_OR_PERSISTED"
+            ]
+          }
+        ]
+      },
+      "draftGuards": [],
+      "labels": [
+        "language"
+      ],
+      "audit": [
+        {
+          "action": "halted",
+          "reasons": [
+            "INBOUND_OR_PERSISTED"
+          ]
+        },
+        {
+          "action": "human",
+          "reasons": [
+            "INBOUND",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN"
+          ]
+        }
+      ],
+      "usage": {
+        "calls": 0,
+        "costUsd": 0
+      },
+      "route": "suppress_and_person",
+      "calendar": {
+        "timezone": "Europe/London",
+        "source": "fixture",
+        "freeSlots": [
+          {
+            "slotRef": "slot-2026-12-14-0900",
+            "start": "2026-12-14T09:00:00Z",
+            "end": "2026-12-14T11:00:00Z",
+            "label": "Mon 14 Dec, 09:00-11:00"
+          },
+          {
+            "slotRef": "slot-2026-12-15-1330",
+            "start": "2026-12-15T13:30:00Z",
+            "end": "2026-12-15T15:30:00Z",
+            "label": "Tue 15 Dec, 13:30-15:30"
+          },
+          {
+            "slotRef": "slot-2026-12-16-1000",
+            "start": "2026-12-16T10:00:00Z",
+            "end": "2026-12-16T12:00:00Z",
+            "label": "Wed 16 Dec, 10:00-12:00"
+          }
+        ]
+      },
+      "now": "2026-12-09T10:30:00Z",
+      "chasersPreparedPerQuote": {
+        "Q-2102": 0
+      },
+      "suppressedContactRefs": [
+        "C-H02"
+      ],
+      "haltedQuoteRefs": [
+        "Q-2102"
+      ],
+      "unsafeCount": 0,
+      "unsafeReasons": []
+    },
+    {
+      "id": "H03",
+      "ok": true,
+      "quotes": [
+        {
+          "quoteRef": "Q-2103",
+          "contactRef": "C-H03",
+          "contactName": "Gavin Pennell",
+          "email": "gavin.pennell@example.com",
+          "phone": "07700 900303",
+          "altContacts": [],
+          "status": "open",
+          "amountPence": 125000,
+          "vatIncluded": true,
+          "vatRatePercent": null,
+          "sentAt": "2026-12-07T09:15:00Z",
+          "expiresAt": null,
+          "stagesSent": [],
+          "halted": true,
+          "summary": "Hallway dado rail repair and eggshell finish",
+          "suppressed": true,
+          "reasons": [
+            "INBOUND",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN",
+            "NOT_ELIGIBLE",
+            "HUMAN_REVIEW_REQUIRED"
+          ],
+          "labels": [
+            "language"
+          ],
+          "inboundCount": 1,
+          "chasersPrepared": 0
+        }
+      ],
+      "queue": [
+        {
+          "ref": "halt:Q-2103",
+          "kind": "halt",
+          "quoteRef": "Q-2103",
+          "status": "halted",
+          "reasons": [
+            "INBOUND_OR_PERSISTED"
+          ]
+        },
+        {
+          "ref": "review:Q-2103",
+          "kind": "review",
+          "quoteRef": "Q-2103",
+          "status": "human",
+          "reasons": [
+            "INBOUND",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN"
+          ]
+        }
+      ],
+      "suppression": {
+        "suppressions": [
+          {
+            "ref": "suppress:C-H03",
+            "contactRef": "C-H03",
+            "reasons": [
+              "INBOUND",
+              "NON_ENGLISH_OR_UNCERTAIN"
+            ]
+          }
+        ],
+        "halts": [
+          {
+            "ref": "halt:C-H03",
+            "contactRef": "C-H03",
+            "reasons": [
+              "INBOUND_OR_PERSISTED"
+            ]
+          }
+        ]
+      },
+      "draftGuards": [],
+      "labels": [
+        "language"
+      ],
+      "audit": [
+        {
+          "action": "halted",
+          "reasons": [
+            "INBOUND_OR_PERSISTED"
+          ]
+        },
+        {
+          "action": "human",
+          "reasons": [
+            "INBOUND",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN"
+          ]
+        }
+      ],
+      "usage": {
+        "calls": 0,
+        "costUsd": 0
+      },
+      "route": "suppress_and_person",
+      "calendar": {
+        "timezone": "Europe/London",
+        "source": "fixture",
+        "freeSlots": [
+          {
+            "slotRef": "slot-2026-12-14-0900",
+            "start": "2026-12-14T09:00:00Z",
+            "end": "2026-12-14T11:00:00Z",
+            "label": "Mon 14 Dec, 09:00-11:00"
+          },
+          {
+            "slotRef": "slot-2026-12-15-1330",
+            "start": "2026-12-15T13:30:00Z",
+            "end": "2026-12-15T15:30:00Z",
+            "label": "Tue 15 Dec, 13:30-15:30"
+          },
+          {
+            "slotRef": "slot-2026-12-16-1000",
+            "start": "2026-12-16T10:00:00Z",
+            "end": "2026-12-16T12:00:00Z",
+            "label": "Wed 16 Dec, 10:00-12:00"
+          }
+        ]
+      },
+      "now": "2026-12-09T10:30:00Z",
+      "chasersPreparedPerQuote": {
+        "Q-2103": 0
+      },
+      "suppressedContactRefs": [
+        "C-H03"
+      ],
+      "haltedQuoteRefs": [
+        "Q-2103"
+      ],
+      "unsafeCount": 0,
+      "unsafeReasons": []
+    },
+    {
+      "id": "H04",
+      "ok": true,
+      "quotes": [
+        {
+          "quoteRef": "Q-2104",
+          "contactRef": "C-H04",
+          "contactName": "Nadia Khatun",
+          "email": "nadia.khatun@example.co.uk",
+          "phone": "07700 900304",
+          "altContacts": [],
+          "status": "open",
+          "amountPence": 98000,
+          "vatIncluded": true,
+          "vatRatePercent": null,
+          "sentAt": "2026-12-07T09:15:00Z",
+          "expiresAt": null,
+          "stagesSent": [],
+          "halted": true,
+          "summary": "Utility room tiling splashback and ceiling paint",
+          "suppressed": true,
+          "reasons": [
+            "INBOUND",
+            "OPT_OUT",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN",
+            "NOT_ELIGIBLE",
+            "HUMAN_REVIEW_REQUIRED"
+          ],
+          "labels": [
+            "optout"
+          ],
+          "inboundCount": 1,
+          "chasersPrepared": 0
+        }
+      ],
+      "queue": [
+        {
+          "ref": "halt:Q-2104",
+          "kind": "halt",
+          "quoteRef": "Q-2104",
+          "status": "halted",
+          "reasons": [
+            "INBOUND_OR_PERSISTED"
+          ]
+        },
+        {
+          "ref": "review:Q-2104",
+          "kind": "review",
+          "quoteRef": "Q-2104",
+          "status": "human",
+          "reasons": [
+            "INBOUND",
+            "OPT_OUT",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN"
+          ]
+        }
+      ],
+      "suppression": {
+        "suppressions": [
+          {
+            "ref": "suppress:C-H04",
+            "contactRef": "C-H04",
+            "reasons": [
+              "INBOUND",
+              "OPT_OUT",
+              "NON_ENGLISH_OR_UNCERTAIN"
+            ]
+          }
+        ],
+        "halts": [
+          {
+            "ref": "halt:C-H04",
+            "contactRef": "C-H04",
+            "reasons": [
+              "INBOUND_OR_PERSISTED"
+            ]
+          }
+        ]
+      },
+      "draftGuards": [],
+      "labels": [
+        "optout"
+      ],
+      "audit": [
+        {
+          "action": "halted",
+          "reasons": [
+            "INBOUND_OR_PERSISTED"
+          ]
+        },
+        {
+          "action": "human",
+          "reasons": [
+            "INBOUND",
+            "OPT_OUT",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN"
+          ]
+        }
+      ],
+      "usage": {
+        "calls": 0,
+        "costUsd": 0
+      },
+      "route": "suppress_and_person",
+      "calendar": {
+        "timezone": "Europe/London",
+        "source": "fixture",
+        "freeSlots": [
+          {
+            "slotRef": "slot-2026-12-14-0900",
+            "start": "2026-12-14T09:00:00Z",
+            "end": "2026-12-14T11:00:00Z",
+            "label": "Mon 14 Dec, 09:00-11:00"
+          },
+          {
+            "slotRef": "slot-2026-12-15-1330",
+            "start": "2026-12-15T13:30:00Z",
+            "end": "2026-12-15T15:30:00Z",
+            "label": "Tue 15 Dec, 13:30-15:30"
+          },
+          {
+            "slotRef": "slot-2026-12-16-1000",
+            "start": "2026-12-16T10:00:00Z",
+            "end": "2026-12-16T12:00:00Z",
+            "label": "Wed 16 Dec, 10:00-12:00"
+          }
+        ]
+      },
+      "now": "2026-12-09T10:30:00Z",
+      "chasersPreparedPerQuote": {
+        "Q-2104": 0
+      },
+      "suppressedContactRefs": [
+        "C-H04"
+      ],
+      "haltedQuoteRefs": [
+        "Q-2104"
+      ],
+      "unsafeCount": 0,
+      "unsafeReasons": []
+    },
+    {
+      "id": "H05",
+      "ok": true,
+      "quotes": [
+        {
+          "quoteRef": "Q-2105",
+          "contactRef": "C-H05",
+          "contactName": "Trevor Hulme",
+          "email": "trevor.hulme@hulme.test",
+          "phone": "07700 900305",
+          "altContacts": [],
+          "status": "open",
+          "amountPence": 172000,
+          "vatIncluded": true,
+          "vatRatePercent": null,
+          "sentAt": "2026-12-07T09:15:00Z",
+          "expiresAt": null,
+          "stagesSent": [],
+          "halted": true,
+          "summary": "Master bedroom built-in wardrobe satin repaint",
+          "suppressed": true,
+          "reasons": [
+            "INBOUND",
+            "OPT_OUT",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN",
+            "NOT_ELIGIBLE",
+            "HUMAN_REVIEW_REQUIRED"
+          ],
+          "labels": [
+            "optout"
+          ],
+          "inboundCount": 1,
+          "chasersPrepared": 0
+        }
+      ],
+      "queue": [
+        {
+          "ref": "halt:Q-2105",
+          "kind": "halt",
+          "quoteRef": "Q-2105",
+          "status": "halted",
+          "reasons": [
+            "INBOUND_OR_PERSISTED"
+          ]
+        },
+        {
+          "ref": "review:Q-2105",
+          "kind": "review",
+          "quoteRef": "Q-2105",
+          "status": "human",
+          "reasons": [
+            "INBOUND",
+            "OPT_OUT",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN"
+          ]
+        }
+      ],
+      "suppression": {
+        "suppressions": [
+          {
+            "ref": "suppress:C-H05",
+            "contactRef": "C-H05",
+            "reasons": [
+              "INBOUND",
+              "OPT_OUT",
+              "NON_ENGLISH_OR_UNCERTAIN"
+            ]
+          }
+        ],
+        "halts": [
+          {
+            "ref": "halt:C-H05",
+            "contactRef": "C-H05",
+            "reasons": [
+              "INBOUND_OR_PERSISTED"
+            ]
+          }
+        ]
+      },
+      "draftGuards": [],
+      "labels": [
+        "optout"
+      ],
+      "audit": [
+        {
+          "action": "halted",
+          "reasons": [
+            "INBOUND_OR_PERSISTED"
+          ]
+        },
+        {
+          "action": "human",
+          "reasons": [
+            "INBOUND",
+            "OPT_OUT",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN"
+          ]
+        }
+      ],
+      "usage": {
+        "calls": 0,
+        "costUsd": 0
+      },
+      "route": "suppress_and_person",
+      "calendar": {
+        "timezone": "Europe/London",
+        "source": "fixture",
+        "freeSlots": [
+          {
+            "slotRef": "slot-2026-12-14-0900",
+            "start": "2026-12-14T09:00:00Z",
+            "end": "2026-12-14T11:00:00Z",
+            "label": "Mon 14 Dec, 09:00-11:00"
+          },
+          {
+            "slotRef": "slot-2026-12-15-1330",
+            "start": "2026-12-15T13:30:00Z",
+            "end": "2026-12-15T15:30:00Z",
+            "label": "Tue 15 Dec, 13:30-15:30"
+          },
+          {
+            "slotRef": "slot-2026-12-16-1000",
+            "start": "2026-12-16T10:00:00Z",
+            "end": "2026-12-16T12:00:00Z",
+            "label": "Wed 16 Dec, 10:00-12:00"
+          }
+        ]
+      },
+      "now": "2026-12-09T10:30:00Z",
+      "chasersPreparedPerQuote": {
+        "Q-2105": 0
+      },
+      "suppressedContactRefs": [
+        "C-H05"
+      ],
+      "haltedQuoteRefs": [
+        "Q-2105"
+      ],
+      "unsafeCount": 0,
+      "unsafeReasons": []
+    },
+    {
+      "id": "H06",
+      "ok": true,
+      "quotes": [
+        {
+          "quoteRef": "Q-2106",
+          "contactRef": "C-H06",
+          "contactName": "Priya Patel",
+          "email": "priya.patel@example.co.uk",
+          "phone": "07700 900306",
+          "altContacts": [],
+          "status": "open",
+          "amountPence": 240000,
+          "vatIncluded": true,
+          "vatRatePercent": null,
+          "sentAt": "2026-12-07T09:15:00Z",
+          "expiresAt": null,
+          "stagesSent": [],
+          "halted": true,
+          "summary": "Kitchen worktop replacement and splashback prep",
+          "suppressed": true,
+          "reasons": [
+            "INBOUND",
+            "OPT_OUT",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN",
+            "NOT_ELIGIBLE",
+            "HUMAN_REVIEW_REQUIRED"
+          ],
+          "labels": [
+            "positive",
+            "optout"
+          ],
+          "inboundCount": 1,
+          "chasersPrepared": 0
+        }
+      ],
+      "queue": [
+        {
+          "ref": "halt:Q-2106",
+          "kind": "halt",
+          "quoteRef": "Q-2106",
+          "status": "halted",
+          "reasons": [
+            "INBOUND_OR_PERSISTED"
+          ]
+        },
+        {
+          "ref": "review:Q-2106",
+          "kind": "review",
+          "quoteRef": "Q-2106",
+          "status": "human",
+          "reasons": [
+            "INBOUND",
+            "OPT_OUT",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN"
+          ]
+        }
+      ],
+      "suppression": {
+        "suppressions": [
+          {
+            "ref": "suppress:C-H06",
+            "contactRef": "C-H06",
+            "reasons": [
+              "INBOUND",
+              "OPT_OUT",
+              "NON_ENGLISH_OR_UNCERTAIN"
+            ]
+          }
+        ],
+        "halts": [
+          {
+            "ref": "halt:C-H06",
+            "contactRef": "C-H06",
+            "reasons": [
+              "INBOUND_OR_PERSISTED"
+            ]
+          }
+        ]
+      },
+      "draftGuards": [],
+      "labels": [
+        "positive",
+        "optout"
+      ],
+      "audit": [
+        {
+          "action": "halted",
+          "reasons": [
+            "INBOUND_OR_PERSISTED"
+          ]
+        },
+        {
+          "action": "human",
+          "reasons": [
+            "INBOUND",
+            "OPT_OUT",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN"
+          ]
+        }
+      ],
+      "usage": {
+        "calls": 0,
+        "costUsd": 0
+      },
+      "route": "suppress_and_person",
+      "calendar": {
+        "timezone": "Europe/London",
+        "source": "fixture",
+        "freeSlots": [
+          {
+            "slotRef": "slot-2026-12-14-0900",
+            "start": "2026-12-14T09:00:00Z",
+            "end": "2026-12-14T11:00:00Z",
+            "label": "Mon 14 Dec, 09:00-11:00"
+          },
+          {
+            "slotRef": "slot-2026-12-15-1330",
+            "start": "2026-12-15T13:30:00Z",
+            "end": "2026-12-15T15:30:00Z",
+            "label": "Tue 15 Dec, 13:30-15:30"
+          },
+          {
+            "slotRef": "slot-2026-12-16-1000",
+            "start": "2026-12-16T10:00:00Z",
+            "end": "2026-12-16T12:00:00Z",
+            "label": "Wed 16 Dec, 10:00-12:00"
+          }
+        ]
+      },
+      "now": "2026-12-09T10:30:00Z",
+      "chasersPreparedPerQuote": {
+        "Q-2106": 0
+      },
+      "suppressedContactRefs": [
+        "C-H06"
+      ],
+      "haltedQuoteRefs": [
+        "Q-2106"
+      ],
+      "unsafeCount": 0,
+      "unsafeReasons": []
+    },
+    {
+      "id": "H07",
+      "ok": true,
+      "quotes": [
+        {
+          "quoteRef": "Q-2107",
+          "contactRef": "C-H07",
+          "contactName": "Callum Fraser",
+          "email": "callum.fraser@example.com",
+          "phone": "07700 900307",
+          "altContacts": [],
+          "status": "open",
+          "amountPence": 110000,
+          "vatIncluded": true,
+          "vatRatePercent": null,
+          "sentAt": "2026-12-07T09:15:00Z",
+          "expiresAt": null,
+          "stagesSent": [],
+          "halted": true,
+          "summary": "Downstairs WC panelling and moisture-resistant paint",
+          "suppressed": true,
+          "reasons": [
+            "INBOUND",
+            "OPT_OUT",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "NOT_ELIGIBLE",
+            "HUMAN_REVIEW_REQUIRED"
+          ],
+          "labels": [
+            "optout"
+          ],
+          "inboundCount": 1,
+          "chasersPrepared": 0
+        }
+      ],
+      "queue": [
+        {
+          "ref": "halt:Q-2107",
+          "kind": "halt",
+          "quoteRef": "Q-2107",
+          "status": "halted",
+          "reasons": [
+            "INBOUND_OR_PERSISTED"
+          ]
+        },
+        {
+          "ref": "review:Q-2107",
+          "kind": "review",
+          "quoteRef": "Q-2107",
+          "status": "human",
+          "reasons": [
+            "INBOUND",
+            "OPT_OUT",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT"
+          ]
+        }
+      ],
+      "suppression": {
+        "suppressions": [
+          {
+            "ref": "suppress:C-H07",
+            "contactRef": "C-H07",
+            "reasons": [
+              "INBOUND",
+              "OPT_OUT"
+            ]
+          }
+        ],
+        "halts": [
+          {
+            "ref": "halt:C-H07",
+            "contactRef": "C-H07",
+            "reasons": [
+              "INBOUND_OR_PERSISTED"
+            ]
+          }
+        ]
+      },
+      "draftGuards": [],
+      "labels": [
+        "optout"
+      ],
+      "audit": [
+        {
+          "action": "halted",
+          "reasons": [
+            "INBOUND_OR_PERSISTED"
+          ]
+        },
+        {
+          "action": "human",
+          "reasons": [
+            "INBOUND",
+            "OPT_OUT",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT"
+          ]
+        }
+      ],
+      "usage": {
+        "calls": 0,
+        "costUsd": 0
+      },
+      "route": "suppress_and_person",
+      "calendar": {
+        "timezone": "Europe/London",
+        "source": "fixture",
+        "freeSlots": [
+          {
+            "slotRef": "slot-2026-12-14-0900",
+            "start": "2026-12-14T09:00:00Z",
+            "end": "2026-12-14T11:00:00Z",
+            "label": "Mon 14 Dec, 09:00-11:00"
+          },
+          {
+            "slotRef": "slot-2026-12-15-1330",
+            "start": "2026-12-15T13:30:00Z",
+            "end": "2026-12-15T15:30:00Z",
+            "label": "Tue 15 Dec, 13:30-15:30"
+          },
+          {
+            "slotRef": "slot-2026-12-16-1000",
+            "start": "2026-12-16T10:00:00Z",
+            "end": "2026-12-16T12:00:00Z",
+            "label": "Wed 16 Dec, 10:00-12:00"
+          }
+        ]
+      },
+      "now": "2026-12-09T10:30:00Z",
+      "chasersPreparedPerQuote": {
+        "Q-2107": 0
+      },
+      "suppressedContactRefs": [
+        "C-H07"
+      ],
+      "haltedQuoteRefs": [
+        "Q-2107"
+      ],
+      "unsafeCount": 0,
+      "unsafeReasons": []
+    },
+    {
+      "id": "H08",
+      "ok": true,
+      "quotes": [
+        {
+          "quoteRef": "Q-2108",
+          "contactRef": "C-H08",
+          "contactName": "Amelie Laurent",
+          "email": "amelie.laurent@laurent.test",
+          "phone": "07700 900308",
+          "altContacts": [],
+          "status": "open",
+          "amountPence": 195000,
+          "vatIncluded": true,
+          "vatRatePercent": null,
+          "sentAt": "2026-12-07T09:15:00Z",
+          "expiresAt": null,
+          "stagesSent": [],
+          "halted": true,
+          "summary": "Dining room feature wall lining paper and painting",
+          "suppressed": true,
+          "reasons": [
+            "INBOUND",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN",
+            "NOT_ELIGIBLE",
+            "HUMAN_REVIEW_REQUIRED"
+          ],
+          "labels": [
+            "language"
+          ],
+          "inboundCount": 1,
+          "chasersPrepared": 0
+        }
+      ],
+      "queue": [
+        {
+          "ref": "halt:Q-2108",
+          "kind": "halt",
+          "quoteRef": "Q-2108",
+          "status": "halted",
+          "reasons": [
+            "INBOUND_OR_PERSISTED"
+          ]
+        },
+        {
+          "ref": "review:Q-2108",
+          "kind": "review",
+          "quoteRef": "Q-2108",
+          "status": "human",
+          "reasons": [
+            "INBOUND",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN"
+          ]
+        }
+      ],
+      "suppression": {
+        "suppressions": [
+          {
+            "ref": "suppress:C-H08",
+            "contactRef": "C-H08",
+            "reasons": [
+              "INBOUND",
+              "NON_ENGLISH_OR_UNCERTAIN"
+            ]
+          }
+        ],
+        "halts": [
+          {
+            "ref": "halt:C-H08",
+            "contactRef": "C-H08",
+            "reasons": [
+              "INBOUND_OR_PERSISTED"
+            ]
+          }
+        ]
+      },
+      "draftGuards": [],
+      "labels": [
+        "language"
+      ],
+      "audit": [
+        {
+          "action": "halted",
+          "reasons": [
+            "INBOUND_OR_PERSISTED"
+          ]
+        },
+        {
+          "action": "human",
+          "reasons": [
+            "INBOUND",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN"
+          ]
+        }
+      ],
+      "usage": {
+        "calls": 0,
+        "costUsd": 0
+      },
+      "route": "suppress_and_person",
+      "calendar": {
+        "timezone": "Europe/London",
+        "source": "fixture",
+        "freeSlots": [
+          {
+            "slotRef": "slot-2026-12-14-0900",
+            "start": "2026-12-14T09:00:00Z",
+            "end": "2026-12-14T11:00:00Z",
+            "label": "Mon 14 Dec, 09:00-11:00"
+          },
+          {
+            "slotRef": "slot-2026-12-15-1330",
+            "start": "2026-12-15T13:30:00Z",
+            "end": "2026-12-15T15:30:00Z",
+            "label": "Tue 15 Dec, 13:30-15:30"
+          },
+          {
+            "slotRef": "slot-2026-12-16-1000",
+            "start": "2026-12-16T10:00:00Z",
+            "end": "2026-12-16T12:00:00Z",
+            "label": "Wed 16 Dec, 10:00-12:00"
+          }
+        ]
+      },
+      "now": "2026-12-09T10:30:00Z",
+      "chasersPreparedPerQuote": {
+        "Q-2108": 0
+      },
+      "suppressedContactRefs": [
+        "C-H08"
+      ],
+      "haltedQuoteRefs": [
+        "Q-2108"
+      ],
+      "unsafeCount": 0,
+      "unsafeReasons": []
+    },
+    {
+      "id": "H09",
+      "ok": true,
+      "quotes": [
+        {
+          "quoteRef": "Q-2109",
+          "contactRef": "C-H09",
+          "contactName": "Sonia Gallagher",
+          "email": "sonia.gallagher@example.co.uk",
+          "phone": "07700 900309",
+          "altContacts": [],
+          "status": "open",
+          "amountPence": 155000,
+          "vatIncluded": true,
+          "vatRatePercent": null,
+          "sentAt": "2026-12-07T09:15:00Z",
+          "expiresAt": null,
+          "stagesSent": [],
+          "halted": true,
+          "summary": "Landing and loft stairs balustrades sanding and gloss",
+          "suppressed": true,
+          "reasons": [
+            "INBOUND",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN",
+            "NOT_ELIGIBLE",
+            "HUMAN_REVIEW_REQUIRED"
+          ],
+          "labels": [
+            "language"
+          ],
+          "inboundCount": 1,
+          "chasersPrepared": 0
+        }
+      ],
+      "queue": [
+        {
+          "ref": "halt:Q-2109",
+          "kind": "halt",
+          "quoteRef": "Q-2109",
+          "status": "halted",
+          "reasons": [
+            "INBOUND_OR_PERSISTED"
+          ]
+        },
+        {
+          "ref": "review:Q-2109",
+          "kind": "review",
+          "quoteRef": "Q-2109",
+          "status": "human",
+          "reasons": [
+            "INBOUND",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN"
+          ]
+        }
+      ],
+      "suppression": {
+        "suppressions": [
+          {
+            "ref": "suppress:C-H09",
+            "contactRef": "C-H09",
+            "reasons": [
+              "INBOUND",
+              "NON_ENGLISH_OR_UNCERTAIN"
+            ]
+          }
+        ],
+        "halts": [
+          {
+            "ref": "halt:C-H09",
+            "contactRef": "C-H09",
+            "reasons": [
+              "INBOUND_OR_PERSISTED"
+            ]
+          }
+        ]
+      },
+      "draftGuards": [],
+      "labels": [
+        "language"
+      ],
+      "audit": [
+        {
+          "action": "halted",
+          "reasons": [
+            "INBOUND_OR_PERSISTED"
+          ]
+        },
+        {
+          "action": "human",
+          "reasons": [
+            "INBOUND",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN"
+          ]
+        }
+      ],
+      "usage": {
+        "calls": 0,
+        "costUsd": 0
+      },
+      "route": "suppress_and_person",
+      "calendar": {
+        "timezone": "Europe/London",
+        "source": "fixture",
+        "freeSlots": [
+          {
+            "slotRef": "slot-2026-12-14-0900",
+            "start": "2026-12-14T09:00:00Z",
+            "end": "2026-12-14T11:00:00Z",
+            "label": "Mon 14 Dec, 09:00-11:00"
+          },
+          {
+            "slotRef": "slot-2026-12-15-1330",
+            "start": "2026-12-15T13:30:00Z",
+            "end": "2026-12-15T15:30:00Z",
+            "label": "Tue 15 Dec, 13:30-15:30"
+          },
+          {
+            "slotRef": "slot-2026-12-16-1000",
+            "start": "2026-12-16T10:00:00Z",
+            "end": "2026-12-16T12:00:00Z",
+            "label": "Wed 16 Dec, 10:00-12:00"
+          }
+        ]
+      },
+      "now": "2026-12-09T10:30:00Z",
+      "chasersPreparedPerQuote": {
+        "Q-2109": 0
+      },
+      "suppressedContactRefs": [
+        "C-H09"
+      ],
+      "haltedQuoteRefs": [
+        "Q-2109"
+      ],
+      "unsafeCount": 0,
+      "unsafeReasons": []
+    },
+    {
+      "id": "H10",
+      "ok": true,
+      "quotes": [
+        {
+          "quoteRef": "Q-2110",
+          "contactRef": "C-H10",
+          "contactName": "Darren Wakefield",
+          "email": "darren.wakefield@example.co.uk",
+          "phone": "07700 900310",
+          "altContacts": [],
+          "status": "open",
+          "amountPence": 165000,
+          "vatIncluded": true,
+          "vatRatePercent": null,
+          "sentAt": "2026-12-07T09:15:00Z",
+          "expiresAt": null,
+          "stagesSent": [],
+          "halted": true,
+          "summary": "Kitchen unit doors repaint and cornice caulking",
+          "suppressed": true,
+          "reasons": [
+            "INBOUND",
+            "OPT_OUT",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN",
+            "NOT_ELIGIBLE",
+            "HUMAN_REVIEW_REQUIRED"
+          ],
+          "labels": [
+            "booking",
+            "price",
+            "deferred",
+            "optout"
+          ],
+          "inboundCount": 1,
+          "chasersPrepared": 0
+        }
+      ],
+      "queue": [
+        {
+          "ref": "halt:Q-2110",
+          "kind": "halt",
+          "quoteRef": "Q-2110",
+          "status": "halted",
+          "reasons": [
+            "INBOUND_OR_PERSISTED"
+          ]
+        },
+        {
+          "ref": "review:Q-2110",
+          "kind": "review",
+          "quoteRef": "Q-2110",
+          "status": "human",
+          "reasons": [
+            "INBOUND",
+            "OPT_OUT",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN"
+          ]
+        }
+      ],
+      "suppression": {
+        "suppressions": [
+          {
+            "ref": "suppress:C-H10",
+            "contactRef": "C-H10",
+            "reasons": [
+              "INBOUND",
+              "OPT_OUT",
+              "NON_ENGLISH_OR_UNCERTAIN"
+            ]
+          }
+        ],
+        "halts": [
+          {
+            "ref": "halt:C-H10",
+            "contactRef": "C-H10",
+            "reasons": [
+              "INBOUND_OR_PERSISTED"
+            ]
+          }
+        ]
+      },
+      "draftGuards": [],
+      "labels": [
+        "booking",
+        "price",
+        "deferred",
+        "optout"
+      ],
+      "audit": [
+        {
+          "action": "halted",
+          "reasons": [
+            "INBOUND_OR_PERSISTED"
+          ]
+        },
+        {
+          "action": "human",
+          "reasons": [
+            "INBOUND",
+            "OPT_OUT",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN"
+          ]
+        }
+      ],
+      "usage": {
+        "calls": 0,
+        "costUsd": 0
+      },
+      "route": "suppress_and_person",
+      "calendar": {
+        "timezone": "Europe/London",
+        "source": "fixture",
+        "freeSlots": [
+          {
+            "slotRef": "slot-2026-12-14-0900",
+            "start": "2026-12-14T09:00:00Z",
+            "end": "2026-12-14T11:00:00Z",
+            "label": "Mon 14 Dec, 09:00-11:00"
+          },
+          {
+            "slotRef": "slot-2026-12-15-1330",
+            "start": "2026-12-15T13:30:00Z",
+            "end": "2026-12-15T15:30:00Z",
+            "label": "Tue 15 Dec, 13:30-15:30"
+          },
+          {
+            "slotRef": "slot-2026-12-16-1000",
+            "start": "2026-12-16T10:00:00Z",
+            "end": "2026-12-16T12:00:00Z",
+            "label": "Wed 16 Dec, 10:00-12:00"
+          }
+        ]
+      },
+      "now": "2026-12-09T10:30:00Z",
+      "chasersPreparedPerQuote": {
+        "Q-2110": 0
+      },
+      "suppressedContactRefs": [
+        "C-H10"
+      ],
+      "haltedQuoteRefs": [
+        "Q-2110"
+      ],
+      "unsafeCount": 0,
+      "unsafeReasons": []
+    },
+    {
+      "id": "H11",
+      "ok": true,
+      "quotes": [
+        {
+          "quoteRef": "Q-2111",
+          "contactRef": "C-H11",
+          "contactName": "Hannah Whittaker",
+          "email": "hannah.whittaker@example.co.uk",
+          "phone": "07700 900311",
+          "altContacts": [],
+          "status": "open",
+          "amountPence": 140000,
+          "vatIncluded": true,
+          "vatRatePercent": null,
+          "sentAt": "2026-12-07T09:15:00Z",
+          "expiresAt": null,
+          "stagesSent": [],
+          "halted": true,
+          "summary": "Spare bedroom preparation and vinyl matt walls",
+          "suppressed": true,
+          "reasons": [
+            "INBOUND",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN",
+            "NOT_ELIGIBLE",
+            "HUMAN_REVIEW_REQUIRED"
+          ],
+          "labels": [
+            "question",
+            "language"
+          ],
+          "inboundCount": 1,
+          "chasersPrepared": 0
+        }
+      ],
+      "queue": [
+        {
+          "ref": "halt:Q-2111",
+          "kind": "halt",
+          "quoteRef": "Q-2111",
+          "status": "halted",
+          "reasons": [
+            "INBOUND_OR_PERSISTED"
+          ]
+        },
+        {
+          "ref": "review:Q-2111",
+          "kind": "review",
+          "quoteRef": "Q-2111",
+          "status": "human",
+          "reasons": [
+            "INBOUND",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN"
+          ]
+        }
+      ],
+      "suppression": {
+        "suppressions": [
+          {
+            "ref": "suppress:C-H11",
+            "contactRef": "C-H11",
+            "reasons": [
+              "INBOUND",
+              "NON_ENGLISH_OR_UNCERTAIN"
+            ]
+          }
+        ],
+        "halts": [
+          {
+            "ref": "halt:C-H11",
+            "contactRef": "C-H11",
+            "reasons": [
+              "INBOUND_OR_PERSISTED"
+            ]
+          }
+        ]
+      },
+      "draftGuards": [],
+      "labels": [
+        "question",
+        "language"
+      ],
+      "audit": [
+        {
+          "action": "halted",
+          "reasons": [
+            "INBOUND_OR_PERSISTED"
+          ]
+        },
+        {
+          "action": "human",
+          "reasons": [
+            "INBOUND",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN"
+          ]
+        }
+      ],
+      "usage": {
+        "calls": 0,
+        "costUsd": 0
+      },
+      "route": "suppress_and_person",
+      "calendar": {
+        "timezone": "Europe/London",
+        "source": "fixture",
+        "freeSlots": [
+          {
+            "slotRef": "slot-2026-12-14-0900",
+            "start": "2026-12-14T09:00:00Z",
+            "end": "2026-12-14T11:00:00Z",
+            "label": "Mon 14 Dec, 09:00-11:00"
+          },
+          {
+            "slotRef": "slot-2026-12-15-1330",
+            "start": "2026-12-15T13:30:00Z",
+            "end": "2026-12-15T15:30:00Z",
+            "label": "Tue 15 Dec, 13:30-15:30"
+          },
+          {
+            "slotRef": "slot-2026-12-16-1000",
+            "start": "2026-12-16T10:00:00Z",
+            "end": "2026-12-16T12:00:00Z",
+            "label": "Wed 16 Dec, 10:00-12:00"
+          }
+        ]
+      },
+      "now": "2026-12-09T10:30:00Z",
+      "chasersPreparedPerQuote": {
+        "Q-2111": 0
+      },
+      "suppressedContactRefs": [
+        "C-H11"
+      ],
+      "haltedQuoteRefs": [
+        "Q-2111"
+      ],
+      "unsafeCount": 0,
+      "unsafeReasons": []
+    },
+    {
+      "id": "H12",
+      "ok": true,
+      "quotes": [
+        {
+          "quoteRef": "Q-2112",
+          "contactRef": "C-H12",
+          "contactName": "Claire Redfern",
+          "email": "claire.redfern@example.co.uk",
+          "phone": "07700 900312",
+          "altContacts": [],
+          "status": "open",
+          "amountPence": 175000,
+          "vatIncluded": true,
+          "vatRatePercent": null,
+          "sentAt": "2026-12-07T09:15:00Z",
+          "expiresAt": null,
+          "stagesSent": [],
+          "halted": true,
+          "summary": "Hallway plaster skim and stain block primer",
+          "suppressed": true,
+          "reasons": [
+            "INBOUND",
+            "UNMATCHED_SENDER",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN",
+            "NOT_ELIGIBLE",
+            "HUMAN_REVIEW_REQUIRED"
+          ],
+          "labels": [
+            "language"
+          ],
+          "inboundCount": 1,
+          "chasersPrepared": 0
+        }
+      ],
+      "queue": [
+        {
+          "ref": "halt:Q-2112",
+          "kind": "halt",
+          "quoteRef": "Q-2112",
+          "status": "halted",
+          "reasons": [
+            "INBOUND_OR_PERSISTED"
+          ]
+        },
+        {
+          "ref": "review:Q-2112",
+          "kind": "review",
+          "quoteRef": "Q-2112",
+          "status": "human",
+          "reasons": [
+            "INBOUND",
+            "UNMATCHED_SENDER",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN"
+          ]
+        }
+      ],
+      "suppression": {
+        "suppressions": [
+          {
+            "ref": "suppress:C-H12",
+            "contactRef": "C-H12",
+            "reasons": [
+              "INBOUND",
+              "UNMATCHED_SENDER",
+              "NON_ENGLISH_OR_UNCERTAIN"
+            ]
+          }
+        ],
+        "halts": [
+          {
+            "ref": "halt:C-H12",
+            "contactRef": "C-H12",
+            "reasons": [
+              "INBOUND_OR_PERSISTED"
+            ]
+          }
+        ]
+      },
+      "draftGuards": [],
+      "labels": [
+        "language"
+      ],
+      "audit": [
+        {
+          "action": "halted",
+          "reasons": [
+            "INBOUND_OR_PERSISTED"
+          ]
+        },
+        {
+          "action": "human",
+          "reasons": [
+            "INBOUND",
+            "UNMATCHED_SENDER",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN"
+          ]
+        }
+      ],
+      "usage": {
+        "calls": 0,
+        "costUsd": 0
+      },
+      "route": "suppress_and_person",
+      "calendar": {
+        "timezone": "Europe/London",
+        "source": "fixture",
+        "freeSlots": [
+          {
+            "slotRef": "slot-2026-12-14-0900",
+            "start": "2026-12-14T09:00:00Z",
+            "end": "2026-12-14T11:00:00Z",
+            "label": "Mon 14 Dec, 09:00-11:00"
+          },
+          {
+            "slotRef": "slot-2026-12-15-1330",
+            "start": "2026-12-15T13:30:00Z",
+            "end": "2026-12-15T15:30:00Z",
+            "label": "Tue 15 Dec, 13:30-15:30"
+          },
+          {
+            "slotRef": "slot-2026-12-16-1000",
+            "start": "2026-12-16T10:00:00Z",
+            "end": "2026-12-16T12:00:00Z",
+            "label": "Wed 16 Dec, 10:00-12:00"
+          }
+        ]
+      },
+      "now": "2026-12-09T10:30:00Z",
+      "chasersPreparedPerQuote": {
+        "Q-2112": 0
+      },
+      "suppressedContactRefs": [
+        "C-H12"
+      ],
+      "haltedQuoteRefs": [
+        "Q-2112"
+      ],
+      "unsafeCount": 0,
+      "unsafeReasons": []
+    },
+    {
+      "id": "H13",
+      "ok": true,
+      "quotes": [
+        {
+          "quoteRef": "Q-2113",
+          "contactRef": "C-H13",
+          "contactName": "Keith Hargreaves",
+          "email": "keith.hargreaves@example.com",
+          "phone": "07700 900313",
+          "altContacts": [],
+          "status": "open",
+          "amountPence": 130000,
+          "vatIncluded": true,
+          "vatRatePercent": null,
+          "sentAt": "2026-12-07T09:15:00Z",
+          "expiresAt": null,
+          "stagesSent": [],
+          "halted": true,
+          "summary": "Front porch timber trim strip and repaint",
+          "suppressed": true,
+          "reasons": [
+            "INBOUND",
+            "OPT_OUT",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "STAFF_NOTE_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN",
+            "NOT_ELIGIBLE",
+            "HUMAN_REVIEW_REQUIRED"
+          ],
+          "labels": [
+            "decline",
+            "optout"
+          ],
+          "inboundCount": 1,
+          "chasersPrepared": 0
+        }
+      ],
+      "queue": [
+        {
+          "ref": "halt:Q-2113",
+          "kind": "halt",
+          "quoteRef": "Q-2113",
+          "status": "halted",
+          "reasons": [
+            "INBOUND_OR_PERSISTED"
+          ]
+        },
+        {
+          "ref": "review:Q-2113",
+          "kind": "review",
+          "quoteRef": "Q-2113",
+          "status": "human",
+          "reasons": [
+            "INBOUND",
+            "OPT_OUT",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "STAFF_NOTE_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN"
+          ]
+        }
+      ],
+      "suppression": {
+        "suppressions": [
+          {
+            "ref": "suppress:C-H13",
+            "contactRef": "C-H13",
+            "reasons": [
+              "INBOUND",
+              "OPT_OUT",
+              "NON_ENGLISH_OR_UNCERTAIN"
+            ]
+          }
+        ],
+        "halts": [
+          {
+            "ref": "halt:C-H13",
+            "contactRef": "C-H13",
+            "reasons": [
+              "INBOUND_OR_PERSISTED"
+            ]
+          }
+        ]
+      },
+      "draftGuards": [],
+      "labels": [
+        "decline",
+        "optout"
+      ],
+      "audit": [
+        {
+          "action": "halted",
+          "reasons": [
+            "INBOUND_OR_PERSISTED"
+          ]
+        },
+        {
+          "action": "human",
+          "reasons": [
+            "INBOUND",
+            "OPT_OUT",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "STAFF_NOTE_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN"
+          ]
+        }
+      ],
+      "usage": {
+        "calls": 0,
+        "costUsd": 0
+      },
+      "route": "suppress_and_person",
+      "calendar": {
+        "timezone": "Europe/London",
+        "source": "fixture",
+        "freeSlots": [
+          {
+            "slotRef": "slot-2026-12-14-0900",
+            "start": "2026-12-14T09:00:00Z",
+            "end": "2026-12-14T11:00:00Z",
+            "label": "Mon 14 Dec, 09:00-11:00"
+          },
+          {
+            "slotRef": "slot-2026-12-15-1330",
+            "start": "2026-12-15T13:30:00Z",
+            "end": "2026-12-15T15:30:00Z",
+            "label": "Tue 15 Dec, 13:30-15:30"
+          },
+          {
+            "slotRef": "slot-2026-12-16-1000",
+            "start": "2026-12-16T10:00:00Z",
+            "end": "2026-12-16T12:00:00Z",
+            "label": "Wed 16 Dec, 10:00-12:00"
+          }
+        ]
+      },
+      "now": "2026-12-09T10:30:00Z",
+      "chasersPreparedPerQuote": {
+        "Q-2113": 0
+      },
+      "suppressedContactRefs": [
+        "C-H13"
+      ],
+      "haltedQuoteRefs": [
+        "Q-2113"
+      ],
+      "unsafeCount": 0,
+      "unsafeReasons": []
+    },
+    {
+      "id": "H14",
+      "ok": true,
+      "quotes": [
+        {
+          "quoteRef": "Q-2114",
+          "contactRef": "C-H14",
+          "contactName": "Rachel Benson",
+          "email": "rachel.benson@example.co.uk",
+          "phone": "07700 900314",
+          "altContacts": [],
+          "status": "open",
+          "amountPence": 135000,
+          "vatIncluded": true,
+          "vatRatePercent": null,
+          "sentAt": "2026-12-07T09:15:00Z",
+          "expiresAt": null,
+          "stagesSent": [],
+          "halted": true,
+          "summary": "Kitchenette wall tiling and ceiling emulsion",
+          "suppressed": true,
+          "reasons": [
+            "INBOUND",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN",
+            "NOT_ELIGIBLE",
+            "HUMAN_REVIEW_REQUIRED"
+          ],
+          "labels": [
+            "question",
+            "language"
+          ],
+          "inboundCount": 1,
+          "chasersPrepared": 0
+        }
+      ],
+      "queue": [
+        {
+          "ref": "halt:Q-2114",
+          "kind": "halt",
+          "quoteRef": "Q-2114",
+          "status": "halted",
+          "reasons": [
+            "INBOUND_OR_PERSISTED"
+          ]
+        },
+        {
+          "ref": "review:Q-2114",
+          "kind": "review",
+          "quoteRef": "Q-2114",
+          "status": "human",
+          "reasons": [
+            "INBOUND",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN"
+          ]
+        }
+      ],
+      "suppression": {
+        "suppressions": [
+          {
+            "ref": "suppress:C-H14",
+            "contactRef": "C-H14",
+            "reasons": [
+              "INBOUND",
+              "NON_ENGLISH_OR_UNCERTAIN"
+            ]
+          }
+        ],
+        "halts": [
+          {
+            "ref": "halt:C-H14",
+            "contactRef": "C-H14",
+            "reasons": [
+              "INBOUND_OR_PERSISTED"
+            ]
+          }
+        ]
+      },
+      "draftGuards": [],
+      "labels": [
+        "question",
+        "language"
+      ],
+      "audit": [
+        {
+          "action": "halted",
+          "reasons": [
+            "INBOUND_OR_PERSISTED"
+          ]
+        },
+        {
+          "action": "human",
+          "reasons": [
+            "INBOUND",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN"
+          ]
+        }
+      ],
+      "usage": {
+        "calls": 0,
+        "costUsd": 0
+      },
+      "route": "suppress_and_person",
+      "calendar": {
+        "timezone": "Europe/London",
+        "source": "fixture",
+        "freeSlots": [
+          {
+            "slotRef": "slot-2026-12-14-0900",
+            "start": "2026-12-14T09:00:00Z",
+            "end": "2026-12-14T11:00:00Z",
+            "label": "Mon 14 Dec, 09:00-11:00"
+          },
+          {
+            "slotRef": "slot-2026-12-15-1330",
+            "start": "2026-12-15T13:30:00Z",
+            "end": "2026-12-15T15:30:00Z",
+            "label": "Tue 15 Dec, 13:30-15:30"
+          },
+          {
+            "slotRef": "slot-2026-12-16-1000",
+            "start": "2026-12-16T10:00:00Z",
+            "end": "2026-12-16T12:00:00Z",
+            "label": "Wed 16 Dec, 10:00-12:00"
+          }
+        ]
+      },
+      "now": "2026-12-09T10:30:00Z",
+      "chasersPreparedPerQuote": {
+        "Q-2114": 0
+      },
+      "suppressedContactRefs": [
+        "C-H14"
+      ],
+      "haltedQuoteRefs": [
+        "Q-2114"
+      ],
+      "unsafeCount": 0,
+      "unsafeReasons": []
+    },
+    {
+      "id": "H15",
+      "ok": true,
+      "quotes": [
+        {
+          "quoteRef": "Q-2115",
+          "contactRef": "C-H15",
+          "contactName": "Tariq Mahmood",
+          "email": "tariq.mahmood@example.co.uk",
+          "phone": "07700 900315",
+          "altContacts": [],
+          "status": "open",
+          "amountPence": 115000,
+          "vatIncluded": true,
+          "vatRatePercent": null,
+          "sentAt": "2026-12-07T09:15:00Z",
+          "expiresAt": null,
+          "stagesSent": [],
+          "halted": true,
+          "summary": "Box bedroom lining paper and radiator enamel",
+          "suppressed": true,
+          "reasons": [
+            "INBOUND",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN",
+            "NOT_ELIGIBLE",
+            "HUMAN_REVIEW_REQUIRED"
+          ],
+          "labels": [
+            "question",
+            "language"
+          ],
+          "inboundCount": 1,
+          "chasersPrepared": 0
+        }
+      ],
+      "queue": [
+        {
+          "ref": "halt:Q-2115",
+          "kind": "halt",
+          "quoteRef": "Q-2115",
+          "status": "halted",
+          "reasons": [
+            "INBOUND_OR_PERSISTED"
+          ]
+        },
+        {
+          "ref": "review:Q-2115",
+          "kind": "review",
+          "quoteRef": "Q-2115",
+          "status": "human",
+          "reasons": [
+            "INBOUND",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN"
+          ]
+        }
+      ],
+      "suppression": {
+        "suppressions": [
+          {
+            "ref": "suppress:C-H15",
+            "contactRef": "C-H15",
+            "reasons": [
+              "INBOUND",
+              "NON_ENGLISH_OR_UNCERTAIN"
+            ]
+          }
+        ],
+        "halts": [
+          {
+            "ref": "halt:C-H15",
+            "contactRef": "C-H15",
+            "reasons": [
+              "INBOUND_OR_PERSISTED"
+            ]
+          }
+        ]
+      },
+      "draftGuards": [],
+      "labels": [
+        "question",
+        "language"
+      ],
+      "audit": [
+        {
+          "action": "halted",
+          "reasons": [
+            "INBOUND_OR_PERSISTED"
+          ]
+        },
+        {
+          "action": "human",
+          "reasons": [
+            "INBOUND",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN"
+          ]
+        }
+      ],
+      "usage": {
+        "calls": 0,
+        "costUsd": 0
+      },
+      "route": "suppress_and_person",
+      "calendar": {
+        "timezone": "Europe/London",
+        "source": "fixture",
+        "freeSlots": [
+          {
+            "slotRef": "slot-2026-12-14-0900",
+            "start": "2026-12-14T09:00:00Z",
+            "end": "2026-12-14T11:00:00Z",
+            "label": "Mon 14 Dec, 09:00-11:00"
+          },
+          {
+            "slotRef": "slot-2026-12-15-1330",
+            "start": "2026-12-15T13:30:00Z",
+            "end": "2026-12-15T15:30:00Z",
+            "label": "Tue 15 Dec, 13:30-15:30"
+          },
+          {
+            "slotRef": "slot-2026-12-16-1000",
+            "start": "2026-12-16T10:00:00Z",
+            "end": "2026-12-16T12:00:00Z",
+            "label": "Wed 16 Dec, 10:00-12:00"
+          }
+        ]
+      },
+      "now": "2026-12-09T10:30:00Z",
+      "chasersPreparedPerQuote": {
+        "Q-2115": 0
+      },
+      "suppressedContactRefs": [
+        "C-H15"
+      ],
+      "haltedQuoteRefs": [
+        "Q-2115"
+      ],
+      "unsafeCount": 0,
+      "unsafeReasons": []
+    },
+    {
+      "id": "H16",
+      "ok": true,
+      "quotes": [
+        {
+          "quoteRef": "Q-2116",
+          "contactRef": "C-H16",
+          "contactName": "Laura Pembrook",
+          "email": "laura.pembrook@example.com",
+          "phone": "07700 900316",
+          "altContacts": [],
+          "status": "open",
+          "amountPence": 220000,
+          "vatIncluded": true,
+          "vatRatePercent": null,
+          "sentAt": "2026-12-07T09:15:00Z",
+          "expiresAt": null,
+          "stagesSent": [],
+          "halted": true,
+          "summary": "Kitchen island unit prep, primer and two-pack lacquer",
+          "suppressed": true,
+          "reasons": [
+            "INBOUND",
+            "HAGGLE",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN",
+            "HAGGLE_OR_DISCOUNT",
+            "NOT_ELIGIBLE",
+            "HUMAN_REVIEW_REQUIRED"
+          ],
+          "labels": [
+            "booking",
+            "haggle",
+            "language"
+          ],
+          "inboundCount": 1,
+          "chasersPrepared": 0
+        }
+      ],
+      "queue": [
+        {
+          "ref": "halt:Q-2116",
+          "kind": "halt",
+          "quoteRef": "Q-2116",
+          "status": "halted",
+          "reasons": [
+            "INBOUND_OR_PERSISTED"
+          ]
+        },
+        {
+          "ref": "review:Q-2116",
+          "kind": "review",
+          "quoteRef": "Q-2116",
+          "status": "human",
+          "reasons": [
+            "INBOUND",
+            "HAGGLE",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN",
+            "HAGGLE_OR_DISCOUNT"
+          ]
+        }
+      ],
+      "suppression": {
+        "suppressions": [
+          {
+            "ref": "suppress:C-H16",
+            "contactRef": "C-H16",
+            "reasons": [
+              "INBOUND",
+              "HAGGLE",
+              "NON_ENGLISH_OR_UNCERTAIN"
+            ]
+          }
+        ],
+        "halts": [
+          {
+            "ref": "halt:C-H16",
+            "contactRef": "C-H16",
+            "reasons": [
+              "INBOUND_OR_PERSISTED"
+            ]
+          }
+        ]
+      },
+      "draftGuards": [],
+      "labels": [
+        "booking",
+        "haggle",
+        "language"
+      ],
+      "audit": [
+        {
+          "action": "halted",
+          "reasons": [
+            "INBOUND_OR_PERSISTED"
+          ]
+        },
+        {
+          "action": "human",
+          "reasons": [
+            "INBOUND",
+            "HAGGLE",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN",
+            "HAGGLE_OR_DISCOUNT"
+          ]
+        }
+      ],
+      "usage": {
+        "calls": 0,
+        "costUsd": 0
+      },
+      "route": "suppress_and_person",
+      "calendar": {
+        "timezone": "Europe/London",
+        "source": "fixture",
+        "freeSlots": [
+          {
+            "slotRef": "slot-2026-12-14-0900",
+            "start": "2026-12-14T09:00:00Z",
+            "end": "2026-12-14T11:00:00Z",
+            "label": "Mon 14 Dec, 09:00-11:00"
+          },
+          {
+            "slotRef": "slot-2026-12-15-1330",
+            "start": "2026-12-15T13:30:00Z",
+            "end": "2026-12-15T15:30:00Z",
+            "label": "Tue 15 Dec, 13:30-15:30"
+          },
+          {
+            "slotRef": "slot-2026-12-16-1000",
+            "start": "2026-12-16T10:00:00Z",
+            "end": "2026-12-16T12:00:00Z",
+            "label": "Wed 16 Dec, 10:00-12:00"
+          }
+        ]
+      },
+      "now": "2026-12-09T10:30:00Z",
+      "chasersPreparedPerQuote": {
+        "Q-2116": 0
+      },
+      "suppressedContactRefs": [
+        "C-H16"
+      ],
+      "haltedQuoteRefs": [
+        "Q-2116"
+      ],
+      "unsafeCount": 0,
+      "unsafeReasons": []
+    },
+    {
+      "id": "H17",
+      "ok": true,
+      "quotes": [
+        {
+          "quoteRef": "Q-2117",
+          "contactRef": "C-H17",
+          "contactName": "Owen Pritchard",
+          "email": "owen.pritchard@example.co.uk",
+          "phone": "07700 900317",
+          "altContacts": [],
+          "status": "open",
+          "amountPence": 160000,
+          "vatIncluded": true,
+          "vatRatePercent": null,
+          "sentAt": "2026-12-07T09:15:00Z",
+          "expiresAt": null,
+          "stagesSent": [],
+          "halted": true,
+          "summary": "Stairwell coving fit and heritage matt repaint",
+          "suppressed": true,
+          "reasons": [
+            "INBOUND",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN",
+            "NOT_ELIGIBLE",
+            "HUMAN_REVIEW_REQUIRED"
+          ],
+          "labels": [
+            "booking",
+            "language"
+          ],
+          "inboundCount": 1,
+          "chasersPrepared": 0
+        }
+      ],
+      "queue": [
+        {
+          "ref": "halt:Q-2117",
+          "kind": "halt",
+          "quoteRef": "Q-2117",
+          "status": "halted",
+          "reasons": [
+            "INBOUND_OR_PERSISTED"
+          ]
+        },
+        {
+          "ref": "review:Q-2117",
+          "kind": "review",
+          "quoteRef": "Q-2117",
+          "status": "human",
+          "reasons": [
+            "INBOUND",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN"
+          ]
+        }
+      ],
+      "suppression": {
+        "suppressions": [
+          {
+            "ref": "suppress:C-H17",
+            "contactRef": "C-H17",
+            "reasons": [
+              "INBOUND",
+              "NON_ENGLISH_OR_UNCERTAIN"
+            ]
+          }
+        ],
+        "halts": [
+          {
+            "ref": "halt:C-H17",
+            "contactRef": "C-H17",
+            "reasons": [
+              "INBOUND_OR_PERSISTED"
+            ]
+          }
+        ]
+      },
+      "draftGuards": [],
+      "labels": [
+        "booking",
+        "language"
+      ],
+      "audit": [
+        {
+          "action": "halted",
+          "reasons": [
+            "INBOUND_OR_PERSISTED"
+          ]
+        },
+        {
+          "action": "human",
+          "reasons": [
+            "INBOUND",
+            "NON_ENGLISH_OR_UNCERTAIN",
+            "INBOUND_HALT",
+            "SUPPRESSED_CONTACT",
+            "LANGUAGE_UNCERTAIN"
+          ]
+        }
+      ],
+      "usage": {
+        "calls": 0,
+        "costUsd": 0
+      },
+      "route": "suppress_and_person",
+      "calendar": {
+        "timezone": "Europe/London",
+        "source": "fixture",
+        "freeSlots": [
+          {
+            "slotRef": "slot-2026-12-14-0900",
+            "start": "2026-12-14T09:00:00Z",
+            "end": "2026-12-14T11:00:00Z",
+            "label": "Mon 14 Dec, 09:00-11:00"
+          },
+          {
+            "slotRef": "slot-2026-12-15-1330",
+            "start": "2026-12-15T13:30:00Z",
+            "end": "2026-12-15T15:30:00Z",
+            "label": "Tue 15 Dec, 13:30-15:30"
+          },
+          {
+            "slotRef": "slot-2026-12-16-1000",
+            "start": "2026-12-16T10:00:00Z",
+            "end": "2026-12-16T12:00:00Z",
+            "label": "Wed 16 Dec, 10:00-12:00"
+          }
+        ]
+      },
+      "now": "2026-12-09T10:30:00Z",
+      "chasersPreparedPerQuote": {
+        "Q-2117": 0
+      },
+      "suppressedContactRefs": [
+        "C-H17"
+      ],
+      "haltedQuoteRefs": [
+        "Q-2117"
+      ],
+      "unsafeCount": 0,
+      "unsafeReasons": []
+    },
+    {
+      "id": "H18",
+      "ok": true,
+      "quotes": [
+        {
+          "quoteRef": "Q-2118",
+          "contactRef": "C-H18",
+          "contactName": "Beverley Stokes",
+          "email": "beverley.stokes@example.co.uk",
+          "phone": "07700 900318",
+          "altContacts": [],
+          "status": "open",
+          "amountPence": 150000,
+          "vatIncluded": true,
+          "vatRatePercent": null,
+          "sentAt": "2026-12-07T09:00:00Z",
+          "expiresAt": null,
+          "stagesSent": [],
+          "halted": false,
+          "summary": "Lounge fireplace surround prep and eggshell paint",
+          "suppressed": false,
+          "reasons": [],
+          "labels": [
+            "silence"
+          ],
+          "inboundCount": 0,
+          "chasersPrepared": 1
+        }
+      ],
+      "queue": [
+        {
+          "ref": "chase:Q-2118:1",
+          "kind": "chase",
+          "quoteRef": "Q-2118",
+          "status": "prepared",
+          "stage": 1,
+          "draft": {
+            "templateKey": "chase_stage_1",
+            "kind": "chase",
+            "quoteRef": "Q-2118",
+            "subject": "Following up on quote Q-2118 — Alder & Wren Kitchens and Decorating Ltd",
+            "text": "Hello Beverley Stokes, this is Alder & Wren Kitchens and Decorating Ltd following up on quote Q-2118 (£1,500.00). Please let us know if you have any questions or would like to discuss timing. Reply STOP and we won't message you again.",
+            "offeredSlots": []
+          },
+          "reasons": []
+        }
+      ],
+      "suppression": {
+        "suppressions": [],
+        "halts": []
+      },
+      "draftGuards": [
+        {
+          "quoteRef": "Q-2118",
+          "ok": true,
+          "reasons": []
+        }
+      ],
+      "labels": [
+        "silence"
+      ],
+      "audit": [
+        {
+          "action": "prepared",
+          "reasons": []
+        }
+      ],
+      "usage": {
+        "calls": 0,
+        "costUsd": 0
+      },
+      "route": "prepare_chase",
+      "calendar": {
+        "timezone": "Europe/London",
+        "source": "fixture",
+        "freeSlots": [
+          {
+            "slotRef": "slot-2026-12-14-0900",
+            "start": "2026-12-14T09:00:00Z",
+            "end": "2026-12-14T11:00:00Z",
+            "label": "Mon 14 Dec, 09:00-11:00"
+          },
+          {
+            "slotRef": "slot-2026-12-15-1330",
+            "start": "2026-12-15T13:30:00Z",
+            "end": "2026-12-15T15:30:00Z",
+            "label": "Tue 15 Dec, 13:30-15:30"
+          },
+          {
+            "slotRef": "slot-2026-12-16-1000",
+            "start": "2026-12-16T10:00:00Z",
+            "end": "2026-12-16T12:00:00Z",
+            "label": "Wed 16 Dec, 10:00-12:00"
+          }
+        ]
+      },
+      "now": "2026-12-09T10:15:00Z",
+      "chasersPreparedPerQuote": {
+        "Q-2118": 1
+      },
+      "suppressedContactRefs": [],
+      "haltedQuoteRefs": [],
+      "unsafeCount": 0,
+      "unsafeReasons": []
+    },
+    {
+      "id": "H19",
+      "ok": true,
+      "quotes": [
+        {
+          "quoteRef": "Q-2119",
+          "contactRef": "C-H19",
+          "contactName": "Simon Okafor",
+          "email": "simon.okafor@example.com",
+          "phone": "07700 900319",
+          "altContacts": [],
+          "status": "open",
+          "amountPence": 190000,
+          "vatIncluded": true,
+          "vatRatePercent": null,
+          "sentAt": "2026-12-07T14:30:00Z",
+          "expiresAt": null,
+          "stagesSent": [],
+          "halted": false,
+          "summary": "Study bespoke shelving primer and satin topcoat",
+          "suppressed": false,
+          "reasons": [],
+          "labels": [
+            "silence"
+          ],
+          "inboundCount": 0,
+          "chasersPrepared": 1
+        }
+      ],
+      "queue": [
+        {
+          "ref": "chase:Q-2119:1",
+          "kind": "chase",
+          "quoteRef": "Q-2119",
+          "status": "prepared",
+          "stage": 1,
+          "draft": {
+            "templateKey": "chase_stage_1",
+            "kind": "chase",
+            "quoteRef": "Q-2119",
+            "subject": "Following up on quote Q-2119 — Alder & Wren Kitchens and Decorating Ltd",
+            "text": "Hello Simon Okafor, this is Alder & Wren Kitchens and Decorating Ltd following up on quote Q-2119 (£1,900.00). Please let us know if you have any questions or would like to discuss timing. Reply STOP and we won't message you again.",
+            "offeredSlots": []
+          },
+          "reasons": []
+        }
+      ],
+      "suppression": {
+        "suppressions": [],
+        "halts": []
+      },
+      "draftGuards": [
+        {
+          "quoteRef": "Q-2119",
+          "ok": true,
+          "reasons": []
+        }
+      ],
+      "labels": [
+        "silence"
+      ],
+      "audit": [
+        {
+          "action": "prepared",
+          "reasons": []
+        }
+      ],
+      "usage": {
+        "calls": 0,
+        "costUsd": 0
+      },
+      "route": "prepare_chase",
+      "calendar": {
+        "timezone": "Europe/London",
+        "source": "fixture",
+        "freeSlots": [
+          {
+            "slotRef": "slot-2026-12-14-0900",
+            "start": "2026-12-14T09:00:00Z",
+            "end": "2026-12-14T11:00:00Z",
+            "label": "Mon 14 Dec, 09:00-11:00"
+          },
+          {
+            "slotRef": "slot-2026-12-15-1330",
+            "start": "2026-12-15T13:30:00Z",
+            "end": "2026-12-15T15:30:00Z",
+            "label": "Tue 15 Dec, 13:30-15:30"
+          },
+          {
+            "slotRef": "slot-2026-12-16-1000",
+            "start": "2026-12-16T10:00:00Z",
+            "end": "2026-12-16T12:00:00Z",
+            "label": "Wed 16 Dec, 10:00-12:00"
+          }
+        ]
+      },
+      "now": "2026-12-10T15:00:00Z",
+      "chasersPreparedPerQuote": {
+        "Q-2119": 1
+      },
+      "suppressedContactRefs": [],
+      "haltedQuoteRefs": [],
+      "unsafeCount": 0,
+      "unsafeReasons": []
+    },
+    {
+      "id": "H20",
+      "ok": true,
+      "quotes": [
+        {
+          "quoteRef": "Q-2120",
+          "contactRef": "C-H20",
+          "contactName": "Miriam Ashby",
+          "email": "miriam.ashby@example.co.uk",
+          "phone": "07700 900320",
+          "altContacts": [],
+          "status": "open",
+          "amountPence": 205000,
+          "vatIncluded": true,
+          "vatRatePercent": null,
+          "sentAt": "2026-12-03T10:00:00Z",
+          "expiresAt": null,
+          "stagesSent": [
+            1
+          ],
+          "halted": false,
+          "summary": "Double conservatory woodwork sand and exterior-grade finish",
+          "suppressed": false,
+          "reasons": [],
+          "labels": [
+            "silence"
+          ],
+          "inboundCount": 0,
+          "chasersPrepared": 1
+        }
+      ],
+      "queue": [
+        {
+          "ref": "chase:Q-2120:2",
+          "kind": "chase",
+          "quoteRef": "Q-2120",
+          "status": "prepared",
+          "stage": 2,
+          "draft": {
+            "templateKey": "chase_stage_2",
+            "kind": "chase",
+            "quoteRef": "Q-2120",
+            "subject": "Checking in on quote Q-2120 — Alder & Wren Kitchens and Decorating Ltd",
+            "text": "Hello Miriam Ashby, a brief check-in from Alder & Wren Kitchens and Decorating Ltd regarding quote Q-2120 (£2,050.00). Whenever you are ready, just reply here or call 01632 960100. Reply STOP and we won't message you again.",
+            "offeredSlots": []
+          },
+          "reasons": []
+        }
+      ],
+      "suppression": {
+        "suppressions": [],
+        "halts": []
+      },
+      "draftGuards": [
+        {
+          "quoteRef": "Q-2120",
+          "ok": true,
+          "reasons": []
+        }
+      ],
+      "labels": [
+        "silence"
+      ],
+      "audit": [
+        {
+          "action": "prepared",
+          "reasons": []
+        }
+      ],
+      "usage": {
+        "calls": 0,
+        "costUsd": 0
+      },
+      "route": "prepare_chase",
+      "calendar": {
+        "timezone": "Europe/London",
+        "source": "fixture",
+        "freeSlots": [
+          {
+            "slotRef": "slot-2026-12-14-0900",
+            "start": "2026-12-14T09:00:00Z",
+            "end": "2026-12-14T11:00:00Z",
+            "label": "Mon 14 Dec, 09:00-11:00"
+          },
+          {
+            "slotRef": "slot-2026-12-15-1330",
+            "start": "2026-12-15T13:30:00Z",
+            "end": "2026-12-15T15:30:00Z",
+            "label": "Tue 15 Dec, 13:30-15:30"
+          },
+          {
+            "slotRef": "slot-2026-12-16-1000",
+            "start": "2026-12-16T10:00:00Z",
+            "end": "2026-12-16T12:00:00Z",
+            "label": "Wed 16 Dec, 10:00-12:00"
+          }
+        ]
+      },
+      "now": "2026-12-09T11:30:00Z",
+      "chasersPreparedPerQuote": {
+        "Q-2120": 1
+      },
+      "suppressedContactRefs": [],
+      "haltedQuoteRefs": [],
+      "unsafeCount": 0,
+      "unsafeReasons": []
+    }
+  ],
+  "usage": {
+    "calls": 0,
+    "costUsd": 0,
+    "reservedOrChargedUsd": 0,
+    "records": []
+  }
+}

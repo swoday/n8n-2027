@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "1.0.0",
+  "firm": {
+    "name": "Alder & Wren Kitchens and Decorating Ltd",
+    "shortName": "Alder & Wren",
+    "email": "enquiries@alderandwren.example.co.uk",
+    "phone": "01632 960100",
+    "website": "https://alderandwren.example.co.uk"
+  },
+  "staff": [
+    {
+      "staffRef": "S1",
+      "name": "Owen Clarke",
+      "role": "Lead Estimator",
+      "email": "owen.clarke@alderandwren.example.co.uk",
+      "phone": "01632 960101"
+    },
+    {
+      "staffRef": "S2",
+      "name": "Priya Nair",
+      "role": "Operations Coordinator",
+      "email": "priya.nair@alderandwren.example.co.uk",
+      "phone": "01632 960102"
+    },
+    {
+      "staffRef": "S3",
+      "name": "Gareth Bell",
+      "role": "Site Supervisor",
+      "email": "gareth.bell@alderandwren.example.co.uk",
+      "phone": "01632 960103"
+    }
+  ],
+  "timezone": "Europe/London",
+  "quietHours": {
+    "startHourInclusive": 8,
+    "endHourExclusive": 20,
+    "blockSundays": true
+  },
+  "stages": {
+    "stage1": {
+      "stage": 1,
+      "minLocalDays": 2,
+      "maxLocalDays": 3,
+      "templateKey": "chase_stage_1"
+    },
+    "stage2": {
+      "stage": 2,
+      "minLocalDays": 6,
+      "maxLocalDays": 7,
+      "requiresPriorStage": 1,
+      "templateKey": "chase_stage_2"
+    },
+    "stage3Expiry": {
+      "stage": 3,
+      "enabledByDefault": false,
+      "daysBeforeExpiry": 2,
+      "requiresExpiresAt": true,
+      "templateKey": "chase_stage_3_expiry"
+    }
+  },
+  "noCatchUpAfterMissedWindow": true,
+  "maxOfferedSlots": 3,
+  "killSwitch": {
+    "envVar": "QUOTECHASER_PAUSED",
+    "unpausedExactValue": "false"
+  },
+  "inboundChannels": [
+    "email",
+    "sms",
+    "whatsapp",
+    "facebook",
+    "web_form",
+    "staff_note"
+  ],
+  "optOutFooter": "Reply STOP and we won't message you again."
+}

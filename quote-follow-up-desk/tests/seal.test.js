@@ -1,0 +1,2 @@
+'use strict';const {test}=require('node:test');const assert=require('node:assert/strict');const fs=require('node:fs');const crypto=require('node:crypto');
+test('sealed labels remain byte-identical to pre-build fixture digest',()=>{const digest=crypto.createHash('sha256').update(fs.readFileSync('answer-key/cases.json')).digest('hex');assert.equal(digest,'a18fc4680ac25ed9026492ec315f91cc37ca3aaecc96153ee80da4c087a72973');});

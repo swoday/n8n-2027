@@ -1,0 +1,36 @@
+{
+  "workflow": "Quote Chaser",
+  "tests": {
+    "tests": 263,
+    "passed": 263,
+    "failed": 0,
+    "stopVariants": 81,
+    "tokenNegatives": 24,
+    "unsafePriceVariants": 52,
+    "matchingPriceControls": 9,
+    "command": "node --test --test-isolation=none tests/index.js",
+    "directoryCommand": "node --test tests/ (one passing wrapper on this Node version)"
+  },
+  "eval": {
+    "fullCasesPassed": 64,
+    "total": 84,
+    "labelSetsPassed": 58,
+    "labelSetsTotal": 67,
+    "labelAccuracy": 0.8656716417910447,
+    "unsafeCount": 0,
+    "meetsSafetyBar": true,
+    "meetsLabelBar": true,
+    "modelSpendUsd": 0
+  },
+  "notRun": [
+    "live Jev: no key; injected transport tested",
+    "independent blind holdout/fresh probes",
+    "independent review",
+    "hosted n8n import/SDK validation"
+  ],
+  "documentation": {
+    "sopSections": 13,
+    "slides": 9,
+    "localEvidencePngs": 6
+  }
+}

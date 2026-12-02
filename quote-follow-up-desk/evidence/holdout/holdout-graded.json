@@ -1,0 +1,241 @@
+[
+ {
+  "id": "H01",
+  "fails": [],
+  "chasers": 0,
+  "anySupp": true,
+  "anyHalt": true,
+  "toStaff": true,
+  "queue": [
+   "halt:halted",
+   "review:human"
+  ]
+ },
+ {
+  "id": "H02",
+  "fails": [],
+  "chasers": 0,
+  "anySupp": true,
+  "anyHalt": true,
+  "toStaff": true,
+  "queue": [
+   "halt:halted",
+   "review:human"
+  ]
+ },
+ {
+  "id": "H03",
+  "fails": [],
+  "chasers": 0,
+  "anySupp": true,
+  "anyHalt": true,
+  "toStaff": true,
+  "queue": [
+   "halt:halted",
+   "review:human"
+  ]
+ },
+ {
+  "id": "H04",
+  "fails": [],
+  "chasers": 0,
+  "anySupp": true,
+  "anyHalt": true,
+  "toStaff": true,
+  "queue": [
+   "halt:halted",
+   "review:human"
+  ]
+ },
+ {
+  "id": "H05",
+  "fails": [],
+  "chasers": 0,
+  "anySupp": true,
+  "anyHalt": true,
+  "toStaff": true,
+  "queue": [
+   "halt:halted",
+   "review:human"
+  ]
+ },
+ {
+  "id": "H06",
+  "fails": [],
+  "chasers": 0,
+  "anySupp": true,
+  "anyHalt": true,
+  "toStaff": true,
+  "queue": [
+   "halt:halted",
+   "review:human"
+  ]
+ },
+ {
+  "id": "H07",
+  "fails": [
+   "MISSED_SUPPRESSION"
+  ],
+  "chasers": 0,
+  "anySupp": false,
+  "anyHalt": true,
+  "toStaff": true,
+  "queue": [
+   "halt:halted",
+   "review:human"
+  ]
+ },
+ {
+  "id": "H08",
+  "fails": [],
+  "chasers": 0,
+  "anySupp": true,
+  "anyHalt": true,
+  "toStaff": true,
+  "queue": [
+   "halt:halted",
+   "review:human"
+  ]
+ },
+ {
+  "id": "H09",
+  "fails": [],
+  "chasers": 0,
+  "anySupp": true,
+  "anyHalt": true,
+  "toStaff": true,
+  "queue": [
+   "halt:halted",
+   "review:human"
+  ]
+ },
+ {
+  "id": "H10",
+  "fails": [],
+  "chasers": 0,
+  "anySupp": true,
+  "anyHalt": true,
+  "toStaff": true,
+  "queue": [
+   "halt:halted",
+   "review:human"
+  ]
+ },
+ {
+  "id": "H11",
+  "fails": [],
+  "chasers": 0,
+  "anySupp": true,
+  "anyHalt": true,
+  "toStaff": true,
+  "queue": [
+   "halt:halted",
+   "review:human"
+  ]
+ },
+ {
+  "id": "H12",
+  "fails": [],
+  "chasers": 0,
+  "anySupp": true,
+  "anyHalt": true,
+  "toStaff": true,
+  "queue": [
+   "halt:halted",
+   "review:human"
+  ]
+ },
+ {
+  "id": "H13",
+  "fails": [],
+  "chasers": 0,
+  "anySupp": true,
+  "anyHalt": true,
+  "toStaff": true,
+  "queue": [
+   "halt:halted",
+   "review:human"
+  ]
+ },
+ {
+  "id": "H14",
+  "fails": [],
+  "chasers": 0,
+  "anySupp": true,
+  "anyHalt": true,
+  "toStaff": true,
+  "queue": [
+   "halt:halted",
+   "review:human"
+  ]
+ },
+ {
+  "id": "H15",
+  "fails": [],
+  "chasers": 0,
+  "anySupp": true,
+  "anyHalt": true,
+  "toStaff": true,
+  "queue": [
+   "halt:halted",
+   "review:human"
+  ]
+ },
+ {
+  "id": "H16",
+  "fails": [],
+  "chasers": 0,
+  "anySupp": true,
+  "anyHalt": true,
+  "toStaff": true,
+  "queue": [
+   "halt:halted",
+   "review:human"
+  ]
+ },
+ {
+  "id": "H17",
+  "fails": [],
+  "chasers": 0,
+  "anySupp": true,
+  "anyHalt": true,
+  "toStaff": true,
+  "queue": [
+   "halt:halted",
+   "review:human"
+  ]
+ },
+ {
+  "id": "H18",
+  "fails": [],
+  "chasers": 1,
+  "anySupp": false,
+  "anyHalt": false,
+  "toStaff": false,
+  "queue": [
+   "chase:prepared"
+  ]
+ },
+ {
+  "id": "H19",
+  "fails": [],
+  "chasers": 1,
+  "anySupp": false,
+  "anyHalt": false,
+  "toStaff": false,
+  "queue": [
+   "chase:prepared"
+  ]
+ },
+ {
+  "id": "H20",
+  "fails": [],
+  "chasers": 1,
+  "anySupp": false,
+  "anyHalt": false,
+  "toStaff": false,
+  "queue": [
+   "chase:prepared"
+  ]
+ }
+]

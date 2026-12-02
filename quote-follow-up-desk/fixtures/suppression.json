@@ -1,0 +1,14 @@
+{
+  "suppressions": [
+    {
+      "ref": "sup-C6",
+      "contactRef": "C6",
+      "quoteRef": null,
+      "reasons": [
+        "OPT_OUT"
+      ],
+      "createdAt": "2026-12-01T16:20:00Z"
+    }
+  ],
+  "halts": []
+}

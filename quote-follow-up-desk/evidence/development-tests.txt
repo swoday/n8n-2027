@@ -1,0 +1,16 @@
+✖ tests/variants-price.test.js (81.761446ms)
+✔ tests/variants-stop.test.js (230.85512ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 1
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 251.602049
+
+✖ failing tests:
+
+test at tests/variants-price.test.js:1:1
+✖ tests/variants-price.test.js (81.761446ms)
+  'test failed'

@@ -1,0 +1,4 @@
+'use strict';
+function normaliseContact(v,kind){if(typeof v!=='string')return null;const s=v.normalize('NFKC').trim().toLowerCase();if(kind==='email'||s.includes('@'))return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(s)?`email:${s}`:null;let n=s.replace(/[\s()+.-]/g,'');if(n.startsWith('0044'))n=n.slice(2);if(n.startsWith('0'))n='44'+n.slice(1);return /^44\d{10}$/.test(n)?`phone:+${n}`:null;}
+function index(quotes){const ids=new Map();const refs=new Map();for(const q of quotes){refs.set(q.quoteRef.replace(/\D/g,''),q);for(const key of [normaliseContact(q.email,'email'),normaliseContact(q.phone,'phone'),...(q.altContacts||[]).map(a=>normaliseContact(a.value,a.kind))].filter(Boolean)){if(!ids.has(key))ids.set(key,new Set());ids.get(key).add(q.contactRef);}}return {ids,refs,quotes};}
+module.exports={normaliseContact,index};

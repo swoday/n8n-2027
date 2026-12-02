@@ -1,0 +1,50 @@
+[
+  {
+    "messageRef": "msg-fix-01",
+    "channel": "email",
+    "from": "hannah.mercer@example.co.uk",
+    "subject": "Re: Quote 1042",
+    "body": "Hi Owen, when could your team start on the hallway work?",
+    "receivedAt": "2026-12-08T14:20:00Z"
+  },
+  {
+    "messageRef": "msg-fix-02",
+    "channel": "sms",
+    "from": "+447700900146",
+    "subject": "",
+    "body": "STOP",
+    "receivedAt": "2026-12-08T15:05:00Z"
+  },
+  {
+    "messageRef": "msg-fix-03",
+    "channel": "whatsapp",
+    "from": "+447700900242",
+    "subject": "",
+    "body": "Just checking whether paint materials are included on Q-1043.",
+    "receivedAt": "2026-12-08T16:10:00Z"
+  },
+  {
+    "messageRef": "msg-fix-04",
+    "channel": "facebook",
+    "from": "h.mercer.home@mercer.test",
+    "subject": "",
+    "body": "Message via Alder & Wren page: we still want to go ahead with Q-1042 if next week works.",
+    "receivedAt": "2026-12-08T16:40:00Z"
+  },
+  {
+    "messageRef": "msg-fix-05",
+    "channel": "web_form",
+    "from": "claire.bennett@example.co.uk",
+    "subject": "Auto-reply: Out of office",
+    "body": "Out of office until Monday, thank you for your message.",
+    "receivedAt": "2026-12-08T17:15:00Z"
+  },
+  {
+    "messageRef": "msg-fix-06",
+    "channel": "staff_note",
+    "from": "priya.nair@alderandwren.example.co.uk",
+    "subject": "Phone call note for Q-1042",
+    "body": "Customer phoned office on 01632 960100 about Q-1042 to confirm colour samples arrived.",
+    "receivedAt": "2026-12-09T09:10:00Z"
+  }
+]

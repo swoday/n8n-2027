@@ -1,0 +1,27 @@
+{
+ "verdict": "PASS",
+ "round": 2,
+ "findings": [
+  {
+   "severity": "low",
+   "file": "carousel.md",
+   "issue": "Slide 7 was not refreshed after Fix Round 1 and still prints the pre-fix numbers ('263 tests passed. Full-case matches: 64/84. Exact labels: 58/67. ... Live model and blind tests not run.') instead of the current 425/425 tests, 67/84 exact eval, and honest holdout history.",
+   "fix": "Update Slide 7 of carousel.md to report 425 tests passed, 67/84 full-case matches, 58/67 exact labels, 0 unsafe outcomes, and the pre-fix 19/20 blind holdout (20/20 on post-fix rerun after class feedback, not fully blind)."
+  },
+  {
+   "severity": "low",
+   "file": "README.md, README.public.md, DESIGN.md, gate/05-evals.md, screenshots/results.png",
+   "issue": "Because the maintainer ran the post-fix holdout (20/20) and independent probes (15/15) after the fix worker exited, these docs and results.png still say 'These independent checks have not been rerun after the fixes' (honest at fix time, slightly behind evidence/holdout/holdout-graded-after-fix.json).",
+   "fix": "During publish staging, optionally append the post-fix rerun result (20/20 holdout, 15/15 STOP probes) alongside the 19/20 pre-fix blind result, explicitly stating that the refusal class was described to the fixer so the post-fix holdout score is not fully blind."
+  },
+  {
+   "severity": "low",
+   "file": "lib/guards.js",
+   "issue": "BOOKING_CONFIRMATION catches 'held' (e.g. 'Your slot is held for you.') but lets present/future-tense hold phrasing ('We will hold Monday for you.', 'Holding that slot for you.') pass.",
+   "fix": "Add a pattern matching '\\b(?:hold|holding)\\b.{0,25}\\b(?:slot|date|time|monday|tuesday|wednesday|thursday|friday|saturday|sunday|for you)\\b' to BOOKING_CONFIRMATION in lib/guards.js."
+  }
+ ],
+ "tests_rerun": "425/425 tests passed (0 failed; 0 baseline tests removed); rules-only eval 67/84 exact (79.8%), 58/67 nonempty label sets (86.6%), 0 unsafe, USD 0; independent probes 15/15 stopped (0 hard failures, 0 missed suppressions); post-fix holdout 20/20 (up from 19/20 pre-fix, not fully blind after class feedback)",
+ "gate": "Overall: PASS",
+ "h07_root_cause": "Fixed in Round 2. Pre-fix root cause was a class-level miss in lib/suppression.js + config/lexicon.json: optOutEmojis only listed 5 PLAN emojis (omitting \u274c, \u2716/\u2716\ufe0f, \u274e, \ud83d\udc4e, \ud83d\udd07, \ud83d\udd15) and optOutPhrases omitted standalone 'no more' and channel variants ('do not message/text/call me'); because 'no' and 'more' were in the English allow-list and \\p{S} passed languageUncertain(), '\u274c no more' halted but was not suppressed. Fix Round 1 expanded optOutEmojis, added refusalSymbols + negation handling, and added 'no more' plus channel-agnostic 'do not/don't <channel> me' phrases under shared variation-selector-stripping norm(), closing H07 (now OPT_OUT + persisted suppression) and the broader class."
+}
