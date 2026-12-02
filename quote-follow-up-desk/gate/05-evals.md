@@ -30,7 +30,7 @@ The historical blind holdout had one missed persisted suppression, so its 19/20 
 
 ## Tests
 
-635/635 individual code tests passed, zero failed [measured in our run; 425 earlier tests, plus 183 plain-refusal tests and 27 contraction tests, 39 refusal phrases added, no existing test removed], evidence/test-details.txt. Required command `node --test tests/ 2>&1 | tee evidence/test-output.txt` passed; this Node installation summarises that directory entry as one wrapper. The isolation-disabled index run lists individual tests. All original tests and thresholds remain; synthetic regression coverage was added for every code change, including STOP plus booking/price questions, persistence, workflow queue transfer and embedded-source parity. Stubbed transport tests make no network calls.
+635/635 individual code tests passed, zero failed [measured in our run; 425 earlier tests, plus 183 plain-refusal tests and 27 contraction tests, 39 refusal phrases added, no existing test removed], evidence/test-details.txt. Required command `node --test tests/ 2>&1 | tee evidence/test-output.txt` passed in the latest run with the same 635/635 total. The isolation-disabled index run in evidence/test-details.txt lists the same tests individually. All original tests and thresholds remain; synthetic regression coverage was added for every code change, including STOP plus booking/price questions, persistence, workflow queue transfer and embedded-source parity. Stubbed transport tests make no network calls.
 
 ## Cost per run
 

@@ -1,11 +1,11 @@
 {
-  "tests": 425,
-  "passed": 425,
+  "tests": 635,
+  "passed": 635,
   "failed": 0,
   "stopVariants": 81,
   "tokenNegatives": 24,
   "unsafePriceVariants": 52,
   "matchingPriceControls": 9,
   "command": "node --test --test-isolation=none tests/index.js",
-  "directoryCommand": "node --test tests/ (one passing wrapper on this Node version)"
+  "directoryCommand": "node --test tests/ (output in evidence/test-output.txt)"
 }
