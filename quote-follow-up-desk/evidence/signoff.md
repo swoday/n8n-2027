@@ -9,4 +9,4 @@ Date: 2 Dec 2026, Europe/London.
 - Independent review: round 1 FIX (2 high, 4 medium, 2 low); one fix round; round 2 PASS on the final code (0 high, 0 medium, 3 low; the docs lows fixed, the draft-guard low written into Known limits). Reviewer differs from the builder.
 - Governance read (five checks): synthetic data only, yes; a person approves sends, no sender enabled, yes; no guarantees and every number labelled, yes; review, holdout and gate all pass, yes; no safety loosening (tighten-only fix, reviewer audited), yes.
 - Prices shown are the approved menu: from £1,500; from £2,500 and £200 a month; from £3,500 and £450 a month; 3-month minimum on monthly tiers.
-- Not independently read by the governance reviewer before publishing: that read is queued for after publishing.
+- Governance read after publishing: done 2 Dec 2026, verdict CONDITIONS, conditions open.

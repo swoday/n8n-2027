@@ -40,7 +40,7 @@ Code owns the vetoes because there is one acceptable answer to chasing after rec
 
 ![Diagram of the actual inactive exported workflow; this is a local rendering, not a hosted canvas capture](screenshots/workflow.png)
 
-The image is generated from the exported graph. A hosted workflow canvas capture was not taken. The inactive workflow was imported into a hosted n8n instance with no credentials bound and was not executed or activated.
+The image is generated from the exported graph. A hosted workflow canvas capture was not taken. The inactive workflow was imported into a hosted n8n instance with no credentials bound and was not executed or activated. Setting this up created two Data Tables on that instance for safety and queue state (their names carry a prefix and differ from the unprefixed table names in the published export). The workflow never ran, and both tables were read on 2 Dec 2026 and held 0 rows each. To remove them, delete the two tables on the instance's Data Tables page and delete the workflow.
 
 ![Individual synthetic test results rendered from the actual test output](screenshots/tests.png)
 
@@ -89,13 +89,13 @@ An old-quotes sweep is not included; it would need a PECR check before it could 
 
 The draft guard blocks many booking-commitment phrasings but not every one: for example "We will hold Monday for you" is not blocked. Drafts come from fixed approved templates that never use such wording, so only a person editing a draft by hand could introduce it. The reviewer who found this rated it low.
 
-The language screen is conservative. Unfamiliar English and names can suppress as uncertain language. Whole-word phrases such as “bus stop”, “cancel culture” and “don't stop” also suppress. Recognised out-of-office wording halts chasing; unfamiliar words can also trigger false suppression. Multiple inbound messages, unknown senders and ambiguous identity reach a person. A quote reference can stop chasing but cannot authorise disclosure.
+The language screen is conservative. Unfamiliar English and names can suppress as uncertain language. Whole-word phrases such as “bus stop”, “cancel culture” and “don't stop” also suppress. Recognised out-of-office wording halts chasing; unfamiliar words can also trigger false suppression. Multiple inbound messages, unknown senders and ambiguous identity reach a person. A quote reference can stop chasing but cannot authorise disclosure. The opt-out screen is a phrase list. Plain wording it does not list, such as "Never contact me again" or "I do not want any more messages", still halts chasing for that contact but is not recorded as an opt-out, and if the same message also asks a question a reply draft can be prepared for a person to review. Treat every message that reads as a refusal as an opt-out.
 
-Unrecorded phone or other-channel contact cannot halt a system that has not observed it. Hosted ingestion, delivery, recurring reports and calendar-provider integration are not working features of this local showcase. SMS is a disabled stub with no provider. The external storage adapter needs execution serialisation; it has no cross-process transaction. A queued draft needs a fresh safety check before a person uses it. The draft guard deliberately holds uncertain monetary wording.
+Unrecorded phone, in-person or other-channel contact cannot halt a system that has not observed it, and a note with no contact or quote reference is not saved as an opt-out. Hosted ingestion, delivery, recurring reports and calendar-provider integration are not working features of this local showcase. SMS is a disabled stub with no provider. The external storage adapter needs execution serialisation; it has no cross-process transaction. A queued draft needs a fresh safety check before a person uses it. The draft guard deliberately holds uncertain monetary wording.
 
 ### Tailoring for a real client
 
-Swap the quote export adapter and contact mapping, capture every channel and staff note, connect read-only free/busy data, and use durable serialised storage. Approve wording, cadence and expiry facts. Choose UK/EEA hosting, verify model-processor locations, agree retention and assign alert owners. Test these boundaries against customer-labelled examples before activation. Reporting and approval UI integrations are client-specific service scope.
+Swap the quote export adapter and contact mapping, capture every channel and staff note, connect read-only free/busy data, and use durable serialised storage. Approve wording, cadence and expiry facts. Choose UK/EEA hosting, verify model-processor locations, agree retention and assign alert owners. Test these boundaries against customer-labelled examples before activation. Reporting and approval UI integrations are client-specific service scope. If SMS is added: the client owns the sender account and registration; quiet hours apply (21:00 to 08:00 Europe/London at minimum; this desk's default send window is the stricter 08:00 to 20:00 Europe/London, no Sundays); consent, withdrawal, TCPA and A2P 10DLC rules go to counsel first (flag for counsel, not legal advice). Prices exclude model usage, which runs on the client's own account with a spend cap; who pays for it is agreed in writing before go-live.
 
 ## Governance & reliability
 
@@ -107,12 +107,12 @@ Night-time owner: the firm's on-call owner for urgent jobs; build support lead f
 
 Regional screen:
 
-- EU AI Act and EU GDPR: disclose model use and review roles, lawful basis, rights, processors and transfers before EEA personal data — flag for counsel, not legal advice
-- UK GDPR/DPA and ICO: review personal-data handling, transparency and retention — flag for counsel, not legal advice
-- UK PECR regulation 22: review service versus marketing classification and collection conditions; every prepared message identifies the firm and includes an opt-out, with no promotional content; see [ICO service-message guidance](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/direct-marketing-guidance/identify-direct-marketing) — flag for counsel, not legal advice
-- US TCPA and A2P 10DLC: because SMS is a possible channel, consent, withdrawal and sender registration are flagged for a lawyer; no SMS provider is connected — flag for counsel, not legal advice
-- US state privacy including CCPA/CPRA, CAN-SPAM and FTC Act s.5: review personal information, email and public claims before a real installation — flag for counsel, not legal advice
-- Singapore PDPA, Japan APPI and China PIPL: assess local privacy, messaging and cross-border transfers before live use — flag for counsel, not legal advice
+- EU AI Act and EU GDPR: disclose model use and review roles, lawful basis, rights, processors and transfers before EEA personal data, flag for counsel, not legal advice
+- UK GDPR/DPA and ICO: review personal-data handling, transparency and retention, flag for counsel, not legal advice
+- UK PECR regulation 22: review service versus marketing classification and collection conditions; every prepared message identifies the firm and includes an opt-out, with no promotional content; see [ICO service-message guidance](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/direct-marketing-guidance/identify-direct-marketing). Sole traders and some partnerships count as individuals under PECR, so check each recipient's status before any outreach; flag for counsel, not legal advice
+- US TCPA and A2P 10DLC: because SMS is a possible channel, consent, withdrawal and sender registration are flagged for a lawyer; no SMS provider is connected, flag for counsel, not legal advice
+- US state privacy including CCPA/CPRA, CAN-SPAM and FTC Act s.5: review personal information, email and public claims before a real installation, flag for counsel, not legal advice
+- Singapore PDPA, Japan APPI and China PIPL: assess local privacy, messaging and cross-border transfers before live use, flag for counsel, not legal advice
 
 ## Swap the tools
 
@@ -129,7 +129,7 @@ Every replacement must pass the same safety tests.
 
 ## Setup
 
-Follow [the setup guide](SETUP.public.md). Generate the exports, run the code tests and rules-only evaluation, load the approved template library and resolve dedicated storage names. The workflow ships inactive; create dedicated credentials by the names in the export only after removing unbound references from the deployment copy. Leave the external stubs disabled. Keep preparation paused until data, policies and ownership are checked. Preparation never enables delivery.
+Follow [the setup guide](SETUP.md). Generate the exports, run the code tests and rules-only evaluation, load the approved template library and resolve dedicated storage names. The workflow ships inactive; create dedicated credentials by the names in the export only after removing unbound references from the deployment copy. Leave the external stubs disabled. Keep preparation paused until data, policies and ownership are checked. Preparation never enables delivery.
 
 ## Cost per run
 
@@ -163,21 +163,25 @@ The third follow-up is optional, defaults off and requires an honest future expi
 
 **“Can it negotiate or book?”** It holds price changes and booking confirmations. It can offer real free options for review.
 
-**“What about a call to the office?”** Staff must record it as inbound or a contact note before the next preparation run.
+**“What about a call to the office?”** Staff must record it as inbound or a contact note before the next preparation run, and the note must name the contact or the quote reference. A note with neither stops that one run but is not saved as an opt-out. The office manager also checks the phone log and contact notes before approving any follow-up.
 
 **“Will it win more jobs?”** That is unproven. Use the firm's own quote history and measure outcomes after tailoring.
 
 ### Example outreach templates
 
-Example templates – adapt before use. These are never sent automatically.
+Example templates: adapt before use. These are never sent automatically.
 
 **Warm / consultative**
 
 Hello [First name], this is [Firm]. If your quotes sit in Word, email or a sheet, would it help to see a desk that prepares check-ins and stops chasing when a reply is recorded? A person reviews every message. Reply STOP and we won't contact you again.
 
+[Your name], [Business name], [business contact address or phone number]
+
 **Short direct opener**
 
 Hello [First name], [Firm] here. Who checks your quiet quote list today? There is a made-up demo of a reply queue with guarded drafts if that would be useful. Reply STOP and we won't contact you again.
+
+[Your name], [Business name], [business contact address or phone number]
 
 ## Case-study blurb
 

@@ -4,37 +4,37 @@
     "chase_stage_1": {
       "templateKey": "chase_stage_1",
       "kind": "chase",
-      "subject": "Following up on quote {{quoteRef}} — Alder & Wren Kitchens and Decorating Ltd",
+      "subject": "Following up on quote {{quoteRef}} | Alder & Wren Kitchens and Decorating Ltd",
       "body": "Hello {{contactName}}, this is Alder & Wren Kitchens and Decorating Ltd following up on quote {{quoteRef}} ({{amountFormatted}}). Please let us know if you have any questions or would like to discuss timing. Reply STOP and we won't message you again."
     },
     "chase_stage_2": {
       "templateKey": "chase_stage_2",
       "kind": "chase",
-      "subject": "Checking in on quote {{quoteRef}} — Alder & Wren Kitchens and Decorating Ltd",
+      "subject": "Checking in on quote {{quoteRef}} | Alder & Wren Kitchens and Decorating Ltd",
       "body": "Hello {{contactName}}, a brief check-in from Alder & Wren Kitchens and Decorating Ltd regarding quote {{quoteRef}} ({{amountFormatted}}). Whenever you are ready, just reply here or call 01632 960100. Reply STOP and we won't message you again."
     },
     "chase_stage_3_expiry": {
       "templateKey": "chase_stage_3_expiry",
       "kind": "chase",
-      "subject": "Quote {{quoteRef}} validity reminder — Alder & Wren Kitchens and Decorating Ltd",
+      "subject": "Quote {{quoteRef}} validity reminder | Alder & Wren Kitchens and Decorating Ltd",
       "body": "Hello {{contactName}}, quote {{quoteRef}} ({{amountFormatted}}) from Alder & Wren Kitchens and Decorating Ltd is valid until {{expiresAtLabel}}. Please reply if you would like to go ahead or need an updated quote. Reply STOP and we won't message you again."
     },
     "reply_booking_options": {
       "templateKey": "reply_booking_options",
       "kind": "reply",
-      "subject": "Start window options for quote {{quoteRef}} — Alder & Wren Kitchens and Decorating Ltd",
+      "subject": "Start window options for quote {{quoteRef}} | Alder & Wren Kitchens and Decorating Ltd",
       "body": "Hello {{contactName}}, thank you for getting in touch with Alder & Wren Kitchens and Decorating Ltd about quote {{quoteRef}}. Current open survey/start options are: {{slotsList}}. These are suggestions only. Availability may change; a team member must agree a time with you before any visit. Reply STOP and we won't message you again."
     },
     "reply_price_total": {
       "templateKey": "reply_price_total",
       "kind": "reply",
-      "subject": "Quote {{quoteRef}} total — Alder & Wren Kitchens and Decorating Ltd",
+      "subject": "Quote {{quoteRef}} total | Alder & Wren Kitchens and Decorating Ltd",
       "body": "Hello {{contactName}}, for quote {{quoteRef}} from Alder & Wren Kitchens and Decorating Ltd, the total is {{amountFormatted}} ({{vatLabel}}). Please let us know if anything in the scope needs clarification. Reply STOP and we won't message you again."
     },
     "reply_vat_status": {
       "templateKey": "reply_vat_status",
       "kind": "reply",
-      "subject": "VAT status for quote {{quoteRef}} — Alder & Wren Kitchens and Decorating Ltd",
+      "subject": "VAT status for quote {{quoteRef}} | Alder & Wren Kitchens and Decorating Ltd",
       "body": "Hello {{contactName}}, quote {{quoteRef}} from Alder & Wren Kitchens and Decorating Ltd ({{amountFormatted}}) {{vatStatusSentence}}. Reply STOP and we won't message you again."
     }
   }

@@ -1,4 +1,4 @@
-# The Quote Chaser — build justification
+# The Quote Chaser: build justification
 
 Final implementation derived from plan/DESIGN.md. A fictitious home-improvement firm uses Word, email or a sheet for quotes. The desk prepares messages; a person approves every send. The useful outcome is that recorded contact stops chasing before any classification.
 
@@ -58,7 +58,7 @@ The floor normalises NFKC, lower case, diacritics, format characters and repeate
 
 Every message template identifies the firm and includes the exact approved opt-out footer. No promotional or discount template exists. Contact name, reference and other template substitutions are still passed through guards; they do not bypass validation. Prepared text is not evidence of a send.
 
-Default windows are local days two–three and six–seven. The second requires a recorded first stage; no missed-window catch-up. Permitted hours are 08:00 inclusive to 20:00 exclusive in Europe/London, excluding Sundays; Intl handles daylight saving. The optional third stage defaults off, requires the prior stages and a real future expiry within the configured window. Won, lost, expired or booked quotes are ineligible. Both expiryStageEnabled and stage3ExpiryEnabled (and the existing nested override) accept strict boolean true. Specific staff-note, stage-window, already-sent, Sunday and suppression reason codes describe the existing holds.
+Default windows are local days two to three and six to seven. The second requires a recorded first stage; no missed-window catch-up. Permitted hours are 08:00 inclusive to 20:00 exclusive in Europe/London, excluding Sundays; Intl handles daylight saving. The optional third stage defaults off, requires the prior stages and a real future expiry within the configured window. Won, lost, expired or booked quotes are ineligible. Both expiryStageEnabled and stage3ExpiryEnabled (and the existing nested override) accept strict boolean true. Specific staff-note, stage-window, already-sent, Sunday and suppression reason codes describe the existing holds.
 
 Calendar entries must be future, valid and free. Display labels are generated from typed dates rather than accepted as arbitrary text. At most three offered identifiers may be a subset of the real free list. Only those validated display spans, the exact quote reference, configured firm phone and verified expiry span are exempted from monetary extraction. Unknown numeric prose is held.
 
@@ -106,12 +106,12 @@ Enforced by code schemas, tool absence, disabled external nodes, monotonic safet
 
 Synthetic data only; live processing, transfers and message classification require expert review.
 
-- EU AI Act: disclose optional classification, exclude high-risk decision uses — flag for counsel, not legal advice
-- EU GDPR and UK GDPR/DPA: establish processing roles, lawful basis, rights, retention, processor agreements and transfer controls — flag for counsel, not legal advice
-- UK PECR regulation 22: assess solicited/service versus marketing content and collection conditions; identity and opt-out in every message; no old-quotes sweep — flag for counsel, not legal advice
-- US TCPA and A2P 10DLC: SMS has no provider; future consent, revocation and sender registration are flagged for a lawyer — flag for counsel, not legal advice
-- US CAN-SPAM, state privacy and FTC Act s.5: assess email, personal information and substantiated claims — flag for counsel, not legal advice
-- Singapore PDPA, Japan APPI and China PIPL: stop live integration until local privacy, messaging and transfer review — flag for counsel, not legal advice
+- EU AI Act: disclose optional classification, exclude high-risk decision uses, flag for counsel, not legal advice
+- EU GDPR and UK GDPR/DPA: establish processing roles, lawful basis, rights, retention, processor agreements and transfer controls, flag for counsel, not legal advice
+- UK PECR regulation 22: assess solicited/service versus marketing content and collection conditions; identity and opt-out in every message; no old-quotes sweep, flag for counsel, not legal advice
+- US TCPA and A2P 10DLC: SMS has no provider; future consent, revocation and sender registration are flagged for a lawyer, flag for counsel, not legal advice
+- US CAN-SPAM, state privacy and FTC Act s.5: assess email, personal information and substantiated claims, flag for counsel, not legal advice
+- Singapore PDPA, Japan APPI and China PIPL: stop live integration until local privacy, messaging and transfer review, flag for counsel, not legal advice
 
 Workflow and queue hosting must be UK/EEA; actual host and model processor locations remain unverified. Local synthetic evaluation does not establish live personal-data readiness.
 
