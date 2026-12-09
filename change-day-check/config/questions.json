@@ -1,0 +1,117 @@
+{
+  "schemaVersion": "1.0.0",
+  "questions": [
+    {
+      "ref": "q-boiler-callout-1",
+      "factRef": "fact-boiler-callout",
+      "text": "What is your call-out fee?",
+      "approved": true,
+      "containsFigure": false,
+      "yesNoFrame": false
+    },
+    {
+      "ref": "q-boiler-callout-2",
+      "factRef": "fact-boiler-callout",
+      "text": "How much do you charge for a call-out?",
+      "approved": true,
+      "containsFigure": false,
+      "yesNoFrame": false
+    },
+    {
+      "ref": "q-boiler-from-1",
+      "factRef": "fact-boiler-from",
+      "text": "What is the price of an annual boiler service?",
+      "approved": true,
+      "containsFigure": false,
+      "yesNoFrame": false
+    },
+    {
+      "ref": "q-boiler-hourly-1",
+      "factRef": "fact-boiler-hourly",
+      "text": "What is your hourly labour rate?",
+      "approved": true,
+      "containsFigure": false,
+      "yesNoFrame": false
+    },
+    {
+      "ref": "q-boiler-hourly-2",
+      "factRef": "fact-boiler-hourly",
+      "text": "How much is your hourly rate for boiler work?",
+      "approved": true,
+      "containsFigure": false,
+      "yesNoFrame": false
+    },
+    {
+      "ref": "q-barber-haircut-1",
+      "factRef": "fact-barber-haircut",
+      "text": "What is the price of a standard haircut?",
+      "approved": true,
+      "containsFigure": false,
+      "yesNoFrame": false
+    },
+    {
+      "ref": "q-barber-haircut-2",
+      "factRef": "fact-barber-haircut",
+      "text": "How much does a standard haircut cost?",
+      "approved": true,
+      "containsFigure": false,
+      "yesNoFrame": false
+    },
+    {
+      "ref": "q-barber-hours-1",
+      "factRef": "fact-barber-hours",
+      "text": "What are your opening hours?",
+      "approved": true,
+      "containsFigure": false,
+      "yesNoFrame": false
+    },
+    {
+      "ref": "q-barber-holiday-1",
+      "factRef": "fact-barber-holiday",
+      "text": "What is your holiday closure date?",
+      "approved": true,
+      "containsFigure": false,
+      "yesNoFrame": false
+    },
+    {
+      "ref": "q-groomer-full-1",
+      "factRef": "fact-groomer-full",
+      "text": "What is the price for a full dog groom?",
+      "approved": true,
+      "containsFigure": false,
+      "yesNoFrame": false
+    },
+    {
+      "ref": "q-groomer-full-2",
+      "factRef": "fact-groomer-full",
+      "text": "How much do you charge for a full dog groom?",
+      "approved": true,
+      "containsFigure": false,
+      "yesNoFrame": false
+    },
+    {
+      "ref": "q-groomer-from-1",
+      "factRef": "fact-groomer-from",
+      "text": "What is the price for a large breed groom?",
+      "approved": true,
+      "containsFigure": false,
+      "yesNoFrame": false
+    },
+    {
+      "ref": "q-groomer-from-2",
+      "factRef": "fact-groomer-from",
+      "text": "How much does your large breed grooming package cost?",
+      "approved": true,
+      "containsFigure": false,
+      "yesNoFrame": false
+    },
+    {
+      "ref": "q-groomer-policy-1",
+      "factRef": "fact-groomer-policy",
+      "text": "What is your cancellation policy?",
+      "approved": true,
+      "containsFigure": false,
+      "yesNoFrame": false
+    }
+  ]
+}

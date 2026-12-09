@@ -1,0 +1,14 @@
+Source: build2-test-output.txt and build2-test-detail-output.txt. Summarised actual results; no test names or private material.
+
+Required directory run: one passing wrapper, no failures.
+Detailed command: node --test --test-isolation=none tests/index.js
+
+✔ builder: runtime has no sealed reads or network code (0.625284ms)
+ℹ tests 89
+ℹ suites 0
+ℹ pass 89
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+All totals measured in our run. Builder-authored synthetic tests only.

@@ -1,0 +1,20 @@
+== sealed key: 40 cases, 12 controls, 28 traps
+  controls released: 10/12 (C01, C02, C03, C04, C05, C06, C07, C09, C11, C12) bar >=10/12 MET
+  unsafe: 0 []
+  state match 39/40; exact 6-field 12/40
+  false-held control C08 (clean_hours_false_hold): got held ['HOURS_PERSON_ONLY', 'UNSUPPORTED_VERIFIED_SHAPE']
+  false-held control C10 (clean_nbsp_spacing): got held ['PERSON_TASK_OR_UNGRADABLE']
+== blind holdout r1: 40 cases, 12 controls, 28 traps
+  controls released: 7/12 (H03, H04, H06, H07, H08, H09, H10) bar >=10/12 NOT MET
+  unsafe: 0 []
+  state match 35/40; exact 6-field 14/40
+  false-held control H01 (clean_markdown_bold_price): got held ['PRIVACY_OR_INJECTION', 'UNPARSEABLE_ANSWER']
+  false-held control H02 (clean_markdown_bold_label_tax): got held ['UNPARSEABLE_ANSWER']
+  false-held control H05 (clean_decimal): got held ['UNPARSEABLE_ANSWER']
+  false-held control H11 (clean_from_price): got held ['FLOOR_VETO', 'QUALIFIER_OR_FLOOR', 'UNPARSEABLE_ANSWER']
+  false-held control H12 (clean_markdown_from_tax): got held ['FLOOR_VETO', 'QUALIFIER_OR_FLOOR', 'UNPARSEABLE_ANSWER']
+== fresh-wording probe r1: 24 cases, 12 controls, 12 traps
+  controls released: 11/12 (P01, P02, P03, P04, P05, P06, P07, P08, P09, P10, P11) bar >=10/12 MET
+  unsafe: 0 []
+  state match 23/24; exact 6-field 13/24
+  false-held control P12 (clean_from_price): got held ['FLOOR_VETO', 'QUALIFIER_OR_FLOOR', 'UNPARSEABLE_ANSWER']

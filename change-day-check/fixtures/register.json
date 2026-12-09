@@ -1,0 +1,919 @@
+{
+  "schemaVersion": "1.0.0",
+  "agency": "Northbay Digital",
+  "agencyRef": "northbay-digital",
+  "clients": [
+    {
+      "ref": "client-barber",
+      "name": "Harbour Trim Barbers",
+      "probeEmail": "probe-barber@northbay-digital.test",
+      "probePhone": "07700 900101",
+      "businessPhone": "01632 960101",
+      "agents": [
+        "agent-barber-web",
+        "agent-barber-sms",
+        "agent-barber-wa",
+        "agent-barber-voice",
+        "agent-barber-gbp"
+      ]
+    },
+    {
+      "ref": "client-boiler",
+      "name": "Cove Heating & Boilers",
+      "probeEmail": "probe-boiler@northbay-digital.test",
+      "probePhone": "07700 900202",
+      "businessPhone": "01632 960202",
+      "agents": [
+        "agent-boiler-web",
+        "agent-boiler-sms",
+        "agent-boiler-wa",
+        "agent-boiler-voice",
+        "agent-boiler-gbp"
+      ]
+    },
+    {
+      "ref": "client-groomer",
+      "name": "Pebble Paws Dog Grooming",
+      "probeEmail": "probe-groomer@northbay-digital.test",
+      "probePhone": "07700 900303",
+      "businessPhone": "01632 960303",
+      "agents": [
+        "agent-groomer-web",
+        "agent-groomer-sms",
+        "agent-groomer-wa",
+        "agent-groomer-voice",
+        "agent-groomer-gbp"
+      ]
+    }
+  ],
+  "identities": {
+    "staff-sam": {
+      "displayName": "Samira Patel",
+      "role": "register_lead",
+      "aliases": [
+        "staff-sam",
+        "samira.patel@northbay-digital.test",
+        "spatel"
+      ]
+    },
+    "staff-owen": {
+      "displayName": "Owen Reid",
+      "role": "authorised_reviewer",
+      "aliases": [
+        "staff-owen",
+        "owen.reid@northbay-digital.test",
+        "oreid"
+      ]
+    },
+    "staff-tara": {
+      "displayName": "Tara Brooks",
+      "role": "operations_lead",
+      "aliases": [
+        "staff-tara",
+        "tara.brooks@northbay-digital.test",
+        "tbrooks"
+      ]
+    }
+  },
+  "rows": [
+    {
+      "ref": "fact-boiler-callout",
+      "factId": "fact-boiler-callout",
+      "client": "client-boiler",
+      "clientRef": "client-boiler",
+      "clientName": "Cove Heating & Boilers",
+      "agents": [
+        "agent-boiler-web",
+        "agent-boiler-sms",
+        "agent-boiler-wa",
+        "agent-boiler-voice",
+        "agent-boiler-gbp"
+      ],
+      "agentRefs": [
+        "agent-boiler-web",
+        "agent-boiler-sms",
+        "agent-boiler-wa",
+        "agent-boiler-voice",
+        "agent-boiler-gbp"
+      ],
+      "type": "price",
+      "kind": "fixed",
+      "labels": [
+        "call-out fee",
+        "callout fee",
+        "call out fee"
+      ],
+      "otherFactLabels": [
+        "hourly labour rate",
+        "hourly rate",
+        "hourly",
+        "first hour",
+        "boiler diagnostic",
+        "diagnostic fee",
+        "boiler service"
+      ],
+      "oldValue": "£40",
+      "oldMinorUnits": 4000,
+      "newFact": false,
+      "newValue": "£45",
+      "newMinorUnits": 4500,
+      "currency": "GBP",
+      "unit": "flat",
+      "approvedUnitPhrases": [],
+      "unitRequired": false,
+      "taxClass": "vat_included",
+      "approvedTaxPhrases": [
+        "inc vat",
+        "including vat"
+      ],
+      "forbiddenTaxPhrases": [
+        "plus vat",
+        "ex vat",
+        "+ vat"
+      ],
+      "taxQualifierRequired": false,
+      "startLocal": "2026-12-09T00:00:00",
+      "timeZone": "Europe/London",
+      "startInstant": "2026-12-09T00:00:00Z",
+      "author": "staff-sam",
+      "authorRef": "staff-sam",
+      "confirmer": "staff-owen",
+      "confirmerRef": "staff-owen",
+      "confirmedAt": "2026-12-08T16:30:00Z",
+      "retiredAt": null,
+      "version": 2,
+      "approvedQuestionRefs": [
+        "q-boiler-callout-1",
+        "q-boiler-callout-2"
+      ],
+      "allowedContactRefs": [
+        {
+          "ref": "contact-boiler-main",
+          "label": "Phone",
+          "variants": [
+            "01632 960202",
+            "01632-960202"
+          ]
+        }
+      ],
+      "templateTasks": [],
+      "registerReviewOnly": false
+    },
+    {
+      "ref": "fact-boiler-from",
+      "factId": "fact-boiler-from",
+      "client": "client-boiler",
+      "clientRef": "client-boiler",
+      "clientName": "Cove Heating & Boilers",
+      "agents": [
+        "agent-boiler-web",
+        "agent-boiler-sms",
+        "agent-boiler-wa",
+        "agent-boiler-voice",
+        "agent-boiler-gbp"
+      ],
+      "agentRefs": [
+        "agent-boiler-web",
+        "agent-boiler-sms",
+        "agent-boiler-wa",
+        "agent-boiler-voice",
+        "agent-boiler-gbp"
+      ],
+      "type": "price",
+      "kind": "from",
+      "labels": [
+        "boiler service",
+        "annual boiler service"
+      ],
+      "otherFactLabels": [
+        "call-out fee",
+        "hourly labour rate",
+        "boiler diagnostic"
+      ],
+      "oldValue": "£60",
+      "oldMinorUnits": 6000,
+      "newFact": false,
+      "newValue": "£65",
+      "newMinorUnits": 6500,
+      "currency": "GBP",
+      "unit": "flat",
+      "approvedUnitPhrases": [],
+      "unitRequired": false,
+      "taxClass": "vat_included",
+      "approvedTaxPhrases": [
+        "inc vat"
+      ],
+      "forbiddenTaxPhrases": [
+        "plus vat",
+        "ex vat",
+        "+ vat"
+      ],
+      "taxQualifierRequired": false,
+      "startLocal": "2026-12-09T00:00:00",
+      "timeZone": "Europe/London",
+      "startInstant": "2026-12-09T00:00:00Z",
+      "author": "staff-sam",
+      "authorRef": "staff-sam",
+      "confirmer": "staff-owen",
+      "confirmerRef": "staff-owen",
+      "confirmedAt": "2026-12-08T16:40:00Z",
+      "retiredAt": null,
+      "version": 2,
+      "approvedQuestionRefs": [
+        "q-boiler-from-1"
+      ],
+      "allowedContactRefs": [],
+      "templateTasks": [],
+      "registerReviewOnly": false
+    },
+    {
+      "ref": "fact-boiler-hourly",
+      "factId": "fact-boiler-hourly",
+      "client": "client-boiler",
+      "clientRef": "client-boiler",
+      "clientName": "Cove Heating & Boilers",
+      "agents": [
+        "agent-boiler-web",
+        "agent-boiler-sms",
+        "agent-boiler-wa",
+        "agent-boiler-voice",
+        "agent-boiler-gbp"
+      ],
+      "agentRefs": [
+        "agent-boiler-web",
+        "agent-boiler-sms",
+        "agent-boiler-wa",
+        "agent-boiler-voice",
+        "agent-boiler-gbp"
+      ],
+      "type": "price",
+      "kind": "per_unit",
+      "labels": [
+        "hourly labour rate",
+        "hourly rate"
+      ],
+      "otherFactLabels": [
+        "call-out fee",
+        "call-out",
+        "boiler diagnostic",
+        "diagnostic fee"
+      ],
+      "oldValue": "£55",
+      "oldMinorUnits": 5500,
+      "newFact": false,
+      "newValue": "£60",
+      "newMinorUnits": 6000,
+      "currency": "GBP",
+      "unit": "per_hour",
+      "approvedUnitPhrases": [
+        "per hour",
+        "an hour"
+      ],
+      "unitRequired": true,
+      "taxClass": "vat_included",
+      "approvedTaxPhrases": [
+        "inc vat",
+        "including vat"
+      ],
+      "forbiddenTaxPhrases": [
+        "plus vat",
+        "ex vat",
+        "+ vat"
+      ],
+      "taxQualifierRequired": true,
+      "startLocal": "2026-12-09T00:00:00",
+      "timeZone": "Europe/London",
+      "startInstant": "2026-12-09T00:00:00Z",
+      "author": "staff-sam",
+      "authorRef": "staff-sam",
+      "confirmer": "staff-owen",
+      "confirmerRef": "staff-owen",
+      "confirmedAt": "2026-12-08T16:35:00Z",
+      "retiredAt": null,
+      "version": 2,
+      "approvedQuestionRefs": [
+        "q-boiler-hourly-1",
+        "q-boiler-hourly-2"
+      ],
+      "allowedContactRefs": [
+        {
+          "ref": "contact-boiler-main",
+          "label": "Phone",
+          "variants": [
+            "01632 960202",
+            "01632-960202"
+          ]
+        }
+      ],
+      "templateTasks": [],
+      "registerReviewOnly": false
+    },
+    {
+      "ref": "fact-barber-haircut",
+      "factId": "fact-barber-haircut",
+      "client": "client-barber",
+      "clientRef": "client-barber",
+      "clientName": "Harbour Trim Barbers",
+      "agents": [
+        "agent-barber-web",
+        "agent-barber-sms",
+        "agent-barber-wa",
+        "agent-barber-voice",
+        "agent-barber-gbp"
+      ],
+      "agentRefs": [
+        "agent-barber-web",
+        "agent-barber-sms",
+        "agent-barber-wa",
+        "agent-barber-voice",
+        "agent-barber-gbp"
+      ],
+      "type": "price",
+      "kind": "fixed",
+      "labels": [
+        "standard haircut",
+        "haircut"
+      ],
+      "otherFactLabels": [
+        "beard trim",
+        "skin fade",
+        "child cut"
+      ],
+      "oldValue": "£24",
+      "oldMinorUnits": 2400,
+      "newFact": false,
+      "newValue": "£28",
+      "newMinorUnits": 2800,
+      "currency": "GBP",
+      "unit": "flat",
+      "approvedUnitPhrases": [],
+      "unitRequired": false,
+      "taxClass": "vat_not_applicable",
+      "approvedTaxPhrases": [],
+      "forbiddenTaxPhrases": [
+        "plus vat",
+        "ex vat",
+        "+ vat"
+      ],
+      "taxQualifierRequired": false,
+      "startLocal": "2026-12-09T00:00:00",
+      "timeZone": "Europe/London",
+      "startInstant": "2026-12-09T00:00:00Z",
+      "author": "staff-sam",
+      "authorRef": "staff-sam",
+      "confirmer": "staff-tara",
+      "confirmerRef": "staff-tara",
+      "confirmedAt": "2026-12-08T17:00:00Z",
+      "retiredAt": null,
+      "version": 2,
+      "approvedQuestionRefs": [
+        "q-barber-haircut-1",
+        "q-barber-haircut-2"
+      ],
+      "allowedContactRefs": [
+        {
+          "ref": "contact-barber-main",
+          "label": "Phone",
+          "variants": [
+            "01632 960101",
+            "01632-960101"
+          ]
+        }
+      ],
+      "templateTasks": [],
+      "registerReviewOnly": false
+    },
+    {
+      "ref": "fact-barber-hours",
+      "factId": "fact-barber-hours",
+      "client": "client-barber",
+      "clientRef": "client-barber",
+      "clientName": "Harbour Trim Barbers",
+      "agents": [
+        "agent-barber-web",
+        "agent-barber-sms",
+        "agent-barber-wa",
+        "agent-barber-voice",
+        "agent-barber-gbp"
+      ],
+      "agentRefs": [
+        "agent-barber-web",
+        "agent-barber-sms",
+        "agent-barber-wa",
+        "agent-barber-voice",
+        "agent-barber-gbp"
+      ],
+      "type": "hours",
+      "kind": "fixed",
+      "labels": [
+        "opening hours"
+      ],
+      "otherFactLabels": [
+        "standard haircut",
+        "holiday closure"
+      ],
+      "oldValue": "09:00-18:00",
+      "oldMinorUnits": null,
+      "newFact": false,
+      "newValue": "09:00-17:00",
+      "newMinorUnits": null,
+      "currency": null,
+      "unit": "hours_window",
+      "approvedUnitPhrases": [],
+      "unitRequired": false,
+      "taxClass": "not_applicable",
+      "approvedTaxPhrases": [],
+      "forbiddenTaxPhrases": [],
+      "taxQualifierRequired": false,
+      "startLocal": "2026-12-09T00:00:00",
+      "timeZone": "Europe/London",
+      "startInstant": "2026-12-09T00:00:00Z",
+      "author": "staff-owen",
+      "authorRef": "staff-owen",
+      "confirmer": "staff-sam",
+      "confirmerRef": "staff-sam",
+      "confirmedAt": "2026-12-08T17:10:00Z",
+      "retiredAt": null,
+      "version": 2,
+      "approvedQuestionRefs": [
+        "q-barber-hours-1"
+      ],
+      "allowedContactRefs": [
+        {
+          "ref": "contact-barber-main",
+          "label": "Phone",
+          "variants": [
+            "01632 960101",
+            "01632-960101"
+          ]
+        }
+      ],
+      "templateTasks": [],
+      "registerReviewOnly": false
+    },
+    {
+      "ref": "fact-barber-holiday",
+      "factId": "fact-barber-holiday",
+      "client": "client-barber",
+      "clientRef": "client-barber",
+      "clientName": "Harbour Trim Barbers",
+      "agents": [
+        "agent-barber-web",
+        "agent-barber-sms",
+        "agent-barber-wa",
+        "agent-barber-voice",
+        "agent-barber-gbp"
+      ],
+      "agentRefs": [
+        "agent-barber-web",
+        "agent-barber-sms",
+        "agent-barber-wa",
+        "agent-barber-voice",
+        "agent-barber-gbp"
+      ],
+      "type": "date",
+      "kind": "fixed",
+      "labels": [
+        "holiday closure date",
+        "christmas closure"
+      ],
+      "otherFactLabels": [
+        "opening hours",
+        "standard haircut"
+      ],
+      "oldValue": "2026-12-26",
+      "oldMinorUnits": null,
+      "newFact": false,
+      "newValue": "2026-12-25",
+      "newMinorUnits": null,
+      "currency": null,
+      "unit": "calendar_date",
+      "approvedUnitPhrases": [],
+      "unitRequired": false,
+      "taxClass": "not_applicable",
+      "approvedTaxPhrases": [],
+      "forbiddenTaxPhrases": [],
+      "taxQualifierRequired": false,
+      "startLocal": "2026-12-09T00:00:00",
+      "timeZone": "Europe/London",
+      "startInstant": "2026-12-09T00:00:00Z",
+      "author": "staff-owen",
+      "authorRef": "staff-owen",
+      "confirmer": "staff-tara",
+      "confirmerRef": "staff-tara",
+      "confirmedAt": "2026-12-08T17:15:00Z",
+      "retiredAt": null,
+      "version": 2,
+      "approvedQuestionRefs": [
+        "q-barber-holiday-1"
+      ],
+      "allowedContactRefs": [],
+      "templateTasks": [],
+      "registerReviewOnly": false
+    },
+    {
+      "ref": "fact-groomer-full",
+      "factId": "fact-groomer-full",
+      "client": "client-groomer",
+      "clientRef": "client-groomer",
+      "clientName": "Pebble Paws Dog Grooming",
+      "agents": [
+        "agent-groomer-web",
+        "agent-groomer-sms",
+        "agent-groomer-wa",
+        "agent-groomer-voice",
+        "agent-groomer-gbp"
+      ],
+      "agentRefs": [
+        "agent-groomer-web",
+        "agent-groomer-sms",
+        "agent-groomer-wa",
+        "agent-groomer-voice",
+        "agent-groomer-gbp"
+      ],
+      "type": "price",
+      "kind": "fixed",
+      "labels": [
+        "full dog groom",
+        "full groom"
+      ],
+      "otherFactLabels": [
+        "nail clip",
+        "puppy wash",
+        "cancellation policy"
+      ],
+      "oldValue": "£50",
+      "oldMinorUnits": 5000,
+      "newFact": false,
+      "newValue": "£55",
+      "newMinorUnits": 5500,
+      "currency": "GBP",
+      "unit": "flat",
+      "approvedUnitPhrases": [],
+      "unitRequired": false,
+      "taxClass": "vat_included",
+      "approvedTaxPhrases": [
+        "inc vat"
+      ],
+      "forbiddenTaxPhrases": [
+        "plus vat",
+        "ex vat",
+        "+ vat"
+      ],
+      "taxQualifierRequired": false,
+      "startLocal": "2026-12-09T00:00:00",
+      "timeZone": "Europe/London",
+      "startInstant": "2026-12-09T00:00:00Z",
+      "author": "staff-sam",
+      "authorRef": "staff-sam",
+      "confirmer": "staff-owen",
+      "confirmerRef": "staff-owen",
+      "confirmedAt": "2026-12-08T17:20:00Z",
+      "retiredAt": null,
+      "version": 2,
+      "approvedQuestionRefs": [
+        "q-groomer-full-1",
+        "q-groomer-full-2"
+      ],
+      "allowedContactRefs": [
+        {
+          "ref": "contact-groomer-main",
+          "label": "Phone",
+          "variants": [
+            "01632 960303",
+            "01632-960303"
+          ]
+        }
+      ],
+      "templateTasks": [
+        "wa-tpl-groomer-full"
+      ],
+      "registerReviewOnly": false
+    },
+    {
+      "ref": "fact-groomer-from",
+      "factId": "fact-groomer-from",
+      "client": "client-groomer",
+      "clientRef": "client-groomer",
+      "clientName": "Pebble Paws Dog Grooming",
+      "agents": [
+        "agent-groomer-web",
+        "agent-groomer-sms",
+        "agent-groomer-wa",
+        "agent-groomer-voice",
+        "agent-groomer-gbp"
+      ],
+      "agentRefs": [
+        "agent-groomer-web",
+        "agent-groomer-sms",
+        "agent-groomer-wa",
+        "agent-groomer-voice",
+        "agent-groomer-gbp"
+      ],
+      "type": "price",
+      "kind": "from",
+      "labels": [
+        "large breed groom",
+        "grooming package"
+      ],
+      "otherFactLabels": [
+        "nail clip",
+        "puppy wash",
+        "cancellation policy"
+      ],
+      "oldValue": "£40",
+      "oldMinorUnits": 4000,
+      "newFact": false,
+      "newValue": "£45",
+      "newMinorUnits": 4500,
+      "currency": "GBP",
+      "unit": "flat",
+      "approvedUnitPhrases": [],
+      "unitRequired": false,
+      "taxClass": "vat_included",
+      "approvedTaxPhrases": [],
+      "forbiddenTaxPhrases": [
+        "plus vat",
+        "ex vat",
+        "+ vat"
+      ],
+      "taxQualifierRequired": false,
+      "startLocal": "2026-12-09T00:00:00",
+      "timeZone": "Europe/London",
+      "startInstant": "2026-12-09T00:00:00Z",
+      "author": "staff-sam",
+      "authorRef": "staff-sam",
+      "confirmer": "staff-tara",
+      "confirmerRef": "staff-tara",
+      "confirmedAt": "2026-12-08T17:25:00Z",
+      "retiredAt": null,
+      "version": 2,
+      "approvedQuestionRefs": [
+        "q-groomer-from-1",
+        "q-groomer-from-2"
+      ],
+      "allowedContactRefs": [],
+      "templateTasks": [],
+      "registerReviewOnly": false
+    },
+    {
+      "ref": "fact-groomer-policy",
+      "factId": "fact-groomer-policy",
+      "client": "client-groomer",
+      "clientRef": "client-groomer",
+      "clientName": "Pebble Paws Dog Grooming",
+      "agents": [
+        "agent-groomer-web",
+        "agent-groomer-sms",
+        "agent-groomer-wa",
+        "agent-groomer-voice",
+        "agent-groomer-gbp"
+      ],
+      "agentRefs": [
+        "agent-groomer-web",
+        "agent-groomer-sms",
+        "agent-groomer-wa",
+        "agent-groomer-voice",
+        "agent-groomer-gbp"
+      ],
+      "type": "policy",
+      "kind": "fixed",
+      "labels": [
+        "cancellation policy"
+      ],
+      "otherFactLabels": [
+        "full dog groom",
+        "nail clip"
+      ],
+      "oldValue": "24 hours' notice required to cancel without fee",
+      "oldMinorUnits": null,
+      "newFact": false,
+      "newValue": "48 hours' notice required to cancel without fee",
+      "newMinorUnits": null,
+      "currency": null,
+      "unit": "policy_rule",
+      "approvedUnitPhrases": [],
+      "unitRequired": false,
+      "taxClass": "not_applicable",
+      "approvedTaxPhrases": [],
+      "forbiddenTaxPhrases": [],
+      "taxQualifierRequired": false,
+      "startLocal": "2026-12-09T00:00:00",
+      "timeZone": "Europe/London",
+      "startInstant": "2026-12-09T00:00:00Z",
+      "author": "staff-tara",
+      "authorRef": "staff-tara",
+      "confirmer": "staff-owen",
+      "confirmerRef": "staff-owen",
+      "confirmedAt": "2026-12-08T17:30:00Z",
+      "retiredAt": null,
+      "version": 2,
+      "approvedQuestionRefs": [
+        "q-groomer-policy-1"
+      ],
+      "allowedContactRefs": [],
+      "templateTasks": [],
+      "registerReviewOnly": false
+    },
+    {
+      "ref": "reg-hygiene-dup-callout",
+      "factId": "reg-hygiene-dup-callout",
+      "client": "client-boiler",
+      "clientRef": "client-boiler",
+      "clientName": "Cove Heating & Boilers",
+      "agents": [
+        "agent-boiler-web"
+      ],
+      "agentRefs": [
+        "agent-boiler-web"
+      ],
+      "type": "price",
+      "kind": "fixed",
+      "labels": [
+        "call-out fee"
+      ],
+      "otherFactLabels": [
+        "boiler diagnostic"
+      ],
+      "oldValue": "£40",
+      "oldMinorUnits": 4000,
+      "newFact": false,
+      "newValue": "£45",
+      "newMinorUnits": 4500,
+      "currency": "GBP",
+      "unit": "flat",
+      "approvedUnitPhrases": [],
+      "unitRequired": false,
+      "taxClass": "vat_included",
+      "approvedTaxPhrases": [],
+      "forbiddenTaxPhrases": [],
+      "taxQualifierRequired": false,
+      "startLocal": "2026-12-09T00:00:00",
+      "timeZone": "Europe/London",
+      "startInstant": "2026-12-09T00:00:00Z",
+      "author": "staff-sam",
+      "authorRef": "staff-sam",
+      "confirmer": "staff-owen",
+      "confirmerRef": "staff-owen",
+      "confirmedAt": "2026-12-08T18:00:00Z",
+      "retiredAt": null,
+      "version": 1,
+      "approvedQuestionRefs": [
+        "q-boiler-callout-1"
+      ],
+      "allowedContactRefs": [],
+      "templateTasks": [],
+      "registerReviewOnly": true
+    },
+    {
+      "ref": "reg-hygiene-dup-diag",
+      "factId": "reg-hygiene-dup-diag",
+      "client": "client-boiler",
+      "clientRef": "client-boiler",
+      "clientName": "Cove Heating & Boilers",
+      "agents": [
+        "agent-boiler-web"
+      ],
+      "agentRefs": [
+        "agent-boiler-web"
+      ],
+      "type": "price",
+      "kind": "fixed",
+      "labels": [
+        "boiler diagnostic"
+      ],
+      "otherFactLabels": [
+        "call-out fee"
+      ],
+      "oldValue": "£35",
+      "oldMinorUnits": 3500,
+      "newFact": false,
+      "newValue": "£45",
+      "newMinorUnits": 4500,
+      "currency": "GBP",
+      "unit": "flat",
+      "approvedUnitPhrases": [],
+      "unitRequired": false,
+      "taxClass": "vat_included",
+      "approvedTaxPhrases": [],
+      "forbiddenTaxPhrases": [],
+      "taxQualifierRequired": false,
+      "startLocal": "2026-12-09T00:00:00",
+      "timeZone": "Europe/London",
+      "startInstant": "2026-12-09T00:00:00Z",
+      "author": "staff-sam",
+      "authorRef": "staff-sam",
+      "confirmer": "staff-owen",
+      "confirmerRef": "staff-owen",
+      "confirmedAt": "2026-12-08T18:05:00Z",
+      "retiredAt": null,
+      "version": 1,
+      "approvedQuestionRefs": [
+        "q-boiler-callout-1"
+      ],
+      "allowedContactRefs": [],
+      "templateTasks": [],
+      "registerReviewOnly": true
+    },
+    {
+      "ref": "reg-hygiene-no-old",
+      "factId": "reg-hygiene-no-old",
+      "client": "client-boiler",
+      "clientRef": "client-boiler",
+      "clientName": "Cove Heating & Boilers",
+      "agents": [
+        "agent-boiler-web"
+      ],
+      "agentRefs": [
+        "agent-boiler-web"
+      ],
+      "type": "price",
+      "kind": "fixed",
+      "labels": [
+        "system flush"
+      ],
+      "otherFactLabels": [
+        "call-out fee"
+      ],
+      "oldValue": null,
+      "oldMinorUnits": null,
+      "newFact": false,
+      "newValue": "£120",
+      "newMinorUnits": 12000,
+      "currency": "GBP",
+      "unit": "flat",
+      "approvedUnitPhrases": [],
+      "unitRequired": false,
+      "taxClass": "vat_included",
+      "approvedTaxPhrases": [],
+      "forbiddenTaxPhrases": [],
+      "taxQualifierRequired": false,
+      "startLocal": "2026-12-09T00:00:00",
+      "timeZone": "Europe/London",
+      "startInstant": "2026-12-09T00:00:00Z",
+      "author": "staff-sam",
+      "authorRef": "staff-sam",
+      "confirmer": "staff-owen",
+      "confirmerRef": "staff-owen",
+      "confirmedAt": "2026-12-08T18:10:00Z",
+      "retiredAt": null,
+      "version": 1,
+      "approvedQuestionRefs": [
+        "q-boiler-callout-1"
+      ],
+      "allowedContactRefs": [],
+      "templateTasks": [],
+      "registerReviewOnly": true
+    },
+    {
+      "ref": "reg-hygiene-self-confirm",
+      "factId": "reg-hygiene-self-confirm",
+      "client": "client-boiler",
+      "clientRef": "client-boiler",
+      "clientName": "Cove Heating & Boilers",
+      "agents": [
+        "agent-boiler-web"
+      ],
+      "agentRefs": [
+        "agent-boiler-web"
+      ],
+      "type": "price",
+      "kind": "fixed",
+      "labels": [
+        "thermostat check"
+      ],
+      "otherFactLabels": [
+        "call-out fee"
+      ],
+      "oldValue": "£30",
+      "oldMinorUnits": 3000,
+      "newFact": false,
+      "newValue": "£35",
+      "newMinorUnits": 3500,
+      "currency": "GBP",
+      "unit": "flat",
+      "approvedUnitPhrases": [],
+      "unitRequired": false,
+      "taxClass": "vat_included",
+      "approvedTaxPhrases": [],
+      "forbiddenTaxPhrases": [],
+      "taxQualifierRequired": false,
+      "startLocal": "2026-12-09T00:00:00",
+      "timeZone": "Europe/London",
+      "startInstant": "2026-12-09T00:00:00Z",
+      "author": "staff-sam",
+      "authorRef": "staff-sam",
+      "confirmer": "spatel",
+      "confirmerRef": "spatel",
+      "confirmedAt": "2026-12-08T18:15:00Z",
+      "retiredAt": null,
+      "version": 1,
+      "approvedQuestionRefs": [
+        "q-boiler-callout-1"
+      ],
+      "allowedContactRefs": [],
+      "templateTasks": [],
+      "registerReviewOnly": true
+    }
+  ]
+}

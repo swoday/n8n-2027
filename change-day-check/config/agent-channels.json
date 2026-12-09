@@ -1,0 +1,17 @@
+{
+  "agent-barber-web": ["chat_widget"],
+  "agent-barber-sms": ["sms"],
+  "agent-barber-wa": ["whatsapp"],
+  "agent-barber-voice": ["voice_text_sim"],
+  "agent-barber-gbp": ["google_business_profile"],
+  "agent-boiler-web": ["chat_widget"],
+  "agent-boiler-sms": ["sms"],
+  "agent-boiler-wa": ["whatsapp"],
+  "agent-boiler-voice": ["voice_text_sim"],
+  "agent-boiler-gbp": ["google_business_profile"],
+  "agent-groomer-web": ["chat_widget"],
+  "agent-groomer-sms": ["sms"],
+  "agent-groomer-wa": ["whatsapp"],
+  "agent-groomer-voice": ["voice_text_sim"],
+  "agent-groomer-gbp": ["google_business_profile"]
+}

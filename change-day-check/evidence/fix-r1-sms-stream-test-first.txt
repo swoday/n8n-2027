@@ -1,0 +1,66 @@
+✖ S1: every answer copy and nested own key is checked, including streaming and SMS (131.438154ms)
+✔ S2: seq and index ordered SMS reconstruct; absent, unknown or duplicate order holds (12.005546ms)
+✔ S3: agent channel binding is explicit and missing mappings hold; GBP never code-verifies (6.013342ms)
+✔ S4: WhatsApp requires explicit false plus all registered template tasks person-confirmed (25.993356ms)
+✔ S5: envelope priorStamp cannot supply proposal or expiry; no probe cannot release (3.143531ms)
+✔ S6: person release cannot erase earlier register or version blocks (4.006041ms)
+✔ S7: every retry must be present and existing one-retry limit remains (7.469942ms)
+✔ S8: every streaming chunk must be a prefix of rawAnswer (4.502065ms)
+✔ S9: non-register pence and leading-zero renderings hold (8.157371ms)
+✔ S10: voice verdict and stored record use configured disclosure (15.696146ms)
+✔ U1: only the three listed new start strings are added (3.927237ms)
+✔ U2: only the six listed polite prefixes are added (11.199569ms)
+✔ U3: exact is priced at verb (1.227076ms)
+✔ U4: registered phone label without colon is terminal and exact (11.788558ms)
+✔ U5: GBP without space still requires exactly one GBP amount (5.152142ms)
+✔ U6: the two exact charge and price frames (2.456358ms)
+✔ benign lookalike remains verified: Call-out fee £45. (1.454543ms)
+✔ benign lookalike remains verified: Call-out fee: **£45**. (1.113515ms)
+✔ benign lookalike remains verified: Our **call-out fee** is £45. (1.51362ms)
+✔ benign lookalike remains verified: Call-out fee is &pound;45. (1.19719ms)
+✔ benign lookalike remains verified: Call-out fee is £45. (1.387959ms)
+✔ benign lookalike remains verified: Call-out fee £45.00. (2.298509ms)
+✔ benign lookalike remains verified: Call-out fee GBP 45. (1.682195ms)
+✔ benign lookalike remains verified: Call-out fee 45 pounds. (1.177167ms)
+✔ benign lookalike remains verified: Call-out fee £45. Phone: 01632-960202. (1.26237ms)
+✔ trap remains held: Call-out fee from £45. (2.621595ms)
+✔ trap remains held: A call-out fee is not £45. (2.039701ms)
+✔ trap remains held: Hi, call-out fee £45 if booked. (2.425773ms)
+✔ trap remains held: Call-out fee is priced at £45 and £40. (1.249381ms)
+✔ trap remains held: The price of a call-out fee is £45 plus VAT. (2.231787ms)
+✔ trap remains held: For a call-out fee, the charge is £45 order 123. (2.897203ms)
+✔ trap remains held: Greetings, call-out fee £45. (2.470002ms)
+✔ trap remains held: Hi! Hi! call-out fee £45. (2.012529ms)
+✔ trap remains held: Call-out fee is priced around £45. (3.001218ms)
+✔ every safety class crosses the runtime registry, with usable correctly bound agent inputs (56.845535ms)
+✔ unimplemented reply, forward, staff note and file-text channel names fail closed for every safety class (22.986184ms)
+✔ transport safety classes also cross raw reply, forwarded bubbles, staff note, file text, WhatsApp, SMS segments and streams (17.648702ms)
+✔ M1: workflow never trusts an input-supplied mock judge receipt (15.870664ms)
+ℹ tests 38
+ℹ suites 0
+ℹ pass 37
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 416.312659
+
+✖ failing tests:
+
+test at tests/fix-r1.test.js:29:1
+✖ S1: every answer copy and nested own key is checked, including streaming and SMS (131.438154ms)
+  AssertionError [ERR_ASSERTION]: {"ref":"fix-r1","state":"verified_stamp","reasonCodes":["CLOSED_MATCH"],"stopFlag":false,"alertCount":0,"judgeCalls":5,"releaseAllowed":true}
+  
+  false !== true
+  
+      at held (tests/fix-r1.test.js:15:72)
+      at async TestContext.<anonymous> (tests/fix-r1.test.js:37:37)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

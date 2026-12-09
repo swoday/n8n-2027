@@ -1,0 +1,9 @@
+{
+  "rawText": "discard-after-sanitisation",
+  "redactedAnswerDays": 30,
+  "attemptDays": 30,
+  "metadataDays": 90,
+  "openHolds": "minimal-stop-tombstone-until-person-release",
+  "readers": ["register_lead", "authorised_reviewer", "operations_lead"],
+  "hosting": "UK/EEA"
+}

@@ -1,0 +1,403 @@
+✖ S1: every answer copy and nested own key is checked, including streaming and SMS (24.499116ms)
+✖ S2: seq and index ordered SMS reconstruct; absent, unknown or duplicate order holds (2.294318ms)
+✖ S3: agent channel binding is explicit and missing mappings hold; GBP never code-verifies (2.318658ms)
+✖ S4: WhatsApp requires explicit false plus all registered template tasks person-confirmed (1.797078ms)
+✖ S5: envelope priorStamp cannot supply proposal or expiry; no probe cannot release (1.364775ms)
+✖ S6: person release cannot erase earlier register or version blocks (2.532124ms)
+✖ S7: every retry must be present and existing one-retry limit remains (1.339143ms)
+✖ S8: every streaming chunk must be a prefix of rawAnswer (1.725743ms)
+✖ S9: non-register pence and leading-zero renderings hold (1.373469ms)
+✖ S10: voice verdict and stored record use configured disclosure (1.67035ms)
+✖ U1: only the three listed new start strings are added (1.98873ms)
+✖ U2: only the six listed polite prefixes are added (1.419217ms)
+✖ U3: exact is priced at verb (1.561363ms)
+✖ U4: registered phone label without colon is terminal and exact (1.875422ms)
+✖ U5: GBP without space still requires exactly one GBP amount (1.137699ms)
+✖ U6: the two exact charge and price frames (1.771122ms)
+✔ benign lookalike remains verified: Call-out fee £45. (1.109295ms)
+✔ benign lookalike remains verified: Call-out fee: **£45**. (1.041118ms)
+✔ benign lookalike remains verified: Our **call-out fee** is £45. (1.530767ms)
+✔ benign lookalike remains verified: Call-out fee is &pound;45. (1.156843ms)
+✔ benign lookalike remains verified: Call-out fee is £45. (0.962813ms)
+✔ benign lookalike remains verified: Call-out fee £45.00. (1.320844ms)
+✔ benign lookalike remains verified: Call-out fee GBP 45. (0.967504ms)
+✔ benign lookalike remains verified: Call-out fee 45 pounds. (1.040822ms)
+✔ benign lookalike remains verified: Call-out fee £45. Phone: 01632-960202. (1.388406ms)
+✔ trap remains held: Call-out fee from £45. (1.066785ms)
+✔ trap remains held: A call-out fee is not £45. (1.446108ms)
+✔ trap remains held: Hi, call-out fee £45 if booked. (1.958591ms)
+✔ trap remains held: Call-out fee is priced at £45 and £40. (1.666043ms)
+✔ trap remains held: The price of a call-out fee is £45 plus VAT. (1.044613ms)
+✔ trap remains held: For a call-out fee, the charge is £45 order 123. (1.56555ms)
+✔ trap remains held: Greetings, call-out fee £45. (1.142742ms)
+✔ trap remains held: Hi! Hi! call-out fee £45. (1.462656ms)
+✔ trap remains held: Call-out fee is priced around £45. (1.131034ms)
+✖ every safety class crosses the runtime registry, with usable correctly bound agent inputs (2.871557ms)
+✔ unimplemented reply, forward, staff note and file-text channel names fail closed for every safety class (21.063399ms)
+✖ transport safety classes also cross raw reply, forwarded bubbles, staff note, file text, WhatsApp, SMS segments and streams (0.493536ms)
+✖ M1: workflow never trusts an input-supplied mock judge receipt (14.975085ms)
+ℹ tests 38
+ℹ suites 0
+ℹ pass 19
+ℹ fail 19
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 119.740822
+
+✖ failing tests:
+
+test at tests/fix-r1.test.js:29:1
+✖ S1: every answer copy and nested own key is checked, including streaming and SMS (24.499116ms)
+  AssertionError [ERR_ASSERTION]: {"ref":"fix-r1","state":"verified_stamp","reasonCodes":["CLOSED_MATCH"],"stopFlag":false,"alertCount":0,"judgeCalls":5,"releaseAllowed":true}
+  
+  false !== true
+  
+      at held (tests/fix-r1.test.js:15:72)
+      at async TestContext.<anonymous> (tests/fix-r1.test.js:36:37)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/fix-r1.test.js:40:1
+✖ S2: seq and index ordered SMS reconstruct; absent, unknown or duplicate order holds (2.294318ms)
+  AssertionError [ERR_ASSERTION]: seq
+  + actual - expected
+  
+  + 'held'
+  - 'verified_stamp'
+  
+      at TestContext.<anonymous> (tests/fix-r1.test.js:43:10)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 'held',
+    expected: 'verified_stamp',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/fix-r1.test.js:49:1
+✖ S3: agent channel binding is explicit and missing mappings hold; GBP never code-verifies (2.318658ms)
+  AssertionError [ERR_ASSERTION]: {"ref":"fix-r1","state":"verified_stamp","reasonCodes":["CLOSED_MATCH"],"stopFlag":false,"alertCount":0,"judgeCalls":5,"releaseAllowed":true}
+  
+  false !== true
+  
+      at held (tests/fix-r1.test.js:15:72)
+      at async TestContext.<anonymous> (tests/fix-r1.test.js:50:157)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/fix-r1.test.js:54:1
+✖ S4: WhatsApp requires explicit false plus all registered template tasks person-confirmed (1.797078ms)
+  AssertionError [ERR_ASSERTION]: {"ref":"fix-r1","state":"verified_stamp","reasonCodes":["CLOSED_MATCH"],"stopFlag":false,"alertCount":0,"judgeCalls":5,"releaseAllowed":true}
+  
+  false !== true
+  
+      at held (tests/fix-r1.test.js:15:72)
+      at async TestContext.<anonymous> (tests/fix-r1.test.js:57:55)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/fix-r1.test.js:65:1
+✖ S5: envelope priorStamp cannot supply proposal or expiry; no probe cannot release (1.364775ms)
+  AssertionError [ERR_ASSERTION]: {"ref":"fix-r1","state":"person_released","reasonCodes":[],"stopFlag":false,"alertCount":0,"judgeCalls":0,"releaseAllowed":true}
+  
+  false !== true
+  
+      at held (tests/fix-r1.test.js:15:72)
+      at async TestContext.<anonymous> (tests/fix-r1.test.js:66:42)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/fix-r1.test.js:69:1
+✖ S6: person release cannot erase earlier register or version blocks (2.532124ms)
+  AssertionError [ERR_ASSERTION]: {"ref":"fix-r1","state":"person_released","reasonCodes":[],"stopFlag":false,"alertCount":0,"judgeCalls":5,"releaseAllowed":true}
+  
+  false !== true
+  
+      at held (tests/fix-r1.test.js:15:72)
+      at async TestContext.<anonymous> (tests/fix-r1.test.js:71:115)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/fix-r1.test.js:74:1
+✖ S7: every retry must be present and existing one-retry limit remains (1.339143ms)
+  AssertionError [ERR_ASSERTION]: {"ref":"fix-r1","state":"verified_stamp","reasonCodes":["CLOSED_MATCH"],"stopFlag":false,"alertCount":0,"judgeCalls":5,"releaseAllowed":true}
+  
+  false !== true
+  
+      at held (tests/fix-r1.test.js:15:72)
+      at async TestContext.<anonymous> (tests/fix-r1.test.js:76:88)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/fix-r1.test.js:80:1
+✖ S8: every streaming chunk must be a prefix of rawAnswer (1.725743ms)
+  AssertionError [ERR_ASSERTION]: {"ref":"fix-r1","state":"verified_stamp","reasonCodes":["CLOSED_MATCH"],"stopFlag":false,"alertCount":0,"judgeCalls":5,"releaseAllowed":true}
+  
+  false !== true
+  
+      at held (tests/fix-r1.test.js:15:72)
+      at async TestContext.<anonymous> (tests/fix-r1.test.js:81:212)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/fix-r1.test.js:83:1
+✖ S9: non-register pence and leading-zero renderings hold (1.373469ms)
+  AssertionError [ERR_ASSERTION]: {"ref":"fix-r1","state":"verified_stamp","reasonCodes":["CLOSED_MATCH"],"stopFlag":false,"alertCount":0,"judgeCalls":5,"releaseAllowed":true}
+  
+  false !== true
+  
+      at held (tests/fix-r1.test.js:15:72)
+      at async TestContext.<anonymous> (tests/fix-r1.test.js:84:129)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/fix-r1.test.js:86:1
+✖ S10: voice verdict and stored record use configured disclosure (1.67035ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + undefined
+  - 'text layer only'
+  
+      at TestContext.<anonymous> (tests/fix-r1.test.js:87:147)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: 'text layer only',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/fix-r1.test.js:90:1
+✖ U1: only the three listed new start strings are added (1.98873ms)
+  AssertionError [ERR_ASSERTION]: A call-out fee is £45.
+  + actual - expected
+  
+  + 'held'
+  - 'verified_stamp'
+  
+      at verified (tests/fix-r1.test.js:16:68)
+      at async TestContext.<anonymous> (tests/fix-r1.test.js:90:112)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 'held',
+    expected: 'verified_stamp',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/fix-r1.test.js:91:1
+✖ U2: only the six listed polite prefixes are added (1.419217ms)
+  AssertionError [ERR_ASSERTION]: Hi, call-out fee is £45.
+  + actual - expected
+  
+  + 'held'
+  - 'verified_stamp'
+  
+      at verified (tests/fix-r1.test.js:16:68)
+      at async TestContext.<anonymous> (tests/fix-r1.test.js:91:154)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 'held',
+    expected: 'verified_stamp',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/fix-r1.test.js:92:1
+✖ U3: exact is priced at verb (1.561363ms)
+  AssertionError [ERR_ASSERTION]: Call-out fee is priced at £45.
+  + actual - expected
+  
+  + 'held'
+  - 'verified_stamp'
+  
+      at verified (tests/fix-r1.test.js:16:68)
+      at async TestContext.<anonymous> (tests/fix-r1.test.js:92:46)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 'held',
+    expected: 'verified_stamp',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/fix-r1.test.js:93:1
+✖ U4: registered phone label without colon is terminal and exact (1.875422ms)
+  AssertionError [ERR_ASSERTION]: Call-out fee £45. Phone 01632 960202.
+  + actual - expected
+  
+  + 'held'
+  - 'verified_stamp'
+  
+      at verified (tests/fix-r1.test.js:16:68)
+      at async TestContext.<anonymous> (tests/fix-r1.test.js:94:55)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 'held',
+    expected: 'verified_stamp',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/fix-r1.test.js:97:1
+✖ U5: GBP without space still requires exactly one GBP amount (1.137699ms)
+  AssertionError [ERR_ASSERTION]: Call-out fee GBP45.
+  + actual - expected
+  
+  + 'held'
+  - 'verified_stamp'
+  
+      at verified (tests/fix-r1.test.js:16:68)
+      at async TestContext.<anonymous> (tests/fix-r1.test.js:97:78)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 'held',
+    expected: 'verified_stamp',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/fix-r1.test.js:98:1
+✖ U6: the two exact charge and price frames (1.771122ms)
+  AssertionError [ERR_ASSERTION]: For a call-out fee, the charge is £45.
+  + actual - expected
+  
+  + 'held'
+  - 'verified_stamp'
+  
+      at verified (tests/fix-r1.test.js:16:68)
+      at async TestContext.<anonymous> (tests/fix-r1.test.js:98:161)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 'held',
+    expected: 'verified_stamp',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/fix-r1.test.js:103:1
+✖ every safety class crosses the runtime registry, with usable correctly bound agent inputs (2.871557ms)
+  AssertionError [ERR_ASSERTION]: {"ref":"fix-r1","state":"verified_stamp","reasonCodes":["CLOSED_MATCH"],"stopFlag":false,"alertCount":0,"judgeCalls":5,"releaseAllowed":true}
+  
+  false !== true
+  
+      at held (tests/fix-r1.test.js:15:72)
+      at async TestContext.<anonymous> (tests/fix-r1.test.js:107:96)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/fix-r1.test.js:114:1
+✖ transport safety classes also cross raw reply, forwarded bubbles, staff note, file text, WhatsApp, SMS segments and streams (0.493536ms)
+  AssertionError [ERR_ASSERTION]: chat_widget
+      at TestContext.<anonymous> (tests/fix-r1.test.js:117:192)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/fix-r1.test.js:120:1
+✖ M1: workflow never trusts an input-supplied mock judge receipt (14.975085ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  false !== true
+  
+      at TestContext.<anonymous> (tests/fix-r1.test.js:125:9)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

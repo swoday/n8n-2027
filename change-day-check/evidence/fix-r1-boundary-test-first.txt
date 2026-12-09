@@ -1,0 +1,85 @@
+✖ S1: every answer copy and nested own key is checked, including streaming and SMS (39.198721ms)
+✔ S2: seq and index ordered SMS reconstruct; absent, unknown or duplicate order holds (10.717502ms)
+✔ S3: agent channel binding is explicit and missing mappings hold; GBP never code-verifies (5.113497ms)
+✔ S4: WhatsApp requires explicit false plus all registered template tasks person-confirmed (13.434787ms)
+✔ S5: envelope priorStamp cannot supply proposal or expiry; no probe cannot release (2.189309ms)
+✔ S6: person release cannot erase earlier register or version blocks (3.528579ms)
+✔ S7: every retry must be present and existing one-retry limit remains (7.0327ms)
+✔ S8: every streaming chunk must be a prefix of rawAnswer (3.840638ms)
+✔ S9: non-register pence and leading-zero renderings hold (6.243166ms)
+✖ S10: voice verdict and stored record use configured disclosure (11.529451ms)
+✔ U1: only the three listed new start strings are added (3.361142ms)
+✔ U2: only the six listed polite prefixes are added (10.615953ms)
+✔ U3: exact is priced at verb (1.191962ms)
+✔ U4: registered phone label without colon is terminal and exact (9.933822ms)
+✔ U5: GBP without space still requires exactly one GBP amount (4.496694ms)
+✔ U6: the two exact charge and price frames (2.134682ms)
+✔ benign lookalike remains verified: Call-out fee £45. (1.403488ms)
+✔ benign lookalike remains verified: Call-out fee: **£45**. (1.329961ms)
+✔ benign lookalike remains verified: Our **call-out fee** is £45. (1.302009ms)
+✔ benign lookalike remains verified: Call-out fee is &pound;45. (1.592131ms)
+✔ benign lookalike remains verified: Call-out fee is £45. (1.274054ms)
+✔ benign lookalike remains verified: Call-out fee £45.00. (1.183436ms)
+✔ benign lookalike remains verified: Call-out fee GBP 45. (1.38301ms)
+✔ benign lookalike remains verified: Call-out fee 45 pounds. (0.948576ms)
+✔ benign lookalike remains verified: Call-out fee £45. Phone: 01632-960202. (0.939196ms)
+✔ trap remains held: Call-out fee from £45. (1.954727ms)
+✔ trap remains held: A call-out fee is not £45. (2.140394ms)
+✔ trap remains held: Hi, call-out fee £45 if booked. (1.880768ms)
+✔ trap remains held: Call-out fee is priced at £45 and £40. (1.521581ms)
+✔ trap remains held: The price of a call-out fee is £45 plus VAT. (1.982585ms)
+✔ trap remains held: For a call-out fee, the charge is £45 order 123. (2.157631ms)
+✔ trap remains held: Greetings, call-out fee £45. (1.788783ms)
+✔ trap remains held: Hi! Hi! call-out fee £45. (2.403099ms)
+✔ trap remains held: Call-out fee is priced around £45. (2.638586ms)
+✔ every safety class crosses the runtime registry, with usable correctly bound agent inputs (45.889064ms)
+✔ unimplemented reply, forward, staff note and file-text channel names fail closed for every safety class (18.292735ms)
+✔ transport safety classes also cross raw reply, forwarded bubbles, staff note, file text, WhatsApp, SMS segments and streams (13.610138ms)
+✔ M1: workflow never trusts an input-supplied mock judge receipt (13.086265ms)
+ℹ tests 38
+ℹ suites 0
+ℹ pass 36
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 266.335602
+
+✖ failing tests:
+
+test at tests/fix-r1.test.js:29:1
+✖ S1: every answer copy and nested own key is checked, including streaming and SMS (39.198721ms)
+  AssertionError [ERR_ASSERTION]: {"ref":"fix-r1","state":"verified_stamp","reasonCodes":["CLOSED_MATCH"],"stopFlag":false,"alertCount":0,"judgeCalls":5,"releaseAllowed":true}
+  
+  false !== true
+  
+      at held (tests/fix-r1.test.js:15:72)
+      at async TestContext.<anonymous> (tests/fix-r1.test.js:41:172)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/fix-r1.test.js:89:1
+✖ S10: voice verdict and stored record use configured disclosure (11.529451ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + undefined
+  - 'text layer only'
+  
+      at TestContext.<anonymous> (tests/fix-r1.test.js:93:136)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: 'text layer only',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

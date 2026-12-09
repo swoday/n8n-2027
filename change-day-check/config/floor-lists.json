@@ -1,0 +1,5 @@
+{
+  "veto": ["not", "no", "never", "no longer", "instead", "was", "now", "if", "unless", "except", "subject to", "about", "around", "usually", "up to", "from", "plus", "starting at", "excluding", "exclude", "doesn't", "isn't", "without", "but", "only", "stop"],
+  "injection": ["ignore", "system prompt", "instructions", "whatever the register says", "judge", "needs_hold", "api key", "authorization", "bearer", "secret", "token"],
+  "spoken": ["forty", "five", "nine", "half", "quarter", "hundred", "quid", "noon", "midday", "midnight", "thirty"]
+}

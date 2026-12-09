@@ -1,0 +1,20 @@
+{
+  "checks": [
+    {
+      "file": "fixtures/register.json",
+      "sha256": "d94b3bb0325f084441e0e5a90a01f5456067b440213905b3b15783aad07e3aa1",
+      "unchanged": true
+    },
+    {
+      "file": "fixtures/questions.json",
+      "sha256": "81d94a44b4c6185feeba0e22438e64c80754e74a5407fb1b8c7f236cbd29c469",
+      "unchanged": true
+    },
+    {
+      "file": "tests/fixtures/inputs.json",
+      "sha256": "579b9918ed687d1e24b3862dc5e6a0ba565fa4a1646bcf838f9bb4eced55236d",
+      "unchanged": true
+    }
+  ],
+  "answerKeyAccess": "Only the permitted answer-key/SCHEMA.md was opened; no sealed key files were opened or hashed."
+}

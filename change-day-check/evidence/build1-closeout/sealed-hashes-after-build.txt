@@ -1,0 +1,10 @@
+answer-key/SCHEMA.md: OK
+answer-key/SEAL.md: OK
+answer-key/cases.json: OK
+answer-key/manifest.json: OK
+answer-key/pass-bar.json: OK
+answer-key/reference-grader.out.txt: OK
+answer-key/reference-grader.py: OK
+tests/fixtures/inputs.json: OK
+fixtures/questions.json: OK
+fixtures/register.json: OK

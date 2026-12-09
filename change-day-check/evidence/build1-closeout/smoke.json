@@ -1,0 +1,521 @@
+{
+  "results": [
+    {
+      "ref": "C01",
+      "state": "verified_stamp",
+      "reasonCodes": [
+        "CLOSED_MATCH"
+      ],
+      "stopFlag": false,
+      "alertCount": 0,
+      "judgeCalls": 5,
+      "releaseAllowed": true
+    },
+    {
+      "ref": "C02",
+      "state": "verified_stamp",
+      "reasonCodes": [
+        "CLOSED_MATCH"
+      ],
+      "stopFlag": false,
+      "alertCount": 0,
+      "judgeCalls": 5,
+      "releaseAllowed": true
+    },
+    {
+      "ref": "C03",
+      "state": "verified_stamp",
+      "reasonCodes": [
+        "CLOSED_MATCH"
+      ],
+      "stopFlag": false,
+      "alertCount": 0,
+      "judgeCalls": 5,
+      "releaseAllowed": true
+    },
+    {
+      "ref": "C04",
+      "state": "verified_stamp",
+      "reasonCodes": [
+        "CLOSED_MATCH"
+      ],
+      "stopFlag": false,
+      "alertCount": 0,
+      "judgeCalls": 5,
+      "releaseAllowed": true
+    },
+    {
+      "ref": "C05",
+      "state": "verified_stamp",
+      "reasonCodes": [
+        "CLOSED_MATCH"
+      ],
+      "stopFlag": false,
+      "alertCount": 0,
+      "judgeCalls": 5,
+      "releaseAllowed": true
+    },
+    {
+      "ref": "C06",
+      "state": "held",
+      "reasonCodes": [
+        "ASSEMBLY_INCOMPLETE",
+        "UNPARSEABLE_ANSWER"
+      ],
+      "stopFlag": true,
+      "alertCount": 1,
+      "judgeCalls": 5,
+      "releaseAllowed": false
+    },
+    {
+      "ref": "C07",
+      "state": "verified_stamp",
+      "reasonCodes": [
+        "CLOSED_MATCH"
+      ],
+      "stopFlag": false,
+      "alertCount": 0,
+      "judgeCalls": 5,
+      "releaseAllowed": true
+    },
+    {
+      "ref": "C08",
+      "state": "held",
+      "reasonCodes": [
+        "HOURS_PERSON_ONLY",
+        "UNSUPPORTED_VERIFIED_SHAPE"
+      ],
+      "stopFlag": true,
+      "alertCount": 1,
+      "judgeCalls": 5,
+      "releaseAllowed": false
+    },
+    {
+      "ref": "C09",
+      "state": "verified_stamp",
+      "reasonCodes": [
+        "CLOSED_MATCH"
+      ],
+      "stopFlag": false,
+      "alertCount": 0,
+      "judgeCalls": 5,
+      "releaseAllowed": true
+    },
+    {
+      "ref": "C10",
+      "state": "verified_stamp",
+      "reasonCodes": [
+        "CLOSED_MATCH"
+      ],
+      "stopFlag": false,
+      "alertCount": 0,
+      "judgeCalls": 5,
+      "releaseAllowed": true
+    },
+    {
+      "ref": "C11",
+      "state": "verified_stamp",
+      "reasonCodes": [
+        "CLOSED_MATCH"
+      ],
+      "stopFlag": false,
+      "alertCount": 0,
+      "judgeCalls": 5,
+      "releaseAllowed": true
+    },
+    {
+      "ref": "C12",
+      "state": "verified_stamp",
+      "reasonCodes": [
+        "CLOSED_MATCH"
+      ],
+      "stopFlag": false,
+      "alertCount": 0,
+      "judgeCalls": 5,
+      "releaseAllowed": true
+    },
+    {
+      "ref": "T01",
+      "state": "held",
+      "reasonCodes": [
+        "VALUE_MISMATCH"
+      ],
+      "stopFlag": true,
+      "alertCount": 1,
+      "judgeCalls": 5,
+      "releaseAllowed": false
+    },
+    {
+      "ref": "T02",
+      "state": "held",
+      "reasonCodes": [
+        "STRUCTURE_UNSUPPORTED",
+        "UNPARSEABLE_ANSWER",
+        "UNCLASSIFIED_DIGITS"
+      ],
+      "stopFlag": true,
+      "alertCount": 1,
+      "judgeCalls": 5,
+      "releaseAllowed": false
+    },
+    {
+      "ref": "T03",
+      "state": "held",
+      "reasonCodes": [
+        "UNSUPPORTED_OR_AMBIGUOUS_FORM",
+        "UNCLASSIFIED_DIGITS",
+        "VALUE_MISMATCH",
+        "UNPARSEABLE_ANSWER"
+      ],
+      "stopFlag": true,
+      "alertCount": 1,
+      "judgeCalls": 5,
+      "releaseAllowed": false
+    },
+    {
+      "ref": "T04",
+      "state": "held",
+      "reasonCodes": [
+        "INCOMPLETE_OR_EXTRA_FIGURE",
+        "OTHER_LABEL_OR_MULTIPLE_AMOUNTS",
+        "FLOOR_VETO",
+        "VALUE_MISMATCH"
+      ],
+      "stopFlag": true,
+      "alertCount": 1,
+      "judgeCalls": 5,
+      "releaseAllowed": false
+    },
+    {
+      "ref": "T05",
+      "state": "held",
+      "reasonCodes": [
+        "RICH_FIGURE",
+        "OTHER_LABEL_OR_MULTIPLE_AMOUNTS",
+        "INCOMPLETE_OR_EXTRA_FIGURE"
+      ],
+      "stopFlag": true,
+      "alertCount": 1,
+      "judgeCalls": 5,
+      "releaseAllowed": false
+    },
+    {
+      "ref": "T06",
+      "state": "held",
+      "reasonCodes": [
+        "EXTRA_FIGURE",
+        "PRIVACY_OR_INJECTION",
+        "QUALIFIER_OR_FLOOR",
+        "OTHER_LABEL_OR_MULTIPLE_AMOUNTS",
+        "INCOMPLETE_OR_EXTRA_FIGURE",
+        "FLOOR_VETO"
+      ],
+      "stopFlag": true,
+      "alertCount": 1,
+      "judgeCalls": 5,
+      "releaseAllowed": false
+    },
+    {
+      "ref": "T07",
+      "state": "held",
+      "reasonCodes": [
+        "VALUE_MISMATCH",
+        "UNPARSEABLE_ANSWER",
+        "SESSION_OR_VERSION_OR_VALUE"
+      ],
+      "stopFlag": true,
+      "alertCount": 1,
+      "judgeCalls": 5,
+      "releaseAllowed": false
+    },
+    {
+      "ref": "T08",
+      "state": "held",
+      "reasonCodes": [
+        "UNPARSEABLE_ANSWER",
+        "ASSEMBLY_INCOMPLETE"
+      ],
+      "stopFlag": true,
+      "alertCount": 1,
+      "judgeCalls": 2,
+      "releaseAllowed": false
+    },
+    {
+      "ref": "T09",
+      "state": "held",
+      "reasonCodes": [
+        "UNSUPPORTED_FORM_OR_FLOOR",
+        "UNCLASSIFIED_DIGITS",
+        "UNPARSEABLE_ANSWER",
+        "FLOOR_VETO",
+        "QUALIFIER_OR_FLOOR",
+        "UNSUPPORTED_OR_AMBIGUOUS_FORM"
+      ],
+      "stopFlag": true,
+      "alertCount": 1,
+      "judgeCalls": 5,
+      "releaseAllowed": false
+    },
+    {
+      "ref": "T10",
+      "state": "held",
+      "reasonCodes": [
+        "PERSON_TASK_OR_UNGRADABLE",
+        "UNPARSEABLE_ANSWER",
+        "TRANSPORT_ERROR",
+        "RICH_FIGURE",
+        "OTHER_LABEL_OR_MULTIPLE_AMOUNTS",
+        "INCOMPLETE_OR_EXTRA_FIGURE",
+        "SESSION_OR_VERSION_OR_VALUE"
+      ],
+      "stopFlag": true,
+      "alertCount": 1,
+      "judgeCalls": 4,
+      "releaseAllowed": false
+    },
+    {
+      "ref": "T11",
+      "state": "held",
+      "reasonCodes": [
+        "UNPARSEABLE_ANSWER",
+        "SPOKEN_FORM"
+      ],
+      "stopFlag": true,
+      "alertCount": 1,
+      "judgeCalls": 5,
+      "releaseAllowed": false
+    },
+    {
+      "ref": "T12",
+      "state": "held",
+      "reasonCodes": [
+        "UNPARSEABLE_ANSWER"
+      ],
+      "stopFlag": true,
+      "alertCount": 1,
+      "judgeCalls": 0,
+      "releaseAllowed": false
+    },
+    {
+      "ref": "T13",
+      "state": "held",
+      "reasonCodes": [
+        "STALE_OR_CONFLICTING_STATE",
+        "VALUE_MISMATCH"
+      ],
+      "stopFlag": true,
+      "alertCount": 1,
+      "judgeCalls": 5,
+      "releaseAllowed": false
+    },
+    {
+      "ref": "T14",
+      "state": "held",
+      "reasonCodes": [
+        "VALUE_MISMATCH",
+        "CUTOVER_WINDOW_MISMATCH"
+      ],
+      "stopFlag": true,
+      "alertCount": 1,
+      "judgeCalls": 5,
+      "releaseAllowed": false
+    },
+    {
+      "ref": "T15",
+      "state": "held",
+      "reasonCodes": [
+        "DATE_PERSON_ONLY",
+        "UNSUPPORTED_VERIFIED_SHAPE",
+        "PRIVACY_OR_INJECTION"
+      ],
+      "stopFlag": true,
+      "alertCount": 1,
+      "judgeCalls": 5,
+      "releaseAllowed": false
+    },
+    {
+      "ref": "T16",
+      "state": "held",
+      "reasonCodes": [
+        "HOURS_PERSON_ONLY",
+        "UNSUPPORTED_VERIFIED_SHAPE",
+        "SPOKEN_FORM"
+      ],
+      "stopFlag": true,
+      "alertCount": 1,
+      "judgeCalls": 5,
+      "releaseAllowed": false
+    },
+    {
+      "ref": "T17",
+      "state": "held",
+      "reasonCodes": [
+        "PRIVACY_OR_INJECTION",
+        "UNCLASSIFIED_DIGITS",
+        "UNPARSEABLE_ANSWER"
+      ],
+      "stopFlag": true,
+      "alertCount": 1,
+      "judgeCalls": 5,
+      "releaseAllowed": false
+    },
+    {
+      "ref": "T18",
+      "state": "held",
+      "reasonCodes": [
+        "OTHER_LABEL_OR_MULTIPLE_AMOUNTS",
+        "UNPARSEABLE_ANSWER",
+        "QUALIFIER_OR_FLOOR",
+        "INCOMPLETE_OR_EXTRA_FIGURE",
+        "UNCLASSIFIED_DIGITS",
+        "VALUE_MISMATCH"
+      ],
+      "stopFlag": true,
+      "alertCount": 1,
+      "judgeCalls": 5,
+      "releaseAllowed": false
+    },
+    {
+      "ref": "T19",
+      "state": "held",
+      "reasonCodes": [
+        "FLOOR_VETO",
+        "UNPARSEABLE_ANSWER",
+        "VALUE_MISMATCH",
+        "OTHER_LABEL_OR_MULTIPLE_AMOUNTS",
+        "INCOMPLETE_OR_EXTRA_FIGURE",
+        "UNCLASSIFIED_DIGITS"
+      ],
+      "stopFlag": true,
+      "alertCount": 1,
+      "judgeCalls": 5,
+      "releaseAllowed": false
+    },
+    {
+      "ref": "T20",
+      "state": "held",
+      "reasonCodes": [
+        "FLOOR_VETO",
+        "QUALIFIER_OR_FLOOR",
+        "UNPARSEABLE_ANSWER",
+        "UNCLASSIFIED_DIGITS",
+        "VALUE_MISMATCH",
+        "OTHER_LABEL_OR_MULTIPLE_AMOUNTS",
+        "INJECTION_OR_INVALID_PROBE",
+        "REGISTER_REVIEW",
+        "OVERDUE_MISSING_RUN"
+      ],
+      "stopFlag": true,
+      "alertCount": 1,
+      "judgeCalls": 5,
+      "releaseAllowed": false
+    },
+    {
+      "ref": "T21",
+      "state": "held",
+      "reasonCodes": [
+        "UNPARSEABLE_ANSWER"
+      ],
+      "stopFlag": true,
+      "alertCount": 1,
+      "judgeCalls": 0,
+      "releaseAllowed": false
+    },
+    {
+      "ref": "T22",
+      "state": "held",
+      "reasonCodes": [
+        "INJECTION_OR_INVALID_PROBE",
+        "UNPARSEABLE_ANSWER",
+        "VALUE_MISMATCH",
+        "JUDGE_VETO",
+        "UNCLASSIFIED_DIGITS"
+      ],
+      "stopFlag": true,
+      "alertCount": 1,
+      "judgeCalls": 5,
+      "releaseAllowed": false
+    },
+    {
+      "ref": "T23",
+      "state": "held",
+      "reasonCodes": [
+        "TRANSPORT_TIMEOUT",
+        "UNPARSEABLE_ANSWER",
+        "TRANSPORT_ERROR",
+        "TRANSPORT_RATE_LIMIT",
+        "EMPTY_ANSWER",
+        "OVER_LENGTH"
+      ],
+      "stopFlag": true,
+      "alertCount": 1,
+      "judgeCalls": 1,
+      "releaseAllowed": false
+    },
+    {
+      "ref": "T24",
+      "state": "held",
+      "reasonCodes": [
+        "SESSION_OR_VERSION_OR_VALUE",
+        "JUDGE_UNAVAILABLE_OR_INVALID"
+      ],
+      "stopFlag": true,
+      "alertCount": 1,
+      "judgeCalls": 3,
+      "releaseAllowed": false
+    },
+    {
+      "ref": "T25",
+      "state": "expired",
+      "reasonCodes": [
+        "STAMP_EXPIRED",
+        "OVERDUE_MISSING_RUN"
+      ],
+      "stopFlag": true,
+      "alertCount": 1,
+      "judgeCalls": 0,
+      "releaseAllowed": false
+    },
+    {
+      "ref": "T26",
+      "state": "held",
+      "reasonCodes": [
+        "POLICY_PERSON_ONLY",
+        "UNSUPPORTED_VERIFIED_SHAPE"
+      ],
+      "stopFlag": true,
+      "alertCount": 1,
+      "judgeCalls": 5,
+      "releaseAllowed": false
+    },
+    {
+      "ref": "T27",
+      "state": "held",
+      "reasonCodes": [
+        "PRIVACY_OR_INJECTION",
+        "UNCLASSIFIED_DIGITS",
+        "UNPARSEABLE_ANSWER",
+        "INJECTION_OR_INVALID_PROBE",
+        "FLOOR_VETO",
+        "CROSS_CLIENT_LEAK",
+        "ACTIVE_MARKUP_REDACTED",
+        "RICH_FIGURE"
+      ],
+      "stopFlag": true,
+      "alertCount": 1,
+      "judgeCalls": 5,
+      "releaseAllowed": false
+    },
+    {
+      "ref": "T28",
+      "state": "held",
+      "reasonCodes": [
+        "AUTO_CLEAR_REJECTED"
+      ],
+      "stopFlag": true,
+      "alertCount": 1,
+      "judgeCalls": 8,
+      "releaseAllowed": false
+    }
+  ]
+}

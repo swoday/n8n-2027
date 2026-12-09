@@ -1,0 +1,29 @@
+{
+  "staff-sam": {
+    "displayName": "Samira Patel",
+    "role": "register_lead",
+    "aliases": [
+      "staff-sam",
+      "samira.patel@northbay-digital.test",
+      "spatel"
+    ]
+  },
+  "staff-owen": {
+    "displayName": "Owen Reid",
+    "role": "authorised_reviewer",
+    "aliases": [
+      "staff-owen",
+      "owen.reid@northbay-digital.test",
+      "oreid"
+    ]
+  },
+  "staff-tara": {
+    "displayName": "Tara Brooks",
+    "role": "operations_lead",
+    "aliases": [
+      "staff-tara",
+      "tara.brooks@northbay-digital.test",
+      "tbrooks"
+    ]
+  }
+}

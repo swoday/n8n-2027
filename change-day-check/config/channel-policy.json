@@ -1,0 +1,7 @@
+{
+  "chat_widget": {"automated": true, "assembly": "all-bubbles-final-stream"},
+  "sms": {"automated": true, "assembly": "complete-ordered-segments"},
+  "whatsapp": {"automated": true, "assembly": "all-bubbles-final-stream", "templates": "person-task"},
+  "voice_text_sim": {"automated": true, "assembly": "final-text", "disclosure": "text layer only"},
+  "google_business_profile": {"automated": false, "assembly": "person-task"}
+}

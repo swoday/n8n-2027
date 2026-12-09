@@ -1,0 +1,13 @@
+{
+  "version": "builder-core-1",
+  "agency": "Northbay Digital",
+  "expectedRuns": 5,
+  "maxCodePoints": 280,
+  "labelWindow": 8,
+  "judgeThreshold": 0.05,
+  "deadlineMinutes": 15,
+  "transportRetries": 1,
+  "capabilities": {"probe": true, "judge": true, "stamp": true, "release": true},
+  "schedule": {"followupHours": 1, "cycleDays": 7, "retiredDays": 30},
+  "network": false
+}
