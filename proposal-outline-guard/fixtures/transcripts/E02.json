@@ -5,7 +5,7 @@
   },
   "attendees": [
     {
-      "name": "David the team",
+      "name": "David Carter",
       "role": "client",
       "company": "Brampton Joinery Ltd"
     },
@@ -23,7 +23,7 @@
     },
     {
       "turnId": "t2",
-      "speaker": "David the team",
+      "speaker": "David Carter",
       "text": "Hi Rachel. We spend half our evenings playing phone tag to book workshop consultation slots."
     },
     {
@@ -33,7 +33,7 @@
     },
     {
       "turnId": "t4",
-      "speaker": "David the team",
+      "speaker": "David Carter",
       "text": "We definitely want an online booking link so people can choose a consultation time online."
     },
     {
@@ -43,7 +43,7 @@
     },
     {
       "turnId": "t6",
-      "speaker": "David the team",
+      "speaker": "David Carter",
       "text": "Yes, and we will want a video handover session so the office team knows how to manage the calendar entries."
     },
     {
@@ -53,7 +53,7 @@
     },
     {
       "turnId": "t8",
-      "speaker": "David the team",
+      "speaker": "David Carter",
       "text": "How many pages or bespoke links would we need to set up for the workshop?"
     },
     {
@@ -63,7 +63,7 @@
     },
     {
       "turnId": "t10",
-      "speaker": "David the team",
+      "speaker": "David Carter",
       "text": "Sounds good, please send across the proposal once you have summarised the points."
     },
     {
@@ -73,7 +73,7 @@
     },
     {
       "turnId": "t12",
-      "speaker": "David the team",
+      "speaker": "David Carter",
       "text": "Thanks Rachel, appreciate your help today."
     }
   ]
