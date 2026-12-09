@@ -1,0 +1,3 @@
+'use strict';
+const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs');
+test('public offers and outreach retain approved boundaries',()=>{const text=fs.readFileSync('README.md','utf8');const templates=text.split(/#### Example templates [-\u2013] adapt before use\. These are never sent automatically\./)[1].split('## Case-study blurb')[0];assert.doesNotMatch(templates,/[£$€][0-9]|\bfrom £|Basic|Premium|VIP/);assert.equal((templates.match(/Opt out:/g)||[]).length,2);assert.doesNotMatch(templates,/\bsends\b|\bposts\b/);if(require('../evidence/volume.json').pass){assert.match(text,/up to 15 profiles/);}assert.doesNotMatch(text,/\x2fworkspace|\x2fhome\x2fbox|evidence\x2f|ca\x69c|Du\x79|For\x67e/);});

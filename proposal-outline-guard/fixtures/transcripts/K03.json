@@ -1,0 +1,80 @@
+{
+  "id": "K03",
+  "client": {
+    "company": "TimberCraft Joiners Ltd"
+  },
+  "attendees": [
+    {
+      "name": "Fiona MacLeod",
+      "role": "client",
+      "company": "TimberCraft Joiners Ltd"
+    },
+    {
+      "name": "Rachel Adams",
+      "role": "studio",
+      "company": "Brightwell Web Studio"
+    }
+  ],
+  "turns": [
+    {
+      "turnId": "t1",
+      "speaker": "Rachel Adams",
+      "text": "Good afternoon Fiona, welcome to Brightwell Web Studio. What can we do for TimberCraft Joiners Ltd?"
+    },
+    {
+      "turnId": "t2",
+      "speaker": "Fiona MacLeod",
+      "text": "Hi Rachel. Our bespoke timber windows and cabinetry need a proper showcase online."
+    },
+    {
+      "turnId": "t3",
+      "speaker": "Rachel Adams",
+      "text": "High-resolution photography and polished descriptions work wonderfully for bespoke joinery."
+    },
+    {
+      "turnId": "t4",
+      "speaker": "Fiona MacLeod",
+      "text": "We definitely want 1 photo portfolio gallery to display our architectural woodwork."
+    },
+    {
+      "turnId": "t5",
+      "speaker": "Rachel Adams",
+      "text": "A filterable gallery will show off your craftsmanship. How is your written text looking?"
+    },
+    {
+      "turnId": "t6",
+      "speaker": "Fiona MacLeod",
+      "text": "We also definitely need 1 professional copy editing package to refine our workshop stories."
+    },
+    {
+      "turnId": "t7",
+      "speaker": "Rachel Adams",
+      "text": "Our editor will refine all service copy while preserving your authentic voice."
+    },
+    {
+      "turnId": "t8",
+      "speaker": "Fiona MacLeod",
+      "text": "That is exactly what we need. We want customers to understand our bespoke process."
+    },
+    {
+      "turnId": "t9",
+      "speaker": "Rachel Adams",
+      "text": "It will make a tremendous difference to how your joinery services are perceived."
+    },
+    {
+      "turnId": "t10",
+      "speaker": "Fiona MacLeod",
+      "text": "Send through the proposal outline so our directors can sign it off."
+    },
+    {
+      "turnId": "t11",
+      "speaker": "Rachel Adams",
+      "text": "I will email the outline for the gallery and copy editing shortly."
+    },
+    {
+      "turnId": "t12",
+      "speaker": "Fiona MacLeod",
+      "text": "Thank you Rachel, have a lovely day."
+    }
+  ]
+}

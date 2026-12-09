@@ -1,0 +1,54 @@
+{
+  "transcriptRef": "E01",
+  "client": {
+    "company": "Apex Roofing Specialists Ltd"
+  },
+  "attendees": [
+    {
+      "name": "Mark Cooper",
+      "role": "client",
+      "company": "Apex Roofing Specialists Ltd"
+    },
+    {
+      "name": "Rachel Adams",
+      "role": "studio",
+      "company": "Brightwell Web Studio"
+    }
+  ],
+  "problemInTheirWords": "We are losing local roofing leads because our old site doesn't work on mobile phones.",
+  "scopeLines": [
+    {
+      "itemId": "landing_page",
+      "quote": {
+        "turnId": "t4",
+        "start": 9,
+        "end": 82,
+        "text": "We definitely want 1 landing page to showcase our slate and tile repairs."
+      }
+    }
+  ],
+  "priceLines": [
+    {
+      "itemId": "landing_page",
+      "unitPricePence": 55000,
+      "quantity": 1,
+      "quantityQuote": {
+        "turnId": "t4",
+        "start": 28,
+        "end": 29,
+        "text": "1"
+      },
+      "lineTotalPence": 55000
+    },
+    {
+      "itemId": "survey",
+      "unitPricePence": 15000,
+      "quantity": 1,
+      "quantityQuote": null,
+      "lineTotalPence": 15000
+    }
+  ],
+  "totalPence": 70000,
+  "openQuestions": [],
+  "nextStep": "Send over the written proposal by Friday so we can review it."
+}

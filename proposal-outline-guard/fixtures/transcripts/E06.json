@@ -1,0 +1,80 @@
+{
+  "id": "E06",
+  "client": {
+    "company": "Foxwood Landscaping Ltd"
+  },
+  "attendees": [
+    {
+      "name": "Simon Ward",
+      "role": "client",
+      "company": "Foxwood Landscaping Ltd"
+    },
+    {
+      "name": "Rachel Adams",
+      "role": "studio",
+      "company": "Brightwell Web Studio"
+    }
+  ],
+  "turns": [
+    {
+      "turnId": "t1",
+      "speaker": "Rachel Adams",
+      "text": "Hello Simon, thanks for connecting with Brightwell Web Studio. How can we support Foxwood Landscaping Ltd?"
+    },
+    {
+      "turnId": "t2",
+      "speaker": "Simon Ward",
+      "text": "Hi Rachel. We have no visibility into how many visitors find our paving and turfing pages."
+    },
+    {
+      "turnId": "t3",
+      "speaker": "Rachel Adams",
+      "text": "Analytics setup will give you clear data on traffic sources and customer interactions."
+    },
+    {
+      "turnId": "t4",
+      "speaker": "Simon Ward",
+      "text": "We definitely want 1 visitor analytics setup so we can see which service pages get traffic."
+    },
+    {
+      "turnId": "t5",
+      "speaker": "Rachel Adams",
+      "text": "We can configure privacy-friendly tracking and goal completions for you. Are there other features you need?"
+    },
+    {
+      "turnId": "t6",
+      "speaker": "Simon Ward",
+      "text": "Someone mentioned maybe having a project gallery or photos, but we are really not sure what is involved or if we need that."
+    },
+    {
+      "turnId": "t7",
+      "speaker": "Rachel Adams",
+      "text": "We can leave the photo portfolio as an open question to discuss once you review your photo archive."
+    },
+    {
+      "turnId": "t8",
+      "speaker": "Simon Ward",
+      "text": "Yes, that makes sense because we have not sorted through our patio project photos yet."
+    },
+    {
+      "turnId": "t9",
+      "speaker": "Rachel Adams",
+      "text": "We will prioritize the analytics setup first to start measuring traffic."
+    },
+    {
+      "turnId": "t10",
+      "speaker": "Simon Ward",
+      "text": "Please send across the outline for the analytics configuration so we can proceed."
+    },
+    {
+      "turnId": "t11",
+      "speaker": "Rachel Adams",
+      "text": "I will assemble the proposal outline with the analytics setup and flag the gallery question for your team."
+    },
+    {
+      "turnId": "t12",
+      "speaker": "Simon Ward",
+      "text": "Perfect, thanks Rachel."
+    }
+  ]
+}

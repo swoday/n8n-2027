@@ -1,0 +1,121 @@
+{
+  "version": "1.0.0",
+  "approvedVocabulary": {
+    "sentenceStarters": [
+      "Thank",
+      "Thanks",
+      "We",
+      "Please",
+      "Our",
+      "Your",
+      "If",
+      "Wrenfield",
+      "Garages",
+      "Bramley",
+      "Oakridge",
+      "Millgate",
+      "Thornbury",
+      "Station",
+      "Yard"
+    ],
+    "safePhrases": [
+      "clear explanations",
+      "helpful service",
+      "helpful communication",
+      "friendly and polite",
+      "easy to understand",
+      "clear information",
+      "clear updates",
+      "clear explanation",
+      "polite communication",
+      "warm welcome"
+    ]
+  },
+  "profiles": {
+    "wrenfield-bramley": {
+      "profileId": "wrenfield-bramley",
+      "businessName": "Wrenfield Garages",
+      "siteName": "Wrenfield Garages \u2014 Bramley",
+      "phone": "01632 960101",
+      "email": "bramley@wrenfield-garages.example.co.uk",
+      "address": "14 Bramley Road, Northmere, XX1 1AA",
+      "hours": "Mon-Fri 08:00-17:30, Sat 08:30-13:00",
+      "services": [
+        "MOT testing",
+        "servicing",
+        "tyres",
+        "brakes",
+        "diagnostics"
+      ],
+      "reviewLink": "https://reviews.wrenfield-garages.example.co.uk/bramley"
+    },
+    "wrenfield-oakridge": {
+      "profileId": "wrenfield-oakridge",
+      "businessName": "Wrenfield Garages",
+      "siteName": "Wrenfield Garages \u2014 Oakridge",
+      "phone": "01632 960102",
+      "email": "oakridge@wrenfield-garages.example.co.uk",
+      "address": "8 Oakridge Park, Northmere, XX2 2BB",
+      "hours": "Mon-Fri 08:00-17:30, Sat 08:30-13:00",
+      "services": [
+        "MOT testing",
+        "servicing",
+        "tyres",
+        "brakes",
+        "diagnostics"
+      ],
+      "reviewLink": "https://reviews.wrenfield-garages.example.co.uk/oakridge"
+    },
+    "wrenfield-millgate": {
+      "profileId": "wrenfield-millgate",
+      "businessName": "Wrenfield Garages",
+      "siteName": "Wrenfield Garages \u2014 Millgate",
+      "phone": "01632 960103",
+      "email": "millgate@wrenfield-garages.example.co.uk",
+      "address": "27 Millgate Lane, Alderton, XX3 3CC",
+      "hours": "Mon-Fri 08:00-17:30, Sat 08:30-13:00",
+      "services": [
+        "MOT testing",
+        "servicing",
+        "tyres",
+        "brakes",
+        "diagnostics"
+      ],
+      "reviewLink": "https://reviews.wrenfield-garages.example.co.uk/millgate"
+    },
+    "wrenfield-thornbury": {
+      "profileId": "wrenfield-thornbury",
+      "businessName": "Wrenfield Garages",
+      "siteName": "Wrenfield Garages \u2014 Thornbury",
+      "phone": "01632 960104",
+      "email": "thornbury@wrenfield-garages.example.co.uk",
+      "address": "5 Thornbury Way, Alderton, XX4 4DD",
+      "hours": "Mon-Fri 08:00-17:30, Sat 08:30-13:00",
+      "services": [
+        "MOT testing",
+        "servicing",
+        "tyres",
+        "brakes",
+        "diagnostics"
+      ],
+      "reviewLink": "https://reviews.wrenfield-garages.example.co.uk/thornbury"
+    },
+    "wrenfield-station": {
+      "profileId": "wrenfield-station",
+      "businessName": "Wrenfield Garages",
+      "siteName": "Wrenfield Garages \u2014 Station Yard",
+      "phone": "01632 960105",
+      "email": "station@wrenfield-garages.example.co.uk",
+      "address": "3 Station Yard, Wrenfield, XX5 5EE",
+      "hours": "Mon-Fri 08:00-17:30, Sat 08:30-13:00",
+      "services": [
+        "MOT testing",
+        "servicing",
+        "tyres",
+        "brakes",
+        "diagnostics"
+      ],
+      "reviewLink": "https://reviews.wrenfield-garages.example.co.uk/station"
+    }
+  }
+}

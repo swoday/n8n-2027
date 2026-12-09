@@ -1,0 +1,80 @@
+{
+  "id": "E03",
+  "client": {
+    "company": "Crestline Plumbing & Heating Ltd"
+  },
+  "attendees": [
+    {
+      "name": "Claire Morgan",
+      "role": "client",
+      "company": "Crestline Plumbing & Heating Ltd"
+    },
+    {
+      "name": "Rachel Adams",
+      "role": "studio",
+      "company": "Brightwell Web Studio"
+    }
+  ],
+  "turns": [
+    {
+      "turnId": "t1",
+      "speaker": "Rachel Adams",
+      "text": "Good afternoon Claire, welcome to Brightwell Web Studio. How can we assist Crestline Plumbing & Heating Ltd?"
+    },
+    {
+      "turnId": "t2",
+      "speaker": "Claire Morgan",
+      "text": "Hello Rachel. Our domestic boiler installations need a clearer specification before we quote."
+    },
+    {
+      "turnId": "t3",
+      "speaker": "Rachel Adams",
+      "text": "Scoping requirements early prevents surprises. What kind of initial review are you considering?"
+    },
+    {
+      "turnId": "t4",
+      "speaker": "Claire Morgan",
+      "text": "We definitely want 1 initial site requirements survey carried out before any web build starts."
+    },
+    {
+      "turnId": "t5",
+      "speaker": "Rachel Adams",
+      "text": "A formal site requirements survey will give you a clear technical architecture. Would you also want a photo gallery?"
+    },
+    {
+      "turnId": "t6",
+      "speaker": "Claire Morgan",
+      "text": "As for the photo portfolio gallery, we definitely do not want a gallery because our boiler pipework photos are not ready."
+    },
+    {
+      "turnId": "t7",
+      "speaker": "Rachel Adams",
+      "text": "Not a problem at all. We will exclude the gallery completely from the project."
+    },
+    {
+      "turnId": "t8",
+      "speaker": "Claire Morgan",
+      "text": "Thank you. We want to be thorough on the technical scoping first."
+    },
+    {
+      "turnId": "t9",
+      "speaker": "Rachel Adams",
+      "text": "Understood. The survey report will cover all infrastructure and functional requirements."
+    },
+    {
+      "turnId": "t10",
+      "speaker": "Claire Morgan",
+      "text": "Please email the proposal through for the survey work so we can get started."
+    },
+    {
+      "turnId": "t11",
+      "speaker": "Rachel Adams",
+      "text": "I will draw up the proposal for the site survey today and email it over."
+    },
+    {
+      "turnId": "t12",
+      "speaker": "Claire Morgan",
+      "text": "Excellent, thanks Rachel."
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+'use strict';
+const {test}=require('node:test'),assert=require('node:assert/strict'),source=require('../lib/source'),config=require('../lib/config').load(),r=require('./fixtures/inputs.json').reviews[0];
+test('JSON and quoted CSV canonical adapters agree',()=>{const row={...r,text:'Clear, helpful "service"'};const headers=Object.keys(row);const csv=headers.join(',')+'\n'+headers.map(k=>'"'+String(row[k]).replace(/"/g,'""')+'"').join(',');assert.deepEqual(source.toReview(source.parseExport(csv,'csv')[0],config.profiles),source.toReview(source.parseExport([row])[0],config.profiles));});
+test('schema failures are explicit',()=>{for(const changes of [{stars:0},{stars:2.5},{replied:'false'},{text:null},{createdAt:'today'}])assert.throws(()=>source.toReview({...r,...changes},config.profiles));assert.throws(()=>source.parseExport('text,text\na,b','csv'));});

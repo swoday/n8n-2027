@@ -1,0 +1,231 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ProposalOutline",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "client",
+    "attendees",
+    "problemInTheirWords",
+    "scopeLines",
+    "priceLines",
+    "totalPence",
+    "openQuestions",
+    "nextStep"
+  ],
+  "properties": {
+    "transcriptRef": {
+      "type": "string"
+    },
+    "client": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "company"
+      ],
+      "properties": {
+        "company": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "attendees": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "role",
+          "company"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "role": {
+            "type": "string",
+            "enum": [
+              "client",
+              "studio"
+            ]
+          },
+          "company": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "problemInTheirWords": {
+      "type": "string",
+      "minLength": 15
+    },
+    "scopeLines": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "itemId",
+          "quote"
+        ],
+        "properties": {
+          "itemId": {
+            "type": "string"
+          },
+          "quote": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "additionalProperties": false,
+            "required": [
+              "turnId",
+              "start",
+              "end",
+              "text"
+            ],
+            "properties": {
+              "turnId": {
+                "type": "string"
+              },
+              "start": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "end": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "text": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "priceLines": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "itemId",
+          "unitPricePence",
+          "quantity",
+          "quantityQuote",
+          "lineTotalPence"
+        ],
+        "properties": {
+          "itemId": {
+            "type": "string"
+          },
+          "unitPricePence": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "quantity": {
+            "oneOf": [
+              {
+                "type": "integer",
+                "minimum": 1
+              },
+              {
+                "type": "string",
+                "const": "to confirm"
+              }
+            ]
+          },
+          "quantityQuote": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "additionalProperties": false,
+            "required": [
+              "turnId",
+              "start",
+              "end",
+              "text"
+            ],
+            "properties": {
+              "turnId": {
+                "type": "string"
+              },
+              "start": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "end": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "text": {
+                "type": "string"
+              }
+            }
+          },
+          "lineTotalPence": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "totalPence": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "openQuestions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "Clarify whether client wishes to include Site Requirements Survey (survey) in scope.",
+          "Confirm whether client requested Site Requirements Survey (survey).",
+          "Confirm required quantity for Site Requirements Survey (survey).",
+          "Clarify whether client wishes to include Single-Page Trades Landing Page (landing_page) in scope.",
+          "Confirm whether client requested Single-Page Trades Landing Page (landing_page).",
+          "Confirm required quantity for Single-Page Trades Landing Page (landing_page).",
+          "Clarify whether client wishes to include Enquiry Contact Form (contact_form) in scope.",
+          "Confirm whether client requested Enquiry Contact Form (contact_form).",
+          "Confirm required quantity for Enquiry Contact Form (contact_form).",
+          "Clarify whether client wishes to include Online Booking Link Integration (booking_link) in scope.",
+          "Confirm whether client requested Online Booking Link Integration (booking_link).",
+          "Confirm required quantity for Online Booking Link Integration (booking_link).",
+          "Clarify whether client wishes to include Photo Portfolio Gallery (gallery) in scope.",
+          "Confirm whether client requested Photo Portfolio Gallery (gallery).",
+          "Confirm required quantity for Photo Portfolio Gallery (gallery).",
+          "Clarify whether client wishes to include Professional Copy Editing (copy_edit) in scope.",
+          "Confirm whether client requested Professional Copy Editing (copy_edit).",
+          "Confirm required quantity for Professional Copy Editing (copy_edit).",
+          "Clarify whether client wishes to include Logo & Brand Asset Refresh (logo_refresh) in scope.",
+          "Confirm whether client requested Logo & Brand Asset Refresh (logo_refresh).",
+          "Confirm required quantity for Logo & Brand Asset Refresh (logo_refresh).",
+          "Clarify whether client wishes to include Visitor Analytics Setup (analytics_setup) in scope.",
+          "Confirm whether client requested Visitor Analytics Setup (analytics_setup).",
+          "Confirm required quantity for Visitor Analytics Setup (analytics_setup).",
+          "Clarify whether client wishes to include Monthly Maintenance Retainer (maintenance) in scope.",
+          "Confirm whether client requested Monthly Maintenance Retainer (maintenance).",
+          "Confirm required quantity for Monthly Maintenance Retainer (maintenance).",
+          "Clarify whether client wishes to include Client Video Handover Session (handover) in scope.",
+          "Confirm whether client requested Client Video Handover Session (handover).",
+          "Confirm required quantity for Client Video Handover Session (handover)."
+        ]
+      }
+    },
+    "nextStep": {
+      "type": "string",
+      "minLength": 15
+    }
+  }
+}

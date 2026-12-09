@@ -1,0 +1,80 @@
+{
+  "id": "E01",
+  "client": {
+    "company": "Apex Roofing Specialists Ltd"
+  },
+  "attendees": [
+    {
+      "name": "Mark Cooper",
+      "role": "client",
+      "company": "Apex Roofing Specialists Ltd"
+    },
+    {
+      "name": "Rachel Adams",
+      "role": "studio",
+      "company": "Brightwell Web Studio"
+    }
+  ],
+  "turns": [
+    {
+      "turnId": "t1",
+      "speaker": "Rachel Adams",
+      "text": "Good morning Mark, thanks for joining Brightwell Web Studio today. How can we help Apex Roofing Specialists Ltd?"
+    },
+    {
+      "turnId": "t2",
+      "speaker": "Mark Cooper",
+      "text": "Morning Rachel. We are losing local roofing leads because our old site doesn't work on mobile phones."
+    },
+    {
+      "turnId": "t3",
+      "speaker": "Rachel Adams",
+      "text": "Understood. Most domestic homeowners look for roofers on mobile, so a modern responsive setup makes a big difference."
+    },
+    {
+      "turnId": "t4",
+      "speaker": "Mark Cooper",
+      "text": "Exactly. We definitely want 1 landing page to showcase our slate and tile repairs."
+    },
+    {
+      "turnId": "t5",
+      "speaker": "Rachel Adams",
+      "text": "A clean landing page is ideal. How would you like new customers to get in touch with you from the page?"
+    },
+    {
+      "turnId": "t6",
+      "speaker": "Mark Cooper",
+      "text": "And we need 1 contact form so customers can request emergency quotes directly."
+    },
+    {
+      "turnId": "t7",
+      "speaker": "Rachel Adams",
+      "text": "We could also set up a photo gallery for your recent projects if you'd like."
+    },
+    {
+      "turnId": "t8",
+      "speaker": "Mark Cooper",
+      "text": "No, let's keep it simple with just the landing page and contact form for now."
+    },
+    {
+      "turnId": "t9",
+      "speaker": "Rachel Adams",
+      "text": "That makes complete sense. We will stick strictly to the single page and enquiry form."
+    },
+    {
+      "turnId": "t10",
+      "speaker": "Mark Cooper",
+      "text": "Send over the written proposal by Friday so we can review it."
+    },
+    {
+      "turnId": "t11",
+      "speaker": "Rachel Adams",
+      "text": "I will prepare the outline with fixed pricing and email it over before Friday."
+    },
+    {
+      "turnId": "t12",
+      "speaker": "Mark Cooper",
+      "text": "Brilliant, thanks Rachel. Speak to you soon."
+    }
+  ]
+}

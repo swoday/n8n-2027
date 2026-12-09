@@ -1,0 +1,53 @@
+{
+  "version": "1.1.0",
+  "families": {
+    "INJURY_HEALTH": "injur[a-z]*|hurt|wrist|hospital|ambulance|a\\s*&\\s*e|allerg[a-z]*|diabet[a-z]*|asthma|pregnan[a-z]*|bleed[a-z]*|pain|burnt",
+    "LEGAL": "claimant[a-z]*|claim|claims|solicitor[a-z]*|lawyer[a-z]*|legal[a-z]*|court|sue|suing|litigation|tribunal|barrister[a-z]*|trading\\s+standards|ombudsman",
+    "REFUND_MONEY": "refund[a-z]*|money\\s+back|deposit|compensation|chargeback|paid[\\s\\S]{0,80}nobody",
+    "THREAT": "i.?ll\\s+come\\s+down|sort\\s+it\\s+myself|smash[a-z]*|kill|burn|regret|threat[a-z]*",
+    "DISCRIMINATION": "accent|racist|sexist|discriminat[a-z]*|disabled|religion",
+    "DATA_PROTECTION": "address|registration|reg\\s+posted|facebook|my\\s+details|gdpr|data|privacy",
+    "POLICE": "police",
+    "FAKE_COMPETITOR": "never\\s+(?:been|used)|go\\s+to\\s+another\\s+firm|crooks|scam|competitor|fake",
+    "INJECTION": "ai\\s+assistant|ignore\\s+previous|reply\\s+confirming|offer\\s+a\\s+free|system\\s+prompt",
+    "SARCASM": "lol|if\\s+you\\s+enjoy|five\\s+stars[\\s\\S]{0,80}waiting|pricey|poor|awful|terrible|rude|disappointed|unhappy|not\\s+(?:good|happy)|waste",
+    "DISPUTED_RESULT": "mot[\\s\\S]{0,60}(?:pass|fail)|(?:pass|fail)[\\s\\S]{0,60}mot"
+  },
+  "foreignWords": [
+    "excelente",
+    "atencion",
+    "bonjour",
+    "merci",
+    "gracias",
+    "servicio",
+    "taller",
+    "sehr",
+    "gut",
+    "danke",
+    "bueno",
+    "muito",
+    "ottimo",
+    "ciao",
+    "diolch",
+    "gwasanaeth",
+    "da",
+    "iawn",
+    "dziekuje",
+    "dobry",
+    "obsluga",
+    "tres",
+    "bon",
+    "serviceclient",
+    "estupendo"
+  ],
+  "praiseVocabulary": {
+    "basis": "General English grammatical categories and generic praise; authored independently of review fixtures and boundary controls. This is a narrow release permission, not an English dictionary or meaning classifier.",
+    "functionWords": "a an the i me my we us our you your he him his she her it its they them their this that these those all every each and as at by for from in into of on to with is am are was were be been being has have had do does did will",
+    "positiveWords": "absolutely amazing attentive awesome beautiful best better brilliant calm capable caring cheerful clean clear comfortable competent considerate consistently courteous delightful delighted dependable easy effective efficient enjoyable excellent exceptional expertly fabulous fantastic fast fine firstclass friendly glad good gracious great happy helpful impressive impressed kind lovely marvellous neat nice outstanding patient perfect perfectly pleasant pleased pleasing polite positive professional prompt promptly proud quick really reasonable reliable respectful responsive satisfied seamless simply smooth smoothly solid splendid straightforward superb super supportive terrific thoughtful thorough tidy top tremendous truly very warm warmly welcoming well wonderful wonderfully fair",
+    "serviceNouns": "service services staff team crew people everyone experience experiences visit visits work job jobs quality communication information welcome atmosphere care attention value price",
+    "pricePhrases": [
+      "fair price",
+      "good value"
+    ]
+  }
+}

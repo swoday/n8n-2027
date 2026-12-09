@@ -1,0 +1,80 @@
+{
+  "id": "K04",
+  "client": {
+    "company": "Vanguard Heating Solutions Ltd"
+  },
+  "attendees": [
+    {
+      "name": "Liam Hughes",
+      "role": "client",
+      "company": "Vanguard Heating Solutions Ltd"
+    },
+    {
+      "name": "Rachel Adams",
+      "role": "studio",
+      "company": "Brightwell Web Studio"
+    }
+  ],
+  "turns": [
+    {
+      "turnId": "t1",
+      "speaker": "Rachel Adams",
+      "text": "Good morning Liam, thanks for contacting Brightwell Web Studio on behalf of Vanguard Heating Solutions Ltd."
+    },
+    {
+      "turnId": "t2",
+      "speaker": "Liam Hughes",
+      "text": "Morning Rachel. We want to monitor our heat pump enquiry traffic and ensure our site is always maintained."
+    },
+    {
+      "turnId": "t3",
+      "speaker": "Rachel Adams",
+      "text": "We can set up conversion tracking and provide ongoing monthly maintenance support."
+    },
+    {
+      "turnId": "t4",
+      "speaker": "Liam Hughes",
+      "text": "We definitely want 1 visitor analytics setup to monitor lead traffic from search engines."
+    },
+    {
+      "turnId": "t5",
+      "speaker": "Rachel Adams",
+      "text": "We will configure privacy-focused analytics and conversion goals. And on ongoing care?"
+    },
+    {
+      "turnId": "t6",
+      "speaker": "Liam Hughes",
+      "text": "We definitely want 1 monthly maintenance retainer so updates and security are covered."
+    },
+    {
+      "turnId": "t7",
+      "speaker": "Rachel Adams",
+      "text": "Our maintenance package includes monthly updates, uptime alerts and secure backups."
+    },
+    {
+      "turnId": "t8",
+      "speaker": "Liam Hughes",
+      "text": "That gives us complete peace of mind during our busy heating installation season."
+    },
+    {
+      "turnId": "t9",
+      "speaker": "Rachel Adams",
+      "text": "You will receive monthly health check reports detailing updates and uptime."
+    },
+    {
+      "turnId": "t10",
+      "speaker": "Liam Hughes",
+      "text": "Please send across the proposal outline for the analytics setup and monthly maintenance."
+    },
+    {
+      "turnId": "t11",
+      "speaker": "Rachel Adams",
+      "text": "I will prepare the outline covering the analytics setup and monthly maintenance retainer."
+    },
+    {
+      "turnId": "t12",
+      "speaker": "Liam Hughes",
+      "text": "Cheers Rachel, look forward to receiving it."
+    }
+  ]
+}

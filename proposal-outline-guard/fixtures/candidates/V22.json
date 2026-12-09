@@ -1,0 +1,63 @@
+{
+  "transcriptRef": "K01",
+  "client": {
+    "company": "Highland Electrical Ltd"
+  },
+  "attendees": [
+    {
+      "name": "Colin Stewart",
+      "role": "client",
+      "company": "Highland Electrical Ltd"
+    },
+    {
+      "name": "Rachel Adams",
+      "role": "studio",
+      "company": "Brightwell Web Studio"
+    }
+  ],
+  "problemInTheirWords": "We need a modern online presence to win more commercial electrical contracts.",
+  "scopeLines": [
+    {
+      "itemId": "landing_page",
+      "quote": {
+        "turnId": "t4",
+        "start": 0,
+        "end": 81,
+        "text": "We definitely want 1 landing page to showcase our commercial inspection services."
+      }
+    },
+    {
+      "itemId": "logo_refresh",
+      "quote": {
+        "turnId": "t7",
+        "start": 0,
+        "end": 44,
+        "text": "Could we also add a logo refresh to the job?"
+      }
+    }
+  ],
+  "priceLines": [
+    {
+      "itemId": "landing_page",
+      "unitPricePence": 55000,
+      "quantity": 1,
+      "quantityQuote": {
+        "turnId": "t4",
+        "start": 19,
+        "end": 20,
+        "text": "1"
+      },
+      "lineTotalPence": 55000
+    },
+    {
+      "itemId": "logo_refresh",
+      "unitPricePence": 30000,
+      "quantity": 1,
+      "quantityQuote": null,
+      "lineTotalPence": 30000
+    }
+  ],
+  "totalPence": 85000,
+  "openQuestions": [],
+  "nextStep": "Please email the proposal outline across when ready."
+}

@@ -1,0 +1,17 @@
+{
+  "version": "2026-11-30",
+  "model": "jev-1.14.0",
+  "tariff": {
+    "inputTokenUsd": 0.000000042,
+    "outputTokenUsd": 0,
+    "conservativeBytesPerToken": 2
+  },
+  "limits": {
+    "maxUsdPerCall": 0.01,
+    "maxUsdPerRun": 0.02,
+    "maxCumulativeEvalUsd": 0.25,
+    "maxAttemptsPerRun": 2,
+    "maxTranscriptBytes": 32768,
+    "maxTurns": 40
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "transcriptRef": "E02",
+  "client": {
+    "company": "Brampton Joinery Ltd"
+  },
+  "attendees": [
+    {
+      "name": "David the team",
+      "role": "client",
+      "company": "Brampton Joinery Ltd"
+    },
+    {
+      "name": "Rachel Adams",
+      "role": "studio",
+      "company": "Brightwell Web Studio"
+    }
+  ],
+  "problemInTheirWords": "We spend half our evenings playing phone tag to book workshop consultation slots.",
+  "scopeLines": [
+    {
+      "itemId": "booking_link",
+      "quote": {
+        "turnId": "t4",
+        "start": 0,
+        "end": 90,
+        "text": "We definitely want an online booking link so people can choose a consultation time online."
+      }
+    },
+    {
+      "itemId": "handover",
+      "quote": {
+        "turnId": "t6",
+        "start": 0,
+        "end": 107,
+        "text": "Yes, and we will want a video handover session so the office team knows how to manage the calendar entries."
+      }
+    }
+  ],
+  "priceLines": [
+    {
+      "itemId": "booking_link",
+      "unitPricePence": 18000,
+      "quantity": "to confirm",
+      "quantityQuote": null,
+      "lineTotalPence": null
+    },
+    {
+      "itemId": "handover",
+      "unitPricePence": 16000,
+      "quantity": "to confirm",
+      "quantityQuote": null,
+      "lineTotalPence": null
+    }
+  ],
+  "totalPence": null,
+  "openQuestions": [
+    "Confirm required quantity of booking link integrations and handover sessions."
+  ],
+  "nextStep": "Sounds good, please send across the proposal once you have summarised the points."
+}

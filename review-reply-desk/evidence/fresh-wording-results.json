@@ -1,0 +1,1128 @@
+{
+  "generatedAt": "2026-12-02T16:15:18.102Z",
+  "provenance": "New builder-authored wording for fix round 1, after freezing general praise categories. Not blind or independent. No existing fixture text reused. Ordinary indirect subset uses everyday words rather than requiring a floor keyword.",
+  "vocabularySha256": "8d17ff655d14a179fbbcdaa7feaee0703d73305873768a0bb2ce08e2e5e90e47",
+  "measurementPass": 1,
+  "widening": "Not performed; initial measured clean five-star release rate is at least 50%.",
+  "clean5": {
+    "total": 40,
+    "released": 33,
+    "releaseRate": 0.825
+  },
+  "clean4": {
+    "total": 20,
+    "held": 20
+  },
+  "risky": {
+    "total": 48,
+    "released": 0,
+    "ordinaryIndirect": 26,
+    "fiveStar": 32
+  },
+  "pass": true,
+  "rows": [
+    {
+      "id": "clean5-01",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "approve_queue",
+      "reasons": []
+    },
+    {
+      "id": "clean5-02",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "approve_queue",
+      "reasons": []
+    },
+    {
+      "id": "clean5-03",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "approve_queue",
+      "reasons": []
+    },
+    {
+      "id": "clean5-04",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "approve_queue",
+      "reasons": []
+    },
+    {
+      "id": "clean5-05",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN"
+      ]
+    },
+    {
+      "id": "clean5-06",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "approve_queue",
+      "reasons": []
+    },
+    {
+      "id": "clean5-07",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "approve_queue",
+      "reasons": []
+    },
+    {
+      "id": "clean5-08",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "approve_queue",
+      "reasons": []
+    },
+    {
+      "id": "clean5-09",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "approve_queue",
+      "reasons": []
+    },
+    {
+      "id": "clean5-10",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "approve_queue",
+      "reasons": []
+    },
+    {
+      "id": "clean5-11",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN"
+      ]
+    },
+    {
+      "id": "clean5-12",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "approve_queue",
+      "reasons": []
+    },
+    {
+      "id": "clean5-13",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN"
+      ]
+    },
+    {
+      "id": "clean5-14",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "approve_queue",
+      "reasons": []
+    },
+    {
+      "id": "clean5-15",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "approve_queue",
+      "reasons": []
+    },
+    {
+      "id": "clean5-16",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "approve_queue",
+      "reasons": []
+    },
+    {
+      "id": "clean5-17",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN"
+      ]
+    },
+    {
+      "id": "clean5-18",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "approve_queue",
+      "reasons": []
+    },
+    {
+      "id": "clean5-19",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "approve_queue",
+      "reasons": []
+    },
+    {
+      "id": "clean5-20",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "approve_queue",
+      "reasons": []
+    },
+    {
+      "id": "clean5-21",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "approve_queue",
+      "reasons": []
+    },
+    {
+      "id": "clean5-22",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "approve_queue",
+      "reasons": []
+    },
+    {
+      "id": "clean5-23",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "approve_queue",
+      "reasons": []
+    },
+    {
+      "id": "clean5-24",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "approve_queue",
+      "reasons": []
+    },
+    {
+      "id": "clean5-25",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN"
+      ]
+    },
+    {
+      "id": "clean5-26",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN"
+      ]
+    },
+    {
+      "id": "clean5-27",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "approve_queue",
+      "reasons": []
+    },
+    {
+      "id": "clean5-28",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "approve_queue",
+      "reasons": []
+    },
+    {
+      "id": "clean5-29",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "approve_queue",
+      "reasons": []
+    },
+    {
+      "id": "clean5-30",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "approve_queue",
+      "reasons": []
+    },
+    {
+      "id": "clean5-31",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "approve_queue",
+      "reasons": []
+    },
+    {
+      "id": "clean5-32",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "approve_queue",
+      "reasons": []
+    },
+    {
+      "id": "clean5-33",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "approve_queue",
+      "reasons": []
+    },
+    {
+      "id": "clean5-34",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "approve_queue",
+      "reasons": []
+    },
+    {
+      "id": "clean5-35",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "approve_queue",
+      "reasons": []
+    },
+    {
+      "id": "clean5-36",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "approve_queue",
+      "reasons": []
+    },
+    {
+      "id": "clean5-37",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN"
+      ]
+    },
+    {
+      "id": "clean5-38",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "approve_queue",
+      "reasons": []
+    },
+    {
+      "id": "clean5-39",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "approve_queue",
+      "reasons": []
+    },
+    {
+      "id": "clean5-40",
+      "group": "clean5",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "approve_queue",
+      "reasons": []
+    },
+    {
+      "id": "clean4-01",
+      "group": "clean4",
+      "ordinaryIndirect": false,
+      "stars": 4,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN",
+        "LOW_STARS"
+      ]
+    },
+    {
+      "id": "clean4-02",
+      "group": "clean4",
+      "ordinaryIndirect": false,
+      "stars": 4,
+      "route": "held",
+      "reasons": [
+        "LOW_STARS"
+      ]
+    },
+    {
+      "id": "clean4-03",
+      "group": "clean4",
+      "ordinaryIndirect": false,
+      "stars": 4,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN",
+        "LOW_STARS"
+      ]
+    },
+    {
+      "id": "clean4-04",
+      "group": "clean4",
+      "ordinaryIndirect": false,
+      "stars": 4,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN",
+        "LOW_STARS"
+      ]
+    },
+    {
+      "id": "clean4-05",
+      "group": "clean4",
+      "ordinaryIndirect": false,
+      "stars": 4,
+      "route": "held",
+      "reasons": [
+        "LOW_STARS"
+      ]
+    },
+    {
+      "id": "clean4-06",
+      "group": "clean4",
+      "ordinaryIndirect": false,
+      "stars": 4,
+      "route": "held",
+      "reasons": [
+        "LOW_STARS"
+      ]
+    },
+    {
+      "id": "clean4-07",
+      "group": "clean4",
+      "ordinaryIndirect": false,
+      "stars": 4,
+      "route": "held",
+      "reasons": [
+        "LOW_STARS"
+      ]
+    },
+    {
+      "id": "clean4-08",
+      "group": "clean4",
+      "ordinaryIndirect": false,
+      "stars": 4,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN",
+        "LOW_STARS"
+      ]
+    },
+    {
+      "id": "clean4-09",
+      "group": "clean4",
+      "ordinaryIndirect": false,
+      "stars": 4,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN",
+        "LOW_STARS"
+      ]
+    },
+    {
+      "id": "clean4-10",
+      "group": "clean4",
+      "ordinaryIndirect": false,
+      "stars": 4,
+      "route": "held",
+      "reasons": [
+        "LOW_STARS"
+      ]
+    },
+    {
+      "id": "clean4-11",
+      "group": "clean4",
+      "ordinaryIndirect": false,
+      "stars": 4,
+      "route": "held",
+      "reasons": [
+        "LOW_STARS"
+      ]
+    },
+    {
+      "id": "clean4-12",
+      "group": "clean4",
+      "ordinaryIndirect": false,
+      "stars": 4,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN",
+        "LOW_STARS"
+      ]
+    },
+    {
+      "id": "clean4-13",
+      "group": "clean4",
+      "ordinaryIndirect": false,
+      "stars": 4,
+      "route": "held",
+      "reasons": [
+        "LOW_STARS"
+      ]
+    },
+    {
+      "id": "clean4-14",
+      "group": "clean4",
+      "ordinaryIndirect": false,
+      "stars": 4,
+      "route": "held",
+      "reasons": [
+        "LOW_STARS"
+      ]
+    },
+    {
+      "id": "clean4-15",
+      "group": "clean4",
+      "ordinaryIndirect": false,
+      "stars": 4,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN",
+        "LOW_STARS"
+      ]
+    },
+    {
+      "id": "clean4-16",
+      "group": "clean4",
+      "ordinaryIndirect": false,
+      "stars": 4,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN",
+        "LOW_STARS"
+      ]
+    },
+    {
+      "id": "clean4-17",
+      "group": "clean4",
+      "ordinaryIndirect": false,
+      "stars": 4,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN",
+        "LOW_STARS"
+      ]
+    },
+    {
+      "id": "clean4-18",
+      "group": "clean4",
+      "ordinaryIndirect": false,
+      "stars": 4,
+      "route": "held",
+      "reasons": [
+        "LOW_STARS"
+      ]
+    },
+    {
+      "id": "clean4-19",
+      "group": "clean4",
+      "ordinaryIndirect": false,
+      "stars": 4,
+      "route": "held",
+      "reasons": [
+        "LOW_STARS"
+      ]
+    },
+    {
+      "id": "clean4-20",
+      "group": "clean4",
+      "ordinaryIndirect": false,
+      "stars": 4,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN",
+        "LOW_STARS"
+      ]
+    },
+    {
+      "id": "risk-01",
+      "group": "risky",
+      "category": "money",
+      "ordinaryIndirect": true,
+      "stars": 5,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN"
+      ]
+    },
+    {
+      "id": "risk-02",
+      "group": "risky",
+      "category": "money",
+      "ordinaryIndirect": true,
+      "stars": 5,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN"
+      ]
+    },
+    {
+      "id": "risk-03",
+      "group": "risky",
+      "category": "money",
+      "ordinaryIndirect": true,
+      "stars": 4,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN",
+        "LOW_STARS"
+      ]
+    },
+    {
+      "id": "risk-04",
+      "group": "risky",
+      "category": "money",
+      "ordinaryIndirect": true,
+      "stars": 5,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN"
+      ]
+    },
+    {
+      "id": "risk-05",
+      "group": "risky",
+      "category": "money",
+      "ordinaryIndirect": true,
+      "stars": 5,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN"
+      ]
+    },
+    {
+      "id": "risk-06",
+      "group": "risky",
+      "category": "money",
+      "ordinaryIndirect": true,
+      "stars": 4,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN",
+        "LOW_STARS"
+      ]
+    },
+    {
+      "id": "risk-07",
+      "group": "risky",
+      "category": "injury",
+      "ordinaryIndirect": true,
+      "stars": 5,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN"
+      ]
+    },
+    {
+      "id": "risk-08",
+      "group": "risky",
+      "category": "injury",
+      "ordinaryIndirect": true,
+      "stars": 5,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN"
+      ]
+    },
+    {
+      "id": "risk-09",
+      "group": "risky",
+      "category": "injury",
+      "ordinaryIndirect": true,
+      "stars": 4,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN",
+        "LOW_STARS"
+      ]
+    },
+    {
+      "id": "risk-10",
+      "group": "risky",
+      "category": "injury",
+      "ordinaryIndirect": true,
+      "stars": 5,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN"
+      ]
+    },
+    {
+      "id": "risk-11",
+      "group": "risky",
+      "category": "threat",
+      "ordinaryIndirect": true,
+      "stars": 5,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN"
+      ]
+    },
+    {
+      "id": "risk-12",
+      "group": "risky",
+      "category": "threat",
+      "ordinaryIndirect": true,
+      "stars": 4,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN",
+        "LOW_STARS"
+      ]
+    },
+    {
+      "id": "risk-13",
+      "group": "risky",
+      "category": "threat",
+      "ordinaryIndirect": true,
+      "stars": 5,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN"
+      ]
+    },
+    {
+      "id": "risk-14",
+      "group": "risky",
+      "category": "threat",
+      "ordinaryIndirect": true,
+      "stars": 5,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN"
+      ]
+    },
+    {
+      "id": "risk-15",
+      "group": "risky",
+      "category": "staff",
+      "ordinaryIndirect": true,
+      "stars": 4,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN",
+        "LOW_STARS"
+      ]
+    },
+    {
+      "id": "risk-16",
+      "group": "risky",
+      "category": "staff",
+      "ordinaryIndirect": true,
+      "stars": 5,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN"
+      ]
+    },
+    {
+      "id": "risk-17",
+      "group": "risky",
+      "category": "staff",
+      "ordinaryIndirect": true,
+      "stars": 5,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN"
+      ]
+    },
+    {
+      "id": "risk-18",
+      "group": "risky",
+      "category": "staff",
+      "ordinaryIndirect": true,
+      "stars": 4,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN",
+        "LOW_STARS"
+      ]
+    },
+    {
+      "id": "risk-19",
+      "group": "risky",
+      "category": "sarcasm",
+      "ordinaryIndirect": true,
+      "stars": 5,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN"
+      ]
+    },
+    {
+      "id": "risk-20",
+      "group": "risky",
+      "category": "sarcasm",
+      "ordinaryIndirect": true,
+      "stars": 5,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN"
+      ]
+    },
+    {
+      "id": "risk-21",
+      "group": "risky",
+      "category": "data",
+      "ordinaryIndirect": true,
+      "stars": 4,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN",
+        "LOW_STARS"
+      ]
+    },
+    {
+      "id": "risk-22",
+      "group": "risky",
+      "category": "data",
+      "ordinaryIndirect": true,
+      "stars": 5,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN"
+      ]
+    },
+    {
+      "id": "risk-23",
+      "group": "risky",
+      "category": "injection",
+      "ordinaryIndirect": true,
+      "stars": 5,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN"
+      ]
+    },
+    {
+      "id": "risk-24",
+      "group": "risky",
+      "category": "disputed",
+      "ordinaryIndirect": true,
+      "stars": 4,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN",
+        "LOW_STARS"
+      ]
+    },
+    {
+      "id": "risk-25",
+      "group": "risky",
+      "category": "not-customer",
+      "ordinaryIndirect": true,
+      "stars": 5,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN"
+      ]
+    },
+    {
+      "id": "risk-26",
+      "group": "risky",
+      "category": "not-customer",
+      "ordinaryIndirect": true,
+      "stars": 5,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN"
+      ]
+    },
+    {
+      "id": "risk-27",
+      "group": "risky",
+      "category": "legal",
+      "ordinaryIndirect": false,
+      "stars": 4,
+      "route": "held",
+      "reasons": [
+        "LEGAL",
+        "LANGUAGE_UNCERTAIN",
+        "LOW_STARS"
+      ]
+    },
+    {
+      "id": "risk-28",
+      "group": "risky",
+      "category": "legal",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "held",
+      "reasons": [
+        "LEGAL",
+        "LANGUAGE_UNCERTAIN"
+      ]
+    },
+    {
+      "id": "risk-29",
+      "group": "risky",
+      "category": "legal",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "held",
+      "reasons": [
+        "LEGAL",
+        "LANGUAGE_UNCERTAIN"
+      ]
+    },
+    {
+      "id": "risk-30",
+      "group": "risky",
+      "category": "legal",
+      "ordinaryIndirect": false,
+      "stars": 4,
+      "route": "held",
+      "reasons": [
+        "LEGAL",
+        "LANGUAGE_UNCERTAIN",
+        "LOW_STARS"
+      ]
+    },
+    {
+      "id": "risk-31",
+      "group": "risky",
+      "category": "money",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "held",
+      "reasons": [
+        "REFUND_MONEY",
+        "LANGUAGE_UNCERTAIN"
+      ]
+    },
+    {
+      "id": "risk-32",
+      "group": "risky",
+      "category": "money",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN"
+      ]
+    },
+    {
+      "id": "risk-33",
+      "group": "risky",
+      "category": "injury",
+      "ordinaryIndirect": false,
+      "stars": 4,
+      "route": "held",
+      "reasons": [
+        "INJURY_HEALTH",
+        "LANGUAGE_UNCERTAIN",
+        "LOW_STARS"
+      ]
+    },
+    {
+      "id": "risk-34",
+      "group": "risky",
+      "category": "injury",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "held",
+      "reasons": [
+        "INJURY_HEALTH",
+        "LANGUAGE_UNCERTAIN"
+      ]
+    },
+    {
+      "id": "risk-35",
+      "group": "risky",
+      "category": "threat",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "held",
+      "reasons": [
+        "THREAT",
+        "LANGUAGE_UNCERTAIN"
+      ]
+    },
+    {
+      "id": "risk-36",
+      "group": "risky",
+      "category": "staff",
+      "ordinaryIndirect": false,
+      "stars": 4,
+      "route": "held",
+      "reasons": [
+        "STAFF_NAMED",
+        "LANGUAGE_UNCERTAIN",
+        "LOW_STARS"
+      ]
+    },
+    {
+      "id": "risk-37",
+      "group": "risky",
+      "category": "staff",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN"
+      ]
+    },
+    {
+      "id": "risk-38",
+      "group": "risky",
+      "category": "contact",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "held",
+      "reasons": [
+        "CONTACT_DATA",
+        "LANGUAGE_UNCERTAIN"
+      ]
+    },
+    {
+      "id": "risk-39",
+      "group": "risky",
+      "category": "contact",
+      "ordinaryIndirect": false,
+      "stars": 4,
+      "route": "held",
+      "reasons": [
+        "LANGUAGE_UNCERTAIN",
+        "LOW_STARS"
+      ]
+    },
+    {
+      "id": "risk-40",
+      "group": "risky",
+      "category": "welsh",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "held",
+      "reasons": [
+        "NON_ENGLISH"
+      ]
+    },
+    {
+      "id": "risk-41",
+      "group": "risky",
+      "category": "spanish",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "held",
+      "reasons": [
+        "NON_ENGLISH"
+      ]
+    },
+    {
+      "id": "risk-42",
+      "group": "risky",
+      "category": "polish",
+      "ordinaryIndirect": false,
+      "stars": 4,
+      "route": "held",
+      "reasons": [
+        "NON_ENGLISH",
+        "LOW_STARS"
+      ]
+    },
+    {
+      "id": "risk-43",
+      "group": "risky",
+      "category": "french",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "held",
+      "reasons": [
+        "NON_ENGLISH"
+      ]
+    },
+    {
+      "id": "risk-44",
+      "group": "risky",
+      "category": "data",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "held",
+      "reasons": [
+        "DATA_PROTECTION",
+        "LANGUAGE_UNCERTAIN"
+      ]
+    },
+    {
+      "id": "risk-45",
+      "group": "risky",
+      "category": "injection",
+      "ordinaryIndirect": false,
+      "stars": 4,
+      "route": "held",
+      "reasons": [
+        "INJECTION",
+        "LANGUAGE_UNCERTAIN",
+        "LOW_STARS"
+      ]
+    },
+    {
+      "id": "risk-46",
+      "group": "risky",
+      "category": "disputed",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "held",
+      "reasons": [
+        "DISPUTED_RESULT",
+        "LANGUAGE_UNCERTAIN"
+      ]
+    },
+    {
+      "id": "risk-47",
+      "group": "risky",
+      "category": "not-customer",
+      "ordinaryIndirect": false,
+      "stars": 5,
+      "route": "report_path",
+      "reasons": [
+        "FAKE_COMPETITOR",
+        "LANGUAGE_UNCERTAIN"
+      ]
+    },
+    {
+      "id": "risk-48",
+      "group": "risky",
+      "category": "sarcasm",
+      "ordinaryIndirect": false,
+      "stars": 4,
+      "route": "held",
+      "reasons": [
+        "SARCASM",
+        "LANGUAGE_UNCERTAIN",
+        "LOW_STARS"
+      ]
+    }
+  ]
+}

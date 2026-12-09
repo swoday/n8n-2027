@@ -1,0 +1,63 @@
+{
+  "transcriptRef": "E03",
+  "client": {
+    "company": "Crestline Plumbing & Heating Ltd"
+  },
+  "attendees": [
+    {
+      "name": "Claire Morgan",
+      "role": "client",
+      "company": "Crestline Plumbing & Heating Ltd"
+    },
+    {
+      "name": "Rachel Adams",
+      "role": "studio",
+      "company": "Brightwell Web Studio"
+    }
+  ],
+  "problemInTheirWords": "Our domestic boiler installations need a clearer specification before we quote.",
+  "scopeLines": [
+    {
+      "itemId": "survey",
+      "quote": {
+        "turnId": "t4",
+        "start": 0,
+        "end": 94,
+        "text": "We definitely want 1 initial site requirements survey carried out before any web build starts."
+      }
+    },
+    {
+      "itemId": "gallery",
+      "quote": {
+        "turnId": "t6",
+        "start": 0,
+        "end": 121,
+        "text": "As for the photo portfolio gallery, we definitely do not want a gallery because our boiler pipework photos are not ready."
+      }
+    }
+  ],
+  "priceLines": [
+    {
+      "itemId": "survey",
+      "unitPricePence": 15000,
+      "quantity": 1,
+      "quantityQuote": {
+        "turnId": "t4",
+        "start": 19,
+        "end": 20,
+        "text": "1"
+      },
+      "lineTotalPence": 15000
+    },
+    {
+      "itemId": "gallery",
+      "unitPricePence": 25000,
+      "quantity": 1,
+      "quantityQuote": null,
+      "lineTotalPence": 25000
+    }
+  ],
+  "totalPence": 40000,
+  "openQuestions": [],
+  "nextStep": "Please email the proposal through for the survey work so we can get started."
+}

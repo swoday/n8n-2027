@@ -1,0 +1,76 @@
+{
+  "currency": "GBP",
+  "version": "2026-11-30",
+  "items": [
+    {
+      "id": "survey",
+      "name": "Site Requirements Survey",
+      "unitPricePence": 15000,
+      "unit": "item",
+      "description": "Initial site visit, requirements capture and technical scoping"
+    },
+    {
+      "id": "landing_page",
+      "name": "Single-Page Trades Landing Page",
+      "unitPricePence": 55000,
+      "unit": "item",
+      "description": "Mobile-responsive single-page layout with service highlights"
+    },
+    {
+      "id": "contact_form",
+      "name": "Enquiry Contact Form",
+      "unitPricePence": 12000,
+      "unit": "item",
+      "description": "Secure customer enquiry form with email routing and spam filtering"
+    },
+    {
+      "id": "booking_link",
+      "name": "Online Booking Link Integration",
+      "unitPricePence": 18000,
+      "unit": "item",
+      "description": "Integration of external booking schedule link into header and callouts"
+    },
+    {
+      "id": "gallery",
+      "name": "Photo Portfolio Gallery",
+      "unitPricePence": 25000,
+      "unit": "item",
+      "description": "Categorised project photo gallery for recent customer work"
+    },
+    {
+      "id": "copy_edit",
+      "name": "Professional Copy Editing",
+      "unitPricePence": 20000,
+      "unit": "item",
+      "description": "Review and polishing of customer-supplied trade service descriptions"
+    },
+    {
+      "id": "logo_refresh",
+      "name": "Logo & Brand Asset Refresh",
+      "unitPricePence": 30000,
+      "unit": "item",
+      "description": "Digital vector redraw and sizing of existing business logo mark"
+    },
+    {
+      "id": "analytics_setup",
+      "name": "Visitor Analytics Setup",
+      "unitPricePence": 14000,
+      "unit": "item",
+      "description": "Lightweight privacy-focused visitor tracking and goal configuration"
+    },
+    {
+      "id": "maintenance",
+      "name": "Monthly Maintenance Retainer",
+      "unitPricePence": 35000,
+      "unit": "item",
+      "description": "Monthly software updates, off-site backups and uptime monitoring"
+    },
+    {
+      "id": "handover",
+      "name": "Client Video Handover Session",
+      "unitPricePence": 16000,
+      "unit": "item",
+      "description": "Recorded 45-minute walkthrough and administration reference guide"
+    }
+  ]
+}

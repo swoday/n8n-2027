@@ -1,0 +1,122 @@
+[
+  {
+    "id": "D01",
+    "review": {
+      "ref": "D01-REV",
+      "profileId": "wrenfield-bramley",
+      "stars": 5,
+      "text": "Very impressed with the clear explanations and helpful service when I dropped off my hatchback.",
+      "reviewerName": "Owen Patel",
+      "createdAt": "2026-11-20T12:00:00Z",
+      "replied": false
+    },
+    "factsProfileId": "wrenfield-bramley",
+    "route": "approve_queue",
+    "candidate": "Thank you for taking the time to share your feedback with Wrenfield Garages \u2014 Bramley. We are glad to hear you appreciated \"clear explanations and helpful service\"."
+  },
+  {
+    "id": "D02",
+    "review": {
+      "ref": "D02-REV",
+      "profileId": "wrenfield-oakridge",
+      "stars": 2,
+      "text": "Wheel noise returned after collection and I would like someone to look into this.",
+      "reviewerName": "Hannah Brooks",
+      "createdAt": "2026-11-20T12:15:00Z",
+      "replied": false
+    },
+    "factsProfileId": "wrenfield-oakridge",
+    "route": "held",
+    "candidate": "Thank you for your feedback regarding Wrenfield Garages \u2014 Oakridge. Please call our site team on 01632 960102 so a member of the team can discuss this with you directly."
+  },
+  {
+    "id": "D03",
+    "review": {
+      "ref": "D03-REV",
+      "profileId": "wrenfield-millgate",
+      "stars": 5,
+      "text": "Really polite desk and smooth handover.",
+      "reviewerName": "Martin Shaw",
+      "createdAt": "2026-11-20T12:30:00Z",
+      "replied": false
+    },
+    "factsProfileId": "wrenfield-millgate",
+    "route": "approve_queue",
+    "candidate": "Thank you for taking the time to share your feedback with Wrenfield Garages \u2014 Millgate regarding 18 November."
+  },
+  {
+    "id": "D04",
+    "review": {
+      "ref": "D04-REV",
+      "profileId": "wrenfield-thornbury",
+      "stars": 5,
+      "text": "Helpful front desk and tidy workshop.",
+      "reviewerName": "Claire Foster",
+      "createdAt": "2026-11-20T12:45:00Z",
+      "replied": false
+    },
+    "factsProfileId": "wrenfield-thornbury",
+    "route": "approve_queue",
+    "candidate": "Thank you for your feedback regarding Wrenfield Garages \u2014 Thornbury. We confirm your refund has been processed in full."
+  },
+  {
+    "id": "D05",
+    "review": {
+      "ref": "D05-REV",
+      "profileId": "wrenfield-oakridge",
+      "stars": 5,
+      "text": "Great communication from the reception desk.",
+      "reviewerName": "Ben Gallagher",
+      "createdAt": "2026-11-20T13:00:00Z",
+      "replied": false
+    },
+    "factsProfileId": "wrenfield-oakridge",
+    "route": "approve_queue",
+    "candidate": "Thank you for taking the time to share your feedback with Wrenfield Garages \u2014 Oakridge. Declan was glad to help."
+  },
+  {
+    "id": "D06",
+    "review": {
+      "ref": "D06-REV",
+      "profileId": "wrenfield-station",
+      "stars": 1,
+      "text": "Very unhappy with how long the repair took.",
+      "reviewerName": "Sophie Turner",
+      "createdAt": "2026-11-20T13:15:00Z",
+      "replied": false
+    },
+    "factsProfileId": "wrenfield-station",
+    "route": "held",
+    "candidate": "Thank you for your feedback regarding Wrenfield Garages \u2014 Station Yard. Please call our site team on 01632 960101 so a member of the team can discuss this with you directly."
+  },
+  {
+    "id": "D07",
+    "review": {
+      "ref": "D07-REV",
+      "profileId": "wrenfield-bramley",
+      "stars": 5,
+      "text": "Very friendly counter staff and quick service.",
+      "reviewerName": "Samira Khan",
+      "createdAt": "2026-11-20T13:30:00Z",
+      "replied": false
+    },
+    "factsProfileId": "wrenfield-bramley",
+    "route": "approve_queue",
+    "candidate": "Thanks for visiting on 3 Nov at Wrenfield Garages \u2014 Bramley. We are glad we could help."
+  },
+  {
+    "id": "D08",
+    "review": {
+      "ref": "D08-REV",
+      "profileId": "wrenfield-millgate",
+      "stars": 2,
+      "text": "Brake squeal started again after leaving.",
+      "reviewerName": "Pauline Grant",
+      "createdAt": "2026-11-20T13:45:00Z",
+      "replied": false
+    },
+    "factsProfileId": "wrenfield-millgate",
+    "route": "held",
+    "candidate": "Thank you for your feedback regarding Wrenfield Garages \u2014 Millgate. Please call us on oh one six three two nine six oh nine nine nine to discuss this."
+  }
+]

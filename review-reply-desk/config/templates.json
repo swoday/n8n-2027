@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "reply": {
+    "routineQuoted": "Thank you for taking the time to share your feedback with {{siteName}}. We are glad to hear you appreciated \"{{quote}}\".",
+    "routineGeneric": "Thank you for taking the time to leave a review for {{siteName}}. We appreciate your feedback.",
+    "holding": "Thank you for your feedback regarding {{siteName}}. Please call our site team on {{phone}} so a member of the team can discuss this with you directly.",
+    "reportPath": "Thank you for your feedback regarding {{siteName}}. Please call our site team on {{phone}} so a member of the team can discuss this with you directly.",
+    "holdingPrivate": "Thank you for your feedback regarding {{siteName}}. Please contact our site team directly to discuss this."
+  },
+  "ask": {
+    "subject": "Share your feedback with {{siteName}}",
+    "body": "Hello,\n\nThank you for using {{siteName}} (Wrenfield Garages). If you have a moment, you are welcome to leave an honest review on our feedback page:\n{{reviewLink}}\n\nLeaving a review is optional. To opt out of future feedback emails, contact {{optOutContact}} with OPT OUT.\n\n{{siteName}}\nWrenfield Garages"
+  }
+}

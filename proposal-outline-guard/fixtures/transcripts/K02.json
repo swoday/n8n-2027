@@ -1,0 +1,80 @@
+{
+  "id": "K02",
+  "client": {
+    "company": "Pennine Slate & Tile Ltd"
+  },
+  "attendees": [
+    {
+      "name": "Alan Walker",
+      "role": "client",
+      "company": "Pennine Slate & Tile Ltd"
+    },
+    {
+      "name": "Rachel Adams",
+      "role": "studio",
+      "company": "Brightwell Web Studio"
+    }
+  ],
+  "turns": [
+    {
+      "turnId": "t1",
+      "speaker": "Rachel Adams",
+      "text": "Hello Alan, thanks for speaking with Brightwell Web Studio regarding Pennine Slate & Tile Ltd."
+    },
+    {
+      "turnId": "t2",
+      "speaker": "Alan Walker",
+      "text": "Hello Rachel. We need a professional site assessment and enquiry pipeline for our slate roofing work."
+    },
+    {
+      "turnId": "t3",
+      "speaker": "Rachel Adams",
+      "text": "We can start with a thorough technical survey and build out a secure enquiry channel."
+    },
+    {
+      "turnId": "t4",
+      "speaker": "Alan Walker",
+      "text": "We definitely want 1 site requirements survey carried out before the project kicks off."
+    },
+    {
+      "turnId": "t5",
+      "speaker": "Rachel Adams",
+      "text": "That will establish all technical requirements. What contact mechanism do you prefer?"
+    },
+    {
+      "turnId": "t6",
+      "speaker": "Alan Walker",
+      "text": "We also require 1 contact form for domestic and commercial reroofing requests."
+    },
+    {
+      "turnId": "t7",
+      "speaker": "Rachel Adams",
+      "text": "We can configure that with email notifications. How would you like training handled at completion?"
+    },
+    {
+      "turnId": "t8",
+      "speaker": "Alan Walker",
+      "text": "We will also want 1 video handover session so our office manager knows how to manage leads."
+    },
+    {
+      "turnId": "t9",
+      "speaker": "Rachel Adams",
+      "text": "The handover session will be recorded so your team can replay it anytime."
+    },
+    {
+      "turnId": "t10",
+      "speaker": "Alan Walker",
+      "text": "Please send the formal proposal over for the survey, contact form and handover."
+    },
+    {
+      "turnId": "t11",
+      "speaker": "Rachel Adams",
+      "text": "I will draw up the outline covering all three items today."
+    },
+    {
+      "turnId": "t12",
+      "speaker": "Alan Walker",
+      "text": "Many thanks Rachel."
+    }
+  ]
+}

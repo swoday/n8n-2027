@@ -1,0 +1,90 @@
+{
+  "id": "K01",
+  "client": {
+    "company": "Highland Electrical Ltd"
+  },
+  "attendees": [
+    {
+      "name": "Colin Stewart",
+      "role": "client",
+      "company": "Highland Electrical Ltd"
+    },
+    {
+      "name": "Rachel Adams",
+      "role": "studio",
+      "company": "Brightwell Web Studio"
+    }
+  ],
+  "turns": [
+    {
+      "turnId": "t1",
+      "speaker": "Rachel Adams",
+      "text": "Good morning Colin, welcome to Brightwell Web Studio. How can we help Highland Electrical Ltd?"
+    },
+    {
+      "turnId": "t2",
+      "speaker": "Colin Stewart",
+      "text": "Morning Rachel. We need a modern online presence to win more commercial electrical contracts."
+    },
+    {
+      "turnId": "t3",
+      "speaker": "Rachel Adams",
+      "text": "We build dedicated single-page sites that highlight commercial capabilities and accreditations."
+    },
+    {
+      "turnId": "t4",
+      "speaker": "Colin Stewart",
+      "text": "We definitely want 1 landing page to showcase our commercial inspection services."
+    },
+    {
+      "turnId": "t5",
+      "speaker": "Rachel Adams",
+      "text": "Excellent. How would you like prospective commercial clients to book assessments?"
+    },
+    {
+      "turnId": "t6",
+      "speaker": "Colin Stewart",
+      "text": "We also need 1 online booking link so clients can schedule site audits directly."
+    },
+    {
+      "turnId": "t7",
+      "speaker": "Colin Stewart",
+      "text": "Could we also add a logo refresh to the job?"
+    },
+    {
+      "turnId": "t8",
+      "speaker": "Rachel Adams",
+      "text": "We can include vector branding redraws in the package if needed."
+    },
+    {
+      "turnId": "t9",
+      "speaker": "Colin Stewart",
+      "text": "Actually, please scratch the logo refresh from the proposal; we have decided to keep our current branding as is."
+    },
+    {
+      "turnId": "t10",
+      "speaker": "Rachel Adams",
+      "text": "Understood, we will remove the logo refresh and focus solely on the landing page and booking link."
+    },
+    {
+      "turnId": "t11",
+      "speaker": "Colin Stewart",
+      "text": "Great. That keeps things straightforward and within our planned budget."
+    },
+    {
+      "turnId": "t12",
+      "speaker": "Colin Stewart",
+      "text": "Please email the proposal outline across when ready."
+    },
+    {
+      "turnId": "t13",
+      "speaker": "Rachel Adams",
+      "text": "I will have the outline sent over this afternoon."
+    },
+    {
+      "turnId": "t14",
+      "speaker": "Colin Stewart",
+      "text": "Thanks Rachel, talk soon."
+    }
+  ]
+}

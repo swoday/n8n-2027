@@ -1,0 +1,80 @@
+{
+  "id": "E02",
+  "client": {
+    "company": "Brampton Joinery Ltd"
+  },
+  "attendees": [
+    {
+      "name": "David the team",
+      "role": "client",
+      "company": "Brampton Joinery Ltd"
+    },
+    {
+      "name": "Rachel Adams",
+      "role": "studio",
+      "company": "Brightwell Web Studio"
+    }
+  ],
+  "turns": [
+    {
+      "turnId": "t1",
+      "speaker": "Rachel Adams",
+      "text": "Hello David, thank you for meeting with Brightwell Web Studio. How are things at Brampton Joinery Ltd?"
+    },
+    {
+      "turnId": "t2",
+      "speaker": "David the team",
+      "text": "Hi Rachel. We spend half our evenings playing phone tag to book workshop consultation slots."
+    },
+    {
+      "turnId": "t3",
+      "speaker": "Rachel Adams",
+      "text": "That sounds frustrating. What would help streamline that customer enquiry flow?"
+    },
+    {
+      "turnId": "t4",
+      "speaker": "David the team",
+      "text": "We definitely want an online booking link so people can choose a consultation time online."
+    },
+    {
+      "turnId": "t5",
+      "speaker": "Rachel Adams",
+      "text": "An automated booking integration makes booking consultations effortless. Do your staff need guidance on using it?"
+    },
+    {
+      "turnId": "t6",
+      "speaker": "David the team",
+      "text": "Yes, and we will want a video handover session so the office team knows how to manage the calendar entries."
+    },
+    {
+      "turnId": "t7",
+      "speaker": "Rachel Adams",
+      "text": "Perfect, we include recorded screen walkthroughs so your team can reference it anytime."
+    },
+    {
+      "turnId": "t8",
+      "speaker": "David the team",
+      "text": "How many pages or bespoke links would we need to set up for the workshop?"
+    },
+    {
+      "turnId": "t9",
+      "speaker": "Rachel Adams",
+      "text": "We can review your consultation types in the scoping phase to confirm the exact structure."
+    },
+    {
+      "turnId": "t10",
+      "speaker": "David the team",
+      "text": "Sounds good, please send across the proposal once you have summarised the points."
+    },
+    {
+      "turnId": "t11",
+      "speaker": "Rachel Adams",
+      "text": "I will outline the booking integration and handover session with quantities to confirm."
+    },
+    {
+      "turnId": "t12",
+      "speaker": "David the team",
+      "text": "Thanks Rachel, appreciate your help today."
+    }
+  ]
+}

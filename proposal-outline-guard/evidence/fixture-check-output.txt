@@ -1,0 +1,8 @@
+Running check-fixtures.js...
+PASS: config/rate-card.json valid with 10 items.
+PASS: fixtures/transcripts/ valid (6 scored E01-E06 + 4 calibration K01-K04).
+PASS: All 24 candidate outlines parsed successfully.
+PASS: All 5 clean candidates (V01-V05) passed quote offset and arithmetic verification.
+PASS: answer-key JSON files and seal.json verified with matching SHA256 hashes.
+PASS: No forbidden capitalized word found in the gate-required documentation, tests and sealed key.
+ALL FIXTURES CHECKS PASSED.

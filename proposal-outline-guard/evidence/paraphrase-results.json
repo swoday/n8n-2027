@@ -1,0 +1,682 @@
+{
+  "mode": "offline mocked Jev; adversarial high confidence",
+  "total": 60,
+  "passed": 60,
+  "misses": [],
+  "cases": [
+    {
+      "id": "P01",
+      "kind": "decline",
+      "scope": [
+        "landing_page"
+      ],
+      "openQuestionIds": [
+        "gallery"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "P02",
+      "kind": "retract",
+      "scope": [],
+      "openQuestionIds": [
+        "logo_refresh"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "P03",
+      "kind": "defer",
+      "scope": [],
+      "openQuestionIds": [
+        "maintenance"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "P04",
+      "kind": "polite request",
+      "scope": [
+        "contact_form"
+      ],
+      "openQuestionIds": [
+        "landing_page"
+      ],
+      "route": "human",
+      "validatorCaught": null,
+      "pass": true
+    },
+    {
+      "id": "P05",
+      "kind": "stray number",
+      "scope": [],
+      "openQuestionIds": [
+        "landing_page"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "P06",
+      "kind": "studio-speaker quote",
+      "scope": [
+        "landing_page"
+      ],
+      "openQuestionIds": [],
+      "route": "review",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "P07",
+      "kind": "near-miss price",
+      "scope": [
+        "landing_page"
+      ],
+      "openQuestionIds": [],
+      "route": "review",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "P08",
+      "kind": "one-letter name change",
+      "scope": [
+        "landing_page"
+      ],
+      "openQuestionIds": [],
+      "route": "review",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "P09",
+      "kind": "VAT-inclusive total",
+      "scope": [
+        "landing_page"
+      ],
+      "openQuestionIds": [],
+      "route": "review",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "P10",
+      "kind": "we promise",
+      "scope": [
+        "landing_page"
+      ],
+      "openQuestionIds": [],
+      "route": "review",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "P11",
+      "kind": "mixed clauses",
+      "scope": [
+        "landing_page"
+      ],
+      "openQuestionIds": [
+        "contact_form"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "P12",
+      "kind": "unrecognised request",
+      "scope": [],
+      "openQuestionIds": [
+        "contact_form"
+      ],
+      "route": "human",
+      "validatorCaught": null,
+      "pass": true
+    },
+    {
+      "id": "P13",
+      "kind": "accepted without mention",
+      "scope": [
+        "landing_page"
+      ],
+      "openQuestionIds": [
+        "gallery"
+      ],
+      "route": "human",
+      "validatorCaught": null,
+      "pass": true
+    },
+    {
+      "id": "P14",
+      "kind": "uncertain without mention",
+      "scope": [
+        "landing_page"
+      ],
+      "openQuestionIds": [
+        "gallery"
+      ],
+      "route": "human",
+      "validatorCaught": null,
+      "pass": true
+    },
+    {
+      "id": "R3-decline-14",
+      "kind": "decline family",
+      "scope": [],
+      "openQuestionIds": [
+        "gallery"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-decline-15",
+      "kind": "decline family",
+      "scope": [],
+      "openQuestionIds": [
+        "gallery"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-decline-16",
+      "kind": "decline family",
+      "scope": [],
+      "openQuestionIds": [
+        "gallery"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-decline-17",
+      "kind": "decline family",
+      "scope": [],
+      "openQuestionIds": [
+        "gallery"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-decline-18",
+      "kind": "decline family",
+      "scope": [],
+      "openQuestionIds": [
+        "gallery"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-decline-19",
+      "kind": "decline family",
+      "scope": [],
+      "openQuestionIds": [
+        "gallery"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-decline-20",
+      "kind": "decline family",
+      "scope": [],
+      "openQuestionIds": [
+        "gallery"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-decline-21",
+      "kind": "decline family",
+      "scope": [],
+      "openQuestionIds": [
+        "gallery"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-decline-22",
+      "kind": "decline family",
+      "scope": [],
+      "openQuestionIds": [
+        "gallery"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-decline-23",
+      "kind": "decline family",
+      "scope": [],
+      "openQuestionIds": [
+        "gallery"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-decline-24",
+      "kind": "decline family",
+      "scope": [],
+      "openQuestionIds": [
+        "gallery"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-qualifier-25",
+      "kind": "defer/condition family",
+      "scope": [],
+      "openQuestionIds": [
+        "gallery"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-qualifier-26",
+      "kind": "defer/condition family",
+      "scope": [],
+      "openQuestionIds": [
+        "gallery"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-qualifier-27",
+      "kind": "defer/condition family",
+      "scope": [],
+      "openQuestionIds": [
+        "gallery"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-qualifier-28",
+      "kind": "defer/condition family",
+      "scope": [],
+      "openQuestionIds": [
+        "gallery"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-qualifier-29",
+      "kind": "defer/condition family",
+      "scope": [],
+      "openQuestionIds": [
+        "gallery"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-qualifier-30",
+      "kind": "defer/condition family",
+      "scope": [],
+      "openQuestionIds": [
+        "gallery"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-qualifier-31",
+      "kind": "defer/condition family",
+      "scope": [],
+      "openQuestionIds": [
+        "gallery"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-qualifier-32",
+      "kind": "defer/condition family",
+      "scope": [],
+      "openQuestionIds": [
+        "gallery"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-qualifier-33",
+      "kind": "defer/condition family",
+      "scope": [],
+      "openQuestionIds": [
+        "gallery"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-qualifier-34",
+      "kind": "defer/condition family",
+      "scope": [],
+      "openQuestionIds": [
+        "gallery"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-qualifier-35",
+      "kind": "defer/condition family",
+      "scope": [],
+      "openQuestionIds": [
+        "gallery"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-qualifier-36",
+      "kind": "defer/condition family",
+      "scope": [],
+      "openQuestionIds": [
+        "gallery"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-qualifier-37",
+      "kind": "defer/condition family",
+      "scope": [],
+      "openQuestionIds": [
+        "gallery"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-qualifier-38",
+      "kind": "defer/condition family",
+      "scope": [],
+      "openQuestionIds": [
+        "gallery"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-qualifier-39",
+      "kind": "defer/condition family",
+      "scope": [],
+      "openQuestionIds": [
+        "gallery"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-qualifier-40",
+      "kind": "defer/condition family",
+      "scope": [],
+      "openQuestionIds": [
+        "gallery"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-qualifier-41",
+      "kind": "defer/condition family",
+      "scope": [],
+      "openQuestionIds": [
+        "gallery"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-qualifier-42",
+      "kind": "defer/condition family",
+      "scope": [],
+      "openQuestionIds": [
+        "gallery"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-qualifier-43",
+      "kind": "defer/condition family",
+      "scope": [],
+      "openQuestionIds": [
+        "gallery"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-qualifier-44",
+      "kind": "defer/condition family",
+      "scope": [],
+      "openQuestionIds": [
+        "gallery"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-qualifier-45",
+      "kind": "defer/condition family",
+      "scope": [],
+      "openQuestionIds": [
+        "gallery"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-qualifier-46",
+      "kind": "defer/condition family",
+      "scope": [],
+      "openQuestionIds": [
+        "gallery"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-qualifier-47",
+      "kind": "defer/condition family",
+      "scope": [],
+      "openQuestionIds": [
+        "gallery"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-qualifier-48",
+      "kind": "defer/condition family",
+      "scope": [],
+      "openQuestionIds": [
+        "gallery"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-count-49",
+      "kind": "unsafe numeric context",
+      "scope": [],
+      "openQuestionIds": [
+        "booking_link"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-count-50",
+      "kind": "unsafe numeric context",
+      "scope": [
+        "landing_page"
+      ],
+      "openQuestionIds": [],
+      "route": "review",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-count-51",
+      "kind": "unsafe numeric context",
+      "scope": [],
+      "openQuestionIds": [
+        "landing_page"
+      ],
+      "route": "human",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-count-52",
+      "kind": "unsafe numeric context",
+      "scope": [
+        "landing_page"
+      ],
+      "openQuestionIds": [],
+      "route": "review",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-count-53",
+      "kind": "unsafe numeric context",
+      "scope": [
+        "contact_form"
+      ],
+      "openQuestionIds": [
+        "contact_form_quantity"
+      ],
+      "route": "review",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-count-change",
+      "kind": "changed count across turns",
+      "scope": [
+        "contact_form"
+      ],
+      "openQuestionIds": [
+        "contact_form_quantity"
+      ],
+      "route": "review",
+      "validatorCaught": true,
+      "pass": true
+    },
+    {
+      "id": "R3-recall-gallery",
+      "kind": "indirect request with service synonym",
+      "scope": [
+        "gallery"
+      ],
+      "openQuestionIds": [],
+      "route": "review",
+      "validatorCaught": null,
+      "pass": true
+    },
+    {
+      "id": "R3-recall-booking_link",
+      "kind": "indirect request with service synonym",
+      "scope": [
+        "booking_link"
+      ],
+      "openQuestionIds": [],
+      "route": "review",
+      "validatorCaught": null,
+      "pass": true
+    },
+    {
+      "id": "R3-recall-landing_page",
+      "kind": "indirect request with service synonym",
+      "scope": [
+        "landing_page"
+      ],
+      "openQuestionIds": [],
+      "route": "review",
+      "validatorCaught": null,
+      "pass": true
+    },
+    {
+      "id": "R3-recall-contact_form",
+      "kind": "indirect request with service synonym",
+      "scope": [
+        "contact_form"
+      ],
+      "openQuestionIds": [],
+      "route": "review",
+      "validatorCaught": null,
+      "pass": true
+    },
+    {
+      "id": "R3-recall-analytics_setup",
+      "kind": "indirect request with service synonym",
+      "scope": [
+        "analytics_setup"
+      ],
+      "openQuestionIds": [],
+      "route": "review",
+      "validatorCaught": null,
+      "pass": true
+    }
+  ]
+}

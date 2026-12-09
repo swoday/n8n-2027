@@ -1,0 +1,27 @@
+{
+  "transcriptRef": "E04",
+  "client": {
+    "company": "Daleview Electrical Services Ltd"
+  },
+  "attendees": [
+    {
+      "name": "Gareth Evans",
+      "role": "client",
+      "company": "Daleview Electrical Services Ltd"
+    },
+    {
+      "name": "Rachel Adams",
+      "role": "studio",
+      "company": "Brightwell Web Studio"
+    }
+  ],
+  "problemInTheirWords": "Our existing service descriptions are full of technical jargon that confuses domestic customers.",
+  "scopeLines": [],
+  "priceLines": [],
+  "totalPence": null,
+  "openQuestions": [
+    "Confirm whether client wishes to proceed with copy editing service.",
+    "Clarify whether hypothetical logo refresh should be included in future phases."
+  ],
+  "nextStep": "Send through an outline for the copy editing and we will take a look."
+}

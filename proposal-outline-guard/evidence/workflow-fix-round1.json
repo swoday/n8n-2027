@@ -1,0 +1,54 @@
+{
+  "mode": "offline structural inspection and runtime simulation; no live n8n validation",
+  "nodes": 13,
+  "active": false,
+  "http": [
+    {
+      "name": "Classify requested items",
+      "url": "={{ $env.JEV_API_URL }}",
+      "retryOnFail": false,
+      "credential": {
+        "httpHeaderAuth": {
+          "name": "Jev (TypeSafe) Header Auth"
+        }
+      }
+    }
+  ],
+  "trace": {
+    "resource": "row",
+    "operation": "insert",
+    "dataTableId": {
+      "__rl": true,
+      "mode": "name",
+      "value": "proposal_outline_trace"
+    },
+    "columns": {
+      "mappingMode": "defineBelow",
+      "value": {
+        "runId": "={{ $json.trace.runId }}",
+        "timestamp": "={{ $json.trace.timestamp }}",
+        "transcriptId": "={{ $json.trace.transcriptId }}",
+        "inputHash": "={{ $json.trace.inputHash }}",
+        "rateCardVersion": "={{ $json.trace.rateCardVersion }}",
+        "rulesVersion": "={{ $json.trace.rulesVersion }}",
+        "thresholdsVersion": "={{ $json.trace.thresholdsVersion }}",
+        "model": "={{ $json.trace.model }}",
+        "attempts": "={{ $json.trace.attempts }}",
+        "latencyMs": "={{ $json.trace.latencyMs }}",
+        "inputTokens": "={{ $json.trace.inputTokens }}",
+        "outputTokens": "={{ $json.trace.outputTokens }}",
+        "costUsd": "={{ $json.trace.costUsd }}",
+        "costComplete": "={{ $json.trace.costComplete }}",
+        "probabilitiesJson": "={{ $json.trace.probabilitiesJson }}",
+        "scopeIdsJson": "={{ $json.trace.scopeIdsJson }}",
+        "openQuestionIdsJson": "={{ $json.trace.openQuestionIdsJson }}",
+        "validatorPass": "={{ $json.trace.validatorPass }}",
+        "violationCodesJson": "={{ $json.trace.violationCodesJson }}",
+        "route": "={{ $json.trace.route }}",
+        "humanPending": "={{ $json.trace.humanPending }}",
+        "statusReason": "={{ $json.trace.statusReason }}"
+      }
+    }
+  },
+  "traceErrorPolicy": "continueErrorOutput"
+}

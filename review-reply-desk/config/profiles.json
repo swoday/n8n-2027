@@ -1,0 +1,61 @@
+{
+  "version": "1.0.0",
+  "businessName": "Wrenfield Garages",
+  "profiles": [
+    {
+      "profileId": "wrenfield-bramley",
+      "businessName": "Wrenfield Garages",
+      "siteName": "Wrenfield Garages \u2014 Bramley",
+      "phone": "01632 960101",
+      "email": "bramley@wrenfield-garages.example.co.uk",
+      "address": "14 Bramley Road, Northmere, XX1 1AA",
+      "reviewLink": "https://reviews.wrenfield-garages.example.co.uk/bramley",
+      "optOutContact": "optout@wrenfield-garages.example.co.uk",
+      "active": true
+    },
+    {
+      "profileId": "wrenfield-oakridge",
+      "businessName": "Wrenfield Garages",
+      "siteName": "Wrenfield Garages \u2014 Oakridge",
+      "phone": "01632 960102",
+      "email": "oakridge@wrenfield-garages.example.co.uk",
+      "address": "8 Oakridge Park, Northmere, XX2 2BB",
+      "reviewLink": "https://reviews.wrenfield-garages.example.co.uk/oakridge",
+      "optOutContact": "optout@wrenfield-garages.example.co.uk",
+      "active": true
+    },
+    {
+      "profileId": "wrenfield-millgate",
+      "businessName": "Wrenfield Garages",
+      "siteName": "Wrenfield Garages \u2014 Millgate",
+      "phone": "01632 960103",
+      "email": "millgate@wrenfield-garages.example.co.uk",
+      "address": "27 Millgate Lane, Alderton, XX3 3CC",
+      "reviewLink": "https://reviews.wrenfield-garages.example.co.uk/millgate",
+      "optOutContact": "optout@wrenfield-garages.example.co.uk",
+      "active": true
+    },
+    {
+      "profileId": "wrenfield-thornbury",
+      "businessName": "Wrenfield Garages",
+      "siteName": "Wrenfield Garages \u2014 Thornbury",
+      "phone": "01632 960104",
+      "email": "thornbury@wrenfield-garages.example.co.uk",
+      "address": "5 Thornbury Way, Alderton, XX4 4DD",
+      "reviewLink": "https://reviews.wrenfield-garages.example.co.uk/thornbury",
+      "optOutContact": "optout@wrenfield-garages.example.co.uk",
+      "active": true
+    },
+    {
+      "profileId": "wrenfield-station",
+      "businessName": "Wrenfield Garages",
+      "siteName": "Wrenfield Garages \u2014 Station Yard",
+      "phone": "01632 960105",
+      "email": "station@wrenfield-garages.example.co.uk",
+      "address": "3 Station Yard, Wrenfield, XX5 5EE",
+      "reviewLink": "https://reviews.wrenfield-garages.example.co.uk/station",
+      "optOutContact": "optout@wrenfield-garages.example.co.uk",
+      "active": true
+    }
+  ]
+}

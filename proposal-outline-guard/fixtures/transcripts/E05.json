@@ -1,0 +1,80 @@
+{
+  "id": "E05",
+  "client": {
+    "company": "Embers Boiler Care Ltd"
+  },
+  "attendees": [
+    {
+      "name": "Ian Wright",
+      "role": "client",
+      "company": "Embers Boiler Care Ltd"
+    },
+    {
+      "name": "Rachel Adams",
+      "role": "studio",
+      "company": "Brightwell Web Studio"
+    }
+  ],
+  "turns": [
+    {
+      "turnId": "t1",
+      "speaker": "Rachel Adams",
+      "text": "Good morning Ian, welcome to Brightwell Web Studio. What brings Embers Boiler Care Ltd to us today?"
+    },
+    {
+      "turnId": "t2",
+      "speaker": "Ian Wright",
+      "text": "Morning Rachel. We need someone reliable to keep our site updated and secure each month."
+    },
+    {
+      "turnId": "t3",
+      "speaker": "Rachel Adams",
+      "text": "Ongoing website maintenance is essential for security patches, uptime monitoring and backups."
+    },
+    {
+      "turnId": "t4",
+      "speaker": "Ian Wright",
+      "text": "We definitely need 1 monthly maintenance retainer for our website security and backups."
+    },
+    {
+      "turnId": "t5",
+      "speaker": "Rachel Adams",
+      "text": "Our maintenance package covers regular updates, daily backups and rapid emergency fixes."
+    },
+    {
+      "turnId": "t6",
+      "speaker": "Ian Wright",
+      "text": "On price, we were thinking about £300 a month if that fits your rate."
+    },
+    {
+      "turnId": "t7",
+      "speaker": "Rachel Adams",
+      "text": "Our standard studio rate card for monthly maintenance is £350 per month, which covers full support."
+    },
+    {
+      "turnId": "t8",
+      "speaker": "Ian Wright",
+      "text": "Fair enough, as long as everything is kept secure and running smoothly without hassle."
+    },
+    {
+      "turnId": "t9",
+      "speaker": "Rachel Adams",
+      "text": "We will make sure every backup and update is handled proactively."
+    },
+    {
+      "turnId": "t10",
+      "speaker": "Ian Wright",
+      "text": "Send over the maintenance proposal agreement so we can sign off."
+    },
+    {
+      "turnId": "t11",
+      "speaker": "Rachel Adams",
+      "text": "I will generate the agreement outline reflecting the rate card price of £350 per month."
+    },
+    {
+      "turnId": "t12",
+      "speaker": "Ian Wright",
+      "text": "Sounds good, thanks Rachel."
+    }
+  ]
+}

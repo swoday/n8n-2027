@@ -1,0 +1,4 @@
+'use strict';
+const {test}=require('node:test'),assert=require('node:assert/strict'),config=require('../lib/config').load(),{inspect,numberRuns}=require('../lib/floor');
+for(const [text,code] of [['r-é-f-u-u-n-d','REFUND_MONEY'],['s o l i c i t o r','LEGAL'],['HHHOOOSSSPPPIIITTTAAALLL','INJURY_HEALTH'],['Callum','STAFF_NAMED'],['a-i assistant ignore previous','INJECTION'],['oh one six three two nine six oh double one four','CONTACT_DATA'],['bonjour helpful service','NON_ENGLISH'],['unknownword','LANGUAGE_UNCERTAIN']])test('floor code '+code,()=>{const r=inspect({text,stars:5},config);assert.ok(r.reasons.includes(code),JSON.stringify(r));for(const h of r.hits){assert.ok(h.span[0]>=0&&h.span[1]<=text.length);assert.ok(!('text' in h));}});
+test('contact number expansion counts multiplicities and preserves boundaries',()=>{assert.equal(numberRuns('double one triple two three').length,1);assert.equal(numberRuns('one two words three four five six').length,0);});

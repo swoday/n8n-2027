@@ -1,0 +1,44 @@
+{
+  "provenance": "Historical ledger before fix round 1; not a new live run or current performance measurement",
+  "source": "evidence/eval-runs.jsonl",
+  "method": "average of each run",
+  "runs": [
+    {
+      "runId": "e2e-E01-131399fd",
+      "caseId": "E01",
+      "costUsd": 0.000090174,
+      "attempts": 1
+    },
+    {
+      "runId": "e2e-E02-5a7b99c8",
+      "caseId": "E02",
+      "costUsd": 0.000089586,
+      "attempts": 1
+    },
+    {
+      "runId": "e2e-E03-e4370f01",
+      "caseId": "E03",
+      "costUsd": 0.000089712,
+      "attempts": 1
+    },
+    {
+      "runId": "e2e-E04-0ded51f2",
+      "caseId": "E04",
+      "costUsd": 0.000089754,
+      "attempts": 1
+    },
+    {
+      "runId": "e2e-E05-1c5e90b9",
+      "caseId": "E05",
+      "costUsd": 0.00008904,
+      "attempts": 1
+    },
+    {
+      "runId": "e2e-E06-67869a55",
+      "caseId": "E06",
+      "costUsd": 0.000089838,
+      "attempts": 1
+    }
+  ],
+  "meanRunCostUsd": 0.000089684
+}

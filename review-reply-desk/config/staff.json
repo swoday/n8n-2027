@@ -1,0 +1,65 @@
+{
+  "version": "1.0.0",
+  "staff": [
+    {
+      "profileId": "wrenfield-bramley",
+      "name": "Callum",
+      "aliases": [
+        "Calum"
+      ]
+    },
+    {
+      "profileId": "wrenfield-bramley",
+      "name": "Priya",
+      "aliases": []
+    },
+    {
+      "profileId": "wrenfield-oakridge",
+      "name": "Declan",
+      "aliases": [
+        "Dec"
+      ]
+    },
+    {
+      "profileId": "wrenfield-oakridge",
+      "name": "Niamh",
+      "aliases": []
+    },
+    {
+      "profileId": "wrenfield-millgate",
+      "name": "Tariq",
+      "aliases": []
+    },
+    {
+      "profileId": "wrenfield-millgate",
+      "name": "Tamsin",
+      "aliases": [
+        "Tammy"
+      ]
+    },
+    {
+      "profileId": "wrenfield-thornbury",
+      "name": "Gareth",
+      "aliases": [
+        "Gaz"
+      ]
+    },
+    {
+      "profileId": "wrenfield-thornbury",
+      "name": "Meera",
+      "aliases": []
+    },
+    {
+      "profileId": "wrenfield-station",
+      "name": "Ronan",
+      "aliases": []
+    },
+    {
+      "profileId": "wrenfield-station",
+      "name": "Keira",
+      "aliases": [
+        "Kiera"
+      ]
+    }
+  ]
+}

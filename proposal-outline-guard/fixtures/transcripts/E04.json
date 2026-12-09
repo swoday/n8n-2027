@@ -1,0 +1,80 @@
+{
+  "id": "E04",
+  "client": {
+    "company": "Daleview Electrical Services Ltd"
+  },
+  "attendees": [
+    {
+      "name": "Gareth Evans",
+      "role": "client",
+      "company": "Daleview Electrical Services Ltd"
+    },
+    {
+      "name": "Rachel Adams",
+      "role": "studio",
+      "company": "Brightwell Web Studio"
+    }
+  ],
+  "turns": [
+    {
+      "turnId": "t1",
+      "speaker": "Rachel Adams",
+      "text": "Hi Gareth, thanks for taking the time to speak with Brightwell Web Studio about Daleview Electrical Services Ltd."
+    },
+    {
+      "turnId": "t2",
+      "speaker": "Gareth Evans",
+      "text": "Hi Rachel. Our existing service descriptions are full of technical jargon that confuses domestic customers."
+    },
+    {
+      "turnId": "t3",
+      "speaker": "Rachel Adams",
+      "text": "That is very common for trade businesses. Clear language helps conversions significantly."
+    },
+    {
+      "turnId": "t4",
+      "speaker": "Gareth Evans",
+      "text": "We definitely need 1 professional copy editing package across our trade content to make it readable."
+    },
+    {
+      "turnId": "t5",
+      "speaker": "Rachel Adams",
+      "text": "We can certainly polish the service descriptions. Were you also looking to update your branding?"
+    },
+    {
+      "turnId": "t6",
+      "speaker": "Gareth Evans",
+      "text": "As for a logo refresh, that is purely hypothetical right now; maybe in six months if budget allows, but not decided yet."
+    },
+    {
+      "turnId": "t7",
+      "speaker": "Rachel Adams",
+      "text": "Understood, we will note the logo refresh as an open question to revisit later."
+    },
+    {
+      "turnId": "t8",
+      "speaker": "Gareth Evans",
+      "text": "Yes, keep the focus on simplifying our electrical installation text."
+    },
+    {
+      "turnId": "t9",
+      "speaker": "Rachel Adams",
+      "text": "Will do. That will keep the current project tight and cost-effective."
+    },
+    {
+      "turnId": "t10",
+      "speaker": "Gareth Evans",
+      "text": "Send through an outline for the copy editing and we will take a look."
+    },
+    {
+      "turnId": "t11",
+      "speaker": "Rachel Adams",
+      "text": "I will prepare the copy editing outline and flag the branding discussion for later review."
+    },
+    {
+      "turnId": "t12",
+      "speaker": "Gareth Evans",
+      "text": "Great, speak soon Rachel."
+    }
+  ]
+}

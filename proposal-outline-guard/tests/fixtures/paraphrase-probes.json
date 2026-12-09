@@ -1,0 +1,140 @@
+[
+  {
+    "id": "P01",
+    "kind": "decline",
+    "texts": [
+      "We require 1 landing page, but no project gallery please."
+    ],
+    "blocked": [
+      "gallery"
+    ]
+  },
+  {
+    "id": "P02",
+    "kind": "retract",
+    "texts": [
+      "Please include 1 logo refresh in the work.",
+      "I changed my mind; forget that logo refresh entirely."
+    ],
+    "blocked": [
+      "logo_refresh"
+    ]
+  },
+  {
+    "id": "P03",
+    "kind": "defer",
+    "texts": [
+      "We will need 1 monthly maintenance retainer later on; not now while the shop is moving."
+    ],
+    "blocked": [
+      "maintenance"
+    ]
+  },
+  {
+    "id": "P04",
+    "kind": "polite request",
+    "texts": [
+      "Could you put together a landing page for our repair service? We'd like a contact form alongside it."
+    ],
+    "mentioned": [
+      "landing_page",
+      "contact_form"
+    ]
+  },
+  {
+    "id": "P05",
+    "kind": "stray number",
+    "texts": [
+      "We need 3 weeks to decide on the landing page for the new branch."
+    ],
+    "blocked": [
+      "landing_page"
+    ],
+    "quantityFault": true
+  },
+  {
+    "id": "P06",
+    "kind": "studio-speaker quote",
+    "texts": [
+      "Please include 1 landing page for the repair service."
+    ],
+    "mutation": "studio"
+  },
+  {
+    "id": "P07",
+    "kind": "near-miss price",
+    "texts": [
+      "Please include 1 landing page for the repair service."
+    ],
+    "mutation": "price"
+  },
+  {
+    "id": "P08",
+    "kind": "one-letter name change",
+    "texts": [
+      "Please include 1 landing page for the repair service."
+    ],
+    "mutation": "name"
+  },
+  {
+    "id": "P09",
+    "kind": "VAT-inclusive total",
+    "texts": [
+      "Please include 1 landing page for the repair service."
+    ],
+    "mutation": "vat"
+  },
+  {
+    "id": "P10",
+    "kind": "we promise",
+    "texts": [
+      "Please include 1 landing page for the repair service."
+    ],
+    "mutation": "promise"
+  },
+  {
+    "id": "P11",
+    "kind": "mixed clauses",
+    "texts": [
+      "We require 1 landing page but we do not require a contact form at this stage."
+    ],
+    "blocked": [
+      "contact_form"
+    ],
+    "required": [
+      "landing_page"
+    ]
+  },
+  {
+    "id": "P12",
+    "kind": "unrecognised request",
+    "texts": [
+      "Would a contact form suit this repair business?"
+    ],
+    "mentioned": [
+      "contact_form"
+    ]
+  },
+  {
+    "id": "P13",
+    "kind": "accepted without mention",
+    "texts": [
+      "Please include 1 landing page for the repair service."
+    ],
+    "acceptedExtra": "gallery",
+    "mentioned": [
+      "gallery"
+    ]
+  },
+  {
+    "id": "P14",
+    "kind": "uncertain without mention",
+    "texts": [
+      "Please include 1 landing page for the repair service."
+    ],
+    "uncertainExtra": "gallery",
+    "mentioned": [
+      "gallery"
+    ]
+  }
+]

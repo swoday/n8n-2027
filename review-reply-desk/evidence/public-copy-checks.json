@@ -1,0 +1,61 @@
+{
+  "generatedAt": "2026-12-02T16:10:52.763Z",
+  "headings": [
+    "The problem",
+    "Before vs after",
+    "How it works",
+    "Screenshots",
+    "Examples",
+    "Results",
+    "Governance & reliability",
+    "Swap the tools",
+    "Setup",
+    "Cost per run",
+    "How to sell this",
+    "Case-study blurb"
+  ],
+  "sectionsIncludingHook": 13,
+  "outreachPriceTierHits": 0,
+  "publicInternalHits": 0,
+  "images": [
+    {
+      "file": "screenshots/workflow.png",
+      "exists": true,
+      "bytes": 98473
+    },
+    {
+      "file": "screenshots/tests.png",
+      "exists": true,
+      "bytes": 51173
+    },
+    {
+      "file": "screenshots/evaluation.png",
+      "exists": true,
+      "bytes": 54045
+    },
+    {
+      "file": "screenshots/routine.png",
+      "exists": true,
+      "bytes": 43403
+    },
+    {
+      "file": "screenshots/refund.png",
+      "exists": true,
+      "bytes": 51568
+    },
+    {
+      "file": "screenshots/blocked.png",
+      "exists": true,
+      "bytes": 44567
+    },
+    {
+      "file": "screenshots/results.png",
+      "exists": true,
+      "bytes": 59326
+    }
+  ],
+  "routineExample": {
+    "route": "approve_queue",
+    "draft": "Thank you for taking the time to share your feedback with Wrenfield Garages \u2014 Bramley. We are glad to hear you appreciated \"friendly and polite\"."
+  }
+}

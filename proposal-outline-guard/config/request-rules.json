@@ -1,0 +1,146 @@
+{
+  "version": "2026-11-30",
+  "items": {
+    "survey": {
+      "id": "survey",
+      "aliases": [
+        "site visit",
+        "requirements capture",
+        "technical scoping",
+        "initial site requirements survey",
+        "site requirements survey",
+        "technical survey",
+        "site survey"
+      ],
+      "questionPrompt": "Did the client explicitly request and confirm a Site Requirements Survey (initial site visit, requirements capture and technical scoping) for this proposal, without declining or retracting it?"
+    },
+    "landing_page": {
+      "id": "landing_page",
+      "aliases": [
+        "single-page website",
+        "single page website",
+        "one-page website",
+        "one page website",
+        "single-page site",
+        "single page site",
+        "one-page site",
+        "one page site",
+        "single page layout",
+        "single-page trades landing page",
+        "landing page",
+        "single-page layout"
+      ],
+      "questionPrompt": "Did the client explicitly request and confirm a Single-Page Trades Landing Page for this proposal, without declining or retracting it?"
+    },
+    "contact_form": {
+      "id": "contact_form",
+      "aliases": [
+        "customer enquiry form",
+        "customer inquiry form",
+        "inquiry form",
+        "email enquiry form",
+        "enquiry contact form",
+        "contact form",
+        "enquiry form"
+      ],
+      "questionPrompt": "Did the client explicitly request and confirm an Enquiry Contact Form for this proposal, without declining or retracting it?"
+    },
+    "booking_link": {
+      "id": "booking_link",
+      "aliases": [
+        "booking schedule link",
+        "booking integration",
+        "booking button",
+        "appointment booking link",
+        "online booking",
+        "book appointments",
+        "book a slot",
+        "book online",
+        "schedule appointments",
+        "online booking link integration",
+        "online booking link",
+        "booking link"
+      ],
+      "questionPrompt": "Did the client explicitly request and confirm an Online Booking Link Integration for this proposal, without declining or retracting it?"
+    },
+    "gallery": {
+      "id": "gallery",
+      "aliases": [
+        "project photos",
+        "project photographs",
+        "photos of our work",
+        "pictures of our work",
+        "project portfolio",
+        "photo portfolio",
+        "portfolio of our work",
+        "photo portfolio gallery",
+        "project gallery",
+        "photo gallery",
+        "portfolio gallery",
+        "gallery"
+      ],
+      "questionPrompt": "Did the client explicitly request and confirm a Photo Portfolio Gallery for this proposal now (not declined, not merely a studio suggestion, and not left undecided/unsure)?"
+    },
+    "copy_edit": {
+      "id": "copy_edit",
+      "aliases": [
+        "copy polishing",
+        "polishing of service descriptions",
+        "polish our service descriptions",
+        "edit our copy",
+        "professional copy editing package",
+        "professional copy editing",
+        "copy editing",
+        "copy edit"
+      ],
+      "questionPrompt": "Did the client explicitly request and confirm Professional Copy Editing for this proposal, without declining or retracting it?"
+    },
+    "logo_refresh": {
+      "id": "logo_refresh",
+      "aliases": [
+        "logo redraw",
+        "vector redraw",
+        "redraw our logo",
+        "resize our logo",
+        "logo & brand asset refresh",
+        "logo refresh",
+        "brand asset refresh"
+      ],
+      "questionPrompt": "Did the client explicitly request and confirm a Logo & Brand Asset Refresh for this proposal now (not hypothetical, not postponed, and not scratched/retracted)?"
+    },
+    "analytics_setup": {
+      "id": "analytics_setup",
+      "aliases": [
+        "visitor tracking",
+        "goal configuration",
+        "visitor analytics setup",
+        "analytics setup",
+        "analytics configuration"
+      ],
+      "questionPrompt": "Did the client explicitly request and confirm a Visitor Analytics Setup for this proposal, without declining or retracting it?"
+    },
+    "maintenance": {
+      "id": "maintenance",
+      "aliases": [
+        "software updates",
+        "off-site backups",
+        "uptime monitoring",
+        "monthly maintenance retainer",
+        "monthly maintenance",
+        "maintenance retainer"
+      ],
+      "questionPrompt": "Did the client explicitly request and confirm a Monthly Maintenance Retainer for this proposal, without declining or retracting it?"
+    },
+    "handover": {
+      "id": "handover",
+      "aliases": [
+        "recorded walkthrough",
+        "administration reference guide",
+        "client video handover session",
+        "video handover session",
+        "handover session"
+      ],
+      "questionPrompt": "Did the client explicitly request and confirm a Client Video Handover Session for this proposal, without declining or retracting it?"
+    }
+  }
+}
