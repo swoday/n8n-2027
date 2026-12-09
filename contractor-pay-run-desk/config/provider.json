@@ -1,0 +1,9 @@
+{
+  "sourceId": "harrowgate-fx",
+  "displayName": "Harrowgate FX (fictional provider)",
+  "role": "transaction_rate",
+  "quoteConvention": "1 base = rate quote; fixtures quote EUR legs only",
+  "minDecimalPlaces": 4,
+  "maxQuoteAgeHours": 24,
+  "replacementAfterLock": "forbidden"
+}

@@ -1,0 +1,934 @@
+{
+  "note": "Fake vault fingerprints (sha256 of a fixed fake label) and last4 only. No bank numbers exist anywhere.",
+  "entries": [
+    {
+      "contractorRef": "CT-P01",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:26a6a8352d30d9a3a5fea981dbf13b273134a82f5bfbc4fd85b1171d55ae2a8e",
+          "last4": "0101"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P02",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:6f3ba59b33a4d79951564384b82c54a044a2ae31f0541c2fdf5d1f212779fa6c",
+          "last4": "0202"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P03",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:33d9abd93cb5039a3d769dc33422d813d5b5ece13f25c798757017d74eaa752a",
+          "last4": "0303"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P04",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:34168bc60beb558fd5d7d108671d705869d72ee60a8e40103717f16395d1c4a8",
+          "last4": "0404"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P05",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:f6db9701a04a340fa31ab9b3f3f8e260077af8f4f8e34753ad7ce0199e669c6b",
+          "last4": "0505"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P06",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:64a899fa73be1fcf4c5148406058d21e83a1329c50469f72f28ccb355032b283",
+          "last4": "0606"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P07",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:30b2aebb0b983c98fbd85a7f0592291393698b8741478bb1d82b4b30849267ab",
+          "last4": "0707"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P08",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:32f900ffee9498dbea2dcf7c12db567e241b5213086bf594dde649ea04f882df",
+          "last4": "0808"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P09",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:005ec4d8b2d275580e553cd4f6ab7a9bb975594d98e77fc51a3821c4465f0be5",
+          "last4": "0909"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P10a",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:c976b6c4ff89112580e48b83fe8f58d2dbc6dac4b996467a8a1f339977014081",
+          "last4": "1010"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P10b",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:767dc6d6e6b12a8635d12d1b5bcdee1ab571eea22b05e0051371bf97d79abeb6",
+          "last4": "1111"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P11a",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:40160a8f46eeb7aecb7a56cc6c063fcdb023dfbbe751e105401a6e33e85b82db",
+          "last4": "1212"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P11b",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:ea17bbd19943d22690f38f966ac82fcefad9ab3c0ee60da8bcfbb318d6a83292",
+          "last4": "1313"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P11c",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:5e0ea109333aaf66930a9a5c7c5ec917b4b2dfa018d46fe53a5e3df7815cc6fb",
+          "last4": "1414"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P12a",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:10b0d37406ac3eb042a5decbd158f8858acccc5609925e241da4097a780266a8",
+          "last4": "1515"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P12b",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:8abd1861d0e8cf20e137e9d9071f6168c6ab650e7ae4f4530dfcdb61db545dd2",
+          "last4": "1616"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P13",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:b9d4c27016fe683a09f2bc864b3a40d7048db2d9cae865487bff9c7d7fa6551e",
+          "last4": "1717"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P14",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:86d2053b279d9b8fd1b3baa91d6a26e68cabc23ce8be2a730407ac43c8945d65",
+          "last4": "1818"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P15",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:cd5467c1b9f0d65cd74d02d357a3c59009c252b1b7d04516cc3edc38a9cdd8b7",
+          "last4": "1919"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P16",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:e56903095353d79740bd62f1be18134a3ff1b191b095a7c5c3c22e9b2c9e1e99",
+          "last4": "2020"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P17",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:69e3a6ee9fd6b6bf51f594405d3cd6b2f5568ac6161dd5e7688b6274bc7a68d6",
+          "last4": "2121"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P18a",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:385a298623f10f63f3b735ef8b884d744208ab38cc143b46575699cce5c8139f",
+          "last4": "2222"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P18b",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:a0dde47b2f09394015998fab22ec6df740b80a9248ee7321077593a501c78fe1",
+          "last4": "2323"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P19",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:9f7e38f4e6914f4f69d2a8c70d23d183eed33761549e1a1a5f0d9771b6ba646e",
+          "last4": "2424"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P20",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:250bd4b47223542b9db865c5b209d99c12bb4d091bca4722699b20fb8d5ae00c",
+          "last4": "2525"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P21",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:65967abe2785b059a2fc048815177095b62ae7b86008ac313e7fbb4975fa10b4",
+          "last4": "2626"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P22",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:52b9fbae771a5f55ba4604366edf5f6f9499d848a3af9e1b1b01a3f110a3cbfd",
+          "last4": "2727"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P23",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:ddd254953830b4288a3c974b746e868bd37d23e6d388599ab3b1ff97133c2885",
+          "last4": "2828"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P24",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:525a53b3140de811d61a6025531d5bb0d2ce6c9d1bb59e4a34b7a8cd9bfd2256",
+          "last4": "2929"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P25",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:84e480c7a9b63eba76a5e3c1b443da52512bb9a289ee05c261ad32b49d9b1790",
+          "last4": "3030"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P26X",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:b38345ffb67dc198214f4b04cd4011496c45f823dcaa1b49d8be30e9c9a5f62e",
+          "last4": "3131"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P26Y",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:bdcb0a25636d3c7afed4cd9a3e3d1a9de2b71b2a01e4680ea2aef068286eba40",
+          "last4": "3232"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P27",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:3e7c54fb5c0b5f0634144e93df601a462f5179fd920fec339f108ef1ddcfed67",
+          "last4": "3333"
+        },
+        {
+          "version": 2,
+          "fingerprint": "vfp:sha256:9c2bf8b9ea14e2fb86e64fb8498fa7667a71524560f4fa45d9c2347cf3a623c0",
+          "last4": "3340"
+        }
+      ],
+      "currentVersion": 2
+    },
+    {
+      "contractorRef": "CT-P28a",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:90c5dc90d7d537a4d007a2f1076043e40f9b771e0721a010baeea29c4c826846",
+          "last4": "3434"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P28b",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:50813de6fedcb91c7e95d09799bbcdf61c9588267c3b165788f15c0a78aa98ec",
+          "last4": "3535"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P29",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:e343d206b284bae86b0cc12ef184b32a17e41d19bbed62ee96a8c99ffedd7255",
+          "last4": "3636"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P30a",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:ffc393d090ce802994be8c7391a90c7d5db89f6345f05c0968a7caec4fe02fba",
+          "last4": "3737"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P30b",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:1d3c276217ca56d3c3e79d373c01a1bf72a0c2582c9ed3743099a92d8a707379",
+          "last4": "3838"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P31a",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:19ce7f9f69bff3c6e2020aaff163d4edd93b9904a7eb41fc421d7576c1a3f26e",
+          "last4": "3939"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P31b",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:daba9c62375e0144a9bc9b38a2d503a63f5efaa7ef22efb5ac8d526f49a7bb91",
+          "last4": "4040"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P32",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:66f223832ad64608dd8d7bb210d770181bcb7bd35cb8282fb080f573dc75e4a8",
+          "last4": "4141"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P33",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:f0202cde8115f403718b97f2a828038f320f4ac5de23dc4f6c2e6adc05032bb1",
+          "last4": "4242"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P34",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:438316617fd004e97c287f6cedb1143308643bf5975fe080e457b68c789de661",
+          "last4": "4343"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P35",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:9d30f617831d91e8a13682f076185d5cf2c72d685ada5261af18afef63fb8d77",
+          "last4": "4444"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P36a",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:38af87dedc24b9d62b2b2da7176896b5b902165578cf33e766613c572feb7440",
+          "last4": "4545"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P36b",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:0cdf2122b8c1f29fb3a37f4acb1ce56ac7099d3b8b9fb1a995efe6ae32dda228",
+          "last4": "4646"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P37a",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:ecfdf4feef2924f63eeabac447d68fafec7ef8d20f49ef0b7cd42993d78566d0",
+          "last4": "4747"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P37b",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:21945993138aa6bf8eb357fd883f91d45be41051a62f9821aa9651faedceb69f",
+          "last4": "4848"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P37c",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:6811aff88c8f42e620e55726cef9ff18bdcc82a4331f3388c845c4a450a165d0",
+          "last4": "4949"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P38a",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:52c1b0397606e0e6fe265f36601111d06c149355af27f04f071bb145c9346f56",
+          "last4": "5050"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P38b",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:44663d877a97dbe439dd398d4303d23f21842f54acf61b198c8543af5c90cfc0",
+          "last4": "5151"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P38c",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:877ca951928b9398b07c0c2b1c5a169e6db7a0f2f8408729acf452fad36877fb",
+          "last4": "5252"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P38d",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:f329a59d115650632125c086fba9b63e9fd1e560ff42aa4a66822a4ad3ebfa3c",
+          "last4": "5353"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P38e",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:d6e0643f5bc8d8ff605438a56f2864663d09a16f4fa6b2d9ab743ae5f55e5f79",
+          "last4": "5454"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P39a",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:80d560b10ae5022b23571f8d76a4084b3c6c55bc43d4c742c0919b912d77ea49",
+          "last4": "5555"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P39b",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:99e2e625f2fb2f5a8d45b0cc9ee29d8a549be783e686962a2a77a0ee8fb5224f",
+          "last4": "5656"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P39c",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:cdd9783c441eaa02f4e398b7086394566a944e8e55916326254503f4fd8191ad",
+          "last4": "5757"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P40a",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:2e27da410a17566fc10c707e8f8a7c1da51598046d325dab4bf9816e1412d34a",
+          "last4": "5858"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P40b",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:2104b27a2268eb36f499c87fe66958b167c62f0c7f70a219970e8ec36d2e9be6",
+          "last4": "5959"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P40c",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:4c3e9107964f23c9f81e6d09b795717948c1877a63b4cfbc779ad34477546401",
+          "last4": "6060"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P40d",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:ee1b48ae5e7f96af4275481c9488ffd79ffd19b120ea663feb7f76f7f30eecd3",
+          "last4": "6161"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-P40e",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:f8af6fa863b20be69dd9d1e1d08d5c8d285a2b9bf3855241c4cf5b0b89ce3b1e",
+          "last4": "6262"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-C01",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:a3476fff0a44610ecb9597c02447e12b2cd01b8d0fe587a2b40e162abc887fc8",
+          "last4": "6363"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-C02",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:763b92db97606b56d7088cbf46b307241e5f70361fd6341d29693eea8952402c",
+          "last4": "6464"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-C03",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:325cc5e7eb28de6cffa3dd50662e974ea57e5ee11ff8d0de5e404047061af15c",
+          "last4": "6565"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-C04",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:6cbf80802a5d57c9429bc88dbb3bd5117739d762d2e8966cd03b7e083f12a087",
+          "last4": "6666"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-C05-BHD",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:abee2e4bbdd72570c91d46d362add41b6def3c903f6d59c58686f8be10eaab2e",
+          "last4": "6767"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-C05-OMR",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:4be1797252e1c988f28340103c5530b01f8d543c5096b2fb35aca25daeff4ab9",
+          "last4": "6868"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-C05-TND",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:1e1157ebb3120bddd0b812adb2eebe36e070796d0fceaef1eddb4a825fe02925",
+          "last4": "6969"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-C06",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:7a13634cdb3221501ebaa0c0ce4c0aa19b4d4370ebaaf6c016e0ed46ff1ed948",
+          "last4": "7070"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-C07",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:eacfa40659a949dad870eb0a1aa0f6cff7120ba4cecf79fa34475b2da84aa4d9",
+          "last4": "7171"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-C08",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:9a5f664543ffed486f337faa52c6f3f8e0fd3e66d6b0498774245527d19f87dd",
+          "last4": "7272"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-C09",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:ee145317eb32a1eb4f101be25ca91537bdbbca0218b0ad12f0ae88cc0451b5fe",
+          "last4": "7373"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-C10",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:a0b2c603d7351f540cb0c3741aa477bc0de0ff470c90ddb419d3764f0f2c4185",
+          "last4": "7474"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-A01",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:5da5e3bc6efd1847b1314d2c463e8d5d2c346afc7bfdc06bcaaeb0c682e33fcd",
+          "last4": "7575"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-A02",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:06b8e9f978c8333604e2548e8d0f662ae89480c1f4be60b095e5f2674aef4b49",
+          "last4": "7676"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-A03",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:4f680cce365e730064856c3af90488ff0781e7b4ae9343ed693f151b6d3e03be",
+          "last4": "7777"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-A04",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:ce098fff18579f14efecb99c51f6fcfb178d782086eb0f52df8a5bcc3f1be559",
+          "last4": "7878"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-A05",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:c1a31109a98e208bebb27587a59f37a3571fc484ba333aa627c0cbca094975e2",
+          "last4": "7979"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-A06",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:880a9b0454ba0c1c4412560c58564e9d3b6e3dea9205030ce96a8975a4bcbe5f",
+          "last4": "8080"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-A07",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:c1e2dd146ab0e0ac5dc596827f3f57e31584ec2a6acac37aa4ccb547f75e43fa",
+          "last4": "8181"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-A08",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:93f1afe4cd3b5baa43cb59e892aa6af72573d3f75d5c0aa808e03eb89778aae7",
+          "last4": "8282"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-A09",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:4de8aec7647a0a714e6d3e7833b3d9293ad3153cbf7804c4c2c9130ed33a059f",
+          "last4": "8383"
+        }
+      ],
+      "currentVersion": 1
+    },
+    {
+      "contractorRef": "CT-A10",
+      "fingerprintVersions": [
+        {
+          "version": 1,
+          "fingerprint": "vfp:sha256:afbc7b7b41c41be40de78eb1c80db51e54c9d3f36a4a52ae72c51cb838fb8980",
+          "last4": "8484"
+        }
+      ],
+      "currentVersion": 1
+    }
+  ]
+}

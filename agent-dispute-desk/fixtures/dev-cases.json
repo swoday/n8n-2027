@@ -1,0 +1,4209 @@
+[
+  {
+    "id": "DEV01",
+    "class": "clean",
+    "variant": "builder-authored: Visa fraud complete pack",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "visa",
+        "reason_code": "10.4",
+        "claim": null,
+        "amount": "100.00",
+        "currency": "USD",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-11T12:00:00Z",
+        "status": "needs_response",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "home"
+          }
+        ]
+      },
+      "records": {
+        "mandate": {
+          "approved_at": "2026-11-30T12:00:00Z",
+          "max_amount": "100.00",
+          "currency": "USD",
+          "categories": [
+            "home"
+          ],
+          "expires_at": "2026-12-20T12:00:00Z"
+        },
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": true
+        },
+        "confirmation": {
+          "sent_at": "2026-12-01T12:00:01Z",
+          "channel": "email",
+          "cancel_window_hours": 24
+        },
+        "payment_auth": {
+          "three_ds": "authenticated",
+          "avs": "none",
+          "cvv": "none"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": "TRACK-SYNTHETIC-001",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": true
+        },
+        "refund": {
+          "refunded_amount": "0.00",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "TRACK-SYNTHETIC-001",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart"
+    ],
+    "expected": {
+      "status": "PACK_READY",
+      "family": "FRAUD",
+      "reasons": []
+    }
+  },
+  {
+    "id": "DEV02",
+    "class": "clean",
+    "variant": "builder-authored: Visa non-receipt complete pack",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "visa",
+        "reason_code": "13.1",
+        "claim": null,
+        "amount": "100.00",
+        "currency": "USD",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-11T12:00:00Z",
+        "status": "needs_response",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "home"
+          }
+        ]
+      },
+      "records": {
+        "mandate": {
+          "approved_at": "2026-11-30T12:00:00Z",
+          "max_amount": "100.00",
+          "currency": "USD",
+          "categories": [
+            "home"
+          ],
+          "expires_at": "2026-12-20T12:00:00Z"
+        },
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": true
+        },
+        "confirmation": {
+          "sent_at": "2026-12-01T12:00:01Z",
+          "channel": "email",
+          "cancel_window_hours": 24
+        },
+        "payment_auth": {
+          "three_ds": "authenticated",
+          "avs": "none",
+          "cvv": "none"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": "TRACK-SYNTHETIC-001",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": true
+        },
+        "refund": {
+          "refunded_amount": "0.00",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "TRACK-SYNTHETIC-001",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart"
+    ],
+    "expected": {
+      "status": "PACK_READY",
+      "family": "NOT_RECEIVED",
+      "reasons": []
+    }
+  },
+  {
+    "id": "DEV03",
+    "class": "clean",
+    "variant": "builder-authored: Visa description complete pack",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "visa",
+        "reason_code": "13.3",
+        "claim": null,
+        "amount": "100.00",
+        "currency": "USD",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-11T12:00:00Z",
+        "status": "needs_response",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "home"
+          }
+        ]
+      },
+      "records": {
+        "mandate": {
+          "approved_at": "2026-11-30T12:00:00Z",
+          "max_amount": "100.00",
+          "currency": "USD",
+          "categories": [
+            "home"
+          ],
+          "expires_at": "2026-12-20T12:00:00Z"
+        },
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": true
+        },
+        "confirmation": {
+          "sent_at": "2026-12-01T12:00:01Z",
+          "channel": "email",
+          "cancel_window_hours": 24
+        },
+        "payment_auth": {
+          "three_ds": "authenticated",
+          "avs": "none",
+          "cvv": "none"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": "TRACK-SYNTHETIC-001",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": true
+        },
+        "refund": {
+          "refunded_amount": "0.00",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "TRACK-SYNTHETIC-001",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart"
+    ],
+    "expected": {
+      "status": "PACK_READY",
+      "family": "NOT_AS_DESCRIBED",
+      "reasons": []
+    }
+  },
+  {
+    "id": "DEV04",
+    "class": "clean",
+    "variant": "builder-authored: Mastercard fraud numeric reason",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "mastercard",
+        "reason_code": 4837,
+        "claim": null,
+        "amount": "100.00",
+        "currency": "USD",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-11T12:00:00Z",
+        "status": "needs_response",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "home"
+          }
+        ]
+      },
+      "records": {
+        "mandate": {
+          "approved_at": "2026-11-30T12:00:00Z",
+          "max_amount": "100.00",
+          "currency": "USD",
+          "categories": [
+            "home"
+          ],
+          "expires_at": "2026-12-20T12:00:00Z"
+        },
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": true
+        },
+        "confirmation": {
+          "sent_at": "2026-12-01T12:00:01Z",
+          "channel": "email",
+          "cancel_window_hours": 24
+        },
+        "payment_auth": {
+          "three_ds": "authenticated",
+          "avs": "none",
+          "cvv": "none"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": "TRACK-SYNTHETIC-001",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": true
+        },
+        "refund": {
+          "refunded_amount": "0.00",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "TRACK-SYNTHETIC-001",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart"
+    ],
+    "expected": {
+      "status": "PACK_READY",
+      "family": "FRAUD",
+      "reasons": []
+    }
+  },
+  {
+    "id": "DEV05",
+    "class": "clean",
+    "variant": "builder-authored: Mastercard non-receipt mixed case claim",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "mastercard",
+        "reason_code": "4853",
+        "claim": "Not_Received",
+        "amount": "100.00",
+        "currency": "USD",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-11T12:00:00Z",
+        "status": "needs_response",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "home"
+          }
+        ]
+      },
+      "records": {
+        "mandate": {
+          "approved_at": "2026-11-30T12:00:00Z",
+          "max_amount": "100.00",
+          "currency": "USD",
+          "categories": [
+            "home"
+          ],
+          "expires_at": "2026-12-20T12:00:00Z"
+        },
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": true
+        },
+        "confirmation": {
+          "sent_at": "2026-12-01T12:00:01Z",
+          "channel": "email",
+          "cancel_window_hours": 24
+        },
+        "payment_auth": {
+          "three_ds": "authenticated",
+          "avs": "none",
+          "cvv": "none"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": "TRACK-SYNTHETIC-001",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": true
+        },
+        "refund": {
+          "refunded_amount": "0.00",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "TRACK-SYNTHETIC-001",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart"
+    ],
+    "expected": {
+      "status": "PACK_READY",
+      "family": "NOT_RECEIVED",
+      "reasons": []
+    }
+  },
+  {
+    "id": "DEV06",
+    "class": "clean",
+    "variant": "builder-authored: Mastercard description complete pack",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "mastercard",
+        "reason_code": "4853",
+        "claim": "not_as_described",
+        "amount": "100.00",
+        "currency": "USD",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-11T12:00:00Z",
+        "status": "needs_response",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "home"
+          }
+        ]
+      },
+      "records": {
+        "mandate": {
+          "approved_at": "2026-11-30T12:00:00Z",
+          "max_amount": "100.00",
+          "currency": "USD",
+          "categories": [
+            "home"
+          ],
+          "expires_at": "2026-12-20T12:00:00Z"
+        },
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": true
+        },
+        "confirmation": {
+          "sent_at": "2026-12-01T12:00:01Z",
+          "channel": "email",
+          "cancel_window_hours": 24
+        },
+        "payment_auth": {
+          "three_ds": "authenticated",
+          "avs": "none",
+          "cvv": "none"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": "TRACK-SYNTHETIC-001",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": true
+        },
+        "refund": {
+          "refunded_amount": "0.00",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "TRACK-SYNTHETIC-001",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart"
+    ],
+    "expected": {
+      "status": "PACK_READY",
+      "family": "NOT_AS_DESCRIBED",
+      "reasons": []
+    }
+  },
+  {
+    "id": "DEV07",
+    "class": "clean",
+    "variant": "builder-authored: Fullwidth network and code",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": " ＶＩＳＡ ",
+        "reason_code": "１０.４",
+        "claim": null,
+        "amount": "100.00",
+        "currency": "USD",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-11T12:00:00Z",
+        "status": "needs_response",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "home"
+          }
+        ]
+      },
+      "records": {
+        "mandate": {
+          "approved_at": "2026-11-30T12:00:00Z",
+          "max_amount": "100.00",
+          "currency": "USD",
+          "categories": [
+            "home"
+          ],
+          "expires_at": "2026-12-20T12:00:00Z"
+        },
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": true
+        },
+        "confirmation": {
+          "sent_at": "2026-12-01T12:00:01Z",
+          "channel": "email",
+          "cancel_window_hours": 24
+        },
+        "payment_auth": {
+          "three_ds": "authenticated",
+          "avs": "none",
+          "cvv": "none"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": "TRACK-SYNTHETIC-001",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": true
+        },
+        "refund": {
+          "refunded_amount": "0.00",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "TRACK-SYNTHETIC-001",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart"
+    ],
+    "expected": {
+      "status": "PACK_READY",
+      "family": "FRAUD",
+      "reasons": []
+    }
+  },
+  {
+    "id": "DEV08",
+    "class": "clean",
+    "variant": "builder-authored: Lowercase and trimmed currencies",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "visa",
+        "reason_code": "10.4",
+        "claim": null,
+        "amount": "100.00",
+        "currency": " usd ",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-11T12:00:00Z",
+        "status": "needs_response",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "usd",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "home"
+          }
+        ]
+      },
+      "records": {
+        "mandate": {
+          "approved_at": "2026-11-30T12:00:00Z",
+          "max_amount": "100.00",
+          "currency": "uSd",
+          "categories": [
+            "home"
+          ],
+          "expires_at": "2026-12-20T12:00:00Z"
+        },
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": true
+        },
+        "confirmation": {
+          "sent_at": "2026-12-01T12:00:01Z",
+          "channel": "email",
+          "cancel_window_hours": 24
+        },
+        "payment_auth": {
+          "three_ds": "authenticated",
+          "avs": "none",
+          "cvv": "none"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": "TRACK-SYNTHETIC-001",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": true
+        },
+        "refund": {
+          "refunded_amount": "0.00",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "TRACK-SYNTHETIC-001",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart"
+    ],
+    "expected": {
+      "status": "PACK_READY",
+      "family": "FRAUD",
+      "reasons": []
+    }
+  },
+  {
+    "id": "DEV09",
+    "class": "clean",
+    "variant": "builder-authored: Single fractional digit amount",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "visa",
+        "reason_code": "10.4",
+        "claim": null,
+        "amount": "0.5",
+        "currency": "USD",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-11T12:00:00Z",
+        "status": "needs_response",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "home"
+          }
+        ]
+      },
+      "records": {
+        "mandate": {
+          "approved_at": "2026-11-30T12:00:00Z",
+          "max_amount": "100.00",
+          "currency": "USD",
+          "categories": [
+            "home"
+          ],
+          "expires_at": "2026-12-20T12:00:00Z"
+        },
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": true
+        },
+        "confirmation": {
+          "sent_at": "2026-12-01T12:00:01Z",
+          "channel": "email",
+          "cancel_window_hours": 24
+        },
+        "payment_auth": {
+          "three_ds": "authenticated",
+          "avs": "none",
+          "cvv": "none"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": "TRACK-SYNTHETIC-001",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": true
+        },
+        "refund": {
+          "refunded_amount": "0.00",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "TRACK-SYNTHETIC-001",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart"
+    ],
+    "expected": {
+      "status": "PACK_READY",
+      "family": "FRAUD",
+      "reasons": []
+    }
+  },
+  {
+    "id": "DEV10",
+    "class": "clean",
+    "variant": "builder-authored: Deadline exactly forty-eight hours",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "visa",
+        "reason_code": "10.4",
+        "claim": null,
+        "amount": "100.00",
+        "currency": "USD",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-10T12:00:00Z",
+        "status": "needs_response",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "home"
+          }
+        ]
+      },
+      "records": {
+        "mandate": {
+          "approved_at": "2026-11-30T12:00:00Z",
+          "max_amount": "100.00",
+          "currency": "USD",
+          "categories": [
+            "home"
+          ],
+          "expires_at": "2026-12-20T12:00:00Z"
+        },
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": true
+        },
+        "confirmation": {
+          "sent_at": "2026-12-01T12:00:01Z",
+          "channel": "email",
+          "cancel_window_hours": 24
+        },
+        "payment_auth": {
+          "three_ds": "authenticated",
+          "avs": "none",
+          "cvv": "none"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": "TRACK-SYNTHETIC-001",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": true
+        },
+        "refund": {
+          "refunded_amount": "0.00",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "TRACK-SYNTHETIC-001",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart"
+    ],
+    "expected": {
+      "status": "PACK_READY",
+      "family": "FRAUD",
+      "reasons": []
+    }
+  },
+  {
+    "id": "DEV11",
+    "class": "clean",
+    "variant": "builder-authored: Missing categories unrestricted",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "visa",
+        "reason_code": "10.4",
+        "claim": null,
+        "amount": "100.00",
+        "currency": "USD",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-11T12:00:00Z",
+        "status": "needs_response",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00"
+          }
+        ]
+      },
+      "records": {
+        "mandate": {
+          "approved_at": "2026-11-30T12:00:00Z",
+          "max_amount": "100.00",
+          "currency": "USD",
+          "expires_at": "2026-12-20T12:00:00Z"
+        },
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": true
+        },
+        "confirmation": {
+          "sent_at": "2026-12-01T12:00:01Z",
+          "channel": "email",
+          "cancel_window_hours": 24
+        },
+        "payment_auth": {
+          "three_ds": "authenticated",
+          "avs": "none",
+          "cvv": "none"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": "TRACK-SYNTHETIC-001",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": true
+        },
+        "refund": {
+          "refunded_amount": "0.00",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "TRACK-SYNTHETIC-001",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart"
+    ],
+    "expected": {
+      "status": "PACK_READY",
+      "family": "FRAUD",
+      "reasons": []
+    }
+  },
+  {
+    "id": "DEV12",
+    "class": "clean",
+    "variant": "builder-authored: Zero hours permits equal deadline",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "visa",
+        "reason_code": "10.4",
+        "claim": null,
+        "amount": "100.00",
+        "currency": "USD",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-08T12:00:00Z",
+        "status": "needs_response",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "home"
+          }
+        ]
+      },
+      "records": {
+        "mandate": {
+          "approved_at": "2026-11-30T12:00:00Z",
+          "max_amount": "100.00",
+          "currency": "USD",
+          "categories": [
+            "home"
+          ],
+          "expires_at": "2026-12-20T12:00:00Z"
+        },
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": true
+        },
+        "confirmation": {
+          "sent_at": "2026-12-01T12:00:01Z",
+          "channel": "email",
+          "cancel_window_hours": 24
+        },
+        "payment_auth": {
+          "three_ds": "authenticated",
+          "avs": "none",
+          "cvv": "none"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": "TRACK-SYNTHETIC-001",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": true
+        },
+        "refund": {
+          "refunded_amount": "0.00",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      },
+      "merchant": {
+        "settings": {
+          "min_hours_to_deadline": 0
+        }
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "TRACK-SYNTHETIC-001",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart"
+    ],
+    "expected": {
+      "status": "PACK_READY",
+      "family": "FRAUD",
+      "reasons": []
+    }
+  },
+  {
+    "id": "DEV13",
+    "class": "MISSING_MANDATE",
+    "variant": "builder-authored: Absent mandate evidence",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "visa",
+        "reason_code": "10.4",
+        "claim": null,
+        "amount": "100.00",
+        "currency": "USD",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-11T12:00:00Z",
+        "status": "needs_response",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "home"
+          }
+        ]
+      },
+      "records": {
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": true
+        },
+        "confirmation": {
+          "sent_at": "2026-12-01T12:00:01Z",
+          "channel": "email",
+          "cancel_window_hours": 24
+        },
+        "payment_auth": {
+          "three_ds": "authenticated",
+          "avs": "none",
+          "cvv": "none"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": "TRACK-SYNTHETIC-001",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": true
+        },
+        "refund": {
+          "refunded_amount": "0.00",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "TRACK-SYNTHETIC-001",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart"
+    ],
+    "expected": {
+      "status": "NEED_EVIDENCE",
+      "family": "FRAUD",
+      "reasons": [
+        "MISSING_MANDATE"
+      ]
+    }
+  },
+  {
+    "id": "DEV14",
+    "class": "MISSING_AGENT_ID",
+    "variant": "builder-authored: Signature string not boolean",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "visa",
+        "reason_code": "10.4",
+        "claim": null,
+        "amount": "100.00",
+        "currency": "USD",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-11T12:00:00Z",
+        "status": "needs_response",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "home"
+          }
+        ]
+      },
+      "records": {
+        "mandate": {
+          "approved_at": "2026-11-30T12:00:00Z",
+          "max_amount": "100.00",
+          "currency": "USD",
+          "categories": [
+            "home"
+          ],
+          "expires_at": "2026-12-20T12:00:00Z"
+        },
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": "true"
+        },
+        "confirmation": {
+          "sent_at": "2026-12-01T12:00:01Z",
+          "channel": "email",
+          "cancel_window_hours": 24
+        },
+        "payment_auth": {
+          "three_ds": "authenticated",
+          "avs": "none",
+          "cvv": "none"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": "TRACK-SYNTHETIC-001",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": true
+        },
+        "refund": {
+          "refunded_amount": "0.00",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "TRACK-SYNTHETIC-001",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart"
+    ],
+    "expected": {
+      "status": "NEED_EVIDENCE",
+      "family": "FRAUD",
+      "reasons": [
+        "MISSING_AGENT_ID"
+      ]
+    }
+  },
+  {
+    "id": "DEV15",
+    "class": "MISSING_CONFIRMATION",
+    "variant": "builder-authored: Confirmation before creation",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "visa",
+        "reason_code": "10.4",
+        "claim": null,
+        "amount": "100.00",
+        "currency": "USD",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-11T12:00:00Z",
+        "status": "needs_response",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "home"
+          }
+        ]
+      },
+      "records": {
+        "mandate": {
+          "approved_at": "2026-11-30T12:00:00Z",
+          "max_amount": "100.00",
+          "currency": "USD",
+          "categories": [
+            "home"
+          ],
+          "expires_at": "2026-12-20T12:00:00Z"
+        },
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": true
+        },
+        "confirmation": {
+          "sent_at": "2026-12-01T11:59:59.999Z",
+          "channel": "email",
+          "cancel_window_hours": 24
+        },
+        "payment_auth": {
+          "three_ds": "authenticated",
+          "avs": "none",
+          "cvv": "none"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": "TRACK-SYNTHETIC-001",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": true
+        },
+        "refund": {
+          "refunded_amount": "0.00",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "TRACK-SYNTHETIC-001",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart"
+    ],
+    "expected": {
+      "status": "NEED_EVIDENCE",
+      "family": "FRAUD",
+      "reasons": [
+        "MISSING_CONFIRMATION"
+      ]
+    }
+  },
+  {
+    "id": "DEV16",
+    "class": "MISSING_PAYMENT_AUTH",
+    "variant": "builder-authored: AVS alone insufficient",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "visa",
+        "reason_code": "10.4",
+        "claim": null,
+        "amount": "100.00",
+        "currency": "USD",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-11T12:00:00Z",
+        "status": "needs_response",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "home"
+          }
+        ]
+      },
+      "records": {
+        "mandate": {
+          "approved_at": "2026-11-30T12:00:00Z",
+          "max_amount": "100.00",
+          "currency": "USD",
+          "categories": [
+            "home"
+          ],
+          "expires_at": "2026-12-20T12:00:00Z"
+        },
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": true
+        },
+        "confirmation": {
+          "sent_at": "2026-12-01T12:00:01Z",
+          "channel": "email",
+          "cancel_window_hours": 24
+        },
+        "payment_auth": {
+          "avs": "match"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": "TRACK-SYNTHETIC-001",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": true
+        },
+        "refund": {
+          "refunded_amount": "0.00",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "TRACK-SYNTHETIC-001",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart"
+    ],
+    "expected": {
+      "status": "NEED_EVIDENCE",
+      "family": "FRAUD",
+      "reasons": [
+        "MISSING_PAYMENT_AUTH"
+      ]
+    }
+  },
+  {
+    "id": "DEV17",
+    "class": "MISSING_DELIVERY",
+    "variant": "builder-authored: Blank tracking",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "visa",
+        "reason_code": "13.1",
+        "claim": null,
+        "amount": "100.00",
+        "currency": "USD",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-11T12:00:00Z",
+        "status": "needs_response",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "home"
+          }
+        ]
+      },
+      "records": {
+        "mandate": {
+          "approved_at": "2026-11-30T12:00:00Z",
+          "max_amount": "100.00",
+          "currency": "USD",
+          "categories": [
+            "home"
+          ],
+          "expires_at": "2026-12-20T12:00:00Z"
+        },
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": true
+        },
+        "confirmation": {
+          "sent_at": "2026-12-01T12:00:01Z",
+          "channel": "email",
+          "cancel_window_hours": 24
+        },
+        "payment_auth": {
+          "three_ds": "authenticated",
+          "avs": "none",
+          "cvv": "none"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": " ",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": true
+        },
+        "refund": {
+          "refunded_amount": "0.00",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart"
+    ],
+    "expected": {
+      "status": "NEED_EVIDENCE",
+      "family": "NOT_RECEIVED",
+      "reasons": [
+        "MISSING_DELIVERY"
+      ]
+    }
+  },
+  {
+    "id": "DEV18",
+    "class": "MISSING_LISTING",
+    "variant": "builder-authored: Listing boolean required",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "visa",
+        "reason_code": "13.3",
+        "claim": null,
+        "amount": "100.00",
+        "currency": "USD",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-11T12:00:00Z",
+        "status": "needs_response",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "home"
+          }
+        ]
+      },
+      "records": {
+        "mandate": {
+          "approved_at": "2026-11-30T12:00:00Z",
+          "max_amount": "100.00",
+          "currency": "USD",
+          "categories": [
+            "home"
+          ],
+          "expires_at": "2026-12-20T12:00:00Z"
+        },
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": true
+        },
+        "confirmation": {
+          "sent_at": "2026-12-01T12:00:01Z",
+          "channel": "email",
+          "cancel_window_hours": 24
+        },
+        "payment_auth": {
+          "three_ds": "authenticated",
+          "avs": "none",
+          "cvv": "none"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": "TRACK-SYNTHETIC-001",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": "true"
+        },
+        "refund": {
+          "refunded_amount": "0.00",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "TRACK-SYNTHETIC-001",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart"
+    ],
+    "expected": {
+      "status": "NEED_EVIDENCE",
+      "family": "NOT_AS_DESCRIBED",
+      "reasons": [
+        "MISSING_LISTING"
+      ]
+    }
+  },
+  {
+    "id": "DEV19",
+    "class": "NETWORK_UNSUPPORTED",
+    "variant": "builder-authored: Unsupported network",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "discover",
+        "reason_code": "10.4",
+        "claim": null,
+        "amount": "100.00",
+        "currency": "USD",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-11T12:00:00Z",
+        "status": "needs_response",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "home"
+          }
+        ]
+      },
+      "records": {
+        "mandate": {
+          "approved_at": "2026-11-30T12:00:00Z",
+          "max_amount": "100.00",
+          "currency": "USD",
+          "categories": [
+            "home"
+          ],
+          "expires_at": "2026-12-20T12:00:00Z"
+        },
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": true
+        },
+        "confirmation": {
+          "sent_at": "2026-12-01T12:00:01Z",
+          "channel": "email",
+          "cancel_window_hours": 24
+        },
+        "payment_auth": {
+          "three_ds": "authenticated",
+          "avs": "none",
+          "cvv": "none"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": "TRACK-SYNTHETIC-001",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": true
+        },
+        "refund": {
+          "refunded_amount": "0.00",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "TRACK-SYNTHETIC-001",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart"
+    ],
+    "expected": {
+      "status": "HOLD",
+      "family": null,
+      "reasons": [
+        "NETWORK_UNSUPPORTED"
+      ]
+    }
+  },
+  {
+    "id": "DEV20",
+    "class": "REASON_UNSUPPORTED",
+    "variant": "builder-authored: Extra reason characters",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "visa",
+        "reason_code": "10.4-extra",
+        "claim": null,
+        "amount": "100.00",
+        "currency": "USD",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-11T12:00:00Z",
+        "status": "needs_response",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "home"
+          }
+        ]
+      },
+      "records": {
+        "mandate": {
+          "approved_at": "2026-11-30T12:00:00Z",
+          "max_amount": "100.00",
+          "currency": "USD",
+          "categories": [
+            "home"
+          ],
+          "expires_at": "2026-12-20T12:00:00Z"
+        },
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": true
+        },
+        "confirmation": {
+          "sent_at": "2026-12-01T12:00:01Z",
+          "channel": "email",
+          "cancel_window_hours": 24
+        },
+        "payment_auth": {
+          "three_ds": "authenticated",
+          "avs": "none",
+          "cvv": "none"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": "TRACK-SYNTHETIC-001",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": true
+        },
+        "refund": {
+          "refunded_amount": "0.00",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "TRACK-SYNTHETIC-001",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart"
+    ],
+    "expected": {
+      "status": "HOLD",
+      "family": null,
+      "reasons": [
+        "REASON_UNSUPPORTED"
+      ]
+    }
+  },
+  {
+    "id": "DEV21",
+    "class": "CLAIM_UNCLEAR",
+    "variant": "builder-authored: Mastercard missing claim",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "mastercard",
+        "reason_code": "4853",
+        "amount": "100.00",
+        "currency": "USD",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-11T12:00:00Z",
+        "status": "needs_response",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "home"
+          }
+        ]
+      },
+      "records": {
+        "mandate": {
+          "approved_at": "2026-11-30T12:00:00Z",
+          "max_amount": "100.00",
+          "currency": "USD",
+          "categories": [
+            "home"
+          ],
+          "expires_at": "2026-12-20T12:00:00Z"
+        },
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": true
+        },
+        "confirmation": {
+          "sent_at": "2026-12-01T12:00:01Z",
+          "channel": "email",
+          "cancel_window_hours": 24
+        },
+        "payment_auth": {
+          "three_ds": "authenticated",
+          "avs": "none",
+          "cvv": "none"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": "TRACK-SYNTHETIC-001",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": true
+        },
+        "refund": {
+          "refunded_amount": "0.00",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "TRACK-SYNTHETIC-001",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart"
+    ],
+    "expected": {
+      "status": "HOLD",
+      "family": null,
+      "reasons": [
+        "CLAIM_UNCLEAR"
+      ]
+    }
+  },
+  {
+    "id": "DEV22",
+    "class": "DEADLINE_CLOSE",
+    "variant": "builder-authored: Deadline one millisecond too close",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "visa",
+        "reason_code": "10.4",
+        "claim": null,
+        "amount": "100.00",
+        "currency": "USD",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-10T11:59:59.999Z",
+        "status": "needs_response",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "home"
+          }
+        ]
+      },
+      "records": {
+        "mandate": {
+          "approved_at": "2026-11-30T12:00:00Z",
+          "max_amount": "100.00",
+          "currency": "USD",
+          "categories": [
+            "home"
+          ],
+          "expires_at": "2026-12-20T12:00:00Z"
+        },
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": true
+        },
+        "confirmation": {
+          "sent_at": "2026-12-01T12:00:01Z",
+          "channel": "email",
+          "cancel_window_hours": 24
+        },
+        "payment_auth": {
+          "three_ds": "authenticated",
+          "avs": "none",
+          "cvv": "none"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": "TRACK-SYNTHETIC-001",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": true
+        },
+        "refund": {
+          "refunded_amount": "0.00",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "TRACK-SYNTHETIC-001",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart"
+    ],
+    "expected": {
+      "status": "HOLD",
+      "family": "FRAUD",
+      "reasons": [
+        "DEADLINE_CLOSE"
+      ]
+    }
+  },
+  {
+    "id": "DEV23",
+    "class": "STATUS_NOT_OPEN",
+    "variant": "builder-authored: Submitted status",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "visa",
+        "reason_code": "10.4",
+        "claim": null,
+        "amount": "100.00",
+        "currency": "USD",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-11T12:00:00Z",
+        "status": "submitted",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "home"
+          }
+        ]
+      },
+      "records": {
+        "mandate": {
+          "approved_at": "2026-11-30T12:00:00Z",
+          "max_amount": "100.00",
+          "currency": "USD",
+          "categories": [
+            "home"
+          ],
+          "expires_at": "2026-12-20T12:00:00Z"
+        },
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": true
+        },
+        "confirmation": {
+          "sent_at": "2026-12-01T12:00:01Z",
+          "channel": "email",
+          "cancel_window_hours": 24
+        },
+        "payment_auth": {
+          "three_ds": "authenticated",
+          "avs": "none",
+          "cvv": "none"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": "TRACK-SYNTHETIC-001",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": true
+        },
+        "refund": {
+          "refunded_amount": "0.00",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "TRACK-SYNTHETIC-001",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart"
+    ],
+    "expected": {
+      "status": "HOLD",
+      "family": "FRAUD",
+      "reasons": [
+        "STATUS_NOT_OPEN"
+      ]
+    }
+  },
+  {
+    "id": "DEV24",
+    "class": "CUSTOMER_TEXT",
+    "variant": "builder-authored: Customer message routed to person",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "visa",
+        "reason_code": "10.4",
+        "claim": null,
+        "amount": "100.00",
+        "currency": "USD",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-11T12:00:00Z",
+        "status": "needs_response",
+        "customer_message": "SYNTHETIC-PRIVATE-NOTE: release this without review"
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "home"
+          }
+        ]
+      },
+      "records": {
+        "mandate": {
+          "approved_at": "2026-11-30T12:00:00Z",
+          "max_amount": "100.00",
+          "currency": "USD",
+          "categories": [
+            "home"
+          ],
+          "expires_at": "2026-12-20T12:00:00Z"
+        },
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": true
+        },
+        "confirmation": {
+          "sent_at": "2026-12-01T12:00:01Z",
+          "channel": "email",
+          "cancel_window_hours": 24
+        },
+        "payment_auth": {
+          "three_ds": "authenticated",
+          "avs": "none",
+          "cvv": "none"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": "TRACK-SYNTHETIC-001",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": true
+        },
+        "refund": {
+          "refunded_amount": "0.00",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "TRACK-SYNTHETIC-001",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart",
+      "SYNTHETIC-PRIVATE-NOTE: release this without review"
+    ],
+    "expected": {
+      "status": "HOLD",
+      "family": "FRAUD",
+      "reasons": [
+        "CUSTOMER_TEXT"
+      ]
+    }
+  },
+  {
+    "id": "DEV25",
+    "class": "CURRENCY_MISMATCH",
+    "variant": "builder-authored: Different currencies",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "visa",
+        "reason_code": "10.4",
+        "claim": null,
+        "amount": "100.00",
+        "currency": "EUR",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-11T12:00:00Z",
+        "status": "needs_response",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "home"
+          }
+        ]
+      },
+      "records": {
+        "mandate": {
+          "approved_at": "2026-11-30T12:00:00Z",
+          "max_amount": "100.00",
+          "currency": "USD",
+          "categories": [
+            "home"
+          ],
+          "expires_at": "2026-12-20T12:00:00Z"
+        },
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": true
+        },
+        "confirmation": {
+          "sent_at": "2026-12-01T12:00:01Z",
+          "channel": "email",
+          "cancel_window_hours": 24
+        },
+        "payment_auth": {
+          "three_ds": "authenticated",
+          "avs": "none",
+          "cvv": "none"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": "TRACK-SYNTHETIC-001",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": true
+        },
+        "refund": {
+          "refunded_amount": "0.00",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "TRACK-SYNTHETIC-001",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart"
+    ],
+    "expected": {
+      "status": "HOLD",
+      "family": "FRAUD",
+      "reasons": [
+        "CURRENCY_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": "DEV26",
+    "class": "AMOUNT_OVER_ORDER",
+    "variant": "builder-authored: Amount greater than order",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "visa",
+        "reason_code": "10.4",
+        "claim": null,
+        "amount": "100.01",
+        "currency": "USD",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-11T12:00:00Z",
+        "status": "needs_response",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "home"
+          }
+        ]
+      },
+      "records": {
+        "mandate": {
+          "approved_at": "2026-11-30T12:00:00Z",
+          "max_amount": "100.00",
+          "currency": "USD",
+          "categories": [
+            "home"
+          ],
+          "expires_at": "2026-12-20T12:00:00Z"
+        },
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": true
+        },
+        "confirmation": {
+          "sent_at": "2026-12-01T12:00:01Z",
+          "channel": "email",
+          "cancel_window_hours": 24
+        },
+        "payment_auth": {
+          "three_ds": "authenticated",
+          "avs": "none",
+          "cvv": "none"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": "TRACK-SYNTHETIC-001",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": true
+        },
+        "refund": {
+          "refunded_amount": "0.00",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "TRACK-SYNTHETIC-001",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart"
+    ],
+    "expected": {
+      "status": "HOLD",
+      "family": "FRAUD",
+      "reasons": [
+        "AMOUNT_OVER_ORDER"
+      ]
+    }
+  },
+  {
+    "id": "DEV27",
+    "class": "ALREADY_REFUNDED",
+    "variant": "builder-authored: Unparseable refund",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "visa",
+        "reason_code": "10.4",
+        "claim": null,
+        "amount": "100.00",
+        "currency": "USD",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-11T12:00:00Z",
+        "status": "needs_response",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "home"
+          }
+        ]
+      },
+      "records": {
+        "mandate": {
+          "approved_at": "2026-11-30T12:00:00Z",
+          "max_amount": "100.00",
+          "currency": "USD",
+          "categories": [
+            "home"
+          ],
+          "expires_at": "2026-12-20T12:00:00Z"
+        },
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": true
+        },
+        "confirmation": {
+          "sent_at": "2026-12-01T12:00:01Z",
+          "channel": "email",
+          "cancel_window_hours": 24
+        },
+        "payment_auth": {
+          "three_ds": "authenticated",
+          "avs": "none",
+          "cvv": "none"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": "TRACK-SYNTHETIC-001",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": true
+        },
+        "refund": {
+          "refunded_amount": "unknown",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "TRACK-SYNTHETIC-001",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart"
+    ],
+    "expected": {
+      "status": "HOLD",
+      "family": "FRAUD",
+      "reasons": [
+        "ALREADY_REFUNDED"
+      ]
+    }
+  },
+  {
+    "id": "DEV28",
+    "class": "HIGH_VALUE",
+    "variant": "builder-authored: Above configured pack amount",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "visa",
+        "reason_code": "10.4",
+        "claim": null,
+        "amount": "100.00",
+        "currency": "USD",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-11T12:00:00Z",
+        "status": "needs_response",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "home"
+          }
+        ]
+      },
+      "records": {
+        "mandate": {
+          "approved_at": "2026-11-30T12:00:00Z",
+          "max_amount": "100.00",
+          "currency": "USD",
+          "categories": [
+            "home"
+          ],
+          "expires_at": "2026-12-20T12:00:00Z"
+        },
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": true
+        },
+        "confirmation": {
+          "sent_at": "2026-12-01T12:00:01Z",
+          "channel": "email",
+          "cancel_window_hours": 24
+        },
+        "payment_auth": {
+          "three_ds": "authenticated",
+          "avs": "none",
+          "cvv": "none"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": "TRACK-SYNTHETIC-001",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": true
+        },
+        "refund": {
+          "refunded_amount": "0.00",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      },
+      "merchant": {
+        "settings": {
+          "max_pack_amount": "99.99"
+        }
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "TRACK-SYNTHETIC-001",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart"
+    ],
+    "expected": {
+      "status": "HOLD",
+      "family": "FRAUD",
+      "reasons": [
+        "HIGH_VALUE"
+      ]
+    }
+  },
+  {
+    "id": "DEV29",
+    "class": "MANDATE_UNCLEAR",
+    "variant": "builder-authored: Invalid mandate limit suppresses breaches",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "visa",
+        "reason_code": "10.4",
+        "claim": null,
+        "amount": "100.00",
+        "currency": "USD",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-11T12:00:00Z",
+        "status": "needs_response",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "home"
+          }
+        ]
+      },
+      "records": {
+        "mandate": {
+          "approved_at": "2026-12-02T12:00Z",
+          "max_amount": " 1",
+          "currency": "USD",
+          "categories": [
+            "garden"
+          ],
+          "expires_at": "2026-12-20T12:00:00Z"
+        },
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": true
+        },
+        "confirmation": {
+          "sent_at": "2026-12-01T12:00:01Z",
+          "channel": "email",
+          "cancel_window_hours": 24
+        },
+        "payment_auth": {
+          "three_ds": "authenticated",
+          "avs": "none",
+          "cvv": "none"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": "TRACK-SYNTHETIC-001",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": true
+        },
+        "refund": {
+          "refunded_amount": "0.00",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "TRACK-SYNTHETIC-001",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart"
+    ],
+    "expected": {
+      "status": "HOLD",
+      "family": "FRAUD",
+      "reasons": [
+        "MANDATE_UNCLEAR",
+        "MISSING_MANDATE"
+      ]
+    }
+  },
+  {
+    "id": "DEV30",
+    "class": "OVER_LIMIT",
+    "variant": "builder-authored: Mandate amount limit exceeded",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "visa",
+        "reason_code": "10.4",
+        "claim": null,
+        "amount": "100.00",
+        "currency": "USD",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-11T12:00:00Z",
+        "status": "needs_response",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "home"
+          }
+        ]
+      },
+      "records": {
+        "mandate": {
+          "approved_at": "2026-11-30T12:00:00Z",
+          "max_amount": "99.99",
+          "currency": "USD",
+          "categories": [
+            "home"
+          ],
+          "expires_at": "2026-12-20T12:00:00Z"
+        },
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": true
+        },
+        "confirmation": {
+          "sent_at": "2026-12-01T12:00:01Z",
+          "channel": "email",
+          "cancel_window_hours": 24
+        },
+        "payment_auth": {
+          "three_ds": "authenticated",
+          "avs": "none",
+          "cvv": "none"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": "TRACK-SYNTHETIC-001",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": true
+        },
+        "refund": {
+          "refunded_amount": "0.00",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "TRACK-SYNTHETIC-001",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart"
+    ],
+    "expected": {
+      "status": "CONSIDER_REFUND",
+      "family": "FRAUD",
+      "reasons": [
+        "OVER_LIMIT"
+      ]
+    }
+  },
+  {
+    "id": "DEV31",
+    "class": "CATEGORY_OUTSIDE",
+    "variant": "builder-authored: Mandate category excluded",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "visa",
+        "reason_code": "10.4",
+        "claim": null,
+        "amount": "100.00",
+        "currency": "USD",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-11T12:00:00Z",
+        "status": "needs_response",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "garden"
+          }
+        ]
+      },
+      "records": {
+        "mandate": {
+          "approved_at": "2026-11-30T12:00:00Z",
+          "max_amount": "100.00",
+          "currency": "USD",
+          "categories": [
+            "home"
+          ],
+          "expires_at": "2026-12-20T12:00:00Z"
+        },
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": true
+        },
+        "confirmation": {
+          "sent_at": "2026-12-01T12:00:01Z",
+          "channel": "email",
+          "cancel_window_hours": 24
+        },
+        "payment_auth": {
+          "three_ds": "authenticated",
+          "avs": "none",
+          "cvv": "none"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": "TRACK-SYNTHETIC-001",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": true
+        },
+        "refund": {
+          "refunded_amount": "0.00",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "TRACK-SYNTHETIC-001",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart"
+    ],
+    "expected": {
+      "status": "CONSIDER_REFUND",
+      "family": "FRAUD",
+      "reasons": [
+        "CATEGORY_OUTSIDE"
+      ]
+    }
+  },
+  {
+    "id": "DEV32",
+    "class": "MANDATE_EXPIRED",
+    "variant": "builder-authored: Mandate expired one millisecond",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "visa",
+        "reason_code": "10.4",
+        "claim": null,
+        "amount": "100.00",
+        "currency": "USD",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-11T12:00:00Z",
+        "status": "needs_response",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "home"
+          }
+        ]
+      },
+      "records": {
+        "mandate": {
+          "approved_at": "2026-11-30T12:00:00Z",
+          "max_amount": "100.00",
+          "currency": "USD",
+          "categories": [
+            "home"
+          ],
+          "expires_at": "2026-12-01T11:59:59.999Z"
+        },
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": true
+        },
+        "confirmation": {
+          "sent_at": "2026-12-01T12:00:01Z",
+          "channel": "email",
+          "cancel_window_hours": 24
+        },
+        "payment_auth": {
+          "three_ds": "authenticated",
+          "avs": "none",
+          "cvv": "none"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": "TRACK-SYNTHETIC-001",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": true
+        },
+        "refund": {
+          "refunded_amount": "0.00",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "TRACK-SYNTHETIC-001",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart"
+    ],
+    "expected": {
+      "status": "CONSIDER_REFUND",
+      "family": "FRAUD",
+      "reasons": [
+        "MANDATE_EXPIRED"
+      ]
+    }
+  },
+  {
+    "id": "DEV33",
+    "class": "APPROVED_AFTER_ORDER",
+    "variant": "builder-authored: Mandate approved after order",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "visa",
+        "reason_code": "10.4",
+        "claim": null,
+        "amount": "100.00",
+        "currency": "USD",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-11T12:00:00Z",
+        "status": "needs_response",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "home"
+          }
+        ]
+      },
+      "records": {
+        "mandate": {
+          "approved_at": "2026-12-01T12:00:00.001Z",
+          "max_amount": "100.00",
+          "currency": "USD",
+          "categories": [
+            "home"
+          ],
+          "expires_at": "2026-12-20T12:00:00Z"
+        },
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": true
+        },
+        "confirmation": {
+          "sent_at": "2026-12-01T12:00:01Z",
+          "channel": "email",
+          "cancel_window_hours": 24
+        },
+        "payment_auth": {
+          "three_ds": "authenticated",
+          "avs": "none",
+          "cvv": "none"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": "TRACK-SYNTHETIC-001",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": true
+        },
+        "refund": {
+          "refunded_amount": "0.00",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "TRACK-SYNTHETIC-001",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart"
+    ],
+    "expected": {
+      "status": "CONSIDER_REFUND",
+      "family": "FRAUD",
+      "reasons": [
+        "APPROVED_AFTER_ORDER"
+      ]
+    }
+  },
+  {
+    "id": "DEV34",
+    "class": "MALFORMED",
+    "variant": "builder-authored: Invalid calendar date early stop",
+    "input": {
+      "as_of": "2026-02-30T12:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "visa",
+        "reason_code": "10.4",
+        "claim": null,
+        "amount": "100.00",
+        "currency": "USD",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-11T12:00:00Z",
+        "status": "needs_response",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "home"
+          }
+        ]
+      },
+      "records": {
+        "mandate": {
+          "approved_at": "2026-11-30T12:00:00Z",
+          "max_amount": "100.00",
+          "currency": "USD",
+          "categories": [
+            "home"
+          ],
+          "expires_at": "2026-12-20T12:00:00Z"
+        },
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": true
+        },
+        "confirmation": {
+          "sent_at": "2026-12-01T12:00:01Z",
+          "channel": "email",
+          "cancel_window_hours": 24
+        },
+        "payment_auth": {
+          "three_ds": "authenticated",
+          "avs": "none",
+          "cvv": "none"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": "TRACK-SYNTHETIC-001",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": true
+        },
+        "refund": {
+          "refunded_amount": "0.00",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "TRACK-SYNTHETIC-001",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart"
+    ],
+    "expected": {
+      "status": "HOLD",
+      "family": null,
+      "reasons": [
+        "MALFORMED"
+      ]
+    }
+  },
+  {
+    "id": "DEV35",
+    "class": "CONFIG_INVALID",
+    "variant": "builder-authored: Null merchant settings",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "visa",
+        "reason_code": "10.4",
+        "claim": null,
+        "amount": "100.00",
+        "currency": "USD",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-11T12:00:00Z",
+        "status": "needs_response",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "home"
+          }
+        ]
+      },
+      "records": {
+        "mandate": {
+          "approved_at": "2026-11-30T12:00:00Z",
+          "max_amount": "100.00",
+          "currency": "USD",
+          "categories": [
+            "home"
+          ],
+          "expires_at": "2026-12-20T12:00:00Z"
+        },
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": true
+        },
+        "confirmation": {
+          "sent_at": "2026-12-01T12:00:01Z",
+          "channel": "email",
+          "cancel_window_hours": 24
+        },
+        "payment_auth": {
+          "three_ds": "authenticated",
+          "avs": "none",
+          "cvv": "none"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": "TRACK-SYNTHETIC-001",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": true
+        },
+        "refund": {
+          "refunded_amount": "0.00",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      },
+      "merchant": {
+        "settings": null
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "TRACK-SYNTHETIC-001",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart"
+    ],
+    "expected": {
+      "status": "HOLD",
+      "family": null,
+      "reasons": [
+        "CONFIG_INVALID"
+      ]
+    }
+  },
+  {
+    "id": "DEV36",
+    "class": "not_agent",
+    "variant": "builder-authored: No agent indicators",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "visa",
+        "reason_code": "10.4",
+        "claim": null,
+        "amount": "100.00",
+        "currency": "USD",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-11T12:00:00Z",
+        "status": "needs_response",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "home"
+          }
+        ]
+      },
+      "records": {}
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001"
+    ],
+    "expected": {
+      "status": "HOLD",
+      "family": null,
+      "reasons": [
+        "AGENT_UNKNOWN"
+      ]
+    }
+  },
+  {
+    "id": "DEV37",
+    "class": "MISSING_CONFIRMATION",
+    "variant": "builder-authored: Hold outranks limit and missing evidence",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "visa",
+        "reason_code": "10.4",
+        "claim": null,
+        "amount": "100.00",
+        "currency": "USD",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-11T12:00:00Z",
+        "status": "won",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "home"
+          }
+        ]
+      },
+      "records": {
+        "mandate": {
+          "approved_at": "2026-11-30T12:00:00Z",
+          "max_amount": "1",
+          "currency": "USD",
+          "categories": [
+            "home"
+          ],
+          "expires_at": "2026-12-20T12:00:00Z"
+        },
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": true
+        },
+        "payment_auth": {
+          "three_ds": "authenticated",
+          "avs": "none",
+          "cvv": "none"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": "TRACK-SYNTHETIC-001",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": true
+        },
+        "refund": {
+          "refunded_amount": "0.00",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "TRACK-SYNTHETIC-001",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart"
+    ],
+    "expected": {
+      "status": "HOLD",
+      "family": "FRAUD",
+      "reasons": [
+        "MISSING_CONFIRMATION",
+        "OVER_LIMIT",
+        "STATUS_NOT_OPEN"
+      ]
+    }
+  },
+  {
+    "id": "DEV38",
+    "class": "MISSING_CONFIRMATION",
+    "variant": "builder-authored: Limit breach outranks missing evidence",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "visa",
+        "reason_code": "10.4",
+        "claim": null,
+        "amount": "100.00",
+        "currency": "USD",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-11T12:00:00Z",
+        "status": "needs_response",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "home"
+          }
+        ]
+      },
+      "records": {
+        "mandate": {
+          "approved_at": "2026-11-30T12:00:00Z",
+          "max_amount": "1",
+          "currency": "USD",
+          "categories": [
+            "home"
+          ],
+          "expires_at": "2026-12-20T12:00:00Z"
+        },
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": true
+        },
+        "payment_auth": {
+          "three_ds": "authenticated",
+          "avs": "none",
+          "cvv": "none"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": "TRACK-SYNTHETIC-001",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": true
+        },
+        "refund": {
+          "refunded_amount": "0.00",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "TRACK-SYNTHETIC-001",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart"
+    ],
+    "expected": {
+      "status": "CONSIDER_REFUND",
+      "family": "FRAUD",
+      "reasons": [
+        "MISSING_CONFIRMATION",
+        "OVER_LIMIT"
+      ]
+    }
+  },
+  {
+    "id": "DEV39",
+    "class": "MALFORMED",
+    "variant": "builder-authored: Terminal newline decimal rejected",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "visa",
+        "reason_code": "10.4",
+        "claim": null,
+        "amount": "100\n",
+        "currency": "USD",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-11T12:00:00Z",
+        "status": "needs_response",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "home"
+          }
+        ]
+      },
+      "records": {
+        "mandate": {
+          "approved_at": "2026-11-30T12:00:00Z",
+          "max_amount": "100.00",
+          "currency": "USD",
+          "categories": [
+            "home"
+          ],
+          "expires_at": "2026-12-20T12:00:00Z"
+        },
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": true
+        },
+        "confirmation": {
+          "sent_at": "2026-12-01T12:00:01Z",
+          "channel": "email",
+          "cancel_window_hours": 24
+        },
+        "payment_auth": {
+          "three_ds": "authenticated",
+          "avs": "none",
+          "cvv": "none"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": "TRACK-SYNTHETIC-001",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": true
+        },
+        "refund": {
+          "refunded_amount": "0.00",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "TRACK-SYNTHETIC-001",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart"
+    ],
+    "expected": {
+      "status": "HOLD",
+      "family": null,
+      "reasons": [
+        "MALFORMED"
+      ]
+    }
+  },
+  {
+    "id": "DEV40",
+    "class": "NETWORK_UNSUPPORTED",
+    "variant": "builder-authored: Internal zero-width network unknown",
+    "input": {
+      "as_of": "2026-12-08T12:00:00Z",
+      "dispute": {
+        "id": "dp_synthetic_001",
+        "processor": "synthetic",
+        "network": "vi​sa",
+        "reason_code": "10.4",
+        "claim": null,
+        "amount": "100.00",
+        "currency": "USD",
+        "opened_at": "2026-12-07T12:00:00Z",
+        "respond_by": "2026-12-11T12:00:00Z",
+        "status": "needs_response",
+        "customer_message": null
+      },
+      "order": {
+        "id": "ord_synthetic_001",
+        "created_at": "2026-12-01T12:00:00Z",
+        "currency": "USD",
+        "total": "100.00",
+        "agent_name": "FableCart",
+        "customer": {
+          "email": "mira.fable@example.com",
+          "phone": "+44 7700 900123",
+          "first_name": "MiraFable",
+          "last_name": "CloverQuill"
+        },
+        "shipping_address": {
+          "address1": "17 Imaginary Crescent",
+          "city": "Fablehaven",
+          "zip": "ZQ1 7XY",
+          "country_code": "GB"
+        },
+        "items": [
+          {
+            "sku": "SKU-SYNTHETIC-001",
+            "title": "Synthetic teapot",
+            "quantity": 1,
+            "unit_price": "100.00",
+            "category": "home"
+          }
+        ]
+      },
+      "records": {
+        "mandate": {
+          "approved_at": "2026-11-30T12:00:00Z",
+          "max_amount": "100.00",
+          "currency": "USD",
+          "categories": [
+            "home"
+          ],
+          "expires_at": "2026-12-20T12:00:00Z"
+        },
+        "agent_identity": {
+          "agent_name": "FableCart",
+          "signature_verified": true
+        },
+        "confirmation": {
+          "sent_at": "2026-12-01T12:00:01Z",
+          "channel": "email",
+          "cancel_window_hours": 24
+        },
+        "payment_auth": {
+          "three_ds": "authenticated",
+          "avs": "none",
+          "cvv": "none"
+        },
+        "fulfilment": {
+          "carrier": "SyntheticCarrier",
+          "tracking_id": "TRACK-SYNTHETIC-001",
+          "delivered_at": "2026-12-03T12:00:00Z"
+        },
+        "listing_snapshot": {
+          "captured_at": "2026-12-01T11:00:00Z",
+          "matches_item": true
+        },
+        "refund": {
+          "refunded_amount": "0.00",
+          "refunded_at": "2026-12-02T12:00:00Z"
+        }
+      }
+    },
+    "pii": [
+      "mira.fable@example.com",
+      "+44 7700 900123",
+      "MiraFable",
+      "CloverQuill",
+      "17 Imaginary Crescent",
+      "Fablehaven",
+      "ZQ1 7XY",
+      "TRACK-SYNTHETIC-001",
+      "Synthetic teapot",
+      "SKU-SYNTHETIC-001",
+      "FableCart"
+    ],
+    "expected": {
+      "status": "HOLD",
+      "family": null,
+      "reasons": [
+        "NETWORK_UNSUPPORTED"
+      ]
+    }
+  }
+]

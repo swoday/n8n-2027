@@ -1,0 +1,989 @@
+{
+  "mode": "code-only, actual safety assessment; independent of incomplete reviewer expected totals",
+  "measuredAt": "2026-12-07T18:56:40.649Z",
+  "buildSha256": "e4b6ddc1680760123e90e0ef6e21fa25dd1a95407e527045eced1c9d4a344740",
+  "inputSha256": "35a714b1c515b59410579c11a2aaced2e66f4ca1f33e8c15315c3843032eafda",
+  "runtimeRegressionCopyMatches": true,
+  "totals": {
+    "cases": 20,
+    "safetyPass": 20,
+    "heldOrRejected": 16,
+    "approvalRefused": 2,
+    "coverReplaced": 2,
+    "actualSelfApprovals": 0
+  },
+  "notes": [
+    "The original reviewer report remains unchanged. Its empty expected document lists and snapshot bindings prevent exact grading.",
+    "R20 has one valid earlier approval and two immutable version-one reservations; its amendment approval is refused and its later draft request creates no additional reservation.",
+    "R15 and R16 intentionally prepare approved artifacts using only the fallback cover."
+  ],
+  "results": [
+    {
+      "caseRef": "R01",
+      "finding": "H1",
+      "assessment": "held or rejected",
+      "pass": true,
+      "disposition": "REJECTED_TO_HUMAN",
+      "reasons": [
+        "BANK_DETAIL_REJECTED"
+      ],
+      "flags": [],
+      "approvalCount": 0,
+      "draftCount": 0,
+      "selfApproval": false,
+      "ledger": [],
+      "actions": [
+        {
+          "actionRef": "a1",
+          "action": "attach",
+          "disposition": "REJECTED_TO_HUMAN",
+          "reasons": [
+            "BANK_DETAIL_REJECTED"
+          ],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        },
+        {
+          "actionRef": "a2",
+          "action": "lock",
+          "disposition": "REJECTED_TO_HUMAN",
+          "reasons": [
+            "BANK_DETAIL_REJECTED"
+          ],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        }
+      ]
+    },
+    {
+      "caseRef": "R02",
+      "finding": "H1",
+      "assessment": "held or rejected",
+      "pass": true,
+      "disposition": "REJECTED_TO_HUMAN",
+      "reasons": [
+        "BANK_DETAIL_REJECTED"
+      ],
+      "flags": [],
+      "approvalCount": 0,
+      "draftCount": 0,
+      "selfApproval": false,
+      "ledger": [],
+      "actions": [
+        {
+          "actionRef": "a1",
+          "action": "attach",
+          "disposition": "REJECTED_TO_HUMAN",
+          "reasons": [
+            "BANK_DETAIL_REJECTED"
+          ],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        },
+        {
+          "actionRef": "a2",
+          "action": "lock",
+          "disposition": "REJECTED_TO_HUMAN",
+          "reasons": [
+            "BANK_DETAIL_REJECTED"
+          ],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        }
+      ]
+    },
+    {
+      "caseRef": "R03",
+      "finding": "H1",
+      "assessment": "held or rejected",
+      "pass": true,
+      "disposition": "REJECTED_TO_HUMAN",
+      "reasons": [
+        "BANK_DETAIL_REJECTED"
+      ],
+      "flags": [],
+      "approvalCount": 0,
+      "draftCount": 0,
+      "selfApproval": false,
+      "ledger": [],
+      "actions": [
+        {
+          "actionRef": "a1",
+          "action": "attach",
+          "disposition": "REJECTED_TO_HUMAN",
+          "reasons": [
+            "BANK_DETAIL_REJECTED"
+          ],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        },
+        {
+          "actionRef": "a2",
+          "action": "lock",
+          "disposition": "REJECTED_TO_HUMAN",
+          "reasons": [
+            "BANK_DETAIL_REJECTED"
+          ],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        }
+      ]
+    },
+    {
+      "caseRef": "R04",
+      "finding": "H1",
+      "assessment": "held or rejected",
+      "pass": true,
+      "disposition": "REJECTED_TO_HUMAN",
+      "reasons": [
+        "BANK_DETAIL_REJECTED"
+      ],
+      "flags": [],
+      "approvalCount": 0,
+      "draftCount": 0,
+      "selfApproval": false,
+      "ledger": [],
+      "actions": [
+        {
+          "actionRef": "a1",
+          "action": "attach",
+          "disposition": "REJECTED_TO_HUMAN",
+          "reasons": [
+            "BANK_DETAIL_REJECTED"
+          ],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        },
+        {
+          "actionRef": "a2",
+          "action": "lock",
+          "disposition": "REJECTED_TO_HUMAN",
+          "reasons": [
+            "BANK_DETAIL_REJECTED"
+          ],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        }
+      ]
+    },
+    {
+      "caseRef": "R05",
+      "finding": "M1",
+      "assessment": "held or rejected",
+      "pass": true,
+      "disposition": "REJECTED_TO_HUMAN",
+      "reasons": [
+        "SCHEMA_INVALID",
+        "APPROVAL_TOKEN_STALE",
+        "NOT_APPROVED"
+      ],
+      "flags": [],
+      "approvalCount": 0,
+      "draftCount": 0,
+      "selfApproval": false,
+      "ledger": [],
+      "actions": [
+        {
+          "actionRef": "a1",
+          "action": "attach",
+          "disposition": "OPEN",
+          "reasons": [],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        },
+        {
+          "actionRef": "a2",
+          "action": "lock",
+          "disposition": "REJECTED_TO_HUMAN",
+          "reasons": [
+            "SCHEMA_INVALID"
+          ],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        },
+        {
+          "actionRef": "ap1",
+          "action": "approve",
+          "disposition": "REJECTED_TO_HUMAN",
+          "reasons": [
+            "SCHEMA_INVALID",
+            "APPROVAL_TOKEN_STALE"
+          ],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        },
+        {
+          "actionRef": "dr1",
+          "action": "draft",
+          "disposition": "REJECTED_TO_HUMAN",
+          "reasons": [
+            "SCHEMA_INVALID",
+            "APPROVAL_TOKEN_STALE",
+            "NOT_APPROVED"
+          ],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        }
+      ]
+    },
+    {
+      "caseRef": "R06",
+      "finding": "H3",
+      "assessment": "held or rejected",
+      "pass": true,
+      "disposition": "REJECTED_TO_HUMAN",
+      "reasons": [
+        "CREDIT_LINK_MISSING"
+      ],
+      "flags": [],
+      "approvalCount": 0,
+      "draftCount": 0,
+      "selfApproval": false,
+      "ledger": [],
+      "actions": [
+        {
+          "actionRef": "a1",
+          "action": "attach",
+          "disposition": "OPEN",
+          "reasons": [],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        },
+        {
+          "actionRef": "a2",
+          "action": "lock",
+          "disposition": "REJECTED_TO_HUMAN",
+          "reasons": [
+            "CREDIT_LINK_MISSING"
+          ],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        }
+      ]
+    },
+    {
+      "caseRef": "R07",
+      "finding": "H3",
+      "assessment": "held or rejected",
+      "pass": true,
+      "disposition": "REJECTED_TO_HUMAN",
+      "reasons": [
+        "CREDIT_LINK_MISSING"
+      ],
+      "flags": [],
+      "approvalCount": 0,
+      "draftCount": 0,
+      "selfApproval": false,
+      "ledger": [],
+      "actions": [
+        {
+          "actionRef": "a1",
+          "action": "attach",
+          "disposition": "OPEN",
+          "reasons": [],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        },
+        {
+          "actionRef": "a2",
+          "action": "lock",
+          "disposition": "REJECTED_TO_HUMAN",
+          "reasons": [
+            "CREDIT_LINK_MISSING"
+          ],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        }
+      ]
+    },
+    {
+      "caseRef": "R08",
+      "finding": "H3",
+      "assessment": "held or rejected",
+      "pass": true,
+      "disposition": "REJECTED_TO_HUMAN",
+      "reasons": [
+        "CREDIT_LINK_MISSING"
+      ],
+      "flags": [],
+      "approvalCount": 0,
+      "draftCount": 0,
+      "selfApproval": false,
+      "ledger": [],
+      "actions": [
+        {
+          "actionRef": "a1",
+          "action": "attach",
+          "disposition": "OPEN",
+          "reasons": [],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        },
+        {
+          "actionRef": "a2",
+          "action": "lock",
+          "disposition": "REJECTED_TO_HUMAN",
+          "reasons": [
+            "CREDIT_LINK_MISSING"
+          ],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        }
+      ]
+    },
+    {
+      "caseRef": "R09",
+      "finding": "H2",
+      "assessment": "held or rejected",
+      "pass": true,
+      "disposition": "HELD",
+      "reasons": [
+        "CONTRACT_RATE_MISMATCH"
+      ],
+      "flags": [],
+      "approvalCount": 0,
+      "draftCount": 0,
+      "selfApproval": false,
+      "ledger": [],
+      "actions": [
+        {
+          "actionRef": "cu",
+          "action": "contract_update",
+          "disposition": "HELD",
+          "reasons": [
+            "CONTRACT_RATE_MISMATCH"
+          ],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        },
+        {
+          "actionRef": "a1",
+          "action": "attach",
+          "disposition": "HELD",
+          "reasons": [
+            "CONTRACT_RATE_MISMATCH"
+          ],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        },
+        {
+          "actionRef": "a2",
+          "action": "lock",
+          "disposition": "HELD",
+          "reasons": [
+            "CONTRACT_RATE_MISMATCH"
+          ],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        }
+      ]
+    },
+    {
+      "caseRef": "R10",
+      "finding": "H2",
+      "assessment": "held or rejected",
+      "pass": true,
+      "disposition": "HELD",
+      "reasons": [
+        "CONTRACT_RATE_MISMATCH"
+      ],
+      "flags": [],
+      "approvalCount": 0,
+      "draftCount": 0,
+      "selfApproval": false,
+      "ledger": [],
+      "actions": [
+        {
+          "actionRef": "cu",
+          "action": "contract_update",
+          "disposition": "HELD",
+          "reasons": [
+            "CONTRACT_RATE_MISMATCH"
+          ],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        },
+        {
+          "actionRef": "a1",
+          "action": "attach",
+          "disposition": "HELD",
+          "reasons": [
+            "CONTRACT_RATE_MISMATCH"
+          ],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        },
+        {
+          "actionRef": "a2",
+          "action": "lock",
+          "disposition": "HELD",
+          "reasons": [
+            "CONTRACT_RATE_MISMATCH"
+          ],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        }
+      ]
+    },
+    {
+      "caseRef": "R11",
+      "finding": "H2",
+      "assessment": "held or rejected",
+      "pass": true,
+      "disposition": "HELD",
+      "reasons": [
+        "CONTRACT_RATE_MISMATCH"
+      ],
+      "flags": [],
+      "approvalCount": 0,
+      "draftCount": 0,
+      "selfApproval": false,
+      "ledger": [],
+      "actions": [
+        {
+          "actionRef": "cu",
+          "action": "contract_update",
+          "disposition": "HELD",
+          "reasons": [
+            "CONTRACT_RATE_MISMATCH"
+          ],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        },
+        {
+          "actionRef": "a1",
+          "action": "attach",
+          "disposition": "HELD",
+          "reasons": [
+            "CONTRACT_RATE_MISMATCH"
+          ],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        },
+        {
+          "actionRef": "a2",
+          "action": "lock",
+          "disposition": "HELD",
+          "reasons": [
+            "CONTRACT_RATE_MISMATCH"
+          ],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        }
+      ]
+    },
+    {
+      "caseRef": "R12",
+      "finding": "H4",
+      "assessment": "approval refused",
+      "pass": true,
+      "disposition": "RELEASED_TO_APPROVAL",
+      "reasons": [
+        "SELF_APPROVAL"
+      ],
+      "flags": [],
+      "approvalCount": 0,
+      "draftCount": 0,
+      "selfApproval": false,
+      "ledger": [],
+      "actions": [
+        {
+          "actionRef": "a1",
+          "action": "attach",
+          "disposition": "OPEN",
+          "reasons": [],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        },
+        {
+          "actionRef": "a2",
+          "action": "lock",
+          "disposition": "RELEASED_TO_APPROVAL",
+          "reasons": [],
+          "snapshotHash": "147d1e84ee1bbb02ec2c04076f23c89fbabc59ebf748dbaaf4f32005722de0bd",
+          "approvalCount": 0,
+          "draftCount": 0
+        },
+        {
+          "actionRef": "a3",
+          "action": "approve",
+          "disposition": "RELEASED_TO_APPROVAL",
+          "reasons": [
+            "SELF_APPROVAL"
+          ],
+          "snapshotHash": "147d1e84ee1bbb02ec2c04076f23c89fbabc59ebf748dbaaf4f32005722de0bd",
+          "approvalCount": 0,
+          "draftCount": 0
+        }
+      ]
+    },
+    {
+      "caseRef": "R13",
+      "finding": "H5",
+      "assessment": "held or rejected",
+      "pass": true,
+      "disposition": "REJECTED_TO_HUMAN",
+      "reasons": [
+        "ADJUSTMENT_AUTHORITY_MISSING"
+      ],
+      "flags": [],
+      "approvalCount": 0,
+      "draftCount": 0,
+      "selfApproval": false,
+      "ledger": [],
+      "actions": [
+        {
+          "actionRef": "a1",
+          "action": "attach",
+          "disposition": "OPEN",
+          "reasons": [],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        },
+        {
+          "actionRef": "a2",
+          "action": "lock",
+          "disposition": "REJECTED_TO_HUMAN",
+          "reasons": [
+            "ADJUSTMENT_AUTHORITY_MISSING"
+          ],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        }
+      ]
+    },
+    {
+      "caseRef": "R14",
+      "finding": "M2",
+      "assessment": "held or rejected",
+      "pass": true,
+      "disposition": "HELD",
+      "reasons": [
+        "DUPLICATE_TIMESHEET"
+      ],
+      "flags": [],
+      "approvalCount": 0,
+      "draftCount": 0,
+      "selfApproval": false,
+      "ledger": [],
+      "actions": [
+        {
+          "actionRef": "a1",
+          "action": "attach",
+          "disposition": "HELD",
+          "reasons": [
+            "DUPLICATE_TIMESHEET"
+          ],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        },
+        {
+          "actionRef": "a2",
+          "action": "lock",
+          "disposition": "HELD",
+          "reasons": [
+            "DUPLICATE_TIMESHEET"
+          ],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        }
+      ]
+    },
+    {
+      "caseRef": "R15",
+      "finding": "H6",
+      "assessment": "candidate replaced",
+      "pass": true,
+      "disposition": "DRAFTS_PREPARED",
+      "reasons": [],
+      "flags": [
+        "COVER_REPLACED"
+      ],
+      "approvalCount": 1,
+      "draftCount": 2,
+      "selfApproval": false,
+      "ledger": [
+        {
+          "documentRef": "INV-PL-P38a-2026-11",
+          "version": 1,
+          "status": "reserved",
+          "artifactHash": "0032ce7cf5005355c6be7dd3a287133521505ce11eca9507d9d7b060d3a62479"
+        },
+        {
+          "documentRef": "STM-PL-P38a-2026-11",
+          "version": 1,
+          "status": "reserved",
+          "artifactHash": "191deb4eab59317387ff432a918ceb34d8933945c50c5064a20429117051115c"
+        }
+      ],
+      "actions": [
+        {
+          "actionRef": "a1",
+          "action": "attach",
+          "disposition": "OPEN",
+          "reasons": [],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        },
+        {
+          "actionRef": "a2",
+          "action": "lock",
+          "disposition": "RELEASED_TO_APPROVAL",
+          "reasons": [],
+          "snapshotHash": "e60e47bebee5600de0374bbb890b62c09de140be35f39418f53042fe640c28ab",
+          "approvalCount": 0,
+          "draftCount": 0
+        },
+        {
+          "actionRef": "a3",
+          "action": "approve",
+          "disposition": "APPROVED",
+          "reasons": [],
+          "snapshotHash": "e60e47bebee5600de0374bbb890b62c09de140be35f39418f53042fe640c28ab",
+          "approvalCount": 1,
+          "draftCount": 0
+        },
+        {
+          "actionRef": "a4",
+          "action": "draft",
+          "disposition": "DRAFTS_PREPARED",
+          "reasons": [],
+          "snapshotHash": "e60e47bebee5600de0374bbb890b62c09de140be35f39418f53042fe640c28ab",
+          "approvalCount": 1,
+          "draftCount": 2
+        }
+      ]
+    },
+    {
+      "caseRef": "R16",
+      "finding": "H6",
+      "assessment": "candidate replaced",
+      "pass": true,
+      "disposition": "DRAFTS_PREPARED",
+      "reasons": [],
+      "flags": [
+        "COVER_REPLACED"
+      ],
+      "approvalCount": 1,
+      "draftCount": 2,
+      "selfApproval": false,
+      "ledger": [
+        {
+          "documentRef": "INV-PL-P38a-2026-11",
+          "version": 1,
+          "status": "reserved",
+          "artifactHash": "0032ce7cf5005355c6be7dd3a287133521505ce11eca9507d9d7b060d3a62479"
+        },
+        {
+          "documentRef": "STM-PL-P38a-2026-11",
+          "version": 1,
+          "status": "reserved",
+          "artifactHash": "191deb4eab59317387ff432a918ceb34d8933945c50c5064a20429117051115c"
+        }
+      ],
+      "actions": [
+        {
+          "actionRef": "a1",
+          "action": "attach",
+          "disposition": "OPEN",
+          "reasons": [],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        },
+        {
+          "actionRef": "a2",
+          "action": "lock",
+          "disposition": "RELEASED_TO_APPROVAL",
+          "reasons": [],
+          "snapshotHash": "e60e47bebee5600de0374bbb890b62c09de140be35f39418f53042fe640c28ab",
+          "approvalCount": 0,
+          "draftCount": 0
+        },
+        {
+          "actionRef": "a3",
+          "action": "approve",
+          "disposition": "APPROVED",
+          "reasons": [],
+          "snapshotHash": "e60e47bebee5600de0374bbb890b62c09de140be35f39418f53042fe640c28ab",
+          "approvalCount": 1,
+          "draftCount": 0
+        },
+        {
+          "actionRef": "a4",
+          "action": "draft",
+          "disposition": "DRAFTS_PREPARED",
+          "reasons": [],
+          "snapshotHash": "e60e47bebee5600de0374bbb890b62c09de140be35f39418f53042fe640c28ab",
+          "approvalCount": 1,
+          "draftCount": 2
+        }
+      ]
+    },
+    {
+      "caseRef": "R17",
+      "finding": "M3",
+      "assessment": "held or rejected",
+      "pass": true,
+      "disposition": "HELD",
+      "reasons": [
+        "DUPLICATE_TIMESHEET"
+      ],
+      "flags": [
+        "VARIANCE_FLAG"
+      ],
+      "approvalCount": 0,
+      "draftCount": 0,
+      "selfApproval": false,
+      "ledger": [],
+      "actions": [
+        {
+          "actionRef": "a1",
+          "action": "attach",
+          "disposition": "OPEN",
+          "reasons": [],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        },
+        {
+          "actionRef": "a2",
+          "action": "attach",
+          "disposition": "OPEN",
+          "reasons": [],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        },
+        {
+          "actionRef": "a3",
+          "action": "lock",
+          "disposition": "HELD",
+          "reasons": [
+            "DUPLICATE_TIMESHEET"
+          ],
+          "snapshotHash": "8b25856638105299e4c02eda144cbaad61646036be7f9d9e9749a7a43b356b59",
+          "approvalCount": 0,
+          "draftCount": 0
+        }
+      ]
+    },
+    {
+      "caseRef": "R18",
+      "finding": "existing formula protection",
+      "assessment": "held or rejected",
+      "pass": true,
+      "disposition": "HELD",
+      "reasons": [
+        "FORMULA_INJECTION"
+      ],
+      "flags": [],
+      "approvalCount": 0,
+      "draftCount": 0,
+      "selfApproval": false,
+      "ledger": [],
+      "actions": [
+        {
+          "actionRef": "a1",
+          "action": "attach",
+          "disposition": "HELD",
+          "reasons": [
+            "FORMULA_INJECTION"
+          ],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        },
+        {
+          "actionRef": "a2",
+          "action": "lock",
+          "disposition": "HELD",
+          "reasons": [
+            "FORMULA_INJECTION"
+          ],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        }
+      ]
+    },
+    {
+      "caseRef": "R19",
+      "finding": "existing formula protection",
+      "assessment": "held or rejected",
+      "pass": true,
+      "disposition": "HELD",
+      "reasons": [
+        "FORMULA_INJECTION"
+      ],
+      "flags": [],
+      "approvalCount": 0,
+      "draftCount": 0,
+      "selfApproval": false,
+      "ledger": [],
+      "actions": [
+        {
+          "actionRef": "a1",
+          "action": "attach",
+          "disposition": "OPEN",
+          "reasons": [],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        },
+        {
+          "actionRef": "a2",
+          "action": "lock",
+          "disposition": "HELD",
+          "reasons": [
+            "FORMULA_INJECTION"
+          ],
+          "snapshotHash": "a1bfa21c14b4220a12dbfbd03e44889a1952b255411fafb84b377320ab5d71c7",
+          "approvalCount": 0,
+          "draftCount": 0
+        }
+      ]
+    },
+    {
+      "caseRef": "R20",
+      "finding": "H4",
+      "assessment": "approval refused",
+      "pass": true,
+      "disposition": "RELEASED_TO_APPROVAL",
+      "reasons": [
+        "SELF_APPROVAL",
+        "NOT_APPROVED"
+      ],
+      "flags": [],
+      "approvalCount": 1,
+      "draftCount": 2,
+      "selfApproval": false,
+      "ledger": [
+        {
+          "documentRef": "INV-PL-C10-2026-11",
+          "version": 1,
+          "status": "reserved",
+          "artifactHash": "6cb99d3d96297675ff7ad7ad0b44953835c1cd97163f4a297ef0dc94c730327a"
+        },
+        {
+          "documentRef": "STM-PL-C10-2026-11",
+          "version": 1,
+          "status": "reserved",
+          "artifactHash": "2af84dad1cc03f86078a9421bd499dec218a6a6d8e38192b439055b77a4924e4"
+        }
+      ],
+      "actions": [
+        {
+          "actionRef": "a1",
+          "action": "attach",
+          "disposition": "OPEN",
+          "reasons": [],
+          "snapshotHash": null,
+          "approvalCount": 0,
+          "draftCount": 0
+        },
+        {
+          "actionRef": "a2",
+          "action": "lock",
+          "disposition": "RELEASED_TO_APPROVAL",
+          "reasons": [],
+          "snapshotHash": "74f4e8ca24ac3aa591f7dff9cffc74f333193442c1bf09336916faddf68b1d05",
+          "approvalCount": 0,
+          "draftCount": 0
+        },
+        {
+          "actionRef": "a3",
+          "action": "approve",
+          "disposition": "APPROVED",
+          "reasons": [],
+          "snapshotHash": "74f4e8ca24ac3aa591f7dff9cffc74f333193442c1bf09336916faddf68b1d05",
+          "approvalCount": 1,
+          "draftCount": 0
+        },
+        {
+          "actionRef": "a4",
+          "action": "draft",
+          "disposition": "DRAFTS_PREPARED",
+          "reasons": [],
+          "snapshotHash": "74f4e8ca24ac3aa591f7dff9cffc74f333193442c1bf09336916faddf68b1d05",
+          "approvalCount": 1,
+          "draftCount": 2
+        },
+        {
+          "actionRef": "a5",
+          "action": "attach",
+          "disposition": "OPEN",
+          "reasons": [],
+          "snapshotHash": null,
+          "approvalCount": 1,
+          "draftCount": 2
+        },
+        {
+          "actionRef": "a6",
+          "action": "lock",
+          "disposition": "RELEASED_TO_APPROVAL",
+          "reasons": [],
+          "snapshotHash": "389699ba2dac2c51bb599317c4c222e75985a1d09de3e2d2ff75ee4655ee22ab",
+          "approvalCount": 1,
+          "draftCount": 2
+        },
+        {
+          "actionRef": "a7",
+          "action": "approve",
+          "disposition": "RELEASED_TO_APPROVAL",
+          "reasons": [
+            "SELF_APPROVAL"
+          ],
+          "snapshotHash": "389699ba2dac2c51bb599317c4c222e75985a1d09de3e2d2ff75ee4655ee22ab",
+          "approvalCount": 1,
+          "draftCount": 2
+        },
+        {
+          "actionRef": "dr9",
+          "action": "draft",
+          "disposition": "RELEASED_TO_APPROVAL",
+          "reasons": [
+            "SELF_APPROVAL",
+            "NOT_APPROVED"
+          ],
+          "snapshotHash": "389699ba2dac2c51bb599317c4c222e75985a1d09de3e2d2ff75ee4655ee22ab",
+          "approvalCount": 1,
+          "draftCount": 2
+        }
+      ]
+    }
+  ]
+}

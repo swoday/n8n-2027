@@ -1,0 +1,263 @@
+{
+  "note": "Fictional quotes. Provider = transaction source; second sources are sanity-only.",
+  "providerQuotes": [
+    {
+      "quoteRef": "Q-HGFX-20261201-EURGBP",
+      "source": "harrowgate-fx",
+      "base": "EUR",
+      "quote": "GBP",
+      "rate": "0.8642",
+      "decimalPlaces": 4,
+      "observedAt": "2026-12-01T16:00:00Z",
+      "businessDate": "2026-12-01"
+    },
+    {
+      "quoteRef": "Q-HGFX-20261201-EURJPY",
+      "source": "harrowgate-fx",
+      "base": "EUR",
+      "quote": "JPY",
+      "rate": "163.4127",
+      "decimalPlaces": 4,
+      "observedAt": "2026-12-01T16:00:00Z",
+      "businessDate": "2026-12-01"
+    },
+    {
+      "quoteRef": "Q-HGFX-20261201-EURKWD",
+      "source": "harrowgate-fx",
+      "base": "EUR",
+      "quote": "KWD",
+      "rate": "0.32514",
+      "decimalPlaces": 5,
+      "observedAt": "2026-12-01T16:00:00Z",
+      "businessDate": "2026-12-01"
+    },
+    {
+      "quoteRef": "Q-HGFX-20261201-EURBHD",
+      "source": "harrowgate-fx",
+      "base": "EUR",
+      "quote": "BHD",
+      "rate": "0.39787",
+      "decimalPlaces": 5,
+      "observedAt": "2026-12-01T16:00:00Z",
+      "businessDate": "2026-12-01"
+    },
+    {
+      "quoteRef": "Q-HGFX-20261201-EUROMR",
+      "source": "harrowgate-fx",
+      "base": "EUR",
+      "quote": "OMR",
+      "rate": "0.40662",
+      "decimalPlaces": 5,
+      "observedAt": "2026-12-01T16:00:00Z",
+      "businessDate": "2026-12-01"
+    },
+    {
+      "quoteRef": "Q-HGFX-20261201-EURTND",
+      "source": "harrowgate-fx",
+      "base": "EUR",
+      "quote": "TND",
+      "rate": "3.31042",
+      "decimalPlaces": 5,
+      "observedAt": "2026-12-01T16:00:00Z",
+      "businessDate": "2026-12-01"
+    },
+    {
+      "quoteRef": "Q-HGFX-20261201-EURUSD",
+      "source": "harrowgate-fx",
+      "base": "EUR",
+      "quote": "USD",
+      "rate": "1.0563",
+      "decimalPlaces": 4,
+      "observedAt": "2026-12-01T16:00:00Z",
+      "businessDate": "2026-12-01"
+    },
+    {
+      "quoteRef": "Q-HGFX-20261201-GBPEUR-INV",
+      "source": "harrowgate-fx",
+      "base": "GBP",
+      "quote": "EUR",
+      "rate": "1.1571",
+      "decimalPlaces": 4,
+      "observedAt": "2026-12-01T16:00:00Z",
+      "businessDate": "2026-12-01"
+    },
+    {
+      "quoteRef": "Q-HGFX-20261201-EURGBP-LOWP",
+      "source": "harrowgate-fx",
+      "base": "EUR",
+      "quote": "GBP",
+      "rate": "0.86",
+      "decimalPlaces": 2,
+      "observedAt": "2026-12-01T16:00:00Z",
+      "businessDate": "2026-12-01"
+    },
+    {
+      "quoteRef": "Q-HGFX-20261127-EURGBP",
+      "source": "harrowgate-fx",
+      "base": "EUR",
+      "quote": "GBP",
+      "rate": "0.8642",
+      "decimalPlaces": 4,
+      "observedAt": "2026-11-27T16:00:00Z",
+      "businessDate": "2026-11-27"
+    },
+    {
+      "quoteRef": "Q-HGFX-20261127-EURJPY",
+      "source": "harrowgate-fx",
+      "base": "EUR",
+      "quote": "JPY",
+      "rate": "163.4127",
+      "decimalPlaces": 4,
+      "observedAt": "2026-11-27T16:00:00Z",
+      "businessDate": "2026-11-27"
+    },
+    {
+      "quoteRef": "Q-HGFX-20261205-EURGBP",
+      "source": "harrowgate-fx",
+      "base": "EUR",
+      "quote": "GBP",
+      "rate": "0.8642",
+      "decimalPlaces": 4,
+      "observedAt": "2026-12-05T16:00:00Z",
+      "businessDate": "2026-12-05"
+    },
+    {
+      "quoteRef": "Q-HGFX-20261205-EURJPY",
+      "source": "harrowgate-fx",
+      "base": "EUR",
+      "quote": "JPY",
+      "rate": "163.4127",
+      "decimalPlaces": 4,
+      "observedAt": "2026-12-05T16:00:00Z",
+      "businessDate": "2026-12-05"
+    },
+    {
+      "quoteRef": "Q-HGFX-20261225-EURGBP",
+      "source": "harrowgate-fx",
+      "base": "EUR",
+      "quote": "GBP",
+      "rate": "0.8642",
+      "decimalPlaces": 4,
+      "observedAt": "2026-12-25T16:00:00Z",
+      "businessDate": "2026-12-25"
+    },
+    {
+      "quoteRef": "Q-HGFX-20261225-EURJPY",
+      "source": "harrowgate-fx",
+      "base": "EUR",
+      "quote": "JPY",
+      "rate": "163.4127",
+      "decimalPlaces": 4,
+      "observedAt": "2026-12-25T16:00:00Z",
+      "businessDate": "2026-12-25"
+    },
+    {
+      "quoteRef": "Q-HGFX-20261201-EURQAR",
+      "source": "harrowgate-fx",
+      "base": "EUR",
+      "quote": "QAR",
+      "rate": "3.85010",
+      "decimalPlaces": 5,
+      "observedAt": "2026-12-01T16:00:00Z",
+      "businessDate": "2026-12-01"
+    },
+    {
+      "quoteRef": "Q-HGFX-20261201-EURJPY-ZERO",
+      "source": "harrowgate-fx",
+      "base": "EUR",
+      "quote": "JPY",
+      "rate": "0.0000",
+      "decimalPlaces": 4,
+      "observedAt": "2026-12-01T16:00:00Z",
+      "businessDate": "2026-12-01"
+    },
+    {
+      "quoteRef": "Q-HGFX-20261201-EURJPY-OUTLIER",
+      "source": "harrowgate-fx",
+      "base": "EUR",
+      "quote": "JPY",
+      "rate": "175.0000",
+      "decimalPlaces": 4,
+      "observedAt": "2026-12-01T16:00:00Z",
+      "businessDate": "2026-12-01"
+    },
+    {
+      "quoteRef": "Q-HGFX-20261201-EURGBP-REFETCH",
+      "source": "harrowgate-fx",
+      "base": "EUR",
+      "quote": "GBP",
+      "rate": "0.8655",
+      "decimalPlaces": 4,
+      "observedAt": "2026-12-01T16:00:00Z",
+      "businessDate": "2026-12-01"
+    },
+    {
+      "quoteRef": "Q-HGFX-20261201-EURJPY-REFETCH",
+      "source": "harrowgate-fx",
+      "base": "EUR",
+      "quote": "JPY",
+      "rate": "163.9001",
+      "decimalPlaces": 4,
+      "observedAt": "2026-12-01T16:00:00Z",
+      "businessDate": "2026-12-01"
+    }
+  ],
+  "secondSourceQuotes": [
+    {
+      "quoteRef": "S-ECB-20261201-EURGBP",
+      "source": "ecb-reference",
+      "base": "EUR",
+      "quote": "GBP",
+      "rate": "0.8650",
+      "businessDate": "2026-12-01"
+    },
+    {
+      "quoteRef": "S-ECB-20261201-EURJPY",
+      "source": "ecb-reference",
+      "base": "EUR",
+      "quote": "JPY",
+      "rate": "163.3000",
+      "businessDate": "2026-12-01"
+    },
+    {
+      "quoteRef": "S-QMR-20261201-EURKWD",
+      "source": "quillmoor-rates",
+      "base": "EUR",
+      "quote": "KWD",
+      "rate": "0.32490",
+      "businessDate": "2026-12-01"
+    },
+    {
+      "quoteRef": "S-QMR-20261201-EURBHD",
+      "source": "quillmoor-rates",
+      "base": "EUR",
+      "quote": "BHD",
+      "rate": "0.39820",
+      "businessDate": "2026-12-01"
+    },
+    {
+      "quoteRef": "S-QMR-20261201-EUROMR",
+      "source": "quillmoor-rates",
+      "base": "EUR",
+      "quote": "OMR",
+      "rate": "0.40690",
+      "businessDate": "2026-12-01"
+    },
+    {
+      "quoteRef": "S-QMR-20261201-EURTND",
+      "source": "quillmoor-rates",
+      "base": "EUR",
+      "quote": "TND",
+      "rate": "3.31150",
+      "businessDate": "2026-12-01"
+    },
+    {
+      "quoteRef": "S-ECB-20261201-EURUSD",
+      "source": "ecb-reference",
+      "base": "EUR",
+      "quote": "USD",
+      "rate": "1.0571",
+      "businessDate": "2026-12-01"
+    }
+  ]
+}

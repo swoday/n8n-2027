@@ -1,0 +1,90 @@
+{
+  "contractor_statement": {
+    "fields": [
+      "type",
+      "ref",
+      "version",
+      "currency",
+      "periodRef",
+      "placementRef",
+      "contractorRef",
+      "lineMinorStrings",
+      "totalMinorString",
+      "descriptions",
+      "cover",
+      "last4"
+    ],
+    "lineFields": []
+  },
+  "client_invoice": {
+    "fields": [
+      "type",
+      "ref",
+      "version",
+      "currency",
+      "periodRef",
+      "placementRef",
+      "clientRef",
+      "lineMinorStrings",
+      "totalMinorString",
+      "descriptions",
+      "cover"
+    ],
+    "lineFields": []
+  },
+  "client_credit_note": {
+    "fields": [
+      "type",
+      "ref",
+      "version",
+      "currency",
+      "periodRef",
+      "placementRef",
+      "clientRef",
+      "lineMinorStrings",
+      "totalMinorString",
+      "descriptions",
+      "cover"
+    ],
+    "lineFields": []
+  },
+  "slack_card": {
+    "fields": [
+      "client",
+      "amount",
+      "currency",
+      "dueDate"
+    ],
+    "lineFields": []
+  },
+  "draft": {
+    "fields": [
+      "documentRef",
+      "version",
+      "artifactHash",
+      "cover"
+    ],
+    "lineFields": []
+  },
+  "model_prompt": {
+    "fields": [
+      "instruction"
+    ],
+    "lineFields": []
+  },
+  "error": {
+    "fields": [
+      "code",
+      "refHash"
+    ],
+    "lineFields": []
+  },
+  "audit_log": {
+    "fields": [
+      "code",
+      "refs",
+      "hashes"
+    ],
+    "lineFields": []
+  }
+}

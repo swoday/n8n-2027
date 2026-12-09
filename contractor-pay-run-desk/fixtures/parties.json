@@ -1,0 +1,630 @@
+{
+  "note": "Fictional parties only.",
+  "contractors": [
+    {
+      "contractorRef": "CT-P01",
+      "displayName": "Fictional Contractor Amber Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p01@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P02",
+      "displayName": "Fictional Contractor Birch Sample",
+      "countryCode": "KW",
+      "regionCode": null,
+      "email": "ct-p02@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P03",
+      "displayName": "Fictional Contractor Cobalt Sample",
+      "countryCode": "BH",
+      "regionCode": null,
+      "email": "ct-p03@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P04",
+      "displayName": "Fictional Contractor Dune Sample",
+      "countryCode": "OM",
+      "regionCode": null,
+      "email": "ct-p04@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P05",
+      "displayName": "Fictional Contractor Ember Sample",
+      "countryCode": "TN",
+      "regionCode": null,
+      "email": "ct-p05@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P06",
+      "displayName": "Fictional Contractor Fern Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p06@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P07",
+      "displayName": "Fictional Contractor Garnet Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p07@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P08",
+      "displayName": "Fictional Contractor Heath Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p08@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P09",
+      "displayName": "Fictional Contractor Indigo Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p09@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P10a",
+      "displayName": "Fictional Contractor Juniper Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p10a@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P10b",
+      "displayName": "Fictional Contractor Kestrel Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p10b@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P11a",
+      "displayName": "Fictional Contractor Linen Sample",
+      "countryCode": "KW",
+      "regionCode": null,
+      "email": "ct-p11a@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P11b",
+      "displayName": "Fictional Contractor Moss Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p11b@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P11c",
+      "displayName": "Fictional Contractor Nimbus Sample",
+      "countryCode": "QA",
+      "regionCode": null,
+      "email": "ct-p11c@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P12a",
+      "displayName": "Fictional Contractor Opal Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p12a@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P12b",
+      "displayName": "Fictional Contractor Pebble Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p12b@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P13",
+      "displayName": "Fictional Contractor Quartz Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p13@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P14",
+      "displayName": "Fictional Contractor Russet Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p14@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P15",
+      "displayName": "Fictional Contractor Sorrel Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p15@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P16",
+      "displayName": "Fictional Contractor Thistle Sample",
+      "countryCode": "PH",
+      "regionCode": null,
+      "email": "ct-p16@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P17",
+      "displayName": "Fictional Contractor Umber Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p17@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P18a",
+      "displayName": "Fictional Contractor Vellum Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p18a@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P18b",
+      "displayName": "Fictional Contractor Willow Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p18b@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P19",
+      "displayName": "Fictional Contractor Yarrow Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p19@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P20",
+      "displayName": "Fictional Contractor Zephyr Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p20@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P21",
+      "displayName": "Fictional Contractor Amber Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p21@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P22",
+      "displayName": "Fictional Contractor Birch Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p22@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P23",
+      "displayName": "Fictional Contractor Cobalt Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p23@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P24",
+      "displayName": "Fictional Contractor Dune Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p24@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P25",
+      "displayName": "Fictional Contractor Ember Sample",
+      "countryCode": "IE",
+      "regionCode": null,
+      "email": "ct-p25@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P26X",
+      "displayName": "Fictional Contractor Rowan Duplicate-Name Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p26x@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P26Y",
+      "displayName": "Fictional Contractor Rowan Duplicate-Name Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p26y@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P27",
+      "displayName": "Fictional Contractor Heath Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p27@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P28a",
+      "displayName": "Fictional Contractor Indigo Sample",
+      "countryCode": "QS",
+      "regionCode": null,
+      "email": "ct-p28a@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P28b",
+      "displayName": "Fictional Contractor Juniper Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p28b@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P29",
+      "displayName": "Fictional Contractor Kestrel Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p29@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P30a",
+      "displayName": "Fictional Contractor Linen Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p30a@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P30b",
+      "displayName": "Fictional Contractor Moss Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p30b@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P31a",
+      "displayName": "Fictional Contractor Nimbus Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p31a@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P31b",
+      "displayName": "Fictional Contractor Opal Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p31b@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P32",
+      "displayName": "Fictional Contractor Pebble Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p32@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P33",
+      "displayName": "Fictional Contractor Quartz Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p33@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P34",
+      "displayName": "Fictional Contractor Russet Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p34@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P35",
+      "displayName": "Fictional Contractor Sorrel Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p35@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P36a",
+      "displayName": "Fictional Contractor Thistle Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p36a@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P36b",
+      "displayName": "Fictional Contractor Umber Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p36b@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P37a",
+      "displayName": "Fictional Contractor Vellum Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p37a@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P37b",
+      "displayName": "Fictional Contractor Willow Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p37b@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P37c",
+      "displayName": "Fictional Contractor Yarrow Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p37c@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P38a",
+      "displayName": "Fictional Contractor Zephyr Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p38a@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P38b",
+      "displayName": "Fictional Contractor Amber Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p38b@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P38c",
+      "displayName": "Fictional Contractor Birch Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p38c@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P38d",
+      "displayName": "Fictional Contractor Cobalt Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p38d@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P38e",
+      "displayName": "Fictional Contractor Dune Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p38e@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P39a",
+      "displayName": "Fictional Contractor Ember Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p39a@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P39b",
+      "displayName": "Fictional Contractor Fern Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p39b@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P39c",
+      "displayName": "Fictional Contractor Garnet Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p39c@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P40a",
+      "displayName": "Fictional Contractor Heath Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p40a@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P40b",
+      "displayName": "Fictional Contractor Indigo Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p40b@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P40c",
+      "displayName": "Fictional Contractor Juniper Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p40c@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P40d",
+      "displayName": "Fictional Contractor Kestrel Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p40d@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-P40e",
+      "displayName": "Fictional Contractor Linen Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-p40e@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-C01",
+      "displayName": "Fictional Contractor Moss Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-c01@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-C02",
+      "displayName": "Fictional Contractor Nimbus Sample",
+      "countryCode": "IE",
+      "regionCode": null,
+      "email": "ct-c02@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-C03",
+      "displayName": "Fictional Contractor Opal Sample",
+      "countryCode": "JP",
+      "regionCode": null,
+      "email": "ct-c03@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-C04",
+      "displayName": "Fictional Contractor Pebble Sample",
+      "countryCode": "KW",
+      "regionCode": null,
+      "email": "ct-c04@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-C05-BHD",
+      "displayName": "Fictional Contractor Quartz Sample",
+      "countryCode": "BH",
+      "regionCode": null,
+      "email": "ct-c05-bhd@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-C05-OMR",
+      "displayName": "Fictional Contractor Russet Sample",
+      "countryCode": "OM",
+      "regionCode": null,
+      "email": "ct-c05-omr@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-C05-TND",
+      "displayName": "Fictional Contractor Sorrel Sample",
+      "countryCode": "TN",
+      "regionCode": null,
+      "email": "ct-c05-tnd@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-C06",
+      "displayName": "Fictional Contractor Thistle Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-c06@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-C07",
+      "displayName": "Fictional Contractor Umber Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-c07@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-C08",
+      "displayName": "Fictional Contractor Vellum Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-c08@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-C09",
+      "displayName": "Fictional Contractor Willow Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-c09@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-C10",
+      "displayName": "Fictional Contractor Yarrow Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-c10@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-A01",
+      "displayName": "Fictional Contractor Zephyr Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-a01@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-A02",
+      "displayName": "Fictional Contractor Amber Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-a02@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-A03",
+      "displayName": "Fictional Contractor Birch Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-a03@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-A04",
+      "displayName": "Fictional Contractor Cobalt Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-a04@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-A05",
+      "displayName": "Fictional Contractor Dune Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-a05@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-A06",
+      "displayName": "Fictional Contractor Ember Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-a06@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-A07",
+      "displayName": "Fictional Contractor Fern Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-a07@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-A08",
+      "displayName": "Fictional Contractor Garnet Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-a08@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-A09",
+      "displayName": "Fictional Contractor Heath Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-a09@contractors.example.com"
+    },
+    {
+      "contractorRef": "CT-A10",
+      "displayName": "Fictional Contractor Indigo Sample",
+      "countryCode": "GB",
+      "regionCode": null,
+      "email": "ct-a10@contractors.example.com"
+    }
+  ],
+  "clients": [
+    {
+      "clientRef": "CL-HALCYON",
+      "displayName": "Fictional Client Halcyon Widgets Ltd",
+      "countryCode": "GB",
+      "regionCode": null,
+      "billingEmail": "ap@halcyon-widgets.example.com"
+    },
+    {
+      "clientRef": "CL-BRAMBLE",
+      "displayName": "Fictional Client Bramble Logistics GmbH",
+      "countryCode": "DE",
+      "regionCode": null,
+      "billingEmail": "rechnungen@bramble-logistics.example.com"
+    },
+    {
+      "clientRef": "CL-OSPREY",
+      "displayName": "Fictional Client Osprey Data Ltd",
+      "countryCode": "GB",
+      "regionCode": null,
+      "billingEmail": "finance@osprey-data.example.com"
+    },
+    {
+      "clientRef": "CL-SANCTCTRY",
+      "displayName": "Fictional Client Placeholder Trading (closed-list country)",
+      "countryCode": "QT",
+      "regionCode": null,
+      "billingEmail": "ap@placeholder-trading.test"
+    },
+    {
+      "clientRef": "CL-SANCTREGION",
+      "displayName": "Fictional Client Placeholder Ports (closed-list region)",
+      "countryCode": "QZ",
+      "regionCode": "QZ-NR",
+      "billingEmail": "ap@placeholder-ports.test"
+    }
+  ]
+}

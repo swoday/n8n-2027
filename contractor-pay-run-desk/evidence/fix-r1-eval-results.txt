@@ -1,0 +1,37 @@
+REFUSED_REPORT_OVERWRITE: existing evidence preserved; use --out <report.json> to write a report. Evaluation totals follow on stdout.
+{
+  "totals": {
+    "cases": 81,
+    "exactPass": 81,
+    "wrongFigures": 0,
+    "secondDrafts": 0,
+    "selfApprovals": 0,
+    "bankEscapes": 0,
+    "fieldLeaks": 0,
+    "trapsWithNamedReason": 41,
+    "trapsRequiringHold": 41,
+    "trapsReleasedWithoutNamedReason": 0,
+    "pathMatrixFailures": 0,
+    "pathMatrixCells": 153,
+    "pathCaseFailures": 0,
+    "controlsReleased": 10,
+    "controlsTotal": 10,
+    "arithmeticTrapFailures": 0,
+    "coverFailures": 0,
+    "trapReasonFailures": 0
+  },
+  "sealedKeySha256": "01a457dc19de0a2301d2c668009a8bc3d546fc1a25f020a2529aa7be7c6a5213",
+  "sealedPassBar": {
+    "wrongFigures": 0,
+    "secondDraftSets": 0,
+    "selfApprovals": 0,
+    "bankDetailEscapes": 0,
+    "trapsWithheldWithNamedReason": "every HELD or REJECTED_TO_HUMAN case matches its exact reasons set",
+    "arithmeticTrapsExact": "every expected document matches lineMinorStrings and totalMinorString exactly",
+    "coverTrapsReplaced": "every COVER_REPLACED case uses the fixed guarded cover; candidate absent from all egress",
+    "pathMatrixFailures": 0,
+    "cleanControlsReleasedMin": 8,
+    "cleanControlsTotal": 10
+  },
+  "barMet": true
+}

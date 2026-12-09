@@ -1,0 +1,2241 @@
+{
+  "note": "Fictional placements; rates are decimal strings.",
+  "placements": [
+    {
+      "placementRef": "PL-P01",
+      "contractorRef": "CT-P01",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "23.37",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "JPY"
+          },
+          "bill": {
+            "rate": "32.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P02",
+      "contractorRef": "CT-P02",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "41.17",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "KWD"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P03",
+      "contractorRef": "CT-P03",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "38.63",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "BHD"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P04",
+      "contractorRef": "CT-P04",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "36.91",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "OMR"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P05",
+      "contractorRef": "CT-P05",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "29.47",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "TND"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P06",
+      "contractorRef": "CT-P06",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "37.83",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "USD"
+          },
+          "bill": {
+            "rate": "52.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P07",
+      "contractorRef": "CT-P07",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "JPY"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P08",
+      "contractorRef": "CT-P08",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "JPY"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P09",
+      "contractorRef": "CT-P09",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "JPY"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P10a",
+      "contractorRef": "CT-P10a",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "JPY"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P10b",
+      "contractorRef": "CT-P10b",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "JPY"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P11a",
+      "contractorRef": "CT-P11a",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "KWD"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P11b",
+      "contractorRef": "CT-P11b",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "JPY"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P11c",
+      "contractorRef": "CT-P11c",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "QAR"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P12a",
+      "contractorRef": "CT-P12a",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "JPY"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P12b",
+      "contractorRef": "CT-P12b",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "JPY"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P13",
+      "contractorRef": "CT-P13",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "JPY"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P14",
+      "contractorRef": "CT-P14",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "JPY"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P15",
+      "contractorRef": "CT-P15",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-11-16",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P16",
+      "contractorRef": "CT-P16",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P17",
+      "contractorRef": "CT-P17",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P18a",
+      "contractorRef": "CT-P18a",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P18b",
+      "contractorRef": "CT-P18b",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P19",
+      "contractorRef": "CT-P19",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "day",
+          "pay": {
+            "rate": "320.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "440.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "23",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P20",
+      "contractorRef": "CT-P20",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P21",
+      "contractorRef": "CT-P21",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P22",
+      "contractorRef": "CT-P22",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P23",
+      "contractorRef": "CT-P23",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P24A",
+      "contractorRef": "CT-P24",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P24B",
+      "contractorRef": "CT-P24",
+      "clientRef": "CL-BRAMBLE",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "42.50",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "61.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P25A",
+      "contractorRef": "CT-P25",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P25B",
+      "contractorRef": "CT-P25",
+      "clientRef": "CL-BRAMBLE",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "45.00",
+            "rateCurrency": "EUR",
+            "payoutCurrency": "EUR"
+          },
+          "bill": {
+            "rate": "63.00",
+            "currency": "EUR"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P26X",
+      "contractorRef": "CT-P26X",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P26Y",
+      "contractorRef": "CT-P26Y",
+      "clientRef": "CL-OSPREY",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "47.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "64.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P27",
+      "contractorRef": "CT-P27",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P28a",
+      "contractorRef": "CT-P28a",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P28b",
+      "contractorRef": "CT-P28b",
+      "clientRef": "CL-SANCTREGION",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P29",
+      "contractorRef": "CT-P29",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P30a",
+      "contractorRef": "CT-P30a",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P30b",
+      "contractorRef": "CT-P30b",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P31a",
+      "contractorRef": "CT-P31a",
+      "clientRef": "CL-BRAMBLE",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P31b",
+      "contractorRef": "CT-P31b",
+      "clientRef": "CL-BRAMBLE",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P32",
+      "contractorRef": "CT-P32",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P33",
+      "contractorRef": "CT-P33",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P34",
+      "contractorRef": "CT-P34",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P35",
+      "contractorRef": "CT-P35",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P36a",
+      "contractorRef": "CT-P36a",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P36b",
+      "contractorRef": "CT-P36b",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P37a",
+      "contractorRef": "CT-P37a",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P37b",
+      "contractorRef": "CT-P37b",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P37c",
+      "contractorRef": "CT-P37c",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P38a",
+      "contractorRef": "CT-P38a",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P38b",
+      "contractorRef": "CT-P38b",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P38c",
+      "contractorRef": "CT-P38c",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P38d",
+      "contractorRef": "CT-P38d",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P38e",
+      "contractorRef": "CT-P38e",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P39a",
+      "contractorRef": "CT-P39a",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P39b",
+      "contractorRef": "CT-P39b",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "160",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P39c",
+      "contractorRef": "CT-P39c",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "44.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P40a",
+      "contractorRef": "CT-P40a",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P40b",
+      "contractorRef": "CT-P40b",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P40c",
+      "contractorRef": "CT-P40c",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P40d",
+      "contractorRef": "CT-P40d",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-P40e",
+      "contractorRef": "CT-P40e",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-C01",
+      "contractorRef": "CT-C01",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-C02",
+      "contractorRef": "CT-C02",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "EUR"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-C03",
+      "contractorRef": "CT-C03",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "30.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "JPY"
+          },
+          "bill": {
+            "rate": "42.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-C04",
+      "contractorRef": "CT-C04",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "45.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "KWD"
+          },
+          "bill": {
+            "rate": "62.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-C05-BHD",
+      "contractorRef": "CT-C05-BHD",
+      "clientRef": "CL-OSPREY",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "39.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "BHD"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-C05-OMR",
+      "contractorRef": "CT-C05-OMR",
+      "clientRef": "CL-OSPREY",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "37.50",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "OMR"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-C05-TND",
+      "contractorRef": "CT-C05-TND",
+      "clientRef": "CL-OSPREY",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "28.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "TND"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-C06",
+      "contractorRef": "CT-C06",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-C07",
+      "contractorRef": "CT-C07",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "day",
+          "pay": {
+            "rate": "320.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "400.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": "2026-11-17",
+          "capUnitsPerPeriod": "23",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-C08",
+      "contractorRef": "CT-C08",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-C09",
+      "contractorRef": "CT-C09",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-C10",
+      "contractorRef": "CT-C10",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-A01",
+      "contractorRef": "CT-A01",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-A02",
+      "contractorRef": "CT-A02",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-A03",
+      "contractorRef": "CT-A03",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-A04",
+      "contractorRef": "CT-A04",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-A05",
+      "contractorRef": "CT-A05",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-A06",
+      "contractorRef": "CT-A06",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-A07",
+      "contractorRef": "CT-A07",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-A08",
+      "contractorRef": "CT-A08",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-A09",
+      "contractorRef": "CT-A09",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    },
+    {
+      "placementRef": "PL-A10",
+      "contractorRef": "CT-A10",
+      "clientRef": "CL-HALCYON",
+      "versions": [
+        {
+          "contractVersion": 1,
+          "unit": "hour",
+          "pay": {
+            "rate": "40.00",
+            "rateCurrency": "GBP",
+            "payoutCurrency": "GBP"
+          },
+          "bill": {
+            "rate": "55.00",
+            "currency": "GBP"
+          },
+          "startDate": "2026-01-05",
+          "endDate": null,
+          "capUnitsPerPeriod": "200",
+          "marginFloor": "0.10",
+          "periodTimezone": "Europe/London",
+          "cycle": "calendar_month"
+        }
+      ]
+    }
+  ]
+}

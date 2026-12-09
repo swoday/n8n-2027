@@ -1,0 +1,15 @@
+{
+  "tableVersion": "fixture-iso4217-2026-12",
+  "minorUnits": {
+    "GBP": 2,
+    "EUR": 2,
+    "USD": 2,
+    "PHP": 2,
+    "QAR": 2,
+    "JPY": 0,
+    "KWD": 3,
+    "BHD": 3,
+    "OMR": 3,
+    "TND": 3
+  }
+}

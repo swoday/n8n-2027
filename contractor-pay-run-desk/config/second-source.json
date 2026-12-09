@@ -1,0 +1,30 @@
+{
+  "bandMaxRelativeDeviation": "0.02",
+  "comparison": "per EUR leg: abs(provider/second - 1) <= band, exact rationals",
+  "sources": [
+    {
+      "sourceId": "ecb-reference",
+      "role": "sanity_only",
+      "neverTransaction": true,
+      "coverage": [
+        "GBP",
+        "USD",
+        "JPY",
+        "PHP"
+      ]
+    },
+    {
+      "sourceId": "quillmoor-rates",
+      "displayName": "Quillmoor Rates (fictional independent source)",
+      "role": "sanity_only",
+      "neverTransaction": true,
+      "coverage": [
+        "KWD",
+        "BHD",
+        "OMR",
+        "TND"
+      ]
+    }
+  ],
+  "uncoveredLegResult": "RATE_MISSING"
+}

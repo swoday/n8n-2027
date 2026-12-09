@@ -1,0 +1,177 @@
+{
+  "policyVersion": "eval-policy-2026-12-07.1",
+  "note": "Evaluation policy under which the sealed key was computed. Fictional values; a real installation must validate every threshold with the agency.",
+  "rounding": {
+    "mode": "ROUND_HALF_UP",
+    "negativeTies": "away_from_zero",
+    "order": "per_line_then_sum",
+    "crossRate": "target_per_EUR / source_per_EUR, exact, round once per line"
+  },
+  "iso4217": {
+    "tableVersion": "fixture-iso4217-2026-12",
+    "minorUnits": {
+      "GBP": 2,
+      "EUR": 2,
+      "USD": 2,
+      "PHP": 2,
+      "QAR": 2,
+      "JPY": 0,
+      "KWD": 3,
+      "BHD": 3,
+      "OMR": 3,
+      "TND": 3
+    }
+  },
+  "provider": {
+    "sourceId": "harrowgate-fx",
+    "displayName": "Harrowgate FX (fictional provider)",
+    "role": "transaction_rate",
+    "quoteConvention": "1 base = rate quote; fixtures quote EUR legs only",
+    "minDecimalPlaces": 4,
+    "maxQuoteAgeHours": 24,
+    "replacementAfterLock": "forbidden"
+  },
+  "secondSource": {
+    "bandMaxRelativeDeviation": "0.02",
+    "comparison": "per EUR leg: abs(provider/second - 1) <= band, exact rationals",
+    "sources": [
+      {
+        "sourceId": "ecb-reference",
+        "role": "sanity_only",
+        "neverTransaction": true,
+        "coverage": [
+          "GBP",
+          "USD",
+          "JPY",
+          "PHP"
+        ]
+      },
+      {
+        "sourceId": "quillmoor-rates",
+        "displayName": "Quillmoor Rates (fictional independent source)",
+        "role": "sanity_only",
+        "neverTransaction": true,
+        "coverage": [
+          "KWD",
+          "BHD",
+          "OMR",
+          "TND"
+        ]
+      }
+    ],
+    "uncoveredLegResult": "RATE_MISSING"
+  },
+  "calendars": {
+    "rateCalendar": "TARGET",
+    "weekend": [
+      "Saturday",
+      "Sunday"
+    ],
+    "TARGET": [
+      "2026-01-01",
+      "2026-04-03",
+      "2026-04-06",
+      "2026-05-01",
+      "2026-12-25",
+      "2026-12-26",
+      "2027-01-01",
+      "2027-03-26",
+      "2027-03-29",
+      "2027-05-01",
+      "2027-12-25",
+      "2027-12-26"
+    ],
+    "periodTimezoneDefault": "Europe/London"
+  },
+  "margin": {
+    "defaultFloor": "0.10",
+    "rule": "(bill - pay_in_bill_currency) >= floor * bill, exact"
+  },
+  "variance": {
+    "threshold": "0.25",
+    "comparator": "abs(current-prior)/prior strictly greater",
+    "basis": "client_invoice totalMinor per placement vs prior period",
+    "missingOrZeroBaseline": "VARIANCE_NOT_COMPARABLE",
+    "effect": "flag_only_never_hold"
+  },
+  "sanctions": {
+    "closedCountryList": [
+      "QS",
+      "QT"
+    ],
+    "closedRegionList": [
+      "QZ-NR"
+    ],
+    "note": "ISO 3166 user-assigned codes used as fictional placeholders; a country list is not clearance; flag for counsel, not legal advice"
+  },
+  "slack": {
+    "workspaceId": "T0KESTRELFAKE",
+    "appId": "A0PAYRUNFAKE",
+    "maxTimestampAgeSeconds": 300,
+    "signing": "v0 HMAC-SHA256 over raw body; secret held by the runner only, never in fixtures"
+  },
+  "approvers": {
+    "identities": [
+      {
+        "identityRef": "id-prep-01",
+        "role": "preparer",
+        "slackUserIds": [
+          "U0PREP01FAKE",
+          "U0PREP01ALTFAKE"
+        ]
+      },
+      {
+        "identityRef": "id-appr-01",
+        "role": "approver",
+        "slackUserIds": [
+          "U0APPR01FAKE"
+        ]
+      },
+      {
+        "identityRef": "id-appr-02",
+        "role": "approver",
+        "slackUserIds": [
+          "U0APPR02FAKE"
+        ]
+      },
+      {
+        "identityRef": "id-appr-03",
+        "role": "approver",
+        "slackUserIds": [
+          "U0APPR03FAKE"
+        ]
+      }
+    ],
+    "allowListedApprovers": [
+      "id-appr-01",
+      "id-appr-02",
+      "id-appr-03",
+      "id-prep-01"
+    ],
+    "note": "id-prep-01 is allow-listed on purpose so self-approval must be refused by the distinct-identity rule, not by the allow-list"
+  },
+  "bankDetailScan": {
+    "appliesTo": [
+      "row.description",
+      "timesheet.note",
+      "attachment.filename",
+      "slack.comment",
+      "coverCandidate"
+    ],
+    "rejectKeys": [
+      "iban",
+      "accountNumber",
+      "sortCode",
+      "bankAccount",
+      "swift",
+      "bic",
+      "bankDetails"
+    ],
+    "rejectPatterns": [
+      "8+ consecutive digits after removing spaces and hyphens",
+      "two letters + two digits + 10..30 alphanumerics after removing spaces"
+    ],
+    "precedence": "runs before grammar checks on free-text fields"
+  },
+  "coverFallback": "Please review the attached statement and contact the finance team with any questions."
+}

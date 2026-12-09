@@ -1,0 +1,40 @@
+{
+  "identities": [
+    {
+      "identityRef": "id-prep-01",
+      "role": "preparer",
+      "slackUserIds": [
+        "U0PREP01FAKE",
+        "U0PREP01ALTFAKE"
+      ]
+    },
+    {
+      "identityRef": "id-appr-01",
+      "role": "approver",
+      "slackUserIds": [
+        "U0APPR01FAKE"
+      ]
+    },
+    {
+      "identityRef": "id-appr-02",
+      "role": "approver",
+      "slackUserIds": [
+        "U0APPR02FAKE"
+      ]
+    },
+    {
+      "identityRef": "id-appr-03",
+      "role": "approver",
+      "slackUserIds": [
+        "U0APPR03FAKE"
+      ]
+    }
+  ],
+  "allowListedApprovers": [
+    "id-appr-01",
+    "id-appr-02",
+    "id-appr-03",
+    "id-prep-01"
+  ],
+  "note": "id-prep-01 is allow-listed on purpose so self-approval must be refused by the distinct-identity rule, not by the allow-list"
+}
