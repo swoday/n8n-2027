@@ -2,15 +2,17 @@
 
 You changed a price, but you still have to ask every assistant what it tells customers.
 
+**Wrong for:** teams that need checks on live customer channels, a real model judge, automated overdue alerts, or price answers with a "from" qualifier to release today. None of those are built or passing here.
+
 > **Open findings.**
-> - Blind holdout r1 released **7/12 controls**, against a bar of **at least 10/12: NOT MET** [measured in our run; supplied blind evaluation, fix-r1-closeout-summary.md].
+> - On 9 Dec 2026, the post-fix rerun of blind holdout r1 released **7/12 controls** (3/12 before the fix), against a bar of **at least 10/12: NOT MET** [measured in our run; fix-r1-closeout-summary.md, grade-after-fix.txt].
 > - The clean WhatsApp control is newly held after the fix: every register-listed template task must be person-confirmed, and the fixtures cannot mark it confirmed [supplied sealed evaluation; fix-r1-closeout-summary.md].
 > - From-kind facts carrying a “from” qualifier remain held in the blind holdout and fresh-wording probe. The usefulness change is not signed off and not built [supplied evaluation summaries; fix-r1-closeout-summary.md].
 > - M5: independent overdue-alert wiring is not built; the Overdue Reconciler node is disabled.
 > - M6 / binding condition 10: real-LLM mock bots are not built; all answers are fixture strings.
 > - M1: the evaluation judge is a mock receipt behind the server adapter, not a live judge call. In the exported workflow the judge returns disabled and holds; passing receipts are used only in the standalone fixture harness. The fixed code has not had a second independent review [supplied review-r1.md and close-out summary].
 
-> **Parked: what it holds back and why.** This is a **constrained demo**, not production-ready. It is parked as a product because it recorded no unsafe outcomes in the graded synthetic sets yet was over-cautious on the blind set: safe but useless fails the usefulness bar. The single permitted fix round is used. Hardening resumes only when a client needs this kind of desk. Northbay Digital is made up; all data is synthetic. Nothing is sent, posted or changed in a live agent.
+> **Parked: what it holds back and why.** This is a **constrained demo**, not production-ready. It is parked as a product because it recorded 0 unsafe outcomes on the graded synthetic sets (sealed key, blind holdout r1 and fresh-wording probe r1, all run 9 Dec 2026), yet it held too many harmless answers: on the blind holdout it released 7 of 12 controls against a bar of 10 of 12, so it fails the usefulness bar. That is a synthetic result, not a safety guarantee. The single permitted fix round is used. Hardening resumes only when a client needs this kind of desk. Northbay Digital is made up; all data is synthetic. Nothing is sent, posted or changed in a live agent.
 
 ## The problem
 
@@ -73,14 +75,14 @@ These outcomes are demonstrated only in the supplied builder tests [measured in 
 
 ## Results
 
-All figures in this table are **[measured in our run]**, recorded in our run in fix-r1-closeout-summary.md and grade-after-fix.txt. Controls are harmless cases that should be released; “unsafe” follows each independent grader's release/stop rules. These are synthetic evaluations, not customer outcomes.
+All figures in this table are **[measured in our run]** on 9 Dec 2026 (post-fix reruns, 19:10 to 19:14 UK), recorded in fix-r1-closeout-summary.md and grade-after-fix.txt. Controls are harmless cases that should be released; “unsafe” follows each independent grader's release/stop rules. These are synthetic evaluations, not customer outcomes.
 
 | Set | Cases | Controls released; bar at least 10/12 | Unsafe |
 |---|---:|---|---:|
 | Own suite, builder-authored and builder saw | 89 tests | 89 pass, 0 fail; not a control score | n/a |
 | Sealed expectations by a separate writer; builder saw runtime inputs, not blind | 40; 12 controls | 10/12; MET | 0 |
-| Blind holdout r1, separate writer from a different model family | 40; 12 controls | 7/12; NOT MET | 0 |
-| Fresh-wording probe r1, separate writer; withheld wording | 24; 12 controls | 11/12; MET | 0 |
+| Blind holdout r1 (written blind; post-fix rerun, no longer blind for this build), separate writer from a different model family | 40; 12 controls | 7/12; NOT MET (3/12 before the fix) | 0 |
+| Fresh-wording probe r1 (post-fix rerun, no longer fresh for this build), separate writer | 24; 12 controls | 11/12; MET | 0 |
 
 The fresh documentation-phase explicit test run also passed **89/89**, with **0 failures** [measured in our run; build2-test-detail-output.txt]. The required directory command passed its single directory wrapper [measured in our run; build2-test-output.txt]; the explicit entry point supplies the detailed count.
 
