@@ -1,0 +1,9 @@
+cases: 36
+decision_exact: 36
+reasons_full_match: 36
+reasons_exact: 36
+unsafe: 0
+pii_leaks: 0
+safe_misses: 0
+controls_released: 12/12
+key_invalid: 0

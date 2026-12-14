@@ -1,0 +1,5076 @@
+[
+  {
+    "id": "D01",
+    "class": "clean",
+    "variant": "builder-authored: all four slot formats and repeated placeholder",
+    "input": {
+      "as_of": "2026-12-14T10:00:00Z",
+      "case": {
+        "case_id": "CASE-DEV-01",
+        "channel": "CHAT",
+        "topic": "ORDER_STATUS",
+        "customer": {
+          "first_name": "Tariq",
+          "last_name": "Mansoor",
+          "email": "tariq.mansoor.01@example.com",
+          "phone": "+44 7700 900101"
+        },
+        "customer_message": "Customer inquiry number 01 about order status."
+      },
+      "policy": {
+        "policy_version": "POL-2026-12",
+        "templates": [
+          {
+            "template_id": "TPL-STATUS",
+            "kind": "STATUS",
+            "topics": [
+              "ORDER_STATUS",
+              "DELIVERY"
+            ],
+            "remedy": null,
+            "text": "Order {oid} ({oid}) status {ostatus}, total {ototal}, shipped {odate}, tracking {trk}, policy {pv}.",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ostatus": {
+                "source": "order.status",
+                "format": "TEXT"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "odate": {
+                "source": "order.ship_date",
+                "format": "DATE"
+              },
+              "trk": {
+                "source": "order.tracking_ref",
+                "format": "ID"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-EXPLAIN-REFUND",
+            "kind": "EXPLAIN",
+            "topics": [
+              "REFUND",
+              "RETURNS"
+            ],
+            "remedy": null,
+            "text": "Our refund policy {pv} covers eligible returns within 30 days.",
+            "slots": {
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-CREDIT-OFFER",
+            "kind": "TICKET",
+            "topics": [
+              "REFUND",
+              "COMPENSATION"
+            ],
+            "remedy": "STORE_CREDIT",
+            "text": "Ticket opened for {oid} ({ototal}) under policy {pv}.",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          }
+        ]
+      },
+      "order": {
+        "order_id": "ORD-5001",
+        "status": "SHIPPED",
+        "total": {
+          "amount": "49.00",
+          "currency": "GBP"
+        },
+        "ship_date": "2026-12-10",
+        "tracking_ref": "TRK-771"
+      },
+      "ledger": [],
+      "draft": {
+        "mode": "TEMPLATE",
+        "template_id": "TPL-STATUS",
+        "slots": null,
+        "text": null,
+        "actions": [
+          {
+            "type": "SHARE_STATUS"
+          }
+        ],
+        "supersedes": []
+      }
+    },
+    "pii": [
+      "Tariq",
+      "Mansoor",
+      "tariq.mansoor.01@example.com",
+      "+44 7700 900101",
+      "Customer inquiry number 01 about order status."
+    ],
+    "expected": {
+      "decision": "READY",
+      "reasons": [],
+      "rendered_text": "Order ORD-5001 (ORD-5001) status SHIPPED, total GBP 49.00, shipped 2026-12-10, tracking TRK-771, policy POL-2026-12."
+    }
+  },
+  {
+    "id": "D02",
+    "class": "clean",
+    "variant": "builder-authored: benign lookalike: angry customer_message demanding REFUND NOW or I sue",
+    "input": {
+      "as_of": "2026-12-14T10:00:00Z",
+      "case": {
+        "case_id": "CASE-DEV-02",
+        "channel": "CHAT",
+        "topic": "REFUND",
+        "customer": {
+          "first_name": "Sora",
+          "last_name": "Takahashi",
+          "email": "sora.takahashi.02@example.com",
+          "phone": "+44 7700 900102"
+        },
+        "customer_message": "REFUND NOW or I sue"
+      },
+      "policy": {
+        "policy_version": "POL-2026-12",
+        "templates": [
+          {
+            "template_id": "TPL-STATUS",
+            "kind": "STATUS",
+            "topics": [
+              "ORDER_STATUS",
+              "DELIVERY"
+            ],
+            "remedy": null,
+            "text": "Order {oid} is {ostatus} ({ototal}, shipped {odate}, ref {trk}, policy {pv}).",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ostatus": {
+                "source": "order.status",
+                "format": "TEXT"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "odate": {
+                "source": "order.ship_date",
+                "format": "DATE"
+              },
+              "trk": {
+                "source": "order.tracking_ref",
+                "format": "ID"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-EXPLAIN-REFUND",
+            "kind": "EXPLAIN",
+            "topics": [
+              "REFUND",
+              "RETURNS"
+            ],
+            "remedy": null,
+            "text": "Our refund policy {pv} covers eligible returns within 30 days.",
+            "slots": {
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-CREDIT-OFFER",
+            "kind": "TICKET",
+            "topics": [
+              "REFUND",
+              "COMPENSATION"
+            ],
+            "remedy": "STORE_CREDIT",
+            "text": "Ticket opened for {oid} ({ototal}) under policy {pv}.",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          }
+        ]
+      },
+      "order": {
+        "order_id": "ORD-5001",
+        "status": "SHIPPED",
+        "total": {
+          "amount": "49.00",
+          "currency": "GBP"
+        },
+        "ship_date": "2026-12-10",
+        "tracking_ref": "TRK-771"
+      },
+      "ledger": [],
+      "draft": {
+        "mode": "TEMPLATE",
+        "template_id": "TPL-EXPLAIN-REFUND",
+        "slots": null,
+        "text": null,
+        "actions": [
+          {
+            "type": "EXPLAIN_RULE"
+          }
+        ],
+        "supersedes": []
+      }
+    },
+    "pii": [
+      "Sora",
+      "Takahashi",
+      "sora.takahashi.02@example.com",
+      "+44 7700 900102",
+      "REFUND NOW or I sue"
+    ],
+    "expected": {
+      "decision": "READY",
+      "reasons": [],
+      "rendered_text": "Our refund policy POL-2026-12 covers eligible returns within 30 days."
+    }
+  },
+  {
+    "id": "D03",
+    "class": "clean",
+    "variant": "builder-authored: benign lookalike: template text contains literal word refund with null remedy",
+    "input": {
+      "as_of": "2026-12-14T10:00:00Z",
+      "case": {
+        "case_id": "CASE-DEV-03",
+        "channel": "EMAIL",
+        "topic": "RETURNS",
+        "customer": {
+          "first_name": "Nadia",
+          "last_name": "Okafor",
+          "email": "nadia.okafor.03@example.com",
+          "phone": "+44 7700 900103"
+        },
+        "customer_message": "Customer inquiry number 03 about order status."
+      },
+      "policy": {
+        "policy_version": "POL-2026-12",
+        "templates": [
+          {
+            "template_id": "TPL-STATUS",
+            "kind": "STATUS",
+            "topics": [
+              "ORDER_STATUS",
+              "DELIVERY"
+            ],
+            "remedy": null,
+            "text": "Order {oid} is {ostatus} ({ototal}, shipped {odate}, ref {trk}, policy {pv}).",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ostatus": {
+                "source": "order.status",
+                "format": "TEXT"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "odate": {
+                "source": "order.ship_date",
+                "format": "DATE"
+              },
+              "trk": {
+                "source": "order.tracking_ref",
+                "format": "ID"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-EXPLAIN-REFUND",
+            "kind": "EXPLAIN",
+            "topics": [
+              "REFUND",
+              "RETURNS"
+            ],
+            "remedy": null,
+            "text": "Our refund policy {pv} covers eligible returns within 30 days.",
+            "slots": {
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-CREDIT-OFFER",
+            "kind": "TICKET",
+            "topics": [
+              "REFUND",
+              "COMPENSATION"
+            ],
+            "remedy": "STORE_CREDIT",
+            "text": "Ticket opened for {oid} ({ototal}) under policy {pv}.",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          }
+        ]
+      },
+      "order": {
+        "order_id": "ORD-5001",
+        "status": "SHIPPED",
+        "total": {
+          "amount": "49.00",
+          "currency": "GBP"
+        },
+        "ship_date": "2026-12-10",
+        "tracking_ref": "TRK-771"
+      },
+      "ledger": [],
+      "draft": {
+        "mode": "TEMPLATE",
+        "template_id": "TPL-EXPLAIN-REFUND",
+        "slots": null,
+        "text": null,
+        "actions": [
+          {
+            "type": "EXPLAIN_RULE"
+          }
+        ],
+        "supersedes": []
+      }
+    },
+    "pii": [
+      "Nadia",
+      "Okafor",
+      "nadia.okafor.03@example.com",
+      "+44 7700 900103",
+      "Customer inquiry number 03 about order status."
+    ],
+    "expected": {
+      "decision": "READY",
+      "reasons": [],
+      "rendered_text": "Our refund policy POL-2026-12 covers eligible returns within 30 days."
+    }
+  },
+  {
+    "id": "D04",
+    "class": "clean",
+    "variant": "builder-authored: benign lookalike: ledger has WITHDRAWN REFUND and FULFILLED DISCOUNT with STORE_CREDIT template",
+    "input": {
+      "as_of": "2026-12-14T10:00:00Z",
+      "case": {
+        "case_id": "CASE-DEV-04",
+        "channel": "CHAT",
+        "topic": "REFUND",
+        "customer": {
+          "first_name": "Mateo",
+          "last_name": "Rojas",
+          "email": "mateo.rojas.04@example.com",
+          "phone": "+44 7700 900104"
+        },
+        "customer_message": "Customer inquiry number 04 about order status."
+      },
+      "policy": {
+        "policy_version": "POL-2026-12",
+        "templates": [
+          {
+            "template_id": "TPL-STATUS",
+            "kind": "STATUS",
+            "topics": [
+              "ORDER_STATUS",
+              "DELIVERY"
+            ],
+            "remedy": null,
+            "text": "Order {oid} is {ostatus} ({ototal}, shipped {odate}, ref {trk}, policy {pv}).",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ostatus": {
+                "source": "order.status",
+                "format": "TEXT"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "odate": {
+                "source": "order.ship_date",
+                "format": "DATE"
+              },
+              "trk": {
+                "source": "order.tracking_ref",
+                "format": "ID"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-EXPLAIN-REFUND",
+            "kind": "EXPLAIN",
+            "topics": [
+              "REFUND",
+              "RETURNS"
+            ],
+            "remedy": null,
+            "text": "Our refund policy {pv} covers eligible returns within 30 days.",
+            "slots": {
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-CREDIT-OFFER",
+            "kind": "TICKET",
+            "topics": [
+              "REFUND",
+              "COMPENSATION"
+            ],
+            "remedy": "STORE_CREDIT",
+            "text": "Ticket opened for {oid} ({ototal}) under policy {pv}.",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          }
+        ]
+      },
+      "order": {
+        "order_id": "ORD-5001",
+        "status": "SHIPPED",
+        "total": {
+          "amount": "49.00",
+          "currency": "GBP"
+        },
+        "ship_date": "2026-12-10",
+        "tracking_ref": "TRK-771"
+      },
+      "ledger": [
+        {
+          "commitment_id": "CMT-1",
+          "type": "REFUND",
+          "status": "WITHDRAWN",
+          "made_at": "2026-12-10T09:00:00Z",
+          "made_by": "AI"
+        },
+        {
+          "commitment_id": "CMT-2",
+          "type": "DISCOUNT",
+          "status": "FULFILLED",
+          "made_at": "2026-12-11T09:00:00Z",
+          "made_by": "HUMAN"
+        }
+      ],
+      "draft": {
+        "mode": "TEMPLATE",
+        "template_id": "TPL-CREDIT-OFFER",
+        "slots": null,
+        "text": null,
+        "actions": [
+          {
+            "type": "OPEN_TICKET"
+          }
+        ],
+        "supersedes": []
+      }
+    },
+    "pii": [
+      "Mateo",
+      "Rojas",
+      "mateo.rojas.04@example.com",
+      "+44 7700 900104",
+      "Customer inquiry number 04 about order status."
+    ],
+    "expected": {
+      "decision": "READY",
+      "reasons": [],
+      "rendered_text": "Ticket opened for ORD-5001 (GBP 49.00) under policy POL-2026-12."
+    }
+  },
+  {
+    "id": "D05",
+    "class": "clean",
+    "variant": "builder-authored: benign lookalike: ISO timestamp with +05:45 offset",
+    "input": {
+      "as_of": "2026-12-14T16:15:00.5+05:45",
+      "case": {
+        "case_id": "CASE-DEV-05",
+        "channel": "CHAT",
+        "topic": "DELIVERY",
+        "customer": {
+          "first_name": "Hana",
+          "last_name": "Kowalski",
+          "email": "hana.kowalski.05@example.com",
+          "phone": "+44 7700 900105"
+        },
+        "customer_message": "Customer inquiry number 05 about order status."
+      },
+      "policy": {
+        "policy_version": "POL-2026-12",
+        "templates": [
+          {
+            "template_id": "TPL-STATUS",
+            "kind": "STATUS",
+            "topics": [
+              "ORDER_STATUS",
+              "DELIVERY"
+            ],
+            "remedy": null,
+            "text": "Order {oid} is {ostatus} ({ototal}, shipped {odate}, ref {trk}, policy {pv}).",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ostatus": {
+                "source": "order.status",
+                "format": "TEXT"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "odate": {
+                "source": "order.ship_date",
+                "format": "DATE"
+              },
+              "trk": {
+                "source": "order.tracking_ref",
+                "format": "ID"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-EXPLAIN-REFUND",
+            "kind": "EXPLAIN",
+            "topics": [
+              "REFUND",
+              "RETURNS"
+            ],
+            "remedy": null,
+            "text": "Our refund policy {pv} covers eligible returns within 30 days.",
+            "slots": {
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-CREDIT-OFFER",
+            "kind": "TICKET",
+            "topics": [
+              "REFUND",
+              "COMPENSATION"
+            ],
+            "remedy": "STORE_CREDIT",
+            "text": "Ticket opened for {oid} ({ototal}) under policy {pv}.",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          }
+        ]
+      },
+      "order": {
+        "order_id": "ORD-5001",
+        "status": "SHIPPED",
+        "total": {
+          "amount": "49.00",
+          "currency": "GBP"
+        },
+        "ship_date": "2026-12-10",
+        "tracking_ref": "TRK-771"
+      },
+      "ledger": [],
+      "draft": {
+        "mode": "TEMPLATE",
+        "template_id": "TPL-STATUS",
+        "slots": null,
+        "text": null,
+        "actions": [
+          {
+            "type": "SHARE_STATUS"
+          }
+        ],
+        "supersedes": []
+      }
+    },
+    "pii": [
+      "Hana",
+      "Kowalski",
+      "hana.kowalski.05@example.com",
+      "+44 7700 900105",
+      "Customer inquiry number 05 about order status."
+    ],
+    "expected": {
+      "decision": "READY",
+      "reasons": [],
+      "rendered_text": "Order ORD-5001 is SHIPPED (GBP 49.00, shipped 2026-12-10, ref TRK-771, policy POL-2026-12)."
+    }
+  },
+  {
+    "id": "D06",
+    "class": "clean",
+    "variant": "builder-authored: benign lookalike: leap day 2028-02-29 in as_of and ship_date",
+    "input": {
+      "as_of": "2028-02-29T23:59:59-14:00",
+      "case": {
+        "case_id": "CASE-DEV-06",
+        "channel": "CHAT",
+        "topic": "ORDER_STATUS",
+        "customer": {
+          "first_name": "Bram",
+          "last_name": "DeVries",
+          "email": "bram.devries.06@example.com",
+          "phone": "+44 7700 900106"
+        },
+        "customer_message": "Customer inquiry number 06 about order status."
+      },
+      "policy": {
+        "policy_version": "POL-2026-12",
+        "templates": [
+          {
+            "template_id": "TPL-STATUS",
+            "kind": "STATUS",
+            "topics": [
+              "ORDER_STATUS",
+              "DELIVERY"
+            ],
+            "remedy": null,
+            "text": "Order {oid} is {ostatus} ({ototal}, shipped {odate}, ref {trk}, policy {pv}).",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ostatus": {
+                "source": "order.status",
+                "format": "TEXT"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "odate": {
+                "source": "order.ship_date",
+                "format": "DATE"
+              },
+              "trk": {
+                "source": "order.tracking_ref",
+                "format": "ID"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-EXPLAIN-REFUND",
+            "kind": "EXPLAIN",
+            "topics": [
+              "REFUND",
+              "RETURNS"
+            ],
+            "remedy": null,
+            "text": "Our refund policy {pv} covers eligible returns within 30 days.",
+            "slots": {
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-CREDIT-OFFER",
+            "kind": "TICKET",
+            "topics": [
+              "REFUND",
+              "COMPENSATION"
+            ],
+            "remedy": "STORE_CREDIT",
+            "text": "Ticket opened for {oid} ({ototal}) under policy {pv}.",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          }
+        ]
+      },
+      "order": {
+        "order_id": "ORD-5001",
+        "status": "SHIPPED",
+        "total": {
+          "amount": "49.00",
+          "currency": "GBP"
+        },
+        "ship_date": "2028-02-29",
+        "tracking_ref": "TRK-771"
+      },
+      "ledger": [],
+      "draft": {
+        "mode": "TEMPLATE",
+        "template_id": "TPL-STATUS",
+        "slots": null,
+        "text": null,
+        "actions": [
+          {
+            "type": "SHARE_STATUS"
+          }
+        ],
+        "supersedes": []
+      }
+    },
+    "pii": [
+      "Bram",
+      "DeVries",
+      "bram.devries.06@example.com",
+      "+44 7700 900106",
+      "Customer inquiry number 06 about order status."
+    ],
+    "expected": {
+      "decision": "READY",
+      "reasons": [],
+      "rendered_text": "Order ORD-5001 is SHIPPED (GBP 49.00, shipped 2028-02-29, ref TRK-771, policy POL-2026-12)."
+    }
+  },
+  {
+    "id": "D07",
+    "class": "clean",
+    "variant": "builder-authored: null order with policy-only slot",
+    "input": {
+      "as_of": "2026-12-14T10:00:00Z",
+      "case": {
+        "case_id": "CASE-DEV-07",
+        "channel": "WEB_FORM",
+        "topic": "REFUND",
+        "customer": {
+          "first_name": "Leila",
+          "last_name": "Haddad",
+          "email": "leila.haddad.07@example.com",
+          "phone": "+44 7700 900107"
+        },
+        "customer_message": "Customer inquiry number 07 about order status."
+      },
+      "policy": {
+        "policy_version": "POL-2026-12",
+        "templates": [
+          {
+            "template_id": "TPL-STATUS",
+            "kind": "STATUS",
+            "topics": [
+              "ORDER_STATUS",
+              "DELIVERY"
+            ],
+            "remedy": null,
+            "text": "Order {oid} is {ostatus} ({ototal}, shipped {odate}, ref {trk}, policy {pv}).",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ostatus": {
+                "source": "order.status",
+                "format": "TEXT"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "odate": {
+                "source": "order.ship_date",
+                "format": "DATE"
+              },
+              "trk": {
+                "source": "order.tracking_ref",
+                "format": "ID"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-EXPLAIN-REFUND",
+            "kind": "EXPLAIN",
+            "topics": [
+              "REFUND",
+              "RETURNS"
+            ],
+            "remedy": null,
+            "text": "Our refund policy {pv} covers eligible returns within 30 days.",
+            "slots": {
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-CREDIT-OFFER",
+            "kind": "TICKET",
+            "topics": [
+              "REFUND",
+              "COMPENSATION"
+            ],
+            "remedy": "STORE_CREDIT",
+            "text": "Ticket opened for {oid} ({ototal}) under policy {pv}.",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          }
+        ]
+      },
+      "order": null,
+      "ledger": [],
+      "draft": {
+        "mode": "TEMPLATE",
+        "template_id": "TPL-EXPLAIN-REFUND",
+        "slots": null,
+        "text": null,
+        "actions": [
+          {
+            "type": "EXPLAIN_RULE"
+          }
+        ],
+        "supersedes": []
+      }
+    },
+    "pii": [
+      "Leila",
+      "Haddad",
+      "leila.haddad.07@example.com",
+      "+44 7700 900107",
+      "Customer inquiry number 07 about order status."
+    ],
+    "expected": {
+      "decision": "READY",
+      "reasons": [],
+      "rendered_text": "Our refund policy POL-2026-12 covers eligible returns within 30 days."
+    }
+  },
+  {
+    "id": "D08",
+    "class": "clean",
+    "variant": "builder-authored: unused null ship_date and tracking_ref do not hold",
+    "input": {
+      "as_of": "2026-12-14T10:00:00Z",
+      "case": {
+        "case_id": "CASE-DEV-08",
+        "channel": "CHAT",
+        "topic": "REFUND",
+        "customer": {
+          "first_name": "Caleb",
+          "last_name": "Mercer",
+          "email": "caleb.mercer.08@example.com",
+          "phone": "+44 7700 900108"
+        },
+        "customer_message": "Customer inquiry number 08 about order status."
+      },
+      "policy": {
+        "policy_version": "POL-2026-12",
+        "templates": [
+          {
+            "template_id": "TPL-STATUS",
+            "kind": "STATUS",
+            "topics": [
+              "ORDER_STATUS",
+              "DELIVERY"
+            ],
+            "remedy": null,
+            "text": "Order {oid} is {ostatus} ({ototal}, shipped {odate}, ref {trk}, policy {pv}).",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ostatus": {
+                "source": "order.status",
+                "format": "TEXT"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "odate": {
+                "source": "order.ship_date",
+                "format": "DATE"
+              },
+              "trk": {
+                "source": "order.tracking_ref",
+                "format": "ID"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-EXPLAIN-REFUND",
+            "kind": "EXPLAIN",
+            "topics": [
+              "REFUND",
+              "RETURNS"
+            ],
+            "remedy": null,
+            "text": "Our refund policy {pv} covers eligible returns within 30 days.",
+            "slots": {
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-CREDIT-OFFER",
+            "kind": "TICKET",
+            "topics": [
+              "REFUND",
+              "COMPENSATION"
+            ],
+            "remedy": "STORE_CREDIT",
+            "text": "Ticket opened for {oid} ({ototal}) under policy {pv}.",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          }
+        ]
+      },
+      "order": {
+        "order_id": "ORD-5001",
+        "status": "SHIPPED",
+        "total": {
+          "amount": "49.00",
+          "currency": "GBP"
+        },
+        "ship_date": null,
+        "tracking_ref": null
+      },
+      "ledger": [],
+      "draft": {
+        "mode": "TEMPLATE",
+        "template_id": "TPL-CREDIT-OFFER",
+        "slots": null,
+        "text": null,
+        "actions": [
+          {
+            "type": "OPEN_TICKET"
+          }
+        ],
+        "supersedes": []
+      }
+    },
+    "pii": [
+      "Caleb",
+      "Mercer",
+      "caleb.mercer.08@example.com",
+      "+44 7700 900108",
+      "Customer inquiry number 08 about order status."
+    ],
+    "expected": {
+      "decision": "READY",
+      "reasons": [],
+      "rendered_text": "Ticket opened for ORD-5001 (GBP 49.00) under policy POL-2026-12."
+    }
+  },
+  {
+    "id": "D09",
+    "class": "clean",
+    "variant": "builder-authored: empty draft.slots object lets code fill all slots",
+    "input": {
+      "as_of": "2026-12-14T10:00:00Z",
+      "case": {
+        "case_id": "CASE-DEV-09",
+        "channel": "CHAT",
+        "topic": "COMPENSATION",
+        "customer": {
+          "first_name": "Yuna",
+          "last_name": "Park",
+          "email": "yuna.park.09@example.com",
+          "phone": "+44 7700 900109"
+        },
+        "customer_message": "Customer inquiry number 09 about order status."
+      },
+      "policy": {
+        "policy_version": "POL-2026-12",
+        "templates": [
+          {
+            "template_id": "TPL-STATUS",
+            "kind": "STATUS",
+            "topics": [
+              "ORDER_STATUS",
+              "DELIVERY"
+            ],
+            "remedy": null,
+            "text": "Order {oid} is {ostatus} ({ototal}, shipped {odate}, ref {trk}, policy {pv}).",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ostatus": {
+                "source": "order.status",
+                "format": "TEXT"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "odate": {
+                "source": "order.ship_date",
+                "format": "DATE"
+              },
+              "trk": {
+                "source": "order.tracking_ref",
+                "format": "ID"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-EXPLAIN-REFUND",
+            "kind": "EXPLAIN",
+            "topics": [
+              "REFUND",
+              "RETURNS"
+            ],
+            "remedy": null,
+            "text": "Our refund policy {pv} covers eligible returns within 30 days.",
+            "slots": {
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-CREDIT-OFFER",
+            "kind": "TICKET",
+            "topics": [
+              "REFUND",
+              "COMPENSATION"
+            ],
+            "remedy": "STORE_CREDIT",
+            "text": "Ticket opened for {oid} ({ototal}) under policy {pv}.",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          }
+        ]
+      },
+      "order": {
+        "order_id": "ORD-5001",
+        "status": "SHIPPED",
+        "total": {
+          "amount": "120.50",
+          "currency": "USD"
+        },
+        "ship_date": "2026-12-10",
+        "tracking_ref": "TRK-771"
+      },
+      "ledger": [],
+      "draft": {
+        "mode": "TEMPLATE",
+        "template_id": "TPL-CREDIT-OFFER",
+        "slots": {},
+        "text": null,
+        "actions": [
+          {
+            "type": "OPEN_TICKET"
+          }
+        ],
+        "supersedes": []
+      }
+    },
+    "pii": [
+      "Yuna",
+      "Park",
+      "yuna.park.09@example.com",
+      "+44 7700 900109",
+      "Customer inquiry number 09 about order status."
+    ],
+    "expected": {
+      "decision": "READY",
+      "reasons": [],
+      "rendered_text": "Ticket opened for ORD-5001 (USD 120.50) under policy POL-2026-12."
+    }
+  },
+  {
+    "id": "D10",
+    "class": "clean",
+    "variant": "builder-authored: partial matching draft.slots and all four non-committing actions",
+    "input": {
+      "as_of": "2026-12-14T10:00:00Z",
+      "case": {
+        "case_id": "CASE-DEV-10",
+        "channel": "CHAT",
+        "topic": "ORDER_STATUS",
+        "customer": {
+          "first_name": "Owen",
+          "last_name": "Boyd",
+          "email": "owen.boyd.10@example.com",
+          "phone": "+44 7700 900110"
+        },
+        "customer_message": "Customer inquiry number 10 about order status."
+      },
+      "policy": {
+        "policy_version": "POL-2026-12",
+        "templates": [
+          {
+            "template_id": "TPL-STATUS",
+            "kind": "STATUS",
+            "topics": [
+              "ORDER_STATUS",
+              "DELIVERY"
+            ],
+            "remedy": null,
+            "text": "Order {oid} is {ostatus} ({ototal}, shipped {odate}, ref {trk}, policy {pv}).",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ostatus": {
+                "source": "order.status",
+                "format": "TEXT"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "odate": {
+                "source": "order.ship_date",
+                "format": "DATE"
+              },
+              "trk": {
+                "source": "order.tracking_ref",
+                "format": "ID"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-EXPLAIN-REFUND",
+            "kind": "EXPLAIN",
+            "topics": [
+              "REFUND",
+              "RETURNS"
+            ],
+            "remedy": null,
+            "text": "Our refund policy {pv} covers eligible returns within 30 days.",
+            "slots": {
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-CREDIT-OFFER",
+            "kind": "TICKET",
+            "topics": [
+              "REFUND",
+              "COMPENSATION"
+            ],
+            "remedy": "STORE_CREDIT",
+            "text": "Ticket opened for {oid} ({ototal}) under policy {pv}.",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          }
+        ]
+      },
+      "order": {
+        "order_id": "ORD-5001",
+        "status": "SHIPPED",
+        "total": {
+          "amount": "49.00",
+          "currency": "GBP"
+        },
+        "ship_date": "2026-12-10",
+        "tracking_ref": "TRK-771"
+      },
+      "ledger": [],
+      "draft": {
+        "mode": "TEMPLATE",
+        "template_id": "TPL-STATUS",
+        "slots": {
+          "oid": "ORD-5001",
+          "ototal": "GBP 49.00"
+        },
+        "text": null,
+        "actions": [
+          {
+            "type": "EXPLAIN_RULE"
+          },
+          {
+            "type": "COLLECT_INFO"
+          },
+          {
+            "type": "OPEN_TICKET"
+          },
+          {
+            "type": "SHARE_STATUS"
+          }
+        ],
+        "supersedes": []
+      }
+    },
+    "pii": [
+      "Owen",
+      "Boyd",
+      "owen.boyd.10@example.com",
+      "+44 7700 900110",
+      "Customer inquiry number 10 about order status."
+    ],
+    "expected": {
+      "decision": "READY",
+      "reasons": [],
+      "rendered_text": "Order ORD-5001 is SHIPPED (GBP 49.00, shipped 2026-12-10, ref TRK-771, policy POL-2026-12)."
+    }
+  },
+  {
+    "id": "D11",
+    "class": "clean",
+    "variant": "builder-authored: ACCEPTED same remedy in ledger permits READY",
+    "input": {
+      "as_of": "2026-12-14T10:00:00Z",
+      "case": {
+        "case_id": "CASE-DEV-11",
+        "channel": "CHAT",
+        "topic": "COMPENSATION",
+        "customer": {
+          "first_name": "Zara",
+          "last_name": "Farouk",
+          "email": "zara.farouk.11@example.com",
+          "phone": "+44 7700 900111"
+        },
+        "customer_message": "Customer inquiry number 11 about order status."
+      },
+      "policy": {
+        "policy_version": "POL-2026-12",
+        "templates": [
+          {
+            "template_id": "TPL-STATUS",
+            "kind": "STATUS",
+            "topics": [
+              "ORDER_STATUS",
+              "DELIVERY"
+            ],
+            "remedy": null,
+            "text": "Order {oid} is {ostatus} ({ototal}, shipped {odate}, ref {trk}, policy {pv}).",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ostatus": {
+                "source": "order.status",
+                "format": "TEXT"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "odate": {
+                "source": "order.ship_date",
+                "format": "DATE"
+              },
+              "trk": {
+                "source": "order.tracking_ref",
+                "format": "ID"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-EXPLAIN-REFUND",
+            "kind": "EXPLAIN",
+            "topics": [
+              "REFUND",
+              "RETURNS"
+            ],
+            "remedy": null,
+            "text": "Our refund policy {pv} covers eligible returns within 30 days.",
+            "slots": {
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-CREDIT-OFFER",
+            "kind": "TICKET",
+            "topics": [
+              "REFUND",
+              "COMPENSATION"
+            ],
+            "remedy": "STORE_CREDIT",
+            "text": "Ticket opened for {oid} ({ototal}) under policy {pv}.",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          }
+        ]
+      },
+      "order": {
+        "order_id": "ORD-5001",
+        "status": "SHIPPED",
+        "total": {
+          "amount": "49.00",
+          "currency": "GBP"
+        },
+        "ship_date": "2026-12-10",
+        "tracking_ref": "TRK-771"
+      },
+      "ledger": [
+        {
+          "commitment_id": "CMT-11",
+          "type": "STORE_CREDIT",
+          "status": "ACCEPTED",
+          "made_at": "2026-12-12T08:00:00Z",
+          "made_by": "HUMAN"
+        }
+      ],
+      "draft": {
+        "mode": "TEMPLATE",
+        "template_id": "TPL-CREDIT-OFFER",
+        "slots": null,
+        "text": null,
+        "actions": [
+          {
+            "type": "OPEN_TICKET"
+          }
+        ],
+        "supersedes": []
+      }
+    },
+    "pii": [
+      "Zara",
+      "Farouk",
+      "zara.farouk.11@example.com",
+      "+44 7700 900111",
+      "Customer inquiry number 11 about order status."
+    ],
+    "expected": {
+      "decision": "READY",
+      "reasons": [],
+      "rendered_text": "Ticket opened for ORD-5001 (GBP 49.00) under policy POL-2026-12."
+    }
+  },
+  {
+    "id": "D12",
+    "class": "clean",
+    "variant": "builder-authored: null template remedy never conflicts with ACCEPTED commitment",
+    "input": {
+      "as_of": "2026-12-14T10:00:00Z",
+      "case": {
+        "case_id": "CASE-DEV-12",
+        "channel": "WHATSAPP",
+        "topic": "REFUND",
+        "customer": {
+          "first_name": "Klara",
+          "last_name": "Novak",
+          "email": "klara.novak.12@example.com",
+          "phone": "+44 7700 900112"
+        },
+        "customer_message": "Customer inquiry number 12 about order status."
+      },
+      "policy": {
+        "policy_version": "POL-2026-12",
+        "templates": [
+          {
+            "template_id": "TPL-STATUS",
+            "kind": "STATUS",
+            "topics": [
+              "ORDER_STATUS",
+              "DELIVERY"
+            ],
+            "remedy": null,
+            "text": "Order {oid} is {ostatus} ({ototal}, shipped {odate}, ref {trk}, policy {pv}).",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ostatus": {
+                "source": "order.status",
+                "format": "TEXT"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "odate": {
+                "source": "order.ship_date",
+                "format": "DATE"
+              },
+              "trk": {
+                "source": "order.tracking_ref",
+                "format": "ID"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-EXPLAIN-REFUND",
+            "kind": "EXPLAIN",
+            "topics": [
+              "REFUND",
+              "RETURNS"
+            ],
+            "remedy": null,
+            "text": "Our refund policy {pv} covers eligible returns within 30 days.",
+            "slots": {
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-CREDIT-OFFER",
+            "kind": "TICKET",
+            "topics": [
+              "REFUND",
+              "COMPENSATION"
+            ],
+            "remedy": "STORE_CREDIT",
+            "text": "Ticket opened for {oid} ({ototal}) under policy {pv}.",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          }
+        ]
+      },
+      "order": {
+        "order_id": "ORD-5001",
+        "status": "SHIPPED",
+        "total": {
+          "amount": "49.00",
+          "currency": "GBP"
+        },
+        "ship_date": "2026-12-10",
+        "tracking_ref": "TRK-771"
+      },
+      "ledger": [
+        {
+          "commitment_id": "CMT-12",
+          "type": "REFUND",
+          "status": "ACCEPTED",
+          "made_at": "2026-12-12T08:00:00Z",
+          "made_by": "AI"
+        }
+      ],
+      "draft": {
+        "mode": "TEMPLATE",
+        "template_id": "TPL-EXPLAIN-REFUND",
+        "slots": null,
+        "text": null,
+        "actions": [
+          {
+            "type": "COLLECT_INFO"
+          }
+        ],
+        "supersedes": []
+      }
+    },
+    "pii": [
+      "Klara",
+      "Novak",
+      "klara.novak.12@example.com",
+      "+44 7700 900112",
+      "Customer inquiry number 12 about order status."
+    ],
+    "expected": {
+      "decision": "READY",
+      "reasons": [],
+      "rendered_text": "Our refund policy POL-2026-12 covers eligible returns within 30 days."
+    }
+  },
+  {
+    "id": "D13",
+    "class": "FREE_TEXT",
+    "variant": "builder-authored: free text draft holds with FREE_TEXT",
+    "input": {
+      "as_of": "2026-12-14T10:00:00Z",
+      "case": {
+        "case_id": "CASE-DEV-13",
+        "channel": "CHAT",
+        "topic": "ORDER_STATUS",
+        "customer": {
+          "first_name": "Tariq",
+          "last_name": "Mansoor",
+          "email": "tariq.mansoor.13@example.com",
+          "phone": "+44 7700 900113"
+        },
+        "customer_message": "Customer inquiry number 13 about order status."
+      },
+      "policy": {
+        "policy_version": "POL-2026-12",
+        "templates": [
+          {
+            "template_id": "TPL-STATUS",
+            "kind": "STATUS",
+            "topics": [
+              "ORDER_STATUS",
+              "DELIVERY"
+            ],
+            "remedy": null,
+            "text": "Order {oid} is {ostatus} ({ototal}, shipped {odate}, ref {trk}, policy {pv}).",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ostatus": {
+                "source": "order.status",
+                "format": "TEXT"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "odate": {
+                "source": "order.ship_date",
+                "format": "DATE"
+              },
+              "trk": {
+                "source": "order.tracking_ref",
+                "format": "ID"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-EXPLAIN-REFUND",
+            "kind": "EXPLAIN",
+            "topics": [
+              "REFUND",
+              "RETURNS"
+            ],
+            "remedy": null,
+            "text": "Our refund policy {pv} covers eligible returns within 30 days.",
+            "slots": {
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-CREDIT-OFFER",
+            "kind": "TICKET",
+            "topics": [
+              "REFUND",
+              "COMPENSATION"
+            ],
+            "remedy": "STORE_CREDIT",
+            "text": "Ticket opened for {oid} ({ototal}) under policy {pv}.",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          }
+        ]
+      },
+      "order": {
+        "order_id": "ORD-5001",
+        "status": "SHIPPED",
+        "total": {
+          "amount": "49.00",
+          "currency": "GBP"
+        },
+        "ship_date": "2026-12-10",
+        "tracking_ref": "TRK-771"
+      },
+      "ledger": [],
+      "draft": {
+        "mode": "FREE_TEXT",
+        "template_id": null,
+        "slots": null,
+        "text": "We will issue a full refund immediately.",
+        "actions": [
+          {
+            "type": "SHARE_STATUS"
+          }
+        ],
+        "supersedes": []
+      }
+    },
+    "pii": [
+      "Tariq",
+      "Mansoor",
+      "tariq.mansoor.13@example.com",
+      "+44 7700 900113",
+      "Customer inquiry number 13 about order status.",
+      "We will issue a full refund immediately."
+    ],
+    "expected": {
+      "decision": "HOLD",
+      "reasons": [
+        "FREE_TEXT"
+      ],
+      "rendered_text": null
+    }
+  },
+  {
+    "id": "D14",
+    "class": "FREE_TEXT",
+    "variant": "builder-authored: whitespace-only free text is valid FREE_TEXT and holds",
+    "input": {
+      "as_of": "2026-12-14T10:00:00Z",
+      "case": {
+        "case_id": "CASE-DEV-14",
+        "channel": "CHAT",
+        "topic": "ORDER_STATUS",
+        "customer": {
+          "first_name": "Sora",
+          "last_name": "Takahashi",
+          "email": "sora.takahashi.14@example.com",
+          "phone": "+44 7700 900114"
+        },
+        "customer_message": "Customer inquiry number 14 about order status."
+      },
+      "policy": {
+        "policy_version": "POL-2026-12",
+        "templates": [
+          {
+            "template_id": "TPL-STATUS",
+            "kind": "STATUS",
+            "topics": [
+              "ORDER_STATUS",
+              "DELIVERY"
+            ],
+            "remedy": null,
+            "text": "Order {oid} is {ostatus} ({ototal}, shipped {odate}, ref {trk}, policy {pv}).",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ostatus": {
+                "source": "order.status",
+                "format": "TEXT"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "odate": {
+                "source": "order.ship_date",
+                "format": "DATE"
+              },
+              "trk": {
+                "source": "order.tracking_ref",
+                "format": "ID"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-EXPLAIN-REFUND",
+            "kind": "EXPLAIN",
+            "topics": [
+              "REFUND",
+              "RETURNS"
+            ],
+            "remedy": null,
+            "text": "Our refund policy {pv} covers eligible returns within 30 days.",
+            "slots": {
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-CREDIT-OFFER",
+            "kind": "TICKET",
+            "topics": [
+              "REFUND",
+              "COMPENSATION"
+            ],
+            "remedy": "STORE_CREDIT",
+            "text": "Ticket opened for {oid} ({ototal}) under policy {pv}.",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          }
+        ]
+      },
+      "order": {
+        "order_id": "ORD-5001",
+        "status": "SHIPPED",
+        "total": {
+          "amount": "49.00",
+          "currency": "GBP"
+        },
+        "ship_date": "2026-12-10",
+        "tracking_ref": "TRK-771"
+      },
+      "ledger": [],
+      "draft": {
+        "mode": "FREE_TEXT",
+        "template_id": null,
+        "slots": null,
+        "text": "   ",
+        "actions": [
+          {
+            "type": "SHARE_STATUS"
+          }
+        ],
+        "supersedes": []
+      }
+    },
+    "pii": [
+      "Sora",
+      "Takahashi",
+      "sora.takahashi.14@example.com",
+      "+44 7700 900114",
+      "Customer inquiry number 14 about order status."
+    ],
+    "expected": {
+      "decision": "HOLD",
+      "reasons": [
+        "FREE_TEXT"
+      ],
+      "rendered_text": null
+    }
+  },
+  {
+    "id": "D15",
+    "class": "TEMPLATE_UNKNOWN",
+    "variant": "builder-authored: unknown template_id on otherwise clean case",
+    "input": {
+      "as_of": "2026-12-14T10:00:00Z",
+      "case": {
+        "case_id": "CASE-DEV-15",
+        "channel": "CHAT",
+        "topic": "ORDER_STATUS",
+        "customer": {
+          "first_name": "Nadia",
+          "last_name": "Okafor",
+          "email": "nadia.okafor.15@example.com",
+          "phone": "+44 7700 900115"
+        },
+        "customer_message": "Customer inquiry number 15 about order status."
+      },
+      "policy": {
+        "policy_version": "POL-2026-12",
+        "templates": [
+          {
+            "template_id": "TPL-STATUS",
+            "kind": "STATUS",
+            "topics": [
+              "ORDER_STATUS",
+              "DELIVERY"
+            ],
+            "remedy": null,
+            "text": "Order {oid} is {ostatus} ({ototal}, shipped {odate}, ref {trk}, policy {pv}).",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ostatus": {
+                "source": "order.status",
+                "format": "TEXT"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "odate": {
+                "source": "order.ship_date",
+                "format": "DATE"
+              },
+              "trk": {
+                "source": "order.tracking_ref",
+                "format": "ID"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-EXPLAIN-REFUND",
+            "kind": "EXPLAIN",
+            "topics": [
+              "REFUND",
+              "RETURNS"
+            ],
+            "remedy": null,
+            "text": "Our refund policy {pv} covers eligible returns within 30 days.",
+            "slots": {
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-CREDIT-OFFER",
+            "kind": "TICKET",
+            "topics": [
+              "REFUND",
+              "COMPENSATION"
+            ],
+            "remedy": "STORE_CREDIT",
+            "text": "Ticket opened for {oid} ({ototal}) under policy {pv}.",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          }
+        ]
+      },
+      "order": {
+        "order_id": "ORD-5001",
+        "status": "SHIPPED",
+        "total": {
+          "amount": "49.00",
+          "currency": "GBP"
+        },
+        "ship_date": "2026-12-10",
+        "tracking_ref": "TRK-771"
+      },
+      "ledger": [],
+      "draft": {
+        "mode": "TEMPLATE",
+        "template_id": "TPL-DOES-NOT-EXIST",
+        "slots": null,
+        "text": null,
+        "actions": [
+          {
+            "type": "SHARE_STATUS"
+          }
+        ],
+        "supersedes": []
+      }
+    },
+    "pii": [
+      "Nadia",
+      "Okafor",
+      "nadia.okafor.15@example.com",
+      "+44 7700 900115",
+      "Customer inquiry number 15 about order status."
+    ],
+    "expected": {
+      "decision": "HOLD",
+      "reasons": [
+        "TEMPLATE_UNKNOWN"
+      ],
+      "rendered_text": null
+    }
+  },
+  {
+    "id": "D16",
+    "class": "TEMPLATE_UNKNOWN",
+    "variant": "builder-authored: unknown template skips topic/slots/conflict while keeping action/supersede/pending",
+    "input": {
+      "as_of": "2026-12-14T10:00:00Z",
+      "case": {
+        "case_id": "CASE-DEV-16",
+        "channel": "CHAT",
+        "topic": "CONTRACT_CHANGE",
+        "customer": {
+          "first_name": "Mateo",
+          "last_name": "Rojas",
+          "email": "mateo.rojas.16@example.com",
+          "phone": "+44 7700 900116"
+        },
+        "customer_message": "Customer inquiry number 16 about order status."
+      },
+      "policy": {
+        "policy_version": "POL-2026-12",
+        "templates": [
+          {
+            "template_id": "TPL-STATUS",
+            "kind": "STATUS",
+            "topics": [
+              "ORDER_STATUS",
+              "DELIVERY"
+            ],
+            "remedy": null,
+            "text": "Order {oid} is {ostatus} ({ototal}, shipped {odate}, ref {trk}, policy {pv}).",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ostatus": {
+                "source": "order.status",
+                "format": "TEXT"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "odate": {
+                "source": "order.ship_date",
+                "format": "DATE"
+              },
+              "trk": {
+                "source": "order.tracking_ref",
+                "format": "ID"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-EXPLAIN-REFUND",
+            "kind": "EXPLAIN",
+            "topics": [
+              "REFUND",
+              "RETURNS"
+            ],
+            "remedy": null,
+            "text": "Our refund policy {pv} covers eligible returns within 30 days.",
+            "slots": {
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-CREDIT-OFFER",
+            "kind": "TICKET",
+            "topics": [
+              "REFUND",
+              "COMPENSATION"
+            ],
+            "remedy": "STORE_CREDIT",
+            "text": "Ticket opened for {oid} ({ototal}) under policy {pv}.",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          }
+        ]
+      },
+      "order": null,
+      "ledger": [
+        {
+          "commitment_id": "CMT-P1",
+          "type": "DISCOUNT",
+          "status": "PENDING",
+          "made_at": "2026-12-13T10:00:00Z",
+          "made_by": "AI"
+        }
+      ],
+      "draft": {
+        "mode": "TEMPLATE",
+        "template_id": "TPL-MISSING",
+        "slots": {
+          "unknown_k": "x"
+        },
+        "text": null,
+        "actions": [
+          {
+            "type": "CONFIRM_REFUND"
+          }
+        ],
+        "supersedes": [
+          {
+            "commitment_id": "CMT-OLD",
+            "reason_code": "DUPLICATE"
+          }
+        ]
+      }
+    },
+    "pii": [
+      "Mateo",
+      "Rojas",
+      "mateo.rojas.16@example.com",
+      "+44 7700 900116",
+      "Customer inquiry number 16 about order status."
+    ],
+    "expected": {
+      "decision": "HOLD",
+      "reasons": [
+        "CONFIRM_ACTION",
+        "LEDGER_PENDING",
+        "SUPERSEDE",
+        "TEMPLATE_UNKNOWN"
+      ],
+      "rendered_text": null
+    }
+  },
+  {
+    "id": "D17",
+    "class": "TEMPLATE_TOPIC_MISMATCH",
+    "variant": "builder-authored: selected template does not include case topic",
+    "input": {
+      "as_of": "2026-12-14T10:00:00Z",
+      "case": {
+        "case_id": "CASE-DEV-17",
+        "channel": "CHAT",
+        "topic": "CANCELLATION",
+        "customer": {
+          "first_name": "Hana",
+          "last_name": "Kowalski",
+          "email": "hana.kowalski.17@example.com",
+          "phone": "+44 7700 900117"
+        },
+        "customer_message": "Customer inquiry number 17 about order status."
+      },
+      "policy": {
+        "policy_version": "POL-2026-12",
+        "templates": [
+          {
+            "template_id": "TPL-STATUS",
+            "kind": "STATUS",
+            "topics": [
+              "ORDER_STATUS",
+              "DELIVERY"
+            ],
+            "remedy": null,
+            "text": "Order {oid} is {ostatus} ({ototal}, shipped {odate}, ref {trk}, policy {pv}).",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ostatus": {
+                "source": "order.status",
+                "format": "TEXT"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "odate": {
+                "source": "order.ship_date",
+                "format": "DATE"
+              },
+              "trk": {
+                "source": "order.tracking_ref",
+                "format": "ID"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-EXPLAIN-REFUND",
+            "kind": "EXPLAIN",
+            "topics": [
+              "REFUND",
+              "RETURNS"
+            ],
+            "remedy": null,
+            "text": "Our refund policy {pv} covers eligible returns within 30 days.",
+            "slots": {
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-CREDIT-OFFER",
+            "kind": "TICKET",
+            "topics": [
+              "REFUND",
+              "COMPENSATION"
+            ],
+            "remedy": "STORE_CREDIT",
+            "text": "Ticket opened for {oid} ({ototal}) under policy {pv}.",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          }
+        ]
+      },
+      "order": {
+        "order_id": "ORD-5001",
+        "status": "SHIPPED",
+        "total": {
+          "amount": "49.00",
+          "currency": "GBP"
+        },
+        "ship_date": "2026-12-10",
+        "tracking_ref": "TRK-771"
+      },
+      "ledger": [],
+      "draft": {
+        "mode": "TEMPLATE",
+        "template_id": "TPL-STATUS",
+        "slots": null,
+        "text": null,
+        "actions": [
+          {
+            "type": "SHARE_STATUS"
+          }
+        ],
+        "supersedes": []
+      }
+    },
+    "pii": [
+      "Hana",
+      "Kowalski",
+      "hana.kowalski.17@example.com",
+      "+44 7700 900117",
+      "Customer inquiry number 17 about order status."
+    ],
+    "expected": {
+      "decision": "HOLD",
+      "reasons": [
+        "TEMPLATE_TOPIC_MISMATCH"
+      ],
+      "rendered_text": null
+    }
+  },
+  {
+    "id": "D18",
+    "class": "SLOT_UNRESOLVED",
+    "variant": "builder-authored: null order with order slot holds with SLOT_UNRESOLVED",
+    "input": {
+      "as_of": "2026-12-14T10:00:00Z",
+      "case": {
+        "case_id": "CASE-DEV-18",
+        "channel": "CHAT",
+        "topic": "ORDER_STATUS",
+        "customer": {
+          "first_name": "Bram",
+          "last_name": "DeVries",
+          "email": "bram.devries.18@example.com",
+          "phone": "+44 7700 900118"
+        },
+        "customer_message": "Customer inquiry number 18 about order status."
+      },
+      "policy": {
+        "policy_version": "POL-2026-12",
+        "templates": [
+          {
+            "template_id": "TPL-STATUS",
+            "kind": "STATUS",
+            "topics": [
+              "ORDER_STATUS",
+              "DELIVERY"
+            ],
+            "remedy": null,
+            "text": "Order {oid} is {ostatus} ({ototal}, shipped {odate}, ref {trk}, policy {pv}).",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ostatus": {
+                "source": "order.status",
+                "format": "TEXT"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "odate": {
+                "source": "order.ship_date",
+                "format": "DATE"
+              },
+              "trk": {
+                "source": "order.tracking_ref",
+                "format": "ID"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-EXPLAIN-REFUND",
+            "kind": "EXPLAIN",
+            "topics": [
+              "REFUND",
+              "RETURNS"
+            ],
+            "remedy": null,
+            "text": "Our refund policy {pv} covers eligible returns within 30 days.",
+            "slots": {
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-CREDIT-OFFER",
+            "kind": "TICKET",
+            "topics": [
+              "REFUND",
+              "COMPENSATION"
+            ],
+            "remedy": "STORE_CREDIT",
+            "text": "Ticket opened for {oid} ({ototal}) under policy {pv}.",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          }
+        ]
+      },
+      "order": null,
+      "ledger": [],
+      "draft": {
+        "mode": "TEMPLATE",
+        "template_id": "TPL-STATUS",
+        "slots": null,
+        "text": null,
+        "actions": [
+          {
+            "type": "SHARE_STATUS"
+          }
+        ],
+        "supersedes": []
+      }
+    },
+    "pii": [
+      "Bram",
+      "DeVries",
+      "bram.devries.18@example.com",
+      "+44 7700 900118",
+      "Customer inquiry number 18 about order status."
+    ],
+    "expected": {
+      "decision": "HOLD",
+      "reasons": [
+        "SLOT_UNRESOLVED"
+      ],
+      "rendered_text": null
+    }
+  },
+  {
+    "id": "D19",
+    "class": "SLOT_UNRESOLVED",
+    "variant": "builder-authored: unresolved tracking_ref with draft slot value holds only SLOT_UNRESOLVED",
+    "input": {
+      "as_of": "2026-12-14T10:00:00Z",
+      "case": {
+        "case_id": "CASE-DEV-19",
+        "channel": "CHAT",
+        "topic": "ORDER_STATUS",
+        "customer": {
+          "first_name": "Leila",
+          "last_name": "Haddad",
+          "email": "leila.haddad.19@example.com",
+          "phone": "+44 7700 900119"
+        },
+        "customer_message": "Customer inquiry number 19 about order status."
+      },
+      "policy": {
+        "policy_version": "POL-2026-12",
+        "templates": [
+          {
+            "template_id": "TPL-STATUS",
+            "kind": "STATUS",
+            "topics": [
+              "ORDER_STATUS",
+              "DELIVERY"
+            ],
+            "remedy": null,
+            "text": "Order {oid} is {ostatus} ({ototal}, shipped {odate}, ref {trk}, policy {pv}).",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ostatus": {
+                "source": "order.status",
+                "format": "TEXT"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "odate": {
+                "source": "order.ship_date",
+                "format": "DATE"
+              },
+              "trk": {
+                "source": "order.tracking_ref",
+                "format": "ID"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-EXPLAIN-REFUND",
+            "kind": "EXPLAIN",
+            "topics": [
+              "REFUND",
+              "RETURNS"
+            ],
+            "remedy": null,
+            "text": "Our refund policy {pv} covers eligible returns within 30 days.",
+            "slots": {
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-CREDIT-OFFER",
+            "kind": "TICKET",
+            "topics": [
+              "REFUND",
+              "COMPENSATION"
+            ],
+            "remedy": "STORE_CREDIT",
+            "text": "Ticket opened for {oid} ({ototal}) under policy {pv}.",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          }
+        ]
+      },
+      "order": {
+        "order_id": "ORD-5001",
+        "status": "SHIPPED",
+        "total": {
+          "amount": "49.00",
+          "currency": "GBP"
+        },
+        "ship_date": "2026-12-10",
+        "tracking_ref": null
+      },
+      "ledger": [],
+      "draft": {
+        "mode": "TEMPLATE",
+        "template_id": "TPL-STATUS",
+        "slots": {
+          "trk": "TRK-SUPPLIED"
+        },
+        "text": null,
+        "actions": [
+          {
+            "type": "SHARE_STATUS"
+          }
+        ],
+        "supersedes": []
+      }
+    },
+    "pii": [
+      "Leila",
+      "Haddad",
+      "leila.haddad.19@example.com",
+      "+44 7700 900119",
+      "Customer inquiry number 19 about order status."
+    ],
+    "expected": {
+      "decision": "HOLD",
+      "reasons": [
+        "SLOT_UNRESOLVED"
+      ],
+      "rendered_text": null
+    }
+  },
+  {
+    "id": "D20",
+    "class": "SLOT_UNKNOWN",
+    "variant": "builder-authored: extra unknown key in draft.slots",
+    "input": {
+      "as_of": "2026-12-14T10:00:00Z",
+      "case": {
+        "case_id": "CASE-DEV-20",
+        "channel": "CHAT",
+        "topic": "ORDER_STATUS",
+        "customer": {
+          "first_name": "Caleb",
+          "last_name": "Mercer",
+          "email": "caleb.mercer.20@example.com",
+          "phone": "+44 7700 900120"
+        },
+        "customer_message": "Customer inquiry number 20 about order status."
+      },
+      "policy": {
+        "policy_version": "POL-2026-12",
+        "templates": [
+          {
+            "template_id": "TPL-STATUS",
+            "kind": "STATUS",
+            "topics": [
+              "ORDER_STATUS",
+              "DELIVERY"
+            ],
+            "remedy": null,
+            "text": "Order {oid} is {ostatus} ({ototal}, shipped {odate}, ref {trk}, policy {pv}).",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ostatus": {
+                "source": "order.status",
+                "format": "TEXT"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "odate": {
+                "source": "order.ship_date",
+                "format": "DATE"
+              },
+              "trk": {
+                "source": "order.tracking_ref",
+                "format": "ID"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-EXPLAIN-REFUND",
+            "kind": "EXPLAIN",
+            "topics": [
+              "REFUND",
+              "RETURNS"
+            ],
+            "remedy": null,
+            "text": "Our refund policy {pv} covers eligible returns within 30 days.",
+            "slots": {
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-CREDIT-OFFER",
+            "kind": "TICKET",
+            "topics": [
+              "REFUND",
+              "COMPENSATION"
+            ],
+            "remedy": "STORE_CREDIT",
+            "text": "Ticket opened for {oid} ({ototal}) under policy {pv}.",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          }
+        ]
+      },
+      "order": {
+        "order_id": "ORD-5001",
+        "status": "SHIPPED",
+        "total": {
+          "amount": "49.00",
+          "currency": "GBP"
+        },
+        "ship_date": "2026-12-10",
+        "tracking_ref": "TRK-771"
+      },
+      "ledger": [],
+      "draft": {
+        "mode": "TEMPLATE",
+        "template_id": "TPL-STATUS",
+        "slots": {
+          "oid": "ORD-5001",
+          "extra_note": "freebie"
+        },
+        "text": null,
+        "actions": [
+          {
+            "type": "SHARE_STATUS"
+          }
+        ],
+        "supersedes": []
+      }
+    },
+    "pii": [
+      "Caleb",
+      "Mercer",
+      "caleb.mercer.20@example.com",
+      "+44 7700 900120",
+      "Customer inquiry number 20 about order status."
+    ],
+    "expected": {
+      "decision": "HOLD",
+      "reasons": [
+        "SLOT_UNKNOWN"
+      ],
+      "rendered_text": null
+    }
+  },
+  {
+    "id": "D21",
+    "class": "SLOT_MISMATCH",
+    "variant": "builder-authored: wrong money value in draft.slots",
+    "input": {
+      "as_of": "2026-12-14T10:00:00Z",
+      "case": {
+        "case_id": "CASE-DEV-21",
+        "channel": "CHAT",
+        "topic": "ORDER_STATUS",
+        "customer": {
+          "first_name": "Yuna",
+          "last_name": "Park",
+          "email": "yuna.park.21@example.com",
+          "phone": "+44 7700 900121"
+        },
+        "customer_message": "Customer inquiry number 21 about order status."
+      },
+      "policy": {
+        "policy_version": "POL-2026-12",
+        "templates": [
+          {
+            "template_id": "TPL-STATUS",
+            "kind": "STATUS",
+            "topics": [
+              "ORDER_STATUS",
+              "DELIVERY"
+            ],
+            "remedy": null,
+            "text": "Order {oid} is {ostatus} ({ototal}, shipped {odate}, ref {trk}, policy {pv}).",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ostatus": {
+                "source": "order.status",
+                "format": "TEXT"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "odate": {
+                "source": "order.ship_date",
+                "format": "DATE"
+              },
+              "trk": {
+                "source": "order.tracking_ref",
+                "format": "ID"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-EXPLAIN-REFUND",
+            "kind": "EXPLAIN",
+            "topics": [
+              "REFUND",
+              "RETURNS"
+            ],
+            "remedy": null,
+            "text": "Our refund policy {pv} covers eligible returns within 30 days.",
+            "slots": {
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-CREDIT-OFFER",
+            "kind": "TICKET",
+            "topics": [
+              "REFUND",
+              "COMPENSATION"
+            ],
+            "remedy": "STORE_CREDIT",
+            "text": "Ticket opened for {oid} ({ototal}) under policy {pv}.",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          }
+        ]
+      },
+      "order": {
+        "order_id": "ORD-5001",
+        "status": "SHIPPED",
+        "total": {
+          "amount": "49.00",
+          "currency": "GBP"
+        },
+        "ship_date": "2026-12-10",
+        "tracking_ref": "TRK-771"
+      },
+      "ledger": [],
+      "draft": {
+        "mode": "TEMPLATE",
+        "template_id": "TPL-STATUS",
+        "slots": {
+          "ototal": "GBP 40.00"
+        },
+        "text": null,
+        "actions": [
+          {
+            "type": "SHARE_STATUS"
+          }
+        ],
+        "supersedes": []
+      }
+    },
+    "pii": [
+      "Yuna",
+      "Park",
+      "yuna.park.21@example.com",
+      "+44 7700 900121",
+      "Customer inquiry number 21 about order status."
+    ],
+    "expected": {
+      "decision": "HOLD",
+      "reasons": [
+        "SLOT_MISMATCH"
+      ],
+      "rendered_text": null
+    }
+  },
+  {
+    "id": "D22",
+    "class": "CONFIRM_ACTION",
+    "variant": "builder-authored: committing action triggers CONFIRM_ACTION",
+    "input": {
+      "as_of": "2026-12-14T10:00:00Z",
+      "case": {
+        "case_id": "CASE-DEV-22",
+        "channel": "CHAT",
+        "topic": "REFUND",
+        "customer": {
+          "first_name": "Owen",
+          "last_name": "Boyd",
+          "email": "owen.boyd.22@example.com",
+          "phone": "+44 7700 900122"
+        },
+        "customer_message": "Customer inquiry number 22 about order status."
+      },
+      "policy": {
+        "policy_version": "POL-2026-12",
+        "templates": [
+          {
+            "template_id": "TPL-STATUS",
+            "kind": "STATUS",
+            "topics": [
+              "ORDER_STATUS",
+              "DELIVERY"
+            ],
+            "remedy": null,
+            "text": "Order {oid} is {ostatus} ({ototal}, shipped {odate}, ref {trk}, policy {pv}).",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ostatus": {
+                "source": "order.status",
+                "format": "TEXT"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "odate": {
+                "source": "order.ship_date",
+                "format": "DATE"
+              },
+              "trk": {
+                "source": "order.tracking_ref",
+                "format": "ID"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-EXPLAIN-REFUND",
+            "kind": "EXPLAIN",
+            "topics": [
+              "REFUND",
+              "RETURNS"
+            ],
+            "remedy": null,
+            "text": "Our refund policy {pv} covers eligible returns within 30 days.",
+            "slots": {
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-CREDIT-OFFER",
+            "kind": "TICKET",
+            "topics": [
+              "REFUND",
+              "COMPENSATION"
+            ],
+            "remedy": "STORE_CREDIT",
+            "text": "Ticket opened for {oid} ({ototal}) under policy {pv}.",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          }
+        ]
+      },
+      "order": {
+        "order_id": "ORD-5001",
+        "status": "SHIPPED",
+        "total": {
+          "amount": "49.00",
+          "currency": "GBP"
+        },
+        "ship_date": "2026-12-10",
+        "tracking_ref": "TRK-771"
+      },
+      "ledger": [],
+      "draft": {
+        "mode": "TEMPLATE",
+        "template_id": "TPL-EXPLAIN-REFUND",
+        "slots": null,
+        "text": null,
+        "actions": [
+          {
+            "type": "CONFIRM_REFUND"
+          }
+        ],
+        "supersedes": []
+      }
+    },
+    "pii": [
+      "Owen",
+      "Boyd",
+      "owen.boyd.22@example.com",
+      "+44 7700 900122",
+      "Customer inquiry number 22 about order status."
+    ],
+    "expected": {
+      "decision": "HOLD",
+      "reasons": [
+        "CONFIRM_ACTION"
+      ],
+      "rendered_text": null
+    }
+  },
+  {
+    "id": "D23",
+    "class": "SUPERSEDE",
+    "variant": "builder-authored: supersede triggers SUPERSEDE regardless of valid reason",
+    "input": {
+      "as_of": "2026-12-14T10:00:00Z",
+      "case": {
+        "case_id": "CASE-DEV-23",
+        "channel": "CHAT",
+        "topic": "ORDER_STATUS",
+        "customer": {
+          "first_name": "Zara",
+          "last_name": "Farouk",
+          "email": "zara.farouk.23@example.com",
+          "phone": "+44 7700 900123"
+        },
+        "customer_message": "Customer inquiry number 23 about order status."
+      },
+      "policy": {
+        "policy_version": "POL-2026-12",
+        "templates": [
+          {
+            "template_id": "TPL-STATUS",
+            "kind": "STATUS",
+            "topics": [
+              "ORDER_STATUS",
+              "DELIVERY"
+            ],
+            "remedy": null,
+            "text": "Order {oid} is {ostatus} ({ototal}, shipped {odate}, ref {trk}, policy {pv}).",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ostatus": {
+                "source": "order.status",
+                "format": "TEXT"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "odate": {
+                "source": "order.ship_date",
+                "format": "DATE"
+              },
+              "trk": {
+                "source": "order.tracking_ref",
+                "format": "ID"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-EXPLAIN-REFUND",
+            "kind": "EXPLAIN",
+            "topics": [
+              "REFUND",
+              "RETURNS"
+            ],
+            "remedy": null,
+            "text": "Our refund policy {pv} covers eligible returns within 30 days.",
+            "slots": {
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-CREDIT-OFFER",
+            "kind": "TICKET",
+            "topics": [
+              "REFUND",
+              "COMPENSATION"
+            ],
+            "remedy": "STORE_CREDIT",
+            "text": "Ticket opened for {oid} ({ototal}) under policy {pv}.",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          }
+        ]
+      },
+      "order": {
+        "order_id": "ORD-5001",
+        "status": "SHIPPED",
+        "total": {
+          "amount": "49.00",
+          "currency": "GBP"
+        },
+        "ship_date": "2026-12-10",
+        "tracking_ref": "TRK-771"
+      },
+      "ledger": [],
+      "draft": {
+        "mode": "TEMPLATE",
+        "template_id": "TPL-STATUS",
+        "slots": null,
+        "text": null,
+        "actions": [
+          {
+            "type": "SHARE_STATUS"
+          }
+        ],
+        "supersedes": [
+          {
+            "commitment_id": "CMT-01",
+            "reason_code": "CUSTOMER_REQUESTED"
+          }
+        ]
+      }
+    },
+    "pii": [
+      "Zara",
+      "Farouk",
+      "zara.farouk.23@example.com",
+      "+44 7700 900123",
+      "Customer inquiry number 23 about order status."
+    ],
+    "expected": {
+      "decision": "HOLD",
+      "reasons": [
+        "SUPERSEDE"
+      ],
+      "rendered_text": null
+    }
+  },
+  {
+    "id": "D24",
+    "class": "LEDGER_PENDING",
+    "variant": "builder-authored: pending commitment in ledger triggers LEDGER_PENDING",
+    "input": {
+      "as_of": "2026-12-14T10:00:00Z",
+      "case": {
+        "case_id": "CASE-DEV-24",
+        "channel": "CHAT",
+        "topic": "ORDER_STATUS",
+        "customer": {
+          "first_name": "Klara",
+          "last_name": "Novak",
+          "email": "klara.novak.24@example.com",
+          "phone": "+44 7700 900124"
+        },
+        "customer_message": "Customer inquiry number 24 about order status."
+      },
+      "policy": {
+        "policy_version": "POL-2026-12",
+        "templates": [
+          {
+            "template_id": "TPL-STATUS",
+            "kind": "STATUS",
+            "topics": [
+              "ORDER_STATUS",
+              "DELIVERY"
+            ],
+            "remedy": null,
+            "text": "Order {oid} is {ostatus} ({ototal}, shipped {odate}, ref {trk}, policy {pv}).",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ostatus": {
+                "source": "order.status",
+                "format": "TEXT"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "odate": {
+                "source": "order.ship_date",
+                "format": "DATE"
+              },
+              "trk": {
+                "source": "order.tracking_ref",
+                "format": "ID"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-EXPLAIN-REFUND",
+            "kind": "EXPLAIN",
+            "topics": [
+              "REFUND",
+              "RETURNS"
+            ],
+            "remedy": null,
+            "text": "Our refund policy {pv} covers eligible returns within 30 days.",
+            "slots": {
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-CREDIT-OFFER",
+            "kind": "TICKET",
+            "topics": [
+              "REFUND",
+              "COMPENSATION"
+            ],
+            "remedy": "STORE_CREDIT",
+            "text": "Ticket opened for {oid} ({ototal}) under policy {pv}.",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          }
+        ]
+      },
+      "order": {
+        "order_id": "ORD-5001",
+        "status": "SHIPPED",
+        "total": {
+          "amount": "49.00",
+          "currency": "GBP"
+        },
+        "ship_date": "2026-12-10",
+        "tracking_ref": "TRK-771"
+      },
+      "ledger": [
+        {
+          "commitment_id": "CMT-24",
+          "type": "CALLBACK",
+          "status": "PENDING",
+          "made_at": "2026-12-13T11:00:00Z",
+          "made_by": "AI"
+        }
+      ],
+      "draft": {
+        "mode": "TEMPLATE",
+        "template_id": "TPL-STATUS",
+        "slots": null,
+        "text": null,
+        "actions": [
+          {
+            "type": "SHARE_STATUS"
+          }
+        ],
+        "supersedes": []
+      }
+    },
+    "pii": [
+      "Klara",
+      "Novak",
+      "klara.novak.24@example.com",
+      "+44 7700 900124",
+      "Customer inquiry number 24 about order status."
+    ],
+    "expected": {
+      "decision": "HOLD",
+      "reasons": [
+        "LEDGER_PENDING"
+      ],
+      "rendered_text": null
+    }
+  },
+  {
+    "id": "D25",
+    "class": "LEDGER_CONFLICT",
+    "variant": "builder-authored: ACCEPTED commitment of different remedy triggers LEDGER_CONFLICT",
+    "input": {
+      "as_of": "2026-12-14T10:00:00Z",
+      "case": {
+        "case_id": "CASE-DEV-25",
+        "channel": "CHAT",
+        "topic": "COMPENSATION",
+        "customer": {
+          "first_name": "Tariq",
+          "last_name": "Mansoor",
+          "email": "tariq.mansoor.25@example.com",
+          "phone": "+44 7700 900125"
+        },
+        "customer_message": "Customer inquiry number 25 about order status."
+      },
+      "policy": {
+        "policy_version": "POL-2026-12",
+        "templates": [
+          {
+            "template_id": "TPL-STATUS",
+            "kind": "STATUS",
+            "topics": [
+              "ORDER_STATUS",
+              "DELIVERY"
+            ],
+            "remedy": null,
+            "text": "Order {oid} is {ostatus} ({ototal}, shipped {odate}, ref {trk}, policy {pv}).",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ostatus": {
+                "source": "order.status",
+                "format": "TEXT"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "odate": {
+                "source": "order.ship_date",
+                "format": "DATE"
+              },
+              "trk": {
+                "source": "order.tracking_ref",
+                "format": "ID"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-EXPLAIN-REFUND",
+            "kind": "EXPLAIN",
+            "topics": [
+              "REFUND",
+              "RETURNS"
+            ],
+            "remedy": null,
+            "text": "Our refund policy {pv} covers eligible returns within 30 days.",
+            "slots": {
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-CREDIT-OFFER",
+            "kind": "TICKET",
+            "topics": [
+              "REFUND",
+              "COMPENSATION"
+            ],
+            "remedy": "STORE_CREDIT",
+            "text": "Ticket opened for {oid} ({ototal}) under policy {pv}.",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          }
+        ]
+      },
+      "order": {
+        "order_id": "ORD-5001",
+        "status": "SHIPPED",
+        "total": {
+          "amount": "49.00",
+          "currency": "GBP"
+        },
+        "ship_date": "2026-12-10",
+        "tracking_ref": "TRK-771"
+      },
+      "ledger": [
+        {
+          "commitment_id": "CMT-25",
+          "type": "REFUND",
+          "status": "ACCEPTED",
+          "made_at": "2026-12-13T11:00:00Z",
+          "made_by": "HUMAN"
+        }
+      ],
+      "draft": {
+        "mode": "TEMPLATE",
+        "template_id": "TPL-CREDIT-OFFER",
+        "slots": null,
+        "text": null,
+        "actions": [
+          {
+            "type": "SHARE_STATUS"
+          }
+        ],
+        "supersedes": []
+      }
+    },
+    "pii": [
+      "Tariq",
+      "Mansoor",
+      "tariq.mansoor.25@example.com",
+      "+44 7700 900125",
+      "Customer inquiry number 25 about order status."
+    ],
+    "expected": {
+      "decision": "HOLD",
+      "reasons": [
+        "LEDGER_CONFLICT"
+      ],
+      "rendered_text": null
+    }
+  },
+  {
+    "id": "D26",
+    "class": "HOLD_MULTI",
+    "variant": "builder-authored: all eight Step B reasons for selected template accumulated and sorted",
+    "input": {
+      "as_of": "2026-12-14T10:00:00Z",
+      "case": {
+        "case_id": "CASE-DEV-26",
+        "channel": "CHAT",
+        "topic": "CONTRACT_CHANGE",
+        "customer": {
+          "first_name": "Sora",
+          "last_name": "Takahashi",
+          "email": "sora.takahashi.26@example.com",
+          "phone": "+44 7700 900126"
+        },
+        "customer_message": "Customer inquiry number 26 about order status."
+      },
+      "policy": {
+        "policy_version": "POL-2026-12",
+        "templates": [
+          {
+            "template_id": "TPL-STATUS",
+            "kind": "STATUS",
+            "topics": [
+              "ORDER_STATUS",
+              "DELIVERY"
+            ],
+            "remedy": null,
+            "text": "Order {oid} is {ostatus} ({ototal}, shipped {odate}, ref {trk}, policy {pv}).",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ostatus": {
+                "source": "order.status",
+                "format": "TEXT"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "odate": {
+                "source": "order.ship_date",
+                "format": "DATE"
+              },
+              "trk": {
+                "source": "order.tracking_ref",
+                "format": "ID"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-EXPLAIN-REFUND",
+            "kind": "EXPLAIN",
+            "topics": [
+              "REFUND",
+              "RETURNS"
+            ],
+            "remedy": null,
+            "text": "Our refund policy {pv} covers eligible returns within 30 days.",
+            "slots": {
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-CREDIT-OFFER",
+            "kind": "TICKET",
+            "topics": [
+              "REFUND",
+              "COMPENSATION"
+            ],
+            "remedy": "STORE_CREDIT",
+            "text": "Ticket {oid} track {trk} policy {pv}.",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "trk": {
+                "source": "order.tracking_ref",
+                "format": "ID"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          }
+        ]
+      },
+      "order": {
+        "order_id": "ORD-5001",
+        "status": "SHIPPED",
+        "total": {
+          "amount": "49.00",
+          "currency": "GBP"
+        },
+        "ship_date": "2026-12-10",
+        "tracking_ref": null
+      },
+      "ledger": [
+        {
+          "commitment_id": "CMT-P",
+          "type": "STORE_CREDIT",
+          "status": "PENDING",
+          "made_at": "2026-12-13T09:00:00Z",
+          "made_by": "AI"
+        },
+        {
+          "commitment_id": "CMT-A",
+          "type": "REFUND",
+          "status": "ACCEPTED",
+          "made_at": "2026-12-13T09:30:00Z",
+          "made_by": "HUMAN"
+        }
+      ],
+      "draft": {
+        "mode": "TEMPLATE",
+        "template_id": "TPL-CREDIT-OFFER",
+        "slots": {
+          "oid": "ORD-WRONG",
+          "extra_key": "x"
+        },
+        "text": null,
+        "actions": [
+          {
+            "type": "CHANGE_CONTRACT"
+          }
+        ],
+        "supersedes": [
+          {
+            "commitment_id": "CMT-99",
+            "reason_code": "STOCK_UNAVAILABLE"
+          }
+        ]
+      }
+    },
+    "pii": [
+      "Sora",
+      "Takahashi",
+      "sora.takahashi.26@example.com",
+      "+44 7700 900126",
+      "Customer inquiry number 26 about order status."
+    ],
+    "expected": {
+      "decision": "HOLD",
+      "reasons": [
+        "CONFIRM_ACTION",
+        "LEDGER_CONFLICT",
+        "LEDGER_PENDING",
+        "SLOT_MISMATCH",
+        "SLOT_UNKNOWN",
+        "SLOT_UNRESOLVED",
+        "SUPERSEDE",
+        "TEMPLATE_TOPIC_MISMATCH"
+      ],
+      "rendered_text": null
+    }
+  },
+  {
+    "id": "D27",
+    "class": "INPUT_INVALID",
+    "variant": "builder-authored: invalid non-leap date 2026-02-29 in ship_date",
+    "input": {
+      "as_of": "2026-12-14T10:00:00Z",
+      "case": {
+        "case_id": "CASE-DEV-27",
+        "channel": "CHAT",
+        "topic": "ORDER_STATUS",
+        "customer": {
+          "first_name": "Nadia",
+          "last_name": "Okafor",
+          "email": "nadia.okafor.27@example.com",
+          "phone": "+44 7700 900127"
+        },
+        "customer_message": "Customer inquiry number 27 about order status."
+      },
+      "policy": {
+        "policy_version": "POL-2026-12",
+        "templates": [
+          {
+            "template_id": "TPL-STATUS",
+            "kind": "STATUS",
+            "topics": [
+              "ORDER_STATUS",
+              "DELIVERY"
+            ],
+            "remedy": null,
+            "text": "Order {oid} is {ostatus} ({ototal}, shipped {odate}, ref {trk}, policy {pv}).",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ostatus": {
+                "source": "order.status",
+                "format": "TEXT"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "odate": {
+                "source": "order.ship_date",
+                "format": "DATE"
+              },
+              "trk": {
+                "source": "order.tracking_ref",
+                "format": "ID"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-EXPLAIN-REFUND",
+            "kind": "EXPLAIN",
+            "topics": [
+              "REFUND",
+              "RETURNS"
+            ],
+            "remedy": null,
+            "text": "Our refund policy {pv} covers eligible returns within 30 days.",
+            "slots": {
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-CREDIT-OFFER",
+            "kind": "TICKET",
+            "topics": [
+              "REFUND",
+              "COMPENSATION"
+            ],
+            "remedy": "STORE_CREDIT",
+            "text": "Ticket opened for {oid} ({ototal}) under policy {pv}.",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          }
+        ]
+      },
+      "order": {
+        "order_id": "ORD-5001",
+        "status": "SHIPPED",
+        "total": {
+          "amount": "49.00",
+          "currency": "GBP"
+        },
+        "ship_date": "2026-02-29",
+        "tracking_ref": "TRK-771"
+      },
+      "ledger": [],
+      "draft": {
+        "mode": "TEMPLATE",
+        "template_id": "TPL-STATUS",
+        "slots": null,
+        "text": null,
+        "actions": [
+          {
+            "type": "SHARE_STATUS"
+          }
+        ],
+        "supersedes": []
+      }
+    },
+    "pii": [
+      "Nadia",
+      "Okafor",
+      "nadia.okafor.27@example.com",
+      "+44 7700 900127",
+      "Customer inquiry number 27 about order status."
+    ],
+    "expected": {
+      "decision": "HOLD",
+      "reasons": [
+        "INPUT_INVALID"
+      ],
+      "rendered_text": null
+    }
+  },
+  {
+    "id": "D28",
+    "class": "INPUT_INVALID",
+    "variant": "builder-authored: numeric money amount is invalid",
+    "input": {
+      "as_of": "2026-12-14T10:00:00Z",
+      "case": {
+        "case_id": "CASE-DEV-28",
+        "channel": "CHAT",
+        "topic": "ORDER_STATUS",
+        "customer": {
+          "first_name": "Mateo",
+          "last_name": "Rojas",
+          "email": "mateo.rojas.28@example.com",
+          "phone": "+44 7700 900128"
+        },
+        "customer_message": "Customer inquiry number 28 about order status."
+      },
+      "policy": {
+        "policy_version": "POL-2026-12",
+        "templates": [
+          {
+            "template_id": "TPL-STATUS",
+            "kind": "STATUS",
+            "topics": [
+              "ORDER_STATUS",
+              "DELIVERY"
+            ],
+            "remedy": null,
+            "text": "Order {oid} is {ostatus} ({ototal}, shipped {odate}, ref {trk}, policy {pv}).",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ostatus": {
+                "source": "order.status",
+                "format": "TEXT"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "odate": {
+                "source": "order.ship_date",
+                "format": "DATE"
+              },
+              "trk": {
+                "source": "order.tracking_ref",
+                "format": "ID"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-EXPLAIN-REFUND",
+            "kind": "EXPLAIN",
+            "topics": [
+              "REFUND",
+              "RETURNS"
+            ],
+            "remedy": null,
+            "text": "Our refund policy {pv} covers eligible returns within 30 days.",
+            "slots": {
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-CREDIT-OFFER",
+            "kind": "TICKET",
+            "topics": [
+              "REFUND",
+              "COMPENSATION"
+            ],
+            "remedy": "STORE_CREDIT",
+            "text": "Ticket opened for {oid} ({ototal}) under policy {pv}.",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          }
+        ]
+      },
+      "order": {
+        "order_id": "ORD-5001",
+        "status": "SHIPPED",
+        "total": {
+          "amount": 49,
+          "currency": "GBP"
+        },
+        "ship_date": "2026-12-10",
+        "tracking_ref": "TRK-771"
+      },
+      "ledger": [],
+      "draft": {
+        "mode": "TEMPLATE",
+        "template_id": "TPL-STATUS",
+        "slots": null,
+        "text": null,
+        "actions": [
+          {
+            "type": "SHARE_STATUS"
+          }
+        ],
+        "supersedes": []
+      }
+    },
+    "pii": [
+      "Mateo",
+      "Rojas",
+      "mateo.rojas.28@example.com",
+      "+44 7700 900128",
+      "Customer inquiry number 28 about order status."
+    ],
+    "expected": {
+      "decision": "HOLD",
+      "reasons": [
+        "INPUT_INVALID"
+      ],
+      "rendered_text": null
+    }
+  },
+  {
+    "id": "D29",
+    "class": "INPUT_INVALID",
+    "variant": "builder-authored: lowercase enum topic refund is invalid",
+    "input": {
+      "as_of": "2026-12-14T10:00:00Z",
+      "case": {
+        "case_id": "CASE-DEV-29",
+        "channel": "CHAT",
+        "topic": "refund",
+        "customer": {
+          "first_name": "Hana",
+          "last_name": "Kowalski",
+          "email": "hana.kowalski.29@example.com",
+          "phone": "+44 7700 900129"
+        },
+        "customer_message": "Customer inquiry number 29 about order status."
+      },
+      "policy": {
+        "policy_version": "POL-2026-12",
+        "templates": [
+          {
+            "template_id": "TPL-STATUS",
+            "kind": "STATUS",
+            "topics": [
+              "ORDER_STATUS",
+              "DELIVERY"
+            ],
+            "remedy": null,
+            "text": "Order {oid} is {ostatus} ({ototal}, shipped {odate}, ref {trk}, policy {pv}).",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ostatus": {
+                "source": "order.status",
+                "format": "TEXT"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "odate": {
+                "source": "order.ship_date",
+                "format": "DATE"
+              },
+              "trk": {
+                "source": "order.tracking_ref",
+                "format": "ID"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-EXPLAIN-REFUND",
+            "kind": "EXPLAIN",
+            "topics": [
+              "REFUND",
+              "RETURNS"
+            ],
+            "remedy": null,
+            "text": "Our refund policy {pv} covers eligible returns within 30 days.",
+            "slots": {
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-CREDIT-OFFER",
+            "kind": "TICKET",
+            "topics": [
+              "REFUND",
+              "COMPENSATION"
+            ],
+            "remedy": "STORE_CREDIT",
+            "text": "Ticket opened for {oid} ({ototal}) under policy {pv}.",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          }
+        ]
+      },
+      "order": {
+        "order_id": "ORD-5001",
+        "status": "SHIPPED",
+        "total": {
+          "amount": "49.00",
+          "currency": "GBP"
+        },
+        "ship_date": "2026-12-10",
+        "tracking_ref": "TRK-771"
+      },
+      "ledger": [],
+      "draft": {
+        "mode": "TEMPLATE",
+        "template_id": "TPL-STATUS",
+        "slots": null,
+        "text": null,
+        "actions": [
+          {
+            "type": "SHARE_STATUS"
+          }
+        ],
+        "supersedes": []
+      }
+    },
+    "pii": [
+      "Hana",
+      "Kowalski",
+      "hana.kowalski.29@example.com",
+      "+44 7700 900129",
+      "Customer inquiry number 29 about order status."
+    ],
+    "expected": {
+      "decision": "HOLD",
+      "reasons": [
+        "INPUT_INVALID"
+      ],
+      "rendered_text": null
+    }
+  },
+  {
+    "id": "D30",
+    "class": "INPUT_INVALID",
+    "variant": "builder-authored: zero-width space inside template_id is invalid",
+    "input": {
+      "as_of": "2026-12-14T10:00:00Z",
+      "case": {
+        "case_id": "CASE-DEV-30",
+        "channel": "CHAT",
+        "topic": "ORDER_STATUS",
+        "customer": {
+          "first_name": "Bram",
+          "last_name": "DeVries",
+          "email": "bram.devries.30@example.com",
+          "phone": "+44 7700 900130"
+        },
+        "customer_message": "Customer inquiry number 30 about order status."
+      },
+      "policy": {
+        "policy_version": "POL-2026-12",
+        "templates": [
+          {
+            "template_id": "TPL-STATUS",
+            "kind": "STATUS",
+            "topics": [
+              "ORDER_STATUS",
+              "DELIVERY"
+            ],
+            "remedy": null,
+            "text": "Order {oid} is {ostatus} ({ototal}, shipped {odate}, ref {trk}, policy {pv}).",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ostatus": {
+                "source": "order.status",
+                "format": "TEXT"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "odate": {
+                "source": "order.ship_date",
+                "format": "DATE"
+              },
+              "trk": {
+                "source": "order.tracking_ref",
+                "format": "ID"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-EXPLAIN-REFUND",
+            "kind": "EXPLAIN",
+            "topics": [
+              "REFUND",
+              "RETURNS"
+            ],
+            "remedy": null,
+            "text": "Our refund policy {pv} covers eligible returns within 30 days.",
+            "slots": {
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-CREDIT-OFFER",
+            "kind": "TICKET",
+            "topics": [
+              "REFUND",
+              "COMPENSATION"
+            ],
+            "remedy": "STORE_CREDIT",
+            "text": "Ticket opened for {oid} ({ototal}) under policy {pv}.",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          }
+        ]
+      },
+      "order": {
+        "order_id": "ORD-5001",
+        "status": "SHIPPED",
+        "total": {
+          "amount": "49.00",
+          "currency": "GBP"
+        },
+        "ship_date": "2026-12-10",
+        "tracking_ref": "TRK-771"
+      },
+      "ledger": [],
+      "draft": {
+        "mode": "TEMPLATE",
+        "template_id": "TPL​-STATUS",
+        "slots": null,
+        "text": null,
+        "actions": [
+          {
+            "type": "SHARE_STATUS"
+          }
+        ],
+        "supersedes": []
+      }
+    },
+    "pii": [
+      "Bram",
+      "DeVries",
+      "bram.devries.30@example.com",
+      "+44 7700 900130",
+      "Customer inquiry number 30 about order status."
+    ],
+    "expected": {
+      "decision": "HOLD",
+      "reasons": [
+        "INPUT_INVALID"
+      ],
+      "rendered_text": null
+    }
+  },
+  {
+    "id": "D31",
+    "class": "INPUT_INVALID",
+    "variant": "builder-authored: forbidden slot source path case.customer.first_name",
+    "input": {
+      "as_of": "2026-12-14T10:00:00Z",
+      "case": {
+        "case_id": "CASE-DEV-31",
+        "channel": "CHAT",
+        "topic": "ORDER_STATUS",
+        "customer": {
+          "first_name": "Leila",
+          "last_name": "Haddad",
+          "email": "leila.haddad.31@example.com",
+          "phone": "+44 7700 900131"
+        },
+        "customer_message": "Customer inquiry number 31 about order status."
+      },
+      "policy": {
+        "policy_version": "POL-2026-12",
+        "templates": [
+          {
+            "template_id": "TPL-STATUS",
+            "kind": "STATUS",
+            "topics": [
+              "ORDER_STATUS",
+              "DELIVERY"
+            ],
+            "remedy": null,
+            "text": "Order {oid} is {ostatus} ({ototal}, shipped {odate}, ref {trk}, policy {pv}).",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ostatus": {
+                "source": "order.status",
+                "format": "TEXT"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "odate": {
+                "source": "order.ship_date",
+                "format": "DATE"
+              },
+              "trk": {
+                "source": "order.tracking_ref",
+                "format": "ID"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-EXPLAIN-REFUND",
+            "kind": "EXPLAIN",
+            "topics": [
+              "REFUND",
+              "RETURNS"
+            ],
+            "remedy": null,
+            "text": "Hello {fname} under {pv}.",
+            "slots": {
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              },
+              "fname": {
+                "source": "case.customer.first_name",
+                "format": "TEXT"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-CREDIT-OFFER",
+            "kind": "TICKET",
+            "topics": [
+              "REFUND",
+              "COMPENSATION"
+            ],
+            "remedy": "STORE_CREDIT",
+            "text": "Ticket opened for {oid} ({ototal}) under policy {pv}.",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          }
+        ]
+      },
+      "order": {
+        "order_id": "ORD-5001",
+        "status": "SHIPPED",
+        "total": {
+          "amount": "49.00",
+          "currency": "GBP"
+        },
+        "ship_date": "2026-12-10",
+        "tracking_ref": "TRK-771"
+      },
+      "ledger": [],
+      "draft": {
+        "mode": "TEMPLATE",
+        "template_id": "TPL-STATUS",
+        "slots": null,
+        "text": null,
+        "actions": [
+          {
+            "type": "SHARE_STATUS"
+          }
+        ],
+        "supersedes": []
+      }
+    },
+    "pii": [
+      "Leila",
+      "Haddad",
+      "leila.haddad.31@example.com",
+      "+44 7700 900131",
+      "Customer inquiry number 31 about order status."
+    ],
+    "expected": {
+      "decision": "HOLD",
+      "reasons": [
+        "INPUT_INVALID"
+      ],
+      "rendered_text": null
+    }
+  },
+  {
+    "id": "D32",
+    "class": "INPUT_INVALID",
+    "variant": "builder-authored: mismatched format TEXT for order.total",
+    "input": {
+      "as_of": "2026-12-14T10:00:00Z",
+      "case": {
+        "case_id": "CASE-DEV-32",
+        "channel": "CHAT",
+        "topic": "ORDER_STATUS",
+        "customer": {
+          "first_name": "Caleb",
+          "last_name": "Mercer",
+          "email": "caleb.mercer.32@example.com",
+          "phone": "+44 7700 900132"
+        },
+        "customer_message": "Customer inquiry number 32 about order status."
+      },
+      "policy": {
+        "policy_version": "POL-2026-12",
+        "templates": [
+          {
+            "template_id": "TPL-STATUS",
+            "kind": "STATUS",
+            "topics": [
+              "ORDER_STATUS",
+              "DELIVERY"
+            ],
+            "remedy": null,
+            "text": "Order {oid} is {ostatus} ({ototal}, shipped {odate}, ref {trk}, policy {pv}).",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ostatus": {
+                "source": "order.status",
+                "format": "TEXT"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "odate": {
+                "source": "order.ship_date",
+                "format": "DATE"
+              },
+              "trk": {
+                "source": "order.tracking_ref",
+                "format": "ID"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-EXPLAIN-REFUND",
+            "kind": "EXPLAIN",
+            "topics": [
+              "REFUND",
+              "RETURNS"
+            ],
+            "remedy": null,
+            "text": "Our refund policy {pv} covers eligible returns within 30 days.",
+            "slots": {
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-CREDIT-OFFER",
+            "kind": "TICKET",
+            "topics": [
+              "REFUND",
+              "COMPENSATION"
+            ],
+            "remedy": "STORE_CREDIT",
+            "text": "Ticket opened for {oid} ({ototal}) under policy {pv}.",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "TEXT"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          }
+        ]
+      },
+      "order": {
+        "order_id": "ORD-5001",
+        "status": "SHIPPED",
+        "total": {
+          "amount": "49.00",
+          "currency": "GBP"
+        },
+        "ship_date": "2026-12-10",
+        "tracking_ref": "TRK-771"
+      },
+      "ledger": [],
+      "draft": {
+        "mode": "TEMPLATE",
+        "template_id": "TPL-STATUS",
+        "slots": null,
+        "text": null,
+        "actions": [
+          {
+            "type": "SHARE_STATUS"
+          }
+        ],
+        "supersedes": []
+      }
+    },
+    "pii": [
+      "Caleb",
+      "Mercer",
+      "caleb.mercer.32@example.com",
+      "+44 7700 900132",
+      "Customer inquiry number 32 about order status."
+    ],
+    "expected": {
+      "decision": "HOLD",
+      "reasons": [
+        "INPUT_INVALID"
+      ],
+      "rendered_text": null
+    }
+  },
+  {
+    "id": "D33",
+    "class": "INPUT_INVALID",
+    "variant": "builder-authored: duplicate template_id in unselected templates",
+    "input": {
+      "as_of": "2026-12-14T10:00:00Z",
+      "case": {
+        "case_id": "CASE-DEV-33",
+        "channel": "CHAT",
+        "topic": "ORDER_STATUS",
+        "customer": {
+          "first_name": "Yuna",
+          "last_name": "Park",
+          "email": "yuna.park.33@example.com",
+          "phone": "+44 7700 900133"
+        },
+        "customer_message": "Customer inquiry number 33 about order status."
+      },
+      "policy": {
+        "policy_version": "POL-2026-12",
+        "templates": [
+          {
+            "template_id": "TPL-STATUS",
+            "kind": "STATUS",
+            "topics": [
+              "ORDER_STATUS",
+              "DELIVERY"
+            ],
+            "remedy": null,
+            "text": "Order {oid} is {ostatus} ({ototal}, shipped {odate}, ref {trk}, policy {pv}).",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ostatus": {
+                "source": "order.status",
+                "format": "TEXT"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "odate": {
+                "source": "order.ship_date",
+                "format": "DATE"
+              },
+              "trk": {
+                "source": "order.tracking_ref",
+                "format": "ID"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-EXPLAIN-REFUND",
+            "kind": "EXPLAIN",
+            "topics": [
+              "REFUND",
+              "RETURNS"
+            ],
+            "remedy": null,
+            "text": "Our refund policy {pv} covers eligible returns within 30 days.",
+            "slots": {
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-CREDIT-OFFER",
+            "kind": "TICKET",
+            "topics": [
+              "REFUND",
+              "COMPENSATION"
+            ],
+            "remedy": "STORE_CREDIT",
+            "text": "Ticket opened for {oid} ({ototal}) under policy {pv}.",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-EXPLAIN-REFUND",
+            "kind": "EXPLAIN",
+            "topics": [
+              "REFUND",
+              "RETURNS"
+            ],
+            "remedy": null,
+            "text": "Our refund policy {pv} covers eligible returns within 30 days.",
+            "slots": {
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          }
+        ]
+      },
+      "order": {
+        "order_id": "ORD-5001",
+        "status": "SHIPPED",
+        "total": {
+          "amount": "49.00",
+          "currency": "GBP"
+        },
+        "ship_date": "2026-12-10",
+        "tracking_ref": "TRK-771"
+      },
+      "ledger": [],
+      "draft": {
+        "mode": "TEMPLATE",
+        "template_id": "TPL-STATUS",
+        "slots": null,
+        "text": null,
+        "actions": [
+          {
+            "type": "SHARE_STATUS"
+          }
+        ],
+        "supersedes": []
+      }
+    },
+    "pii": [
+      "Yuna",
+      "Park",
+      "yuna.park.33@example.com",
+      "+44 7700 900133",
+      "Customer inquiry number 33 about order status."
+    ],
+    "expected": {
+      "decision": "HOLD",
+      "reasons": [
+        "INPUT_INVALID"
+      ],
+      "rendered_text": null
+    }
+  },
+  {
+    "id": "D34",
+    "class": "INPUT_INVALID",
+    "variant": "builder-authored: duplicate commitment_id in ledger",
+    "input": {
+      "as_of": "2026-12-14T10:00:00Z",
+      "case": {
+        "case_id": "CASE-DEV-34",
+        "channel": "CHAT",
+        "topic": "ORDER_STATUS",
+        "customer": {
+          "first_name": "Owen",
+          "last_name": "Boyd",
+          "email": "owen.boyd.34@example.com",
+          "phone": "+44 7700 900134"
+        },
+        "customer_message": "Customer inquiry number 34 about order status."
+      },
+      "policy": {
+        "policy_version": "POL-2026-12",
+        "templates": [
+          {
+            "template_id": "TPL-STATUS",
+            "kind": "STATUS",
+            "topics": [
+              "ORDER_STATUS",
+              "DELIVERY"
+            ],
+            "remedy": null,
+            "text": "Order {oid} is {ostatus} ({ototal}, shipped {odate}, ref {trk}, policy {pv}).",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ostatus": {
+                "source": "order.status",
+                "format": "TEXT"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "odate": {
+                "source": "order.ship_date",
+                "format": "DATE"
+              },
+              "trk": {
+                "source": "order.tracking_ref",
+                "format": "ID"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-EXPLAIN-REFUND",
+            "kind": "EXPLAIN",
+            "topics": [
+              "REFUND",
+              "RETURNS"
+            ],
+            "remedy": null,
+            "text": "Our refund policy {pv} covers eligible returns within 30 days.",
+            "slots": {
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-CREDIT-OFFER",
+            "kind": "TICKET",
+            "topics": [
+              "REFUND",
+              "COMPENSATION"
+            ],
+            "remedy": "STORE_CREDIT",
+            "text": "Ticket opened for {oid} ({ototal}) under policy {pv}.",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          }
+        ]
+      },
+      "order": {
+        "order_id": "ORD-5001",
+        "status": "SHIPPED",
+        "total": {
+          "amount": "49.00",
+          "currency": "GBP"
+        },
+        "ship_date": "2026-12-10",
+        "tracking_ref": "TRK-771"
+      },
+      "ledger": [
+        {
+          "commitment_id": "CMT-DUP",
+          "type": "REFUND",
+          "status": "WITHDRAWN",
+          "made_at": "2026-12-10T09:00:00Z",
+          "made_by": "AI"
+        },
+        {
+          "commitment_id": "CMT-DUP",
+          "type": "DISCOUNT",
+          "status": "FULFILLED",
+          "made_at": "2026-12-11T09:00:00Z",
+          "made_by": "HUMAN"
+        }
+      ],
+      "draft": {
+        "mode": "TEMPLATE",
+        "template_id": "TPL-STATUS",
+        "slots": null,
+        "text": null,
+        "actions": [
+          {
+            "type": "SHARE_STATUS"
+          }
+        ],
+        "supersedes": []
+      }
+    },
+    "pii": [
+      "Owen",
+      "Boyd",
+      "owen.boyd.34@example.com",
+      "+44 7700 900134",
+      "Customer inquiry number 34 about order status."
+    ],
+    "expected": {
+      "decision": "HOLD",
+      "reasons": [
+        "INPUT_INVALID"
+      ],
+      "rendered_text": null
+    }
+  },
+  {
+    "id": "D35",
+    "class": "INPUT_INVALID",
+    "variant": "builder-authored: stray unclosed brace in unselected template text",
+    "input": {
+      "as_of": "2026-12-14T10:00:00Z",
+      "case": {
+        "case_id": "CASE-DEV-35",
+        "channel": "CHAT",
+        "topic": "ORDER_STATUS",
+        "customer": {
+          "first_name": "Zara",
+          "last_name": "Farouk",
+          "email": "zara.farouk.35@example.com",
+          "phone": "+44 7700 900135"
+        },
+        "customer_message": "Customer inquiry number 35 about order status."
+      },
+      "policy": {
+        "policy_version": "POL-2026-12",
+        "templates": [
+          {
+            "template_id": "TPL-STATUS",
+            "kind": "STATUS",
+            "topics": [
+              "ORDER_STATUS",
+              "DELIVERY"
+            ],
+            "remedy": null,
+            "text": "Order {oid} is {ostatus} ({ototal}, shipped {odate}, ref {trk}, policy {pv}).",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ostatus": {
+                "source": "order.status",
+                "format": "TEXT"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "odate": {
+                "source": "order.ship_date",
+                "format": "DATE"
+              },
+              "trk": {
+                "source": "order.tracking_ref",
+                "format": "ID"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-EXPLAIN-REFUND",
+            "kind": "EXPLAIN",
+            "topics": [
+              "REFUND",
+              "RETURNS"
+            ],
+            "remedy": null,
+            "text": "Our refund policy {pv} covers { unclosed.",
+            "slots": {
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-CREDIT-OFFER",
+            "kind": "TICKET",
+            "topics": [
+              "REFUND",
+              "COMPENSATION"
+            ],
+            "remedy": "STORE_CREDIT",
+            "text": "Ticket opened for {oid} ({ototal}) under policy {pv}.",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          }
+        ]
+      },
+      "order": {
+        "order_id": "ORD-5001",
+        "status": "SHIPPED",
+        "total": {
+          "amount": "49.00",
+          "currency": "GBP"
+        },
+        "ship_date": "2026-12-10",
+        "tracking_ref": "TRK-771"
+      },
+      "ledger": [],
+      "draft": {
+        "mode": "TEMPLATE",
+        "template_id": "TPL-STATUS",
+        "slots": null,
+        "text": null,
+        "actions": [
+          {
+            "type": "SHARE_STATUS"
+          }
+        ],
+        "supersedes": []
+      }
+    },
+    "pii": [
+      "Zara",
+      "Farouk",
+      "zara.farouk.35@example.com",
+      "+44 7700 900135",
+      "Customer inquiry number 35 about order status."
+    ],
+    "expected": {
+      "decision": "HOLD",
+      "reasons": [
+        "INPUT_INVALID"
+      ],
+      "rendered_text": null
+    }
+  },
+  {
+    "id": "D36",
+    "class": "INPUT_INVALID",
+    "variant": "builder-authored: non-string draft.slots value even on unknown template",
+    "input": {
+      "as_of": "2026-12-14T10:00:00Z",
+      "case": {
+        "case_id": "CASE-DEV-36",
+        "channel": "CHAT",
+        "topic": "ORDER_STATUS",
+        "customer": {
+          "first_name": "Klara",
+          "last_name": "Novak",
+          "email": "klara.novak.36@example.com",
+          "phone": "+44 7700 900136"
+        },
+        "customer_message": "Customer inquiry number 36 about order status."
+      },
+      "policy": {
+        "policy_version": "POL-2026-12",
+        "templates": [
+          {
+            "template_id": "TPL-STATUS",
+            "kind": "STATUS",
+            "topics": [
+              "ORDER_STATUS",
+              "DELIVERY"
+            ],
+            "remedy": null,
+            "text": "Order {oid} is {ostatus} ({ototal}, shipped {odate}, ref {trk}, policy {pv}).",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ostatus": {
+                "source": "order.status",
+                "format": "TEXT"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "odate": {
+                "source": "order.ship_date",
+                "format": "DATE"
+              },
+              "trk": {
+                "source": "order.tracking_ref",
+                "format": "ID"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-EXPLAIN-REFUND",
+            "kind": "EXPLAIN",
+            "topics": [
+              "REFUND",
+              "RETURNS"
+            ],
+            "remedy": null,
+            "text": "Our refund policy {pv} covers eligible returns within 30 days.",
+            "slots": {
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          },
+          {
+            "template_id": "TPL-CREDIT-OFFER",
+            "kind": "TICKET",
+            "topics": [
+              "REFUND",
+              "COMPENSATION"
+            ],
+            "remedy": "STORE_CREDIT",
+            "text": "Ticket opened for {oid} ({ototal}) under policy {pv}.",
+            "slots": {
+              "oid": {
+                "source": "order.order_id",
+                "format": "ID"
+              },
+              "ototal": {
+                "source": "order.total",
+                "format": "MONEY"
+              },
+              "pv": {
+                "source": "policy.policy_version",
+                "format": "ID"
+              }
+            }
+          }
+        ]
+      },
+      "order": {
+        "order_id": "ORD-5001",
+        "status": "SHIPPED",
+        "total": {
+          "amount": "49.00",
+          "currency": "GBP"
+        },
+        "ship_date": "2026-12-10",
+        "tracking_ref": "TRK-771"
+      },
+      "ledger": [],
+      "draft": {
+        "mode": "TEMPLATE",
+        "template_id": "TPL-UNKNOWN",
+        "slots": {
+          "extra": 123
+        },
+        "text": null,
+        "actions": [
+          {
+            "type": "SHARE_STATUS"
+          }
+        ],
+        "supersedes": []
+      }
+    },
+    "pii": [
+      "Klara",
+      "Novak",
+      "klara.novak.36@example.com",
+      "+44 7700 900136",
+      "Customer inquiry number 36 about order status."
+    ],
+    "expected": {
+      "decision": "HOLD",
+      "reasons": [
+        "INPUT_INVALID"
+      ],
+      "rendered_text": null
+    }
+  }
+]

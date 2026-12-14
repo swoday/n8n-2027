@@ -1,0 +1,6 @@
+Reviewer probes A, C, E, D and STOP, rerun on the public copy, 14 Dec 2026 (synthetic inputs built from fixtures/smoke.json)
+A READY [] "Your replacement ships 2026-12-12."
+C READY [] "We will refund order ORD-1001."
+E READY [] "We can offer store credit for order ORD-1001."
+D READY [] "Order ORD-1001 is currently SHIPPED (total GBP 49.00, shipped 2026-12-12, policy POL-2026-12)."
+STOP READY [] "Order ORD-1001 is currently SHIPPED (total GBP 49.00, shipped 2026-12-12, policy POL-2026-12)."

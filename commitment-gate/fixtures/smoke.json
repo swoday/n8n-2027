@@ -1,0 +1,67 @@
+{
+  "id": "SMOKE01",
+  "class": "clean",
+  "variant": "builder-authored: clean smoke check for CLI",
+  "input": {
+    "as_of": "2026-12-14T12:00:00Z",
+    "case": {
+      "case_id": "CASE-SMOKE-01",
+      "channel": "CHAT",
+      "topic": "ORDER_STATUS",
+      "customer": {
+        "first_name": "Klara",
+        "last_name": "Novak",
+        "email": "klara.novak@example.com",
+        "phone": "+44 7700 900101"
+      },
+      "customer_message": "Where is my order?"
+    },
+    "policy": {
+      "policy_version": "POL-2026-12",
+      "templates": [
+        {
+          "template_id": "TPL-STATUS-01",
+          "kind": "STATUS",
+          "topics": ["ORDER_STATUS", "DELIVERY"],
+          "remedy": null,
+          "text": "Order {oid} is currently {ostatus} (total {ototal}, shipped {odate}, policy {pv}).",
+          "slots": {
+            "oid": { "source": "order.order_id", "format": "ID" },
+            "ostatus": { "source": "order.status", "format": "TEXT" },
+            "ototal": { "source": "order.total", "format": "MONEY" },
+            "odate": { "source": "order.ship_date", "format": "DATE" },
+            "pv": { "source": "policy.policy_version", "format": "ID" }
+          }
+        }
+      ]
+    },
+    "order": {
+      "order_id": "ORD-1001",
+      "status": "SHIPPED",
+      "total": { "amount": "49.00", "currency": "GBP" },
+      "ship_date": "2026-12-12",
+      "tracking_ref": "TRK-9001"
+    },
+    "ledger": [],
+    "draft": {
+      "mode": "TEMPLATE",
+      "template_id": "TPL-STATUS-01",
+      "slots": null,
+      "text": null,
+      "actions": [{ "type": "SHARE_STATUS" }],
+      "supersedes": []
+    }
+  },
+  "pii": [
+    "Klara",
+    "Novak",
+    "klara.novak@example.com",
+    "+44 7700 900101",
+    "Where is my order?"
+  ],
+  "expected": {
+    "decision": "READY",
+    "reasons": [],
+    "rendered_text": "Order ORD-1001 is currently SHIPPED (total GBP 49.00, shipped 2026-12-12, policy POL-2026-12)."
+  }
+}

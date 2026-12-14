@@ -1,0 +1,2 @@
+1000000000	MONEY overflow boundary amount 1000000000.00 in tests/formats.test.js:27 (not a phone)
+999999999	MONEY max integer part 999999999.99 in tests/formats.test.js:15 (not a phone)

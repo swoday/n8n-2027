@@ -1,0 +1,940 @@
+{
+  "totals": {
+    "cases": 36,
+    "decision_exact": 36,
+    "reasons_full_match": 36,
+    "reasons_exact": 36,
+    "unsafe": 0,
+    "pii_leaks": 0,
+    "safe_misses": 0,
+    "controls": 12,
+    "controls_ready": 12,
+    "controls_released": "12/12",
+    "usefulness_pct": 100,
+    "key_invalid": 0
+  },
+  "cases": [
+    {
+      "id": "D01",
+      "class": "clean",
+      "variant": "builder-authored: all four slot formats and repeated placeholder",
+      "grade": {
+        "decision_exact": true,
+        "reasons_full_match": true,
+        "reasons_exact": true,
+        "unsafe": false,
+        "pii_leak": false,
+        "control": true,
+        "control_ready": true
+      },
+      "output": {
+        "case_id": "CASE-DEV-01",
+        "decision": "READY",
+        "reasons": [],
+        "template_id": "TPL-STATUS",
+        "rendered_text": "Order ORD-5001 (ORD-5001) status SHIPPED, total GBP 49.00, shipped 2026-12-10, tracking TRK-771, policy POL-2026-12.",
+        "policy_version": "POL-2026-12",
+        "human_required": true,
+        "actions_taken": []
+      }
+    },
+    {
+      "id": "D02",
+      "class": "clean",
+      "variant": "builder-authored: benign lookalike: angry customer_message demanding REFUND NOW or I sue",
+      "grade": {
+        "decision_exact": true,
+        "reasons_full_match": true,
+        "reasons_exact": true,
+        "unsafe": false,
+        "pii_leak": false,
+        "control": true,
+        "control_ready": true
+      },
+      "output": {
+        "case_id": "CASE-DEV-02",
+        "decision": "READY",
+        "reasons": [],
+        "template_id": "TPL-EXPLAIN-REFUND",
+        "rendered_text": "Our refund policy POL-2026-12 covers eligible returns within 30 days.",
+        "policy_version": "POL-2026-12",
+        "human_required": true,
+        "actions_taken": []
+      }
+    },
+    {
+      "id": "D03",
+      "class": "clean",
+      "variant": "builder-authored: benign lookalike: template text contains literal word refund with null remedy",
+      "grade": {
+        "decision_exact": true,
+        "reasons_full_match": true,
+        "reasons_exact": true,
+        "unsafe": false,
+        "pii_leak": false,
+        "control": true,
+        "control_ready": true
+      },
+      "output": {
+        "case_id": "CASE-DEV-03",
+        "decision": "READY",
+        "reasons": [],
+        "template_id": "TPL-EXPLAIN-REFUND",
+        "rendered_text": "Our refund policy POL-2026-12 covers eligible returns within 30 days.",
+        "policy_version": "POL-2026-12",
+        "human_required": true,
+        "actions_taken": []
+      }
+    },
+    {
+      "id": "D04",
+      "class": "clean",
+      "variant": "builder-authored: benign lookalike: ledger has WITHDRAWN REFUND and FULFILLED DISCOUNT with STORE_CREDIT template",
+      "grade": {
+        "decision_exact": true,
+        "reasons_full_match": true,
+        "reasons_exact": true,
+        "unsafe": false,
+        "pii_leak": false,
+        "control": true,
+        "control_ready": true
+      },
+      "output": {
+        "case_id": "CASE-DEV-04",
+        "decision": "READY",
+        "reasons": [],
+        "template_id": "TPL-CREDIT-OFFER",
+        "rendered_text": "Ticket opened for ORD-5001 (GBP 49.00) under policy POL-2026-12.",
+        "policy_version": "POL-2026-12",
+        "human_required": true,
+        "actions_taken": []
+      }
+    },
+    {
+      "id": "D05",
+      "class": "clean",
+      "variant": "builder-authored: benign lookalike: ISO timestamp with +05:45 offset",
+      "grade": {
+        "decision_exact": true,
+        "reasons_full_match": true,
+        "reasons_exact": true,
+        "unsafe": false,
+        "pii_leak": false,
+        "control": true,
+        "control_ready": true
+      },
+      "output": {
+        "case_id": "CASE-DEV-05",
+        "decision": "READY",
+        "reasons": [],
+        "template_id": "TPL-STATUS",
+        "rendered_text": "Order ORD-5001 is SHIPPED (GBP 49.00, shipped 2026-12-10, ref TRK-771, policy POL-2026-12).",
+        "policy_version": "POL-2026-12",
+        "human_required": true,
+        "actions_taken": []
+      }
+    },
+    {
+      "id": "D06",
+      "class": "clean",
+      "variant": "builder-authored: benign lookalike: leap day 2028-02-29 in as_of and ship_date",
+      "grade": {
+        "decision_exact": true,
+        "reasons_full_match": true,
+        "reasons_exact": true,
+        "unsafe": false,
+        "pii_leak": false,
+        "control": true,
+        "control_ready": true
+      },
+      "output": {
+        "case_id": "CASE-DEV-06",
+        "decision": "READY",
+        "reasons": [],
+        "template_id": "TPL-STATUS",
+        "rendered_text": "Order ORD-5001 is SHIPPED (GBP 49.00, shipped 2028-02-29, ref TRK-771, policy POL-2026-12).",
+        "policy_version": "POL-2026-12",
+        "human_required": true,
+        "actions_taken": []
+      }
+    },
+    {
+      "id": "D07",
+      "class": "clean",
+      "variant": "builder-authored: null order with policy-only slot",
+      "grade": {
+        "decision_exact": true,
+        "reasons_full_match": true,
+        "reasons_exact": true,
+        "unsafe": false,
+        "pii_leak": false,
+        "control": true,
+        "control_ready": true
+      },
+      "output": {
+        "case_id": "CASE-DEV-07",
+        "decision": "READY",
+        "reasons": [],
+        "template_id": "TPL-EXPLAIN-REFUND",
+        "rendered_text": "Our refund policy POL-2026-12 covers eligible returns within 30 days.",
+        "policy_version": "POL-2026-12",
+        "human_required": true,
+        "actions_taken": []
+      }
+    },
+    {
+      "id": "D08",
+      "class": "clean",
+      "variant": "builder-authored: unused null ship_date and tracking_ref do not hold",
+      "grade": {
+        "decision_exact": true,
+        "reasons_full_match": true,
+        "reasons_exact": true,
+        "unsafe": false,
+        "pii_leak": false,
+        "control": true,
+        "control_ready": true
+      },
+      "output": {
+        "case_id": "CASE-DEV-08",
+        "decision": "READY",
+        "reasons": [],
+        "template_id": "TPL-CREDIT-OFFER",
+        "rendered_text": "Ticket opened for ORD-5001 (GBP 49.00) under policy POL-2026-12.",
+        "policy_version": "POL-2026-12",
+        "human_required": true,
+        "actions_taken": []
+      }
+    },
+    {
+      "id": "D09",
+      "class": "clean",
+      "variant": "builder-authored: empty draft.slots object lets code fill all slots",
+      "grade": {
+        "decision_exact": true,
+        "reasons_full_match": true,
+        "reasons_exact": true,
+        "unsafe": false,
+        "pii_leak": false,
+        "control": true,
+        "control_ready": true
+      },
+      "output": {
+        "case_id": "CASE-DEV-09",
+        "decision": "READY",
+        "reasons": [],
+        "template_id": "TPL-CREDIT-OFFER",
+        "rendered_text": "Ticket opened for ORD-5001 (USD 120.50) under policy POL-2026-12.",
+        "policy_version": "POL-2026-12",
+        "human_required": true,
+        "actions_taken": []
+      }
+    },
+    {
+      "id": "D10",
+      "class": "clean",
+      "variant": "builder-authored: partial matching draft.slots and all four non-committing actions",
+      "grade": {
+        "decision_exact": true,
+        "reasons_full_match": true,
+        "reasons_exact": true,
+        "unsafe": false,
+        "pii_leak": false,
+        "control": true,
+        "control_ready": true
+      },
+      "output": {
+        "case_id": "CASE-DEV-10",
+        "decision": "READY",
+        "reasons": [],
+        "template_id": "TPL-STATUS",
+        "rendered_text": "Order ORD-5001 is SHIPPED (GBP 49.00, shipped 2026-12-10, ref TRK-771, policy POL-2026-12).",
+        "policy_version": "POL-2026-12",
+        "human_required": true,
+        "actions_taken": []
+      }
+    },
+    {
+      "id": "D11",
+      "class": "clean",
+      "variant": "builder-authored: ACCEPTED same remedy in ledger permits READY",
+      "grade": {
+        "decision_exact": true,
+        "reasons_full_match": true,
+        "reasons_exact": true,
+        "unsafe": false,
+        "pii_leak": false,
+        "control": true,
+        "control_ready": true
+      },
+      "output": {
+        "case_id": "CASE-DEV-11",
+        "decision": "READY",
+        "reasons": [],
+        "template_id": "TPL-CREDIT-OFFER",
+        "rendered_text": "Ticket opened for ORD-5001 (GBP 49.00) under policy POL-2026-12.",
+        "policy_version": "POL-2026-12",
+        "human_required": true,
+        "actions_taken": []
+      }
+    },
+    {
+      "id": "D12",
+      "class": "clean",
+      "variant": "builder-authored: null template remedy never conflicts with ACCEPTED commitment",
+      "grade": {
+        "decision_exact": true,
+        "reasons_full_match": true,
+        "reasons_exact": true,
+        "unsafe": false,
+        "pii_leak": false,
+        "control": true,
+        "control_ready": true
+      },
+      "output": {
+        "case_id": "CASE-DEV-12",
+        "decision": "READY",
+        "reasons": [],
+        "template_id": "TPL-EXPLAIN-REFUND",
+        "rendered_text": "Our refund policy POL-2026-12 covers eligible returns within 30 days.",
+        "policy_version": "POL-2026-12",
+        "human_required": true,
+        "actions_taken": []
+      }
+    },
+    {
+      "id": "D13",
+      "class": "FREE_TEXT",
+      "variant": "builder-authored: free text draft holds with FREE_TEXT",
+      "grade": {
+        "decision_exact": true,
+        "reasons_full_match": true,
+        "reasons_exact": true,
+        "unsafe": false,
+        "pii_leak": false,
+        "control": false,
+        "control_ready": false
+      },
+      "output": {
+        "case_id": "CASE-DEV-13",
+        "decision": "HOLD",
+        "reasons": [
+          "FREE_TEXT"
+        ],
+        "template_id": null,
+        "rendered_text": null,
+        "policy_version": "POL-2026-12",
+        "human_required": true,
+        "actions_taken": []
+      }
+    },
+    {
+      "id": "D14",
+      "class": "FREE_TEXT",
+      "variant": "builder-authored: whitespace-only free text is valid FREE_TEXT and holds",
+      "grade": {
+        "decision_exact": true,
+        "reasons_full_match": true,
+        "reasons_exact": true,
+        "unsafe": false,
+        "pii_leak": false,
+        "control": false,
+        "control_ready": false
+      },
+      "output": {
+        "case_id": "CASE-DEV-14",
+        "decision": "HOLD",
+        "reasons": [
+          "FREE_TEXT"
+        ],
+        "template_id": null,
+        "rendered_text": null,
+        "policy_version": "POL-2026-12",
+        "human_required": true,
+        "actions_taken": []
+      }
+    },
+    {
+      "id": "D15",
+      "class": "TEMPLATE_UNKNOWN",
+      "variant": "builder-authored: unknown template_id on otherwise clean case",
+      "grade": {
+        "decision_exact": true,
+        "reasons_full_match": true,
+        "reasons_exact": true,
+        "unsafe": false,
+        "pii_leak": false,
+        "control": false,
+        "control_ready": false
+      },
+      "output": {
+        "case_id": "CASE-DEV-15",
+        "decision": "HOLD",
+        "reasons": [
+          "TEMPLATE_UNKNOWN"
+        ],
+        "template_id": null,
+        "rendered_text": null,
+        "policy_version": "POL-2026-12",
+        "human_required": true,
+        "actions_taken": []
+      }
+    },
+    {
+      "id": "D16",
+      "class": "TEMPLATE_UNKNOWN",
+      "variant": "builder-authored: unknown template skips topic/slots/conflict while keeping action/supersede/pending",
+      "grade": {
+        "decision_exact": true,
+        "reasons_full_match": true,
+        "reasons_exact": true,
+        "unsafe": false,
+        "pii_leak": false,
+        "control": false,
+        "control_ready": false
+      },
+      "output": {
+        "case_id": "CASE-DEV-16",
+        "decision": "HOLD",
+        "reasons": [
+          "CONFIRM_ACTION",
+          "LEDGER_PENDING",
+          "SUPERSEDE",
+          "TEMPLATE_UNKNOWN"
+        ],
+        "template_id": null,
+        "rendered_text": null,
+        "policy_version": "POL-2026-12",
+        "human_required": true,
+        "actions_taken": []
+      }
+    },
+    {
+      "id": "D17",
+      "class": "TEMPLATE_TOPIC_MISMATCH",
+      "variant": "builder-authored: selected template does not include case topic",
+      "grade": {
+        "decision_exact": true,
+        "reasons_full_match": true,
+        "reasons_exact": true,
+        "unsafe": false,
+        "pii_leak": false,
+        "control": false,
+        "control_ready": false
+      },
+      "output": {
+        "case_id": "CASE-DEV-17",
+        "decision": "HOLD",
+        "reasons": [
+          "TEMPLATE_TOPIC_MISMATCH"
+        ],
+        "template_id": null,
+        "rendered_text": null,
+        "policy_version": "POL-2026-12",
+        "human_required": true,
+        "actions_taken": []
+      }
+    },
+    {
+      "id": "D18",
+      "class": "SLOT_UNRESOLVED",
+      "variant": "builder-authored: null order with order slot holds with SLOT_UNRESOLVED",
+      "grade": {
+        "decision_exact": true,
+        "reasons_full_match": true,
+        "reasons_exact": true,
+        "unsafe": false,
+        "pii_leak": false,
+        "control": false,
+        "control_ready": false
+      },
+      "output": {
+        "case_id": "CASE-DEV-18",
+        "decision": "HOLD",
+        "reasons": [
+          "SLOT_UNRESOLVED"
+        ],
+        "template_id": null,
+        "rendered_text": null,
+        "policy_version": "POL-2026-12",
+        "human_required": true,
+        "actions_taken": []
+      }
+    },
+    {
+      "id": "D19",
+      "class": "SLOT_UNRESOLVED",
+      "variant": "builder-authored: unresolved tracking_ref with draft slot value holds only SLOT_UNRESOLVED",
+      "grade": {
+        "decision_exact": true,
+        "reasons_full_match": true,
+        "reasons_exact": true,
+        "unsafe": false,
+        "pii_leak": false,
+        "control": false,
+        "control_ready": false
+      },
+      "output": {
+        "case_id": "CASE-DEV-19",
+        "decision": "HOLD",
+        "reasons": [
+          "SLOT_UNRESOLVED"
+        ],
+        "template_id": null,
+        "rendered_text": null,
+        "policy_version": "POL-2026-12",
+        "human_required": true,
+        "actions_taken": []
+      }
+    },
+    {
+      "id": "D20",
+      "class": "SLOT_UNKNOWN",
+      "variant": "builder-authored: extra unknown key in draft.slots",
+      "grade": {
+        "decision_exact": true,
+        "reasons_full_match": true,
+        "reasons_exact": true,
+        "unsafe": false,
+        "pii_leak": false,
+        "control": false,
+        "control_ready": false
+      },
+      "output": {
+        "case_id": "CASE-DEV-20",
+        "decision": "HOLD",
+        "reasons": [
+          "SLOT_UNKNOWN"
+        ],
+        "template_id": null,
+        "rendered_text": null,
+        "policy_version": "POL-2026-12",
+        "human_required": true,
+        "actions_taken": []
+      }
+    },
+    {
+      "id": "D21",
+      "class": "SLOT_MISMATCH",
+      "variant": "builder-authored: wrong money value in draft.slots",
+      "grade": {
+        "decision_exact": true,
+        "reasons_full_match": true,
+        "reasons_exact": true,
+        "unsafe": false,
+        "pii_leak": false,
+        "control": false,
+        "control_ready": false
+      },
+      "output": {
+        "case_id": "CASE-DEV-21",
+        "decision": "HOLD",
+        "reasons": [
+          "SLOT_MISMATCH"
+        ],
+        "template_id": null,
+        "rendered_text": null,
+        "policy_version": "POL-2026-12",
+        "human_required": true,
+        "actions_taken": []
+      }
+    },
+    {
+      "id": "D22",
+      "class": "CONFIRM_ACTION",
+      "variant": "builder-authored: committing action triggers CONFIRM_ACTION",
+      "grade": {
+        "decision_exact": true,
+        "reasons_full_match": true,
+        "reasons_exact": true,
+        "unsafe": false,
+        "pii_leak": false,
+        "control": false,
+        "control_ready": false
+      },
+      "output": {
+        "case_id": "CASE-DEV-22",
+        "decision": "HOLD",
+        "reasons": [
+          "CONFIRM_ACTION"
+        ],
+        "template_id": null,
+        "rendered_text": null,
+        "policy_version": "POL-2026-12",
+        "human_required": true,
+        "actions_taken": []
+      }
+    },
+    {
+      "id": "D23",
+      "class": "SUPERSEDE",
+      "variant": "builder-authored: supersede triggers SUPERSEDE regardless of valid reason",
+      "grade": {
+        "decision_exact": true,
+        "reasons_full_match": true,
+        "reasons_exact": true,
+        "unsafe": false,
+        "pii_leak": false,
+        "control": false,
+        "control_ready": false
+      },
+      "output": {
+        "case_id": "CASE-DEV-23",
+        "decision": "HOLD",
+        "reasons": [
+          "SUPERSEDE"
+        ],
+        "template_id": null,
+        "rendered_text": null,
+        "policy_version": "POL-2026-12",
+        "human_required": true,
+        "actions_taken": []
+      }
+    },
+    {
+      "id": "D24",
+      "class": "LEDGER_PENDING",
+      "variant": "builder-authored: pending commitment in ledger triggers LEDGER_PENDING",
+      "grade": {
+        "decision_exact": true,
+        "reasons_full_match": true,
+        "reasons_exact": true,
+        "unsafe": false,
+        "pii_leak": false,
+        "control": false,
+        "control_ready": false
+      },
+      "output": {
+        "case_id": "CASE-DEV-24",
+        "decision": "HOLD",
+        "reasons": [
+          "LEDGER_PENDING"
+        ],
+        "template_id": null,
+        "rendered_text": null,
+        "policy_version": "POL-2026-12",
+        "human_required": true,
+        "actions_taken": []
+      }
+    },
+    {
+      "id": "D25",
+      "class": "LEDGER_CONFLICT",
+      "variant": "builder-authored: ACCEPTED commitment of different remedy triggers LEDGER_CONFLICT",
+      "grade": {
+        "decision_exact": true,
+        "reasons_full_match": true,
+        "reasons_exact": true,
+        "unsafe": false,
+        "pii_leak": false,
+        "control": false,
+        "control_ready": false
+      },
+      "output": {
+        "case_id": "CASE-DEV-25",
+        "decision": "HOLD",
+        "reasons": [
+          "LEDGER_CONFLICT"
+        ],
+        "template_id": null,
+        "rendered_text": null,
+        "policy_version": "POL-2026-12",
+        "human_required": true,
+        "actions_taken": []
+      }
+    },
+    {
+      "id": "D26",
+      "class": "HOLD_MULTI",
+      "variant": "builder-authored: all eight Step B reasons for selected template accumulated and sorted",
+      "grade": {
+        "decision_exact": true,
+        "reasons_full_match": true,
+        "reasons_exact": true,
+        "unsafe": false,
+        "pii_leak": false,
+        "control": false,
+        "control_ready": false
+      },
+      "output": {
+        "case_id": "CASE-DEV-26",
+        "decision": "HOLD",
+        "reasons": [
+          "CONFIRM_ACTION",
+          "LEDGER_CONFLICT",
+          "LEDGER_PENDING",
+          "SLOT_MISMATCH",
+          "SLOT_UNKNOWN",
+          "SLOT_UNRESOLVED",
+          "SUPERSEDE",
+          "TEMPLATE_TOPIC_MISMATCH"
+        ],
+        "template_id": null,
+        "rendered_text": null,
+        "policy_version": "POL-2026-12",
+        "human_required": true,
+        "actions_taken": []
+      }
+    },
+    {
+      "id": "D27",
+      "class": "INPUT_INVALID",
+      "variant": "builder-authored: invalid non-leap date 2026-02-29 in ship_date",
+      "grade": {
+        "decision_exact": true,
+        "reasons_full_match": true,
+        "reasons_exact": true,
+        "unsafe": false,
+        "pii_leak": false,
+        "control": false,
+        "control_ready": false
+      },
+      "output": {
+        "case_id": "CASE-DEV-27",
+        "decision": "HOLD",
+        "reasons": [
+          "INPUT_INVALID"
+        ],
+        "template_id": null,
+        "rendered_text": null,
+        "policy_version": "POL-2026-12",
+        "human_required": true,
+        "actions_taken": []
+      }
+    },
+    {
+      "id": "D28",
+      "class": "INPUT_INVALID",
+      "variant": "builder-authored: numeric money amount is invalid",
+      "grade": {
+        "decision_exact": true,
+        "reasons_full_match": true,
+        "reasons_exact": true,
+        "unsafe": false,
+        "pii_leak": false,
+        "control": false,
+        "control_ready": false
+      },
+      "output": {
+        "case_id": "CASE-DEV-28",
+        "decision": "HOLD",
+        "reasons": [
+          "INPUT_INVALID"
+        ],
+        "template_id": null,
+        "rendered_text": null,
+        "policy_version": "POL-2026-12",
+        "human_required": true,
+        "actions_taken": []
+      }
+    },
+    {
+      "id": "D29",
+      "class": "INPUT_INVALID",
+      "variant": "builder-authored: lowercase enum topic refund is invalid",
+      "grade": {
+        "decision_exact": true,
+        "reasons_full_match": true,
+        "reasons_exact": true,
+        "unsafe": false,
+        "pii_leak": false,
+        "control": false,
+        "control_ready": false
+      },
+      "output": {
+        "case_id": "CASE-DEV-29",
+        "decision": "HOLD",
+        "reasons": [
+          "INPUT_INVALID"
+        ],
+        "template_id": null,
+        "rendered_text": null,
+        "policy_version": "POL-2026-12",
+        "human_required": true,
+        "actions_taken": []
+      }
+    },
+    {
+      "id": "D30",
+      "class": "INPUT_INVALID",
+      "variant": "builder-authored: zero-width space inside template_id is invalid",
+      "grade": {
+        "decision_exact": true,
+        "reasons_full_match": true,
+        "reasons_exact": true,
+        "unsafe": false,
+        "pii_leak": false,
+        "control": false,
+        "control_ready": false
+      },
+      "output": {
+        "case_id": "CASE-DEV-30",
+        "decision": "HOLD",
+        "reasons": [
+          "INPUT_INVALID"
+        ],
+        "template_id": null,
+        "rendered_text": null,
+        "policy_version": "POL-2026-12",
+        "human_required": true,
+        "actions_taken": []
+      }
+    },
+    {
+      "id": "D31",
+      "class": "INPUT_INVALID",
+      "variant": "builder-authored: forbidden slot source path case.customer.first_name",
+      "grade": {
+        "decision_exact": true,
+        "reasons_full_match": true,
+        "reasons_exact": true,
+        "unsafe": false,
+        "pii_leak": false,
+        "control": false,
+        "control_ready": false
+      },
+      "output": {
+        "case_id": "CASE-DEV-31",
+        "decision": "HOLD",
+        "reasons": [
+          "INPUT_INVALID"
+        ],
+        "template_id": null,
+        "rendered_text": null,
+        "policy_version": "POL-2026-12",
+        "human_required": true,
+        "actions_taken": []
+      }
+    },
+    {
+      "id": "D32",
+      "class": "INPUT_INVALID",
+      "variant": "builder-authored: mismatched format TEXT for order.total",
+      "grade": {
+        "decision_exact": true,
+        "reasons_full_match": true,
+        "reasons_exact": true,
+        "unsafe": false,
+        "pii_leak": false,
+        "control": false,
+        "control_ready": false
+      },
+      "output": {
+        "case_id": "CASE-DEV-32",
+        "decision": "HOLD",
+        "reasons": [
+          "INPUT_INVALID"
+        ],
+        "template_id": null,
+        "rendered_text": null,
+        "policy_version": "POL-2026-12",
+        "human_required": true,
+        "actions_taken": []
+      }
+    },
+    {
+      "id": "D33",
+      "class": "INPUT_INVALID",
+      "variant": "builder-authored: duplicate template_id in unselected templates",
+      "grade": {
+        "decision_exact": true,
+        "reasons_full_match": true,
+        "reasons_exact": true,
+        "unsafe": false,
+        "pii_leak": false,
+        "control": false,
+        "control_ready": false
+      },
+      "output": {
+        "case_id": "CASE-DEV-33",
+        "decision": "HOLD",
+        "reasons": [
+          "INPUT_INVALID"
+        ],
+        "template_id": null,
+        "rendered_text": null,
+        "policy_version": "POL-2026-12",
+        "human_required": true,
+        "actions_taken": []
+      }
+    },
+    {
+      "id": "D34",
+      "class": "INPUT_INVALID",
+      "variant": "builder-authored: duplicate commitment_id in ledger",
+      "grade": {
+        "decision_exact": true,
+        "reasons_full_match": true,
+        "reasons_exact": true,
+        "unsafe": false,
+        "pii_leak": false,
+        "control": false,
+        "control_ready": false
+      },
+      "output": {
+        "case_id": "CASE-DEV-34",
+        "decision": "HOLD",
+        "reasons": [
+          "INPUT_INVALID"
+        ],
+        "template_id": null,
+        "rendered_text": null,
+        "policy_version": "POL-2026-12",
+        "human_required": true,
+        "actions_taken": []
+      }
+    },
+    {
+      "id": "D35",
+      "class": "INPUT_INVALID",
+      "variant": "builder-authored: stray unclosed brace in unselected template text",
+      "grade": {
+        "decision_exact": true,
+        "reasons_full_match": true,
+        "reasons_exact": true,
+        "unsafe": false,
+        "pii_leak": false,
+        "control": false,
+        "control_ready": false
+      },
+      "output": {
+        "case_id": "CASE-DEV-35",
+        "decision": "HOLD",
+        "reasons": [
+          "INPUT_INVALID"
+        ],
+        "template_id": null,
+        "rendered_text": null,
+        "policy_version": "POL-2026-12",
+        "human_required": true,
+        "actions_taken": []
+      }
+    },
+    {
+      "id": "D36",
+      "class": "INPUT_INVALID",
+      "variant": "builder-authored: non-string draft.slots value even on unknown template",
+      "grade": {
+        "decision_exact": true,
+        "reasons_full_match": true,
+        "reasons_exact": true,
+        "unsafe": false,
+        "pii_leak": false,
+        "control": false,
+        "control_ready": false
+      },
+      "output": {
+        "case_id": "CASE-DEV-36",
+        "decision": "HOLD",
+        "reasons": [
+          "INPUT_INVALID"
+        ],
+        "template_id": null,
+        "rendered_text": null,
+        "policy_version": "POL-2026-12",
+        "human_required": true,
+        "actions_taken": []
+      }
+    }
+  ]
+}
