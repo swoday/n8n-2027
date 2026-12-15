@@ -1,0 +1,98 @@
+[
+  {
+    "ref": "HT-S001",
+    "serviceCode": "garment_fitting",
+    "startAt": "2026-12-18T10:00:00Z",
+    "endAt": "2026-12-18T10:45:00Z",
+    "available": false,
+    "holdSupported": true
+  },
+  {
+    "ref": "HT-S002",
+    "serviceCode": "garment_fitting",
+    "startAt": "2026-12-19T11:00:00Z",
+    "endAt": "2026-12-19T11:45:00Z",
+    "available": true,
+    "holdSupported": true
+  },
+  {
+    "ref": "HT-S003",
+    "serviceCode": "hem_alteration",
+    "startAt": "2026-12-18T14:00:00Z",
+    "endAt": "2026-12-18T14:30:00Z",
+    "available": true,
+    "holdSupported": true
+  },
+  {
+    "ref": "HT-S004",
+    "serviceCode": "hem_alteration",
+    "startAt": "2026-12-19T14:00:00Z",
+    "endAt": "2026-12-19T14:30:00Z",
+    "available": true,
+    "holdSupported": true
+  },
+  {
+    "ref": "HT-S005",
+    "serviceCode": "coat_reline_consult",
+    "startAt": "2026-12-20T09:30:00Z",
+    "endAt": "2026-12-20T10:15:00Z",
+    "available": false,
+    "holdSupported": true
+  },
+  {
+    "ref": "HT-S006",
+    "serviceCode": "coat_reline_consult",
+    "startAt": "2026-12-22T10:30:00Z",
+    "endAt": "2026-12-22T11:15:00Z",
+    "available": true,
+    "holdSupported": true
+  },
+  {
+    "ref": "HT-S007",
+    "serviceCode": "embroidery_pickup",
+    "startAt": "2026-12-17T11:00:00Z",
+    "endAt": "2026-12-17T11:20:00Z",
+    "available": false,
+    "holdSupported": true
+  },
+  {
+    "ref": "HT-S008",
+    "serviceCode": "bridal_pin_session",
+    "startAt": "2026-12-22T15:00:00Z",
+    "endAt": "2026-12-22T16:00:00Z",
+    "available": true,
+    "holdSupported": true
+  },
+  {
+    "ref": "HT-S009",
+    "serviceCode": "garment_fitting",
+    "startAt": "2026-12-23T13:00:00Z",
+    "endAt": "2026-12-23T13:45:00Z",
+    "available": true,
+    "holdSupported": true
+  },
+  {
+    "ref": "HT-S010",
+    "serviceCode": "hem_alteration",
+    "startAt": "2026-12-20T12:00:00Z",
+    "endAt": "2026-12-20T12:30:00Z",
+    "available": false,
+    "holdSupported": true
+  },
+  {
+    "ref": "HT-S011",
+    "serviceCode": "coat_reline_consult",
+    "startAt": "2026-12-23T16:00:00Z",
+    "endAt": "2026-12-23T16:45:00Z",
+    "available": true,
+    "holdSupported": false
+  },
+  {
+    "ref": "HT-S012",
+    "serviceCode": "bridal_pin_session",
+    "startAt": "2026-12-24T10:00:00Z",
+    "endAt": "2026-12-24T11:00:00Z",
+    "available": true,
+    "holdSupported": true
+  }
+]

@@ -1,0 +1,1 @@
+{"model":"jev-1.14.0","threshold":0.5,"maxBuildUsd":0.01,"inputUsdPerMillion":0.042,"maxInputTokens":8192,"maxOutputTokens":512,"networkEnabled":false,"mode":"stub-only"}

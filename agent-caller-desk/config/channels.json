@@ -1,0 +1,5 @@
+[
+  {"channel":"call_note","entryPoint":"engine.handle","delivery":false},
+  {"channel":"email","entryPoint":"engine.handle","delivery":false},
+  {"channel":"text","entryPoint":"engine.handle","delivery":false}
+]

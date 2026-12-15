@@ -1,0 +1,11 @@
+'use strict';
+const {test}=require('node:test'),assert=require('node:assert/strict'),jev=require('../lib/jev'),{handle}=require('../lib/engine'),{input,options,empty}=require('./helpers');
+const valid=()=>({model:'jev-1.14.0',answers:Object.fromEntries(['complaint','opt_out','distress'].map(k=>[k,{type:'noul',noul:0.01}])),usage:{input_tokens:100,output_tokens:10}});
+test('judge union cannot remove floor flags',async()=>{const r=await handle(input({text:'STOP'}),options({judge:async()=>({flags:[]})}));assert.equal(r.lane,'SUPPRESS');});
+test('judge only adds restrictions',async()=>assert.equal((await handle(input(),options({judge:async()=>({flags:['complaint']})}))).lane,'PERSON'));
+for(const mode of ['throw','schema','nan','infinity','range','missing','usage','http','timeout','budget'])test(`judge fails closed: ${mode}`,async()=>{const raw=valid();if(mode==='nan')raw.answers.opt_out.noul=NaN;if(mode==='infinity')raw.answers.opt_out.noul=Infinity;if(mode==='range')raw.answers.opt_out.noul=1.1;if(mode==='missing')delete raw.answers.opt_out;if(mode==='schema')raw.extra=true;if(mode==='usage')raw.usage.input_tokens=-1;
+ const transport=mode==='throw'||mode==='http'?async()=>{throw Error('HTTP');}:mode==='timeout'?()=>new Promise(()=>{}):async()=>raw;
+ const judge=()=>jev.classify('redacted request',{remainingUsd:mode==='budget'?0:0.01},transport);const r=await handle(input(),options({judge}));assert.equal(r.lane,'PERSON');assert.deepEqual(r.effects,empty);});
+test('valid schema and measured stub usage',async()=>{const budget={remainingUsd:0.01},result=await jev.classify('contact me',{...budget},async()=>valid());assert.deepEqual(result.flags,[]);assert.ok(Math.abs(result.costUsd-0.0000042)<1e-15);});
+test('live stub does not access key or network',async()=>assert.rejects(jev.liveStub,/LIVE_JEV_DISABLED/));
+test('redaction excludes endpoints and references',()=>{const s=jev.redact('mina@example.com 07700 900101 HT-B001');assert.ok(!s.includes('@'));assert.ok(!s.includes('900101'));assert.ok(!s.includes('HT-B001'));});

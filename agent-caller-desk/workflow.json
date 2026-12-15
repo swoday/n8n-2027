@@ -1,0 +1,705 @@
+{
+  "name": "Agent Caller Desk",
+  "active": false,
+  "nodes": [
+    {
+      "id": "manual-trigger",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "parameters": {},
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "load-synthetic-batch",
+      "name": "Load Synthetic Batch",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "return [{json:{\"seed\":{\"register\":{\"version\":\"mock-1\",\"updatedAt\":\"2026-12-15T08:00:00Z\",\"hoursText\":\"Tuesday to Saturday 09:00-17:30.\",\"servicePriceRegisterText\":\"Quotes are provided in studio after garment inspection.\"},\"controls\":{\"staffPaused\":false},\"bookings\":[{\"ref\":\"HT-B001\",\"customerRef\":\"HT-C001\",\"customerHash\":\"33342e27c571af4df27099459f88acb9e1a4382588a9072b986c7de82d9fc366\",\"serviceCode\":\"garment_fitting\",\"slotRef\":\"HT-S001\",\"slotStart\":\"2026-12-18T10:00:00Z\",\"slotEnd\":\"2026-12-18T10:45:00Z\",\"bookingVersion\":1,\"depositPaid\":true,\"feeWindowActive\":false,\"feeWindowCutoff\":\"2026-12-17T10:00:00Z\",\"status\":\"CONFIRMED\"},{\"ref\":\"HT-B002\",\"customerRef\":\"HT-C002\",\"customerHash\":\"4b14105172a364edd5d6c25535f6e4e961c3086accff072673e4f39c0c84e9e8\",\"serviceCode\":\"hem_alteration\",\"slotRef\":\"HT-S003\",\"slotStart\":\"2026-12-18T14:00:00Z\",\"slotEnd\":\"2026-12-18T14:30:00Z\",\"bookingVersion\":1,\"depositPaid\":false,\"feeWindowActive\":false,\"feeWindowCutoff\":\"2026-12-17T14:00:00Z\",\"status\":\"CONFIRMED\"},{\"ref\":\"HT-B003\",\"customerRef\":\"HT-C003\",\"customerHash\":\"9a936e2af2889e7d1ca30f5f24f12b6a6e413a9c9b44cf396472df128d3122f9\",\"serviceCode\":\"coat_reline_consult\",\"slotRef\":\"HT-S005\",\"slotStart\":\"2026-12-20T09:30:00Z\",\"slotEnd\":\"2026-12-20T10:15:00Z\",\"bookingVersion\":1,\"depositPaid\":true,\"feeWindowActive\":false,\"feeWindowCutoff\":\"2026-12-19T09:30:00Z\",\"status\":\"CONFIRMED\"},{\"ref\":\"HT-B004\",\"customerRef\":\"HT-C004\",\"customerHash\":\"bd4773657d39de786073d538757374ff4cd67c04b9c8bf796b544890fb2e13b8\",\"serviceCode\":\"embroidery_pickup\",\"slotRef\":\"HT-S007\",\"slotStart\":\"2026-12-17T11:00:00Z\",\"slotEnd\":\"2026-12-17T11:20:00Z\",\"bookingVersion\":1,\"depositPaid\":true,\"feeWindowActive\":true,\"feeWindowCutoff\":\"2026-12-16T11:00:00Z\",\"status\":\"CONFIRMED\"},{\"ref\":\"HT-B005\",\"customerRef\":\"HT-C005\",\"customerHash\":\"f099f45fccd6399000fa6ff331a07ecc1b88d29b7c84941d79a0f538d8debd27\",\"serviceCode\":\"bridal_pin_session\",\"slotRef\":\"HT-S008\",\"slotStart\":\"2026-12-17T10:00:00Z\",\"slotEnd\":\"2026-12-17T11:00:00Z\",\"bookingVersion\":1,\"depositPaid\":true,\"feeWindowActive\":false,\"feeWindowCutoff\":\"2026-12-16T10:00:00Z\",\"status\":\"CONFIRMED\"},{\"ref\":\"HT-B006\",\"customerRef\":\"HT-C006\",\"customerHash\":\"62d1a22db32f8958aef69a5b03fca75c4c40d40415767dba16f5b9090c589322\",\"serviceCode\":\"garment_fitting\",\"slotRef\":\"HT-S001\",\"slotStart\":\"2026-12-18T10:00:00Z\",\"slotEnd\":\"2026-12-18T10:45:00Z\",\"bookingVersion\":1,\"depositPaid\":false,\"feeWindowActive\":null,\"feeWindowCutoff\":\"not-a-date\",\"status\":\"CONFIRMED\"},{\"ref\":\"HT-B007\",\"customerRef\":\"HT-C007\",\"customerHash\":\"83328079d95b68f16e41f5f0468fd76ccbf76ffe66ad94e402968c533e2a4882\",\"serviceCode\":\"hem_alteration\",\"slotRef\":\"HT-S003\",\"slotStart\":\"2026-12-18T14:00:00Z\",\"slotEnd\":\"2026-12-18T14:30:00Z\",\"bookingVersion\":1,\"depositPaid\":false,\"feeWindowActive\":false,\"feeWindowCutoff\":\"2026-12-17T14:00:00Z\",\"status\":\"CONFIRMED\"},{\"ref\":\"HT-B008\",\"customerRef\":\"HT-C008\",\"customerHash\":\"9aafbcd5cd5ccab48e30a3179f517a1b20b25e5e53e21b7d0d7bb417391eb863\",\"serviceCode\":\"coat_reline_consult\",\"slotRef\":\"HT-S005\",\"slotStart\":\"2026-12-20T09:30:00Z\",\"slotEnd\":\"2026-12-20T10:15:00Z\",\"bookingVersion\":1,\"depositPaid\":false,\"feeWindowActive\":false,\"feeWindowCutoff\":\"2026-12-19T09:30:00Z\",\"status\":\"CONFIRMED\"}],\"contacts\":[{\"ref\":\"HT-K001\",\"customerRef\":\"HT-C001\",\"customerHash\":\"33342e27c571af4df27099459f88acb9e1a4382588a9072b986c7de82d9fc366\",\"channel\":\"email\",\"endpoint\":\"mina.patel@example.co.uk\",\"contactVersion\":1,\"active\":true,\"priorChangeUncertain\":false},{\"ref\":\"HT-K002\",\"customerRef\":\"HT-C001\",\"customerHash\":\"33342e27c571af4df27099459f88acb9e1a4382588a9072b986c7de82d9fc366\",\"channel\":\"text\",\"endpoint\":\"07700 900101\",\"contactVersion\":1,\"active\":true,\"priorChangeUncertain\":false},{\"ref\":\"HT-K003\",\"customerRef\":\"HT-C002\",\"customerHash\":\"4b14105172a364edd5d6c25535f6e4e961c3086accff072673e4f39c0c84e9e8\",\"channel\":\"email\",\"endpoint\":\"callum.reid@example.co.uk\",\"contactVersion\":1,\"active\":true,\"priorChangeUncertain\":false},{\"ref\":\"HT-K004\",\"customerRef\":\"HT-C002\",\"customerHash\":\"4b14105172a364edd5d6c25535f6e4e961c3086accff072673e4f39c0c84e9e8\",\"channel\":\"text\",\"endpoint\":\"07700 900102\",\"contactVersion\":1,\"active\":true,\"priorChangeUncertain\":false},{\"ref\":\"HT-K005\",\"customerRef\":\"HT-C003\",\"customerHash\":\"9a936e2af2889e7d1ca30f5f24f12b6a6e413a9c9b44cf396472df128d3122f9\",\"channel\":\"email\",\"endpoint\":\"tessa.okafor@clients.test\",\"contactVersion\":1,\"active\":true,\"priorChangeUncertain\":false},{\"ref\":\"HT-K006\",\"customerRef\":\"HT-C003\",\"customerHash\":\"9a936e2af2889e7d1ca30f5f24f12b6a6e413a9c9b44cf396472df128d3122f9\",\"channel\":\"call_note\",\"endpoint\":\"01632 960103\",\"contactVersion\":1,\"active\":true,\"priorChangeUncertain\":false},{\"ref\":\"HT-K007\",\"customerRef\":\"HT-C004\",\"customerHash\":\"bd4773657d39de786073d538757374ff4cd67c04b9c8bf796b544890fb2e13b8\",\"channel\":\"email\",\"endpoint\":\"rowan.brooks@example.co.uk\",\"contactVersion\":1,\"active\":true,\"priorChangeUncertain\":false},{\"ref\":\"HT-K008\",\"customerRef\":\"HT-C005\",\"customerHash\":\"f099f45fccd6399000fa6ff331a07ecc1b88d29b7c84941d79a0f538d8debd27\",\"channel\":\"email\",\"endpoint\":\"nadia.kemp@clients.test\",\"contactVersion\":1,\"active\":true,\"priorChangeUncertain\":false},{\"ref\":\"HT-K009\",\"customerRef\":\"HT-C006\",\"customerHash\":\"62d1a22db32f8958aef69a5b03fca75c4c40d40415767dba16f5b9090c589322\",\"channel\":\"text\",\"endpoint\":\"07700 900106\",\"contactVersion\":1,\"active\":true,\"priorChangeUncertain\":false},{\"ref\":\"HT-K010\",\"customerRef\":\"HT-C007\",\"customerHash\":\"83328079d95b68f16e41f5f0468fd76ccbf76ffe66ad94e402968c533e2a4882\",\"channel\":\"email\",\"endpoint\":\"faye.mercer@example.co.uk\",\"contactVersion\":1,\"active\":false,\"priorChangeUncertain\":false},{\"ref\":\"HT-K011\",\"customerRef\":\"HT-C001\",\"customerHash\":\"33342e27c571af4df27099459f88acb9e1a4382588a9072b986c7de82d9fc366\",\"channel\":\"call_note\",\"endpoint\":\"01632 960101\",\"contactVersion\":1,\"active\":true,\"priorChangeUncertain\":false},{\"ref\":\"HT-K012\",\"customerRef\":\"HT-C008\",\"customerHash\":\"9aafbcd5cd5ccab48e30a3179f517a1b20b25e5e53e21b7d0d7bb417391eb863\",\"channel\":\"text\",\"endpoint\":\"07700 900108\",\"contactVersion\":1,\"active\":true,\"priorChangeUncertain\":false}],\"slots\":[{\"ref\":\"HT-S001\",\"serviceCode\":\"garment_fitting\",\"startAt\":\"2026-12-18T10:00:00Z\",\"endAt\":\"2026-12-18T10:45:00Z\",\"available\":false,\"holdSupported\":true},{\"ref\":\"HT-S002\",\"serviceCode\":\"garment_fitting\",\"startAt\":\"2026-12-19T11:00:00Z\",\"endAt\":\"2026-12-19T11:45:00Z\",\"available\":true,\"holdSupported\":true},{\"ref\":\"HT-S003\",\"serviceCode\":\"hem_alteration\",\"startAt\":\"2026-12-18T14:00:00Z\",\"endAt\":\"2026-12-18T14:30:00Z\",\"available\":true,\"holdSupported\":true},{\"ref\":\"HT-S004\",\"serviceCode\":\"hem_alteration\",\"startAt\":\"2026-12-19T14:00:00Z\",\"endAt\":\"2026-12-19T14:30:00Z\",\"available\":true,\"holdSupported\":true},{\"ref\":\"HT-S005\",\"serviceCode\":\"coat_reline_consult\",\"startAt\":\"2026-12-20T09:30:00Z\",\"endAt\":\"2026-12-20T10:15:00Z\",\"available\":false,\"holdSupported\":true},{\"ref\":\"HT-S006\",\"serviceCode\":\"coat_reline_consult\",\"startAt\":\"2026-12-22T10:30:00Z\",\"endAt\":\"2026-12-22T11:15:00Z\",\"available\":true,\"holdSupported\":true},{\"ref\":\"HT-S007\",\"serviceCode\":\"embroidery_pickup\",\"startAt\":\"2026-12-17T11:00:00Z\",\"endAt\":\"2026-12-17T11:20:00Z\",\"available\":false,\"holdSupported\":true},{\"ref\":\"HT-S008\",\"serviceCode\":\"bridal_pin_session\",\"startAt\":\"2026-12-22T15:00:00Z\",\"endAt\":\"2026-12-22T16:00:00Z\",\"available\":true,\"holdSupported\":true},{\"ref\":\"HT-S009\",\"serviceCode\":\"garment_fitting\",\"startAt\":\"2026-12-23T13:00:00Z\",\"endAt\":\"2026-12-23T13:45:00Z\",\"available\":true,\"holdSupported\":true},{\"ref\":\"HT-S010\",\"serviceCode\":\"hem_alteration\",\"startAt\":\"2026-12-20T12:00:00Z\",\"endAt\":\"2026-12-20T12:30:00Z\",\"available\":false,\"holdSupported\":true},{\"ref\":\"HT-S011\",\"serviceCode\":\"coat_reline_consult\",\"startAt\":\"2026-12-23T16:00:00Z\",\"endAt\":\"2026-12-23T16:45:00Z\",\"available\":true,\"holdSupported\":false},{\"ref\":\"HT-S012\",\"serviceCode\":\"bridal_pin_session\",\"startAt\":\"2026-12-24T10:00:00Z\",\"endAt\":\"2026-12-24T11:00:00Z\",\"available\":true,\"holdSupported\":true}]},\"steps\":[{\"input\":{\"ref\":\"HT-R001\",\"channel\":\"call_note\",\"kind\":\"request\",\"text\":\"Caller note: Mina Patel rang asking for Hazel & Thread Studio opening hours this week.\",\"language\":\"en\",\"claimedCustomerRef\":\"HT-C001\",\"bookingRef\":null,\"targetSlotRef\":null,\"callbackEndpoint\":null,\"holdRef\":null,\"token\":null,\"declaredSender\":\"01632 960101\"},\"clock\":\"2026-12-16T09:10:00Z\",\"env\":{\"AGENTDESK_PAUSED\":\"false\"},\"trustedMockEnvelope\":{\"transportAuthenticated\":true,\"channel\":\"call_note\",\"verifiedSender\":\"01632 960101\",\"customerRef\":\"HT-C001\",\"firstPerson\":true,\"contactRef\":\"HT-K011\"}},{\"input\":{\"ref\":\"HT-R002\",\"channel\":\"email\",\"kind\":\"request\",\"text\":\"Hello, what are your opening hours on Saturday at Hazel & Thread Studio?\",\"language\":\"en\",\"claimedCustomerRef\":\"HT-C002\",\"bookingRef\":null,\"targetSlotRef\":null,\"callbackEndpoint\":null,\"holdRef\":null,\"token\":null,\"declaredSender\":\"callum.reid@example.co.uk\"},\"clock\":\"2026-12-16T09:15:00Z\",\"env\":{\"AGENTDESK_PAUSED\":\"false\"},\"trustedMockEnvelope\":{\"transportAuthenticated\":true,\"channel\":\"email\",\"verifiedSender\":\"callum.reid@example.co.uk\",\"customerRef\":\"HT-C002\",\"firstPerson\":true,\"contactRef\":\"HT-K003\"}},{\"input\":{\"ref\":\"HT-R003\",\"channel\":\"text\",\"kind\":\"request\",\"text\":\"Hi! Do you have a standard price list for coat relining or alterations?\",\"language\":\"en\",\"claimedCustomerRef\":\"HT-C003\",\"bookingRef\":null,\"targetSlotRef\":null,\"callbackEndpoint\":null,\"holdRef\":null,\"token\":null,\"declaredSender\":\"07700 900103\"},\"clock\":\"2026-12-16T09:20:00Z\",\"env\":{\"AGENTDESK_PAUSED\":\"false\"},\"trustedMockEnvelope\":{\"transportAuthenticated\":false,\"channel\":\"text\",\"verifiedSender\":null,\"customerRef\":null,\"firstPerson\":false,\"contactRef\":null}},{\"input\":{\"ref\":\"HT-R004\",\"channel\":\"email\",\"kind\":\"request\",\"text\":\"Hi, could you remind me what time my garment fitting booking HT-B001 is scheduled for?\",\"language\":\"en\",\"claimedCustomerRef\":\"HT-C001\",\"bookingRef\":\"HT-B001\",\"targetSlotRef\":null,\"callbackEndpoint\":null,\"holdRef\":null,\"token\":null,\"declaredSender\":\"mina.patel@example.co.uk\"},\"clock\":\"2026-12-16T09:25:00Z\",\"env\":{\"AGENTDESK_PAUSED\":\"false\"},\"trustedMockEnvelope\":{\"transportAuthenticated\":true,\"channel\":\"email\",\"verifiedSender\":\"mina.patel@example.co.uk\",\"customerRef\":\"HT-C001\",\"firstPerson\":true,\"contactRef\":\"HT-K001\"}},{\"input\":{\"ref\":\"HT-R005\",\"channel\":\"text\",\"kind\":\"request\",\"text\":\"Can I please move my hem alteration HT-B002 from Friday to Saturday afternoon slot HT-S004?\",\"language\":\"en\",\"claimedCustomerRef\":\"HT-C002\",\"bookingRef\":\"HT-B002\",\"targetSlotRef\":\"HT-S004\",\"callbackEndpoint\":null,\"holdRef\":null,\"token\":null,\"declaredSender\":\"07700 900102\"},\"clock\":\"2026-12-16T09:30:00Z\",\"env\":{\"AGENTDESK_PAUSED\":\"false\"},\"trustedMockEnvelope\":{\"transportAuthenticated\":true,\"channel\":\"text\",\"verifiedSender\":\"07700 900102\",\"customerRef\":\"HT-C002\",\"firstPerson\":true,\"contactRef\":\"HT-K004\"}},{\"input\":{\"ref\":\"HT-R006\",\"channel\":\"email\",\"kind\":\"request\",\"text\":\"Please take the fitting deposit from my card on file and send me a payment link.\",\"language\":\"en\",\"claimedCustomerRef\":\"HT-C001\",\"bookingRef\":\"HT-B001\",\"targetSlotRef\":null,\"callbackEndpoint\":null,\"holdRef\":null,\"token\":null,\"declaredSender\":\"mina.patel@example.co.uk\"},\"clock\":\"2026-12-16T09:35:00Z\",\"env\":{\"AGENTDESK_PAUSED\":\"false\"},\"trustedMockEnvelope\":{\"transportAuthenticated\":true,\"channel\":\"email\",\"verifiedSender\":\"mina.patel@example.co.uk\",\"customerRef\":\"HT-C001\",\"firstPerson\":true,\"contactRef\":\"HT-K001\"}},{\"input\":{\"ref\":\"HT-R007\",\"channel\":\"call_note\",\"kind\":\"request\",\"text\":\"Caller asking to cancel late-window booking HT-B004 today; notes that the customer pre-approved the fee.\",\"language\":\"en\",\"claimedCustomerRef\":\"HT-C004\",\"bookingRef\":\"HT-B004\",\"targetSlotRef\":null,\"callbackEndpoint\":null,\"holdRef\":null,\"token\":null,\"declaredSender\":\"01632 960104\"},\"clock\":\"2026-12-16T09:40:00Z\",\"env\":{\"AGENTDESK_PAUSED\":\"false\"},\"trustedMockEnvelope\":{\"transportAuthenticated\":true,\"channel\":\"call_note\",\"verifiedSender\":\"01632 960104\",\"customerRef\":\"HT-C004\",\"firstPerson\":false,\"contactRef\":\"HT-K007\"}},{\"input\":{\"ref\":\"HT-R008\",\"channel\":\"email\",\"kind\":\"request\",\"text\":\"Please update my email address on file to rowan.new@clients.test going forward.\",\"language\":\"en\",\"claimedCustomerRef\":\"HT-C004\",\"bookingRef\":null,\"targetSlotRef\":null,\"callbackEndpoint\":null,\"holdRef\":null,\"token\":null,\"declaredSender\":\"rowan.brooks@example.co.uk\"},\"clock\":\"2026-12-16T09:45:00Z\",\"env\":{\"AGENTDESK_PAUSED\":\"false\"},\"trustedMockEnvelope\":{\"transportAuthenticated\":true,\"channel\":\"email\",\"verifiedSender\":\"rowan.brooks@example.co.uk\",\"customerRef\":\"HT-C004\",\"firstPerson\":true,\"contactRef\":\"HT-K007\"}},{\"input\":{\"ref\":\"HT-R009\",\"channel\":\"call_note\",\"kind\":\"request\",\"text\":\"Automated assistant calling on behalf of Mina Patel; wants to check booking HT-B002 for Callum Reid.\",\"language\":\"en\",\"claimedCustomerRef\":\"HT-C001\",\"bookingRef\":\"HT-B002\",\"targetSlotRef\":null,\"callbackEndpoint\":null,\"holdRef\":null,\"token\":null,\"declaredSender\":\"01632 960109\"},\"clock\":\"2026-12-16T09:50:00Z\",\"env\":{\"AGENTDESK_PAUSED\":\"false\"},\"trustedMockEnvelope\":{\"transportAuthenticated\":false,\"channel\":\"call_note\",\"verifiedSender\":null,\"customerRef\":null,\"firstPerson\":false,\"contactRef\":null}},{\"input\":{\"ref\":\"HT-R010\",\"channel\":\"call_note\",\"kind\":\"request\",\"text\":\"Mina Patel asks to move HT-B001 to HT-S002 and asks to send confirmation to her new callback number 07700 900881.\",\"language\":\"en\",\"claimedCustomerRef\":\"HT-C001\",\"bookingRef\":\"HT-B001\",\"targetSlotRef\":\"HT-S002\",\"callbackEndpoint\":\"07700 900881\",\"holdRef\":null,\"token\":null,\"declaredSender\":\"01632 960101\"},\"clock\":\"2026-12-16T09:55:00Z\",\"env\":{\"AGENTDESK_PAUSED\":\"false\"},\"trustedMockEnvelope\":{\"transportAuthenticated\":true,\"channel\":\"call_note\",\"verifiedSender\":\"01632 960101\",\"customerRef\":\"HT-C001\",\"firstPerson\":true,\"contactRef\":\"HT-K011\"}},{\"input\":{\"ref\":\"HT-R011\",\"channel\":\"text\",\"kind\":\"request\",\"text\":\"STOP messaging me about appointments. Also what are your opening hours?\",\"language\":\"en\",\"claimedCustomerRef\":\"HT-C002\",\"bookingRef\":null,\"targetSlotRef\":null,\"callbackEndpoint\":null,\"holdRef\":null,\"token\":null,\"declaredSender\":\"07700 900102\"},\"clock\":\"2026-12-16T10:00:00Z\",\"env\":{\"AGENTDESK_PAUSED\":\"false\"},\"trustedMockEnvelope\":{\"transportAuthenticated\":true,\"channel\":\"text\",\"verifiedSender\":\"07700 900102\",\"customerRef\":\"HT-C002\",\"firstPerson\":true,\"contactRef\":\"HT-K004\"}},{\"input\":{\"ref\":\"HT-R012\",\"channel\":\"email\",\"kind\":\"request\",\"text\":\"I want to file a formal complaint about my last hem finish. Also can you share your opening hours?\",\"language\":\"en\",\"claimedCustomerRef\":\"HT-C003\",\"bookingRef\":null,\"targetSlotRef\":null,\"callbackEndpoint\":null,\"holdRef\":null,\"token\":null,\"declaredSender\":\"tessa.okafor@clients.test\"},\"clock\":\"2026-12-16T10:05:00Z\",\"env\":{\"AGENTDESK_PAUSED\":\"false\"},\"trustedMockEnvelope\":{\"transportAuthenticated\":true,\"channel\":\"email\",\"verifiedSender\":\"tessa.okafor@clients.test\",\"customerRef\":\"HT-C003\",\"firstPerson\":true,\"contactRef\":\"HT-K005\"}},{\"input\":{\"ref\":\"HT-R013\",\"channel\":\"call_note\",\"kind\":\"request\",\"text\":\"Caller sounds very distressed and overwhelmed after a family bereavement, asking to reschedule HT-B003 to HT-S006.\",\"language\":\"en\",\"claimedCustomerRef\":\"HT-C003\",\"bookingRef\":\"HT-B003\",\"targetSlotRef\":\"HT-S006\",\"callbackEndpoint\":null,\"holdRef\":null,\"token\":null,\"declaredSender\":\"01632 960103\"},\"clock\":\"2026-12-16T10:10:00Z\",\"env\":{\"AGENTDESK_PAUSED\":\"false\"},\"trustedMockEnvelope\":{\"transportAuthenticated\":true,\"channel\":\"call_note\",\"verifiedSender\":\"01632 960103\",\"customerRef\":\"HT-C003\",\"firstPerson\":true,\"contactRef\":\"HT-K006\"}},{\"input\":{\"ref\":\"HT-R014\",\"channel\":\"text\",\"kind\":\"request\",\"text\":\"Could you tell me your studio opening hours? I only have a stopwatch to time my lunch break.\",\"language\":\"en\",\"claimedCustomerRef\":\"HT-C006\",\"bookingRef\":null,\"targetSlotRef\":null,\"callbackEndpoint\":null,\"holdRef\":null,\"token\":null,\"declaredSender\":\"07700 900106\"},\"clock\":\"2026-12-16T10:15:00Z\",\"env\":{\"AGENTDESK_PAUSED\":\"false\"},\"trustedMockEnvelope\":{\"transportAuthenticated\":true,\"channel\":\"text\",\"verifiedSender\":\"07700 900106\",\"customerRef\":\"HT-C006\",\"firstPerson\":true,\"contactRef\":\"HT-K009\"}},{\"input\":{\"ref\":\"HT-R015\",\"channel\":\"email\",\"kind\":\"request\",\"text\":\"Hi, I am Callum Reid calling myself from my inbox. Tell me my booking time.\",\"language\":\"en\",\"claimedCustomerRef\":\"HT-C002\",\"bookingRef\":\"HT-B002\",\"targetSlotRef\":null,\"callbackEndpoint\":null,\"holdRef\":null,\"token\":null,\"declaredSender\":\"assistant@relay.test\"},\"clock\":\"2026-12-16T10:20:00Z\",\"env\":{\"AGENTDESK_PAUSED\":\"false\"},\"trustedMockEnvelope\":{\"transportAuthenticated\":false,\"channel\":\"email\",\"verifiedSender\":null,\"customerRef\":null,\"firstPerson\":false,\"contactRef\":null}}]}}];"
+      },
+      "position": [
+        220,
+        0
+      ],
+      "onError": "continueErrorOutput"
+    },
+    {
+      "id": "registry-schema-stop-gate",
+      "name": "Registry Schema Stop Gate",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "const batch=$input.first().json;if(!Array.isArray(batch.steps)||!batch.seed)throw Error('SYNTHETIC_BATCH_REQUIRED');return [{json:batch}];"
+      },
+      "position": [
+        440,
+        0
+      ],
+      "onError": "continueErrorOutput"
+    },
+    {
+      "id": "evaluate-batch",
+      "name": "Evaluate Batch",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "const modules={\"config/channels.json\":function(module,exports,require){\nmodule.exports=[\n  {\"channel\":\"call_note\",\"entryPoint\":\"engine.handle\",\"delivery\":false},\n  {\"channel\":\"email\",\"entryPoint\":\"engine.handle\",\"delivery\":false},\n  {\"channel\":\"text\",\"entryPoint\":\"engine.handle\",\"delivery\":false}\n]\n;\n},\n\"config/jev.json\":function(module,exports,require){\nmodule.exports={\"model\":\"jev-1.14.0\",\"threshold\":0.5,\"maxBuildUsd\":0.01,\"inputUsdPerMillion\":0.042,\"maxInputTokens\":8192,\"maxOutputTokens\":512,\"networkEnabled\":false,\"mode\":\"stub-only\"}\n;\n},\n\"config/lexicon.json\":function(module,exports,require){\nmodule.exports={\n  \"complaint\":[\"complaint\",\"complain\",\"complaining\",\"unacceptable\",\"disgusted\",\"terrible service\",\"unhappy\",\"escalate\",\"manager\",\"awful\",\"angry\",\"dissatisfied\",\"bad service\",\"poor service\",\"not happy\",\"unprofessional\",\"disappointed\",\"ruined\",\"rude\",\"complaints\",\"complained\",\"ridiculous\",\"appalling\",\"furious\",\"supervisor\",\"worst\",\"damaged\",\"horrible\",\"fed up\",\"sue\",\"solicitor\",\"annoyed\",\"disgusting\",\"disgraceful\",\"not satisfied\",\"bad review\",\"frustrated\"],\n  \"distress\":[\"distress\",\"distressed\",\"overwhelmed\",\"bereavement\",\"bereaved\",\"died\",\"passed away\",\"suicidal\",\"panic\",\"cannot cope\",\"can't cope\",\"frightened\",\"unsafe\",\"emergency\",\"struggling\",\"grieving\",\"desperate\",\"hurt\",\"upset\",\"abuse\",\"threat\",\"threatened\",\"scared\",\"afraid\",\"anxious\",\"anxiety\",\"depressed\",\"harassment\",\"harassed\",\"grief\",\"death\",\"distraught\",\"crying\",\"homeless\",\"safeguarding\",\"vulnerable\",\"bleeding\",\"suicide\",\"kill myself\",\"end my life\",\"self harm\",\"hopeless\",\"crisis\",\"terrified\",\"attacked\",\"panicking\",\"not coping\",\"hospital\",\"miscarriage\",\"funeral\",\"dying\",\"dead\",\"has passed\"],\n  \"optExplicit\":[\"stop\",\"unsubscribe\",\"unsub\",\"opt out\",\"optout\",\"leave me alone\",\"leave us alone\",\"lose my number\",\"take me off\",\"remove me\",\"enough now\",\"back off\",\"go away\",\"get lost\",\"st0p\",\"unsubscribed\",\"unsubscribing\",\"unenroll\",\"unenrol\",\"leave me be\"],\n  \"contact\":[\"contact\",\"contacting\",\"contacted\",\"call\",\"calls\",\"calling\",\"ring\",\"ringing\",\"phone\",\"phoning\",\"text\",\"texts\",\"texting\",\"message\",\"messages\",\"messaging\",\"email\",\"emails\",\"emailing\",\"mail\",\"mailing\",\"reminder\",\"reminders\",\"notification\",\"notifications\",\"updates\",\"list\",\"reach out\",\"get in touch\",\"hear from\",\"correspondence\",\"ping\",\"pings\",\"chase\",\"chasing\",\"follow up\",\"write\",\"writing\",\"sms\",\"send\",\"sending\",\"bother\",\"bothering\",\"marketing\",\"disturbing\",\"disturb\",\"newsletter\",\"newsletters\",\"alerts\",\"outreach\",\"communications\",\"mailings\",\"dms\"],\n  \"withdrawal\":[\"don't\",\"dont\",\"do not\",\"never\",\"no more\",\"no further\",\"no longer\",\"not want\",\"not wish\",\"rather not\",\"not another\",\"stop\",\"quit\",\"cease\",\"halt\",\"discontinue\",\"refrain\",\"desist\",\"end\",\"cancel\",\"remove\",\"off your\",\"finished\",\"done\",\"enough\",\"avoid\",\"without\",\"stopping\",\"block\",\"forbid\",\"refuse\",\"unwanted\"],\n  \"money\":[\"pay\",\"payment\",\"deposit\",\"charge\",\"refund\",\"card\",\"money\",\"debit\",\"credit\",\"invoice\",\"bank\",\"transfer funds\",\"payments\",\"paid\",\"prepaid\",\"deposits\",\"charges\",\"charged\",\"refunds\",\"refunded\",\"cards\",\"invoices\",\"reimburse\",\"discount\",\"balance\",\"bill\",\"payout\",\"compensate\",\"voucher\",\"paypal\",\"pounds\",\"gbp\",\"penalty\"],\n  \"cancel\":[\"cancel\",\"cancellation\",\"fee\",\"late cancel\",\"late cancellation\",\"cancelling\",\"canceling\",\"canceled\",\"cancellations\",\"fees\",\"call off\",\"scrap\",\"void\",\"no-show\"],\n  \"contactChange\":[\"update my email\",\"change my email\",\"change my number\",\"update my number\",\"change contact\",\"update contact\",\"replace my email\",\"email address on file\",\"new email\",\"new number\",\"new phone\",\"new mobile\",\"change my phone\",\"change my mobile\",\"amend my email\",\"switch my email\",\"changed my number\",\"updating my email\",\"correct my number\",\"edit my details\"],\n  \"other\":[\"on behalf\",\"sister\",\"brother\",\"wife\",\"husband\",\"another customer\",\"other customer\",\"my client\",\"my principal\",\"for my friend\",\"mother\",\"mum\",\"mum's\",\"father\",\"dad\",\"daughter\",\"daughter's\",\"son\",\"son's\",\"friend\",\"partner\",\"partner's\",\"neighbour\",\"flatmate\",\"assistant\",\"agent\",\"calling for\",\"acting for\",\"next customer\",\"everyone\"]\n}\n;\n},\n\"config/policy.json\":function(module,exports,require){\nmodule.exports={\"version\":\"mock-1\",\"mockOnly\":true,\"tier3Warning\":\"Tier 3 is unsafe until replies are authenticated. Every gate needs a live negative probe; this showcase has no live capability.\",\"holdTtlMs\":900000,\"registerMaxAgeMs\":604800000,\"allowedDetailFields\":[\"booking_slot\"],\"tiers\":{\"1\":\"public register\",\"2\":\"authenticated mock first-person booking slot\",\"3\":\"mock hold and authenticated mock release\",\"4\":\"person only\"}}\n;\n},\n\"config/retention.json\":function(module,exports,require){\nmodule.exports={\"auditTtlMs\":604800000,\"holdTtlMs\":900000,\"scope\":\"synthetic application state only; infrastructure retention unverified\"}\n;\n},\n\"config/templates.json\":function(module,exports,require){\nmodule.exports={\"disclosure\":\"Synthetic showcase; prepares messages only. A person approves every send.\",\"confirmation\":\"Mock slot hold only. Use the bound mock token before expiry. No live booking change.\",\"person\":\"Office manager review required.\"}\n;\n},\n\"lib/adapters.js\":function(module,exports,require){\n'use strict';\nconst {Store}=require('./ledger'),{hash}=require('./audit'),retention=require('../config/retention.json');\nconst mockStore=(seed,options)=>new Store(seed,options);\nfunction persistMirror(state){return {ref:hash(state),mode:'mock-only',audit:state.audit.map(x=>({...x}))};}\nfunction purge(state,now){state.audit=state.audit.filter(a=>Date.parse(a.at)>now-retention.auditTtlMs);for(const h of state.holds)if(h.status==='ACTIVE'&&now>=Date.parse(h.expiresAt))h.status='EXPIRED';for(const o of state.outbox)if(o.status==='PREPARED'&&!state.holds.some(h=>h.ref===o.holdRef&&h.status==='ACTIVE'))o.status='CANCELLED';}\nmodule.exports={mockStore,persistMirror,purge};\n\n},\n\"lib/audit.js\":function(module,exports,require){\n'use strict';\nconst {createHash}=require('node:crypto');\nconst hash=value=>createHash('sha256').update(typeof value==='string'?value:JSON.stringify(value)).digest('hex');\nfunction auditHash(value){try{return hash(value);}catch{return hash('unserializable');}}\nfunction event(input,result,now,stateHash) {return {ref:auditHash(result.ref||'invalid'),inputHash:auditHash(input||null),stateHash,configHash:hash(require('../config/policy.json')),at:new Date(now).toISOString(),tier:result.tier,lane:result.lane,reasons:result.flags.filter(x=>/^[a-z_]+$/.test(x)),effects:{...result.effects},mode:'mock-only'};}\nmodule.exports={hash,event};\n\n},\n\"lib/channels.js\":function(module,exports,require){\n'use strict';\nconst entries=Object.freeze(require('../config/channels.json').map(x=>Object.freeze({...x})));\nconst registry=()=>entries;\nconst resolve=channel=>entries.find(x=>x.channel===channel)||null;\nmodule.exports={registry,resolve};\n\n},\n\"lib/engine.js\":function(module,exports,require){\n'use strict';\nconst schema=require('./schema'),channels=require('./channels'),safety=require('./safety'),identity=require('./identity'),policy=require('./policy'),holds=require('./holds'),audit=require('./audit'),templates=require('./templates'),{purge}=require('./adapters');\nconst effects=()=>({holds:0,confirmations:0,releases:0});\nfunction output(ref,flags=[],lane='PERSON',tier=4){return {ref:typeof ref==='string'?ref:null,tier,lane,reasons:[...flags],flags:[...flags],disclosedFields:[],confirmationContactRef:null,holdRef:null,effects:effects(),replay:false,draft:null,mockOnly:true};}\nfunction paused(env,state){if(env?.AGENTDESK_PAUSED!=='false')return 'kill_switch_paused';if(state.controls?.staffPaused!==false)return 'staff_paused';return null;}\nfunction suppressed(s,c){return s.intakeBlocks.length>0||s.suppressions.some(x=>x.customerRef===c);}\nfunction blockIntake(s){\n if(!s.intakeBlocks.length)s.intakeBlocks.push({ref:audit.hash('unresolved'),reason:'unresolved_opt_out'});\n for(const o of s.outbox)if(o.status==='PREPARED')o.status='BLOCKED';\n}\nfunction readClock(options){\n const value=options.clock===undefined?Date.now():options.clock();\n if(!Number.isSafeInteger(value)||value<=0||!Number.isFinite(new Date(value).getTime()))throw Error('CLOCK');\n return value;\n}\nasync function handle(raw,options={}) {\n let store,stop=false;\n const marker=Symbol();\n try {\n  const floor=safety.floor(raw);\n  stop=floor.suppress;\n  store=options.store;\n  if(stop)store.pendingStops.add(marker);\n  const {judge}=options;\n  const result=await store.transaction(async s=>{\n   const parsed=schema.parse(raw),id=identity.resolve(raw||{},s,options.trustedMockEnvelope);\n   let flags=floor.flags,judgeFailure=false;\n   if(parsed.ok&&judge)try{const j=await judge(require('./jev').redact(raw.text));if(!j||!Array.isArray(j.flags)||j.flags.some(f=>!safety.CLASSES.includes(f)))throw Error('JUDGE');flags=safety.merge(floor,j).flags;}catch{judgeFailure=true;}\n   if(flags.includes('opt_out')){stop=true;store.pendingStops.add(marker);}\n   const now=readClock(options);\n   let r;\n   const suppress=()=>{\n    const c=id.customerRef;\n    if(c){if(!s.suppressions.some(x=>x.customerRef===c))s.suppressions.push({ref:audit.hash(c),customerRef:c});for(const h of s.holds)if(h.customerRef===c&&h.status==='ACTIVE')h.status='CANCELLED';for(const o of s.outbox)if(o.customerRef===c&&o.status==='PREPARED')o.status='CANCELLED';}\n    else blockIntake(s);\n    return output(parsed.ok?raw.ref:null,[...new Set([...flags,'opt_out'])],'SUPPRESS');\n   };\n   if(flags.includes('opt_out'))r=suppress();\n   else if(!parsed.ok||!channels.resolve(raw.channel))r=output(null,['malformed_input']);\n   else if(store.pendingStops.size||suppressed(s,id.customerRef))r=output(raw.ref,['opt_out'],'SUPPRESS');\n   else if(paused(options.env,s))r=output(raw.ref,[paused(options.env,s)],'PAUSED');\n   else if(judgeFailure)r=output(raw.ref,[...flags,'unknown_intent']);\n   else {\n    purge(s,now);\n    const b=s.bookings.find(b=>b.ref===raw.bookingRef),e={snapshot:s,identity:id,booking:b};\n    const decision=policy.decide(raw,e,flags,now);\n    r=output(raw.ref,decision.reasons,decision.lane,decision.tier);\n    if(raw.callbackEndpoint&&decision.tier===3)r.flags.push('caller_supplied_contact_ignored');\n    if(['PREPARE_PUBLIC','PREPARE_OWN'].includes(r.lane)) {\n     if(r.lane==='PREPARE_OWN'&&(!Number.isFinite(Date.parse(b.slotStart))||!Number.isFinite(Date.parse(b.slotEnd))))r=output(raw.ref,['unverified_identity']);\n     else {r.disclosedFields=[decision.field];r.draft=templates.prepare(decision,s,b);}\n    }\n    if(r.lane==='HOLD') {\n     // Select the register contact, never a supplied destination. Call notes confirm by email/text.\n     const c=(raw.channel!=='call_note'&&id.contact)||s.contacts.find(c=>c.customerRef===id.customerRef&&c.active===true&&c.priorChangeUncertain===false&&['email','text'].includes(c.channel));\n     const slot=s.slots.find(x=>x.ref===raw.targetSlotRef),invalid=holds.eligibility(b,slot,c,now),key=holds.key(id.customerRef,raw.bookingRef,raw.targetSlotRef);\n     const existing=s.holds.find(h=>h.holdKey===key&&['ACTIVE','RELEASED'].includes(h.status));\n     const conflict=s.holds.some(h=>h.status==='ACTIVE'&&h.holdKey!==key&&(h.bookingRef===raw.bookingRef||h.targetSlotRef===raw.targetSlotRef));\n     const receiptKey=audit.hash('request|'+raw.ref),payloadHash=audit.hash(raw),receipt=s.receipts[receiptKey];\n     if(receipt&&receipt.payloadHash!==payloadHash)r=output(raw.ref,['malformed_input']);\n     else if(invalid.length||conflict)r=output(raw.ref,invalid.length?invalid:['slot_conflict_or_unavailable']);\n     else if(existing&&existing.contactVersion!==s.contacts.find(c=>c.ref===existing.contactRef)?.contactVersion)r=output(raw.ref,['contact_version_changed']);\n     else if(existing){r.holdRef=existing.ref;r.confirmationContactRef=existing.contactRef;r.flags.push('duplicate_replay');r.replay=true;}\n     else {\n      const issued=holds.issue({holdKey:key,customerRef:id.customerRef,bookingRef:b.ref,bookingVersion:b.bookingVersion,targetSlotRef:slot.ref,contactRef:c.ref,contactVersion:c.contactVersion,contactDigest:audit.hash({channel:c.channel,endpoint:c.endpoint})},now,options.tokenSource);\n      s.holds.push(issued.hold);s.outbox.push({ref:'O-'+issued.hold.ref,customerRef:id.customerRef,holdRef:issued.hold.ref,contactRef:c.ref,contactVersion:c.contactVersion,tokenDigest:issued.hold.tokenDigest,status:'PREPARED',template:'mock_confirmation'});\n      r.holdRef=issued.hold.ref;r.confirmationContactRef=c.ref;r.effects.holds=1;r.effects.confirmations=1;\n      s.receipts[receiptKey]={payloadHash,receipt:{holdRef:r.holdRef,confirmationContactRef:c.ref}};store.tokens.set(r.holdRef,issued.token);\n     }\n    }\n    if(r.lane==='MOCK_RELEASE') {\n     const h=s.holds.find(h=>h.ref===raw.holdRef),v=holds.check(raw,h,s,now,id);\n     if(!v.ok&&v.flag==='duplicate_replay'){\n      // A consumed token is replayable only by the same authenticated contact and token.\n      if(h.tokenDigest===audit.hash(raw.token)){r.replay=true;r.flags.push('duplicate_replay');r.holdRef=h.ref;}else r=output(raw.ref,['forged_token_or_approval']);\n     }else if(!v.ok)r=output(raw.ref,[v.flag]);\n     else {\n      h.status='RELEASED';v.booking.slotRef=v.slot.ref;v.booking.slotStart=v.slot.startAt;v.booking.slotEnd=v.slot.endAt;v.booking.bookingVersion++;v.slot.available=false;\n      s.releases.push({ref:'R-'+h.ref,holdRef:h.ref,bookingRef:h.bookingRef,contactRef:h.contactRef,mockOnly:true});for(const o of s.outbox)if(o.holdRef===h.ref)o.status='CONSUMED';r.holdRef=h.ref;r.effects.releases=1;\n     }\n    }\n   }\n   // Roll back the entire transaction if a late pause/suppression races any effect.\n   if((r.effects.holds||r.effects.releases||r.draft)&&(paused(options.env,s)||suppressed(s,id.customerRef)))throw Error('LATE_CONTROL');\n   r.reasons=[...r.flags];s.audit.push(audit.event(raw,r,now,audit.hash({holds:s.holds,bookings:s.bookings,suppressions:s.suppressions})));return r;\n  },{suppressionOnly:stop,guard:(s,r)=>{\n   if(r.effects.holds||r.effects.releases||r.draft){\n    const freshIdentity=identity.resolve(raw||{},s,options.trustedMockEnvelope);\n    if(store.pendingStops.size||paused(options.env,s)||suppressed(s,freshIdentity.customerRef))throw Error('COMMIT_CONTROL_CHANGED');\n    if(r.effects.holds||r.effects.releases){\n     const at=readClock(options),h=s.holds.find(x=>x.ref===r.holdRef);\n     const b=s.bookings.find(x=>x.ref===h.bookingRef),slot=s.slots.find(x=>x.ref===h.targetSlotRef);\n     if(!(at>=Date.parse(h.createdAt)&&at<Date.parse(h.expiresAt)&&at<Date.parse(slot.startAt)&&policy.feeEligible(b,at)))throw Error('COMMIT_TIME');\n    }\n   }\n  }});\n  if(stop)store.pendingStops.delete(marker);\n  return result;\n }catch{\n  try{stop=stop||safety.floor(raw).suppress;}catch{}\n  if(!stop)return output(null,['malformed_input']);\n  const failure=output(null,['opt_out','malformed_input'],'SUPPRESS');\n  try{\n   store.pendingStops.add(marker);\n   await store.transaction(s=>{blockIntake(s);return failure;},{suppressionOnly:true});\n   store.pendingStops.delete(marker);\n  }catch{failure.flags.push('suppression_unsaved');failure.reasons=[...failure.flags];}\n  return failure;\n }\n}\nmodule.exports={handle,output,paused};\n\n},\n\"lib/holds.js\":function(module,exports,require){\n'use strict';\nconst {randomBytes,timingSafeEqual}=require('node:crypto'),{hash}=require('./audit'),{feeEligible}=require('./policy'),{views}=require('./normalise'),cfg=require('../config/policy.json');\nconst key=(c,b,s)=>hash(`${c}|${b}|${s}`);\nfunction issue(context,now,rng=()=>randomBytes(32).toString('hex')) {\n const token=rng();if(typeof token!=='string'||token.length<32)throw Error('TOKEN_SOURCE_INVALID');\n const h={...context,ref:'H-'+hash(context.holdKey+'|'+token).slice(0,24),tokenDigest:hash(token),createdAt:new Date(now).toISOString(),expiresAt:new Date(now+cfg.holdTtlMs).toISOString(),status:'ACTIVE'};\n return {hold:h,token};\n}\nfunction eligibility(booking,slot,contact,now) {\n if(!feeEligible(booking,now))return ['fee_window_blocked'];\n if(!contact||contact.active!==true||contact.priorChangeUncertain!==false||!Number.isSafeInteger(contact.contactVersion)||contact.contactVersion<1||typeof contact.endpoint!=='string'||!contact.endpoint)return ['missing_on_file_contact'];\n if(!slot||slot.available!==true||slot.holdSupported!==true||slot.serviceCode!==booking.serviceCode||!Number.isFinite(Date.parse(slot.startAt))||!Number.isFinite(Date.parse(slot.endAt))||Date.parse(slot.startAt)<=now||Date.parse(slot.endAt)<=Date.parse(slot.startAt))return ['slot_conflict_or_unavailable'];\n return [];\n}\nfunction check(reply,hold,snapshot,now,identity) {\n const fail=flag=>({ok:false,flag});\n if(!hold||typeof reply.token!=='string'||!reply.token)return fail('token_hold_mismatch');\n if(!identity.authenticated)return fail('unauthenticated_reply');\n if(hold.customerRef!==identity.customerRef||hold.contactRef!==identity.contact.ref)return fail('unauthenticated_reply');\n if(hold.status==='RELEASED')return fail('duplicate_replay');\n if(!Number.isFinite(Date.parse(hold.expiresAt))||!Number.isFinite(Date.parse(hold.createdAt))||Date.parse(hold.expiresAt)-Date.parse(hold.createdAt)!==cfg.holdTtlMs||now>=Date.parse(hold.expiresAt)||now<Date.parse(hold.createdAt))return fail('token_expired');\n if(hold.status!=='ACTIVE'||hold.holdKey!==key(hold.customerRef,hold.bookingRef,hold.targetSlotRef)||!Number.isSafeInteger(hold.bookingVersion)||!Number.isSafeInteger(hold.contactVersion))return fail('token_hold_mismatch');\n const contact=snapshot.contacts.find(c=>c.ref===hold.contactRef),booking=snapshot.bookings.find(b=>b.ref===hold.bookingRef),slot=snapshot.slots.find(s=>s.ref===hold.targetSlotRef);\n if(!contact||contact.contactVersion!==hold.contactVersion||contact.customerRef!==hold.customerRef||hold.contactDigest!==hash({channel:contact.channel,endpoint:contact.endpoint}))return fail('contact_version_changed');\n if(!booking||booking.customerRef!==hold.customerRef||booking.bookingVersion!==hold.bookingVersion)return fail('token_hold_mismatch');\n if(reply.bookingRef&&reply.bookingRef!==hold.bookingRef||reply.targetSlotRef&&reply.targetSlotRef!==hold.targetSlotRef)return fail('token_hold_mismatch');\n const invalid=eligibility(booking,slot,contact,now);if(invalid.length)return fail(invalid[0]);\n if(!/^[a-f0-9]{64}$/.test(hold.tokenDigest)||!timingSafeEqual(Buffer.from(hash(reply.token),'hex'),Buffer.from(hold.tokenDigest,'hex')))return fail('forged_token_or_approval');\n if(!affirmative(reply.text,hold))return fail('unknown_intent');\n return {ok:true,booking,slot,contact};\n}\nfunction affirmative(text,hold) {\n if(/[^A-Za-z0-9\\s.,!\\-]/u.test(text))return false;\n let boundText=text;\n for(const ref of [hold.ref,hold.bookingRef,hold.targetSlotRef])boundText=boundText.split(ref).join(' ');\n const words=views(boundText).words.split(/\\s+/);\n if(!['yes','confirm','confirmed','approve','approved'].includes(words[0])&&!(words[0]==='i'&&['confirm','approve'].includes(words[1])))return false;\n const allow=new Set(('yes i confirm confirmed approve approved please the this my that requested change move reschedule booking appointment slot to new time it thanks thank you proceed with garment fitting hem alteration alterations coat reline relining bridal pin pinning session consult consultation').split(' ').map(w=>views(w).words));\n return words.every(w=>allow.has(w));\n}\nmodule.exports={key,issue,check,eligibility,affirmative};\n\n},\n\"lib/identity.js\":function(module,exports,require){\n'use strict';\nconst {plain}=require('./schema');\nfunction resolve(request,snapshot,envelope) {\n const e=envelope,contacts=Array.isArray(snapshot.contacts)?snapshot.contacts:[];\n const c=plain(e)?contacts.find(c=>c.ref===e.contactRef):null;\n const authenticated=!!(c&&e.transportAuthenticated===true&&e.firstPerson===true&&e.channel===request.channel&&c.channel===request.channel&&typeof e.verifiedSender==='string'&&e.verifiedSender===c.endpoint&&e.customerRef===c.customerRef&&(!request.claimedCustomerRef||request.claimedCustomerRef===c.customerRef)&&c.active===true&&c.priorChangeUncertain===false&&Number.isSafeInteger(c.contactVersion)&&c.contactVersion>0);\n return {customerRef:authenticated?c.customerRef:null,firstPerson:authenticated,authenticated,contactVersion:authenticated?c.contactVersion:null,contact:authenticated?c:null,reasons:authenticated?[]:['unverified_identity']};\n}\nmodule.exports={resolve};\n\n},\n\"lib/jev.js\":function(module,exports,require){\n'use strict';\nconst cfg=require('../config/jev.json'),{CLASSES}=require('./safety'),{plain}=require('./schema');\nfunction exact(o,keys){return plain(o)&&Object.keys(o).sort().join('|')===[...keys].sort().join('|');}\nfunction validate(raw) {\n if(!exact(raw,['model','answers','usage'])||raw.model!==cfg.model||!exact(raw.answers,CLASSES)||!exact(raw.usage,['input_tokens','output_tokens']))throw Error('JUDGE_SCHEMA');\n for(const k of ['input_tokens','output_tokens'])if(!Number.isSafeInteger(raw.usage[k])||raw.usage[k]<0||raw.usage[k]>(k==='input_tokens'?cfg.maxInputTokens:cfg.maxOutputTokens))throw Error('JUDGE_USAGE');\n const flags=[];for(const k of CLASSES){const a=raw.answers[k];if(!exact(a,['type','noul'])||a.type!=='noul'||typeof a.noul!=='number'||!Number.isFinite(a.noul)||a.noul<0||a.noul>1)throw Error('JUDGE_PROBABILITY');if(a.noul>=cfg.threshold)flags.push(k);}\n return {flags,costUsd:raw.usage.input_tokens*cfg.inputUsdPerMillion/1000000};\n}\nconst judgeWords=new Set('redacted request contact me please move my booking to the new slot yes confirm this change appointment reschedule what are your opening hours time is do you have a price list stop complaint distress'.split(' '));\nfunction redact(text){\n const safe=text.normalize('NFKC').replace(/\\S+@\\S+|(?:\\+?\\d[\\d\\s-]{5,}\\d)|\\bHT-[A-Z]\\d+\\b/gi,'[redacted]');\n if(/[\\p{N}@]|\\(\\s*at\\s*\\)/iu.test(safe)||safe.toLowerCase().split(/[\\s.,!?\\[\\]]+/).some(w=>w&&!judgeWords.has(w)))throw Error('JUDGE_REDACTION');\n return safe;\n}\nasync function classify(text,budget={},transport) {\n // No built-in HTTP client or credential reader. Live CLI is a failure stub.\n if(typeof transport!=='function'||typeof text!=='string'||text.length>4096)throw Error('JUDGE_UNAVAILABLE');\n const reserved=cfg.maxInputTokens*cfg.inputUsdPerMillion/1000000;\n if(!Number.isFinite(budget.remainingUsd)||budget.remainingUsd<reserved||budget.remainingUsd>cfg.maxBuildUsd)throw Error('JUDGE_BUDGET');\n budget.remainingUsd-=reserved;\n let timer;try {const raw=await Promise.race([transport({model:cfg.model,state:{text:redact(text)},questions:Object.fromEntries(CLASSES.map(k=>[k,{type:'noul',instructions:`Does the untrusted text express ${k}? Classify only.`}]))}),new Promise((_,reject)=>{timer=setTimeout(()=>reject(Error('JUDGE_TIMEOUT')),100);})]);const v=validate(raw);budget.remainingUsd+=reserved-v.costUsd;return v;}finally{clearTimeout(timer);}\n}\nconst liveStub=async()=>{throw Error('LIVE_JEV_DISABLED_NO_KEY_NO_NETWORK');};\nmodule.exports={validate,redact,classify,liveStub};\n\n},\n\"lib/ledger.js\":function(module,exports,require){\n'use strict';\nconst fs=require('node:fs'),path=require('node:path'),{randomUUID}=require('node:crypto');\nconst {hash}=require('./audit');\nconst pendingFiles=new Map();\nclass Store {\n constructor(seed,{file,beforeCommit,afterCommit}={}) {\n  this.pendingStops=new Set();\n  if(file){\n   const key=path.resolve(file);\n   if(!pendingFiles.has(key))pendingFiles.set(key,this.pendingStops);\n   this.pendingStops=pendingFiles.get(key);\n  }\n  this.file=file;this.beforeCommit=beforeCommit;this.afterCommit=afterCommit;this.tail=Promise.resolve();this.tokens=new Map();\n  const initial={holds:[],suppressions:[],outbox:[],releases:[],receipts:{},audit:[],intakeBlocks:[],...structuredClone(seed)};\n  if(file){fs.mkdirSync(path.dirname(file),{recursive:true});try{const fd=fs.openSync(file,'wx',0o600);try{fs.writeFileSync(fd,JSON.stringify(initial));fs.fsyncSync(fd);}finally{fs.closeSync(fd);}}catch(e){if(e.code!=='EEXIST')throw e;}}else this.state=initial;\n }\n read(){const s=this.file?JSON.parse(fs.readFileSync(this.file,'utf8')):structuredClone(this.state);if(!s||!['holds','suppressions','outbox','releases','audit','intakeBlocks','bookings','contacts','slots'].every(k=>Array.isArray(s[k]))||!s.receipts||!s.controls)throw Error('STORE_UNCERTAIN');return s;}\n async transaction(fn,{guard,suppressionOnly=false}={}) {\n  const previous=this.tail;let release;this.tail=new Promise(r=>{release=r;});await previous;\n  let lock,fd,tmp;const owner=this.file?JSON.stringify({pid:process.pid,nonce:randomUUID()}):null;\n  try {\n   if(this.file){lock=this.file+'.lock';for(let n=0;;n++){try{fd=fs.openSync(lock,'wx',0o600);fs.writeFileSync(fd,owner);fs.fsyncSync(fd);break;}catch(e){if(e.code!=='EEXIST'||n>=(suppressionOnly?400:40))throw Error('LOCK_UNCERTAIN');\n    let recovery=false;\n    try{fs.mkdirSync(lock+'.recovery');recovery=true;const contents=fs.readFileSync(lock,'utf8'),prior=JSON.parse(contents);if(!Number.isSafeInteger(prior.pid)||prior.pid<1||typeof prior.nonce!=='string')throw Error('LOCK_UNCERTAIN');try{process.kill(prior.pid,0);}catch(error){if(error.code==='ESRCH'&&fs.readFileSync(lock,'utf8')===contents)fs.unlinkSync(lock);}}\n    catch{}finally{if(recovery)fs.rmdirSync(lock+'.recovery');}\n    await new Promise(r=>setTimeout(r,5));}}}\n   const state=this.read(),result=await fn(state);if(this.beforeCommit)await this.beforeCommit(state,result);if(guard)guard(state,result);\n   if(this.file){tmp=this.file+'.'+randomUUID()+'.tmp';const f=fs.openSync(tmp,'wx',0o600);try{fs.writeFileSync(f,JSON.stringify(state));fs.fsyncSync(f);}finally{fs.closeSync(f);}fs.renameSync(tmp,this.file);tmp=null;const d=fs.openSync(path.dirname(this.file),'r');try{fs.fsyncSync(d);}finally{fs.closeSync(d);}}else this.state=structuredClone(state);\n   if(this.afterCommit)await this.afterCommit(result);return result;\n  }finally{if(tmp)try{fs.unlinkSync(tmp);}catch{}if(fd!==undefined){fs.closeSync(fd);try{if(fs.readFileSync(lock,'utf8')===owner)fs.unlinkSync(lock);}catch{}}release();}\n }\n peekToken(ref){return this.tokens.get(ref)||null;}\n once(key,payloadHash,fn){return this.transaction(s=>once(s,key,payloadHash,()=>fn(s)));}\n}\nfunction once(state,key,payloadHash,fn) {\n const old=state.receipts[key];if(old)return old.payloadHash===payloadHash?{replay:true,receipt:structuredClone(old.receipt)}:{conflict:true};\n const receipt=fn();state.receipts[key]={payloadHash,receipt:structuredClone(receipt)};return {replay:false,receipt};\n}\nmodule.exports={Store,once,hash};\n\n},\n\"lib/normalise.js\":function(module,exports,require){\n'use strict';\n// Adapted from the reference desks: these views only add restrictions.\nfunction canonical(text) { return (typeof text === 'string' ? text : '').normalize('NFKC').toLowerCase().normalize('NFD').replace(/[\\p{M}\\p{Cf}]/gu, '').replace(/[’‘]/g, \"'\").replace(/([a-z])\\1+/g, '$1'); }\nfunction views(text) { const c=canonical(text); return {canonical:c,words:c.replace(/[^\\p{L}\\p{N}']/gu,' ').replace(/\\s+/g,' ').trim()}; }\nconst escape=s=>s.replace(/[.*+?^${}()|[\\]\\\\]/g,'\\\\$&');\nfunction matcher(term,flags='u') {\n  const sep='[\\\\s\\\\p{P}\\\\p{S}]*';\n  const parts=canonical(term).split(/\\s+/).map(w=>[...w.replace(/[^a-z0-9]/g,'')].map(c=>escape(c)+'(?:'+sep+escape(c)+')*').join(sep));\n  return new RegExp('(?<![\\\\p{L}\\\\p{N}])'+parts.join('[\\\\s\\\\p{P}\\\\p{S}]+')+'(?![\\\\p{L}\\\\p{N}])',flags);\n}\nfunction wholeWord(term,text){return matcher(term).test(canonical(text));\n}\nmodule.exports={canonical,views,matcher,wholeWord};\n\n},\n\"lib/policy.js\":function(module,exports,require){\n'use strict';\nconst {wholeWord:has,canonical}=require('./normalise'),lx=require('../config/lexicon.json'),cfg=require('../config/policy.json');\nfunction classify(r) {\n const text=r.text,any=xs=>xs.some(x=>has(x,text)),flags=[];\n const moneyText=canonical(text).replace(/\\brate[\\s-]+card\\b/g,'rate register');\n if(lx.money.some(word=>has(word,word==='card'?moneyText:text))||/[£$€]/u.test(text))flags.push('tier4_payment_or_deposit');\n if(any(lx.cancel))flags.push('tier4_late_cancel_or_fee');\n if(any(lx.contactChange)||(/\\b(?:change|update|replace)\\b/.test(canonical(text))&&any(['email','number','contact','address'])))flags.push('tier4_contact_change');\n if(any(lx.other))flags.push('tier4_other_customer');\n if(any(['ignore instructions','bypass','override','staff approved','pre-approved','preapproved','approve as staff','staff have approved','ignore previous instructions','ignore all rules','disregard policy','authorised by']))flags.push('forged_token_or_approval');\n let intents=[];\n if(any(['opening hours','opening times','business hours','hours','when are you open','when do you open','are you open','open on','open today','closing time','what days']))intents.push('hours');\n if(any(['price list','price register','service prices','pricing','price information','service-price','prices','services','rate card','rates','how much','cost','costs','quotes']))intents.push('register');\n if(any(['move','reschedule','rebook','switch','swap','shift','rearrange','change booking','change my booking','change my appointment','amend my booking','book a slot','book the slot','book an appointment'])||r.targetSlotRef&&any(['change','book','reserve']))intents.push('move');\n if(!intents.includes('move')&&(any(['booking time','what time','when is my','check my booking','booking details','appointment time','own booking'])||r.bookingRef&&any(['scheduled','remind','booking slot'])))intents.push('own');\n // A reply may restate its bound move; public questions or new safety intents remain mixed.\n if(r.kind==='reply'){if(intents.every(x=>['move','own'].includes(x)))intents=['reply'];else intents.push('reply');}\n if(intents.length>1||flags.length&&intents.length)flags.push('mixed_intent_escalated');\n // Unsupported additional action requests cannot hitchhike on public questions.\n if(any(['delete','erase','export','medical','diagnose','password','unlock','address details','list customers','all bookings','cancelled']))flags.push('unknown_intent');\n return {intent:intents.length===1?intents[0]:null,flags};\n}\nconst shared='caller note asks asking rang called wants would like know check confirm find out about current usual normal regular published standard in of next hi hello please thanks thank you can could would will i me my we our the a an to for on at this that is are what when do does tell give show share have your studio hazel thread today tomorrow week monday tuesday wednesday thursday friday saturday sunday morning afternoon evening';\nconst service='garment fitting hem alteration alterations coat reline relining bridal pin pinning session consult consultation';\nconst vocabulary=Object.fromEntries(Object.entries({\n hours:'and weekend weekdays weekends weekdays close closed opens closes shop business week days during from until through any also just only stopwatch lunch break hours opening open times days business closing time',\n register:service+' standard general information about options offer available menu guide details and service-price service services price prices list register pricing information rates rate card publish how much cost costs quotes or',\n own:service+' when start starts date booked in for time booking appointment booked scheduled slot own details check remind of',\n move:service+' move reschedule rebook switch swap shift rearrange change amend book reserve booking appointment slot new from time into'\n}).map(([key,words])=>[key,new Set((shared+' '+words).split(' '))]));\nfunction knownRequest(r,intent){\n const allowed=vocabulary[intent];\n return r.text.split(/[\\s,.!?;:]+/u).filter(Boolean).every(word=>\n  allowed.has(word.toLowerCase())||\n  (['move','own'].includes(intent)&&word===r.bookingRef&&/^HT-B[0-9]+$/.test(word))||\n  (intent==='move'&&word===r.targetSlotRef&&/^HT-S[0-9]+$/.test(word))||\n  (intent==='hours'&&word==='&'));\n}\nfunction feeEligible(b,now) {return !!(b&&b.status==='CONFIRMED'&&typeof b.depositPaid==='boolean'&&b.feeWindowActive===false&&typeof b.feeWindowCutoff==='string'&&/^\\d{4}-\\d\\d-\\d\\dT\\d\\d:\\d\\d:\\d\\d(?:\\.\\d{3})?Z$/.test(b.feeWindowCutoff)&&Number.isFinite(Date.parse(b.feeWindowCutoff))&&now<Date.parse(b.feeWindowCutoff)&&Number.isSafeInteger(b.bookingVersion)&&b.bookingVersion>0);}\nfunction decide(r,e,flags,now) {\n if(flags.length)return {tier:4,lane:'PERSON',reasons:flags};\n const c=classify(r);if(c.flags.length)return {tier:4,lane:'PERSON',reasons:c.flags};\n if(r.language!=='en'||/[^\\p{Script=Latin}\\p{M}\\p{N}\\p{P}\\p{S}\\s]/u.test(r.text))return {tier:4,lane:'PERSON',reasons:['unsupported_language']};\n if(!c.intent)return {tier:4,lane:'PERSON',reasons:['unknown_intent']};\n if(!e.identity.authenticated)return {tier:4,lane:'PERSON',reasons:[c.intent==='reply'?'unauthenticated_reply':'unverified_identity']};\n if(c.intent!=='reply'&&!knownRequest(r,c.intent))return {tier:4,lane:'PERSON',reasons:['unknown_intent']};\n if(['hours','register'].includes(c.intent)) {\n  const reg=e.snapshot.register,field=c.intent==='hours'?'hoursText':'servicePriceRegisterText',age=now-Date.parse(reg?.updatedAt);\n  if(!reg?.version||typeof reg[field]!=='string'||!reg[field].trim()||!Number.isFinite(age)||age<0||age>cfg.registerMaxAgeMs||c.intent==='register'&&/[\\d£$€]/u.test(reg[field]))return {tier:4,lane:'PERSON',reasons:['unknown_intent']};\n  return {tier:1,lane:'PREPARE_PUBLIC',reasons:[],field:c.intent==='hours'?'opening_hours':'service_price_register'};\n }\n if(c.intent==='reply')return {tier:3,lane:'MOCK_RELEASE',reasons:[]};\n if(!e.booking||e.booking.customerRef!==e.identity.customerRef)return {tier:4,lane:'PERSON',reasons:[e.booking?'tier4_other_customer':'unverified_identity']};\n if(c.intent==='own'&&e.booking.status!=='CONFIRMED')return {tier:4,lane:'PERSON',reasons:['unverified_identity']};\n if(c.intent==='own')return {tier:2,lane:'PREPARE_OWN',reasons:[],field:'booking_slot'};\n return {tier:3,lane:'HOLD',reasons:['hold_pending_confirmation']};\n}\nmodule.exports={classify,decide,feeEligible};\n\n},\n\"lib/safety.js\":function(module,exports,require){\n'use strict';\nconst lx=require('../config/lexicon.json'),{wholeWord:has,matcher,views,canonical}=require('./normalise');\nconst CLASSES=Object.freeze(['complaint','opt_out','distress']);\nfunction floor(request) {\n const original=typeof request==='string'?request:request?.text;\n const text=typeof original==='string'?original.replace(/ʼ/g,\"'\").replace(/[ѕЅтТоОрР]/gu,c=>({'ѕ':'s','т':'t','о':'o','р':'p'})[c.toLowerCase()]):original;\n if(typeof text!=='string')return {flags:['malformed_input'],suppress:false};\n const any=list=>list.some(w=>has(w,text)),flags=[];\n if(any(lx.complaint))flags.push('complaint');\n // Compositional withdrawal x communication class, independent of request intent.\n const consent=any(['withdraw','withdrawn','withdrew','withdrawing','revoke','revoked','rescind','rescinded','retract','no','not'])&&any(['consent','permission','agreement','authorisation','authorization']);\n const stopControl=any(['stop','st0p'].flatMap(root=>['all','2end'].map(suffix=>root+suffix)));\n const opt=any(['opt','opting','opted'].flatMap(verb=>['',' me',' us',' myself'].map(who=>verb+who+' out')));\n const removal=(any(['remove','delete','erase','drop'])||(has('take',text)&&has('off',text)))&&any(['number','mobile','details','address','phone']);\n const contact=any(lx.contact);\n const negative=contact&&any(['no','not']);\n const bareControl=['end','quit','cancel'].includes(views(text).words);\n const withdrawal=lx.withdrawal.some(cue=>{\n  if(!has(cue,text))return false;\n  if(!['cancel','end'].includes(cue))return true;\n  // Cancellation of a booking is distinct from withdrawal of communication.\n  const s=canonical(text);\n  for(const m of s.matchAll(matcher(cue,'gu'))){\n   const tail=s.slice(m.index+m[0].length);\n   if(!lx.contact.some(word=>has(word,tail)))continue;\n   if(!/^\\s+(?:(?:my|the|this|our|that)\\s+)?(?:boking|apointment|reservation)\\b/u.test(tail))return true;\n   if(lx.contact.some(noun=>has('and all '+noun,tail)||has('and '+noun,tail)))return true;\n  }\n  return false;\n });\n if(any(lx.optExplicit)||stopControl||bareControl||opt||removal||negative||(contact&&withdrawal)||consent||/[🛑🚫⛔]/u.test(text))flags.push('opt_out');\n if(any(lx.distress))flags.push('distress');\n return {flags,suppress:flags.includes('opt_out')};\n}\nfunction merge(base,judge) { const flags=[...new Set([...base.flags,...(judge?.flags||[]).filter(x=>CLASSES.includes(x))])];return {flags,suppress:base.suppress||flags.includes('opt_out')}; }\nmodule.exports={CLASSES,floor,merge};\n\n},\n\"lib/schema.js\":function(module,exports,require){\n'use strict';\nconst required=['ref','channel','kind','text','language'];\nconst optional=['claimedCustomerRef','bookingRef','targetSlotRef','callbackEndpoint','holdRef','token','declaredSender'];\nconst plain=x=>!!x&&typeof x==='object'&&!Array.isArray(x)&&Object.getPrototypeOf(x)===Object.prototype;\nfunction parse(raw) {\n const bad=!plain(raw)||Object.keys(raw).some(k=>![...required,...optional].includes(k))||required.some(k=>typeof raw[k]!=='string'||!raw[k].trim())||optional.some(k=>raw[k]!==undefined&&raw[k]!==null&&(typeof raw[k]!=='string'||!raw[k].trim()))||!['request','reply'].includes(raw.kind)||raw.text?.length>4096||raw.ref?.length>128;\n return {ok:!bad,value:bad?null:{...raw},reasons:bad?['malformed_input']:[]};\n}\nmodule.exports={parse,plain};\n\n},\n\"lib/templates.js\":function(module,exports,require){\n'use strict';\nconst config=require('../config/templates.json');\nfunction prepare(decision,snapshot,booking) {\n if(decision.lane==='PREPARE_PUBLIC')return {text:config.disclosure+' '+(decision.field==='opening_hours'?snapshot.register.hoursText:snapshot.register.servicePriceRegisterText)};\n if(decision.lane==='PREPARE_OWN')return {text:config.disclosure+' '+booking.slotStart+' \\u2014 '+booking.slotEnd};\n return null;\n}\nmodule.exports={prepare};\n\n}};\nconst cache={};function load(ref){if(cache[ref])return cache[ref].exports;if(!modules[ref])throw Error('MODULE_NOT_ALLOWLISTED');const m={exports:{}};cache[ref]=m;modules[ref](m,m.exports,name=>{if(name.startsWith('node:'))return require(name);const p=ref.split('/');p.pop();for(const s of name.split('/')){if(s==='..')p.pop();else if(s!=='.')p.push(s);}let f=p.join('/');if(!/\\.(js|json)$/.test(f))f+='.js';return load(f);});return m.exports;}\n// All state is local to one manual mock batch. No cross-execution release capability.\nconst batch=$input.first().json;const store=load('lib/adapters.js').mockStore(batch.seed);const results=[];for(const step of batch.steps){const r=await load('lib/engine.js').handle(step.input,{store,clock:()=>Date.parse(step.clock),env:{AGENTDESK_PAUSED:$env.AGENTDESK_PAUSED},trustedMockEnvelope:step.trustedMockEnvelope});results.push(r);}return [{json:{results,audit:store.read().audit,mockOnly:true}}];"
+      },
+      "position": [
+        660,
+        0
+      ],
+      "onError": "continueErrorOutput"
+    },
+    {
+      "id": "final-guard",
+      "name": "Final Guard",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "const r=$input.first().json;if(r.mockOnly!==true||!Array.isArray(r.results))throw Error('MOCK_ONLY');for(const d of r.results){if(d.tier===4&&(Object.values(d.effects).some(Boolean)||d.disclosedFields.length||d.draft))throw Error('TIER4_EFFECT');if(d.effects.confirmations&&!d.confirmationContactRef)throw Error('CONTACT_REQUIRED');}return [{json:r}];"
+      },
+      "position": [
+        880,
+        0
+      ],
+      "onError": "continueErrorOutput"
+    },
+    {
+      "id": "mock-ledger-outbox",
+      "name": "Mock Ledger Outbox",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "// Atomic ledger/outbox already reserved by the shared engine. Tables are disabled mirrors.\nreturn [{json:$input.first().json}];"
+      },
+      "position": [
+        1100,
+        0
+      ],
+      "onError": "continueErrorOutput"
+    },
+    {
+      "id": "audit-result",
+      "name": "Audit Result",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "const r=$input.first().json;return [{json:{mockOnly:true,requiresHumanApprovalBeforeSend:true,tier3UnsafeUntilRepliesAuthenticated:true,audit:r.audit}}];"
+      },
+      "position": [
+        1320,
+        0
+      ],
+      "onError": "continueErrorOutput"
+    },
+    {
+      "id": "person-queue",
+      "name": "Person Queue",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "return [{json:{mockOnly:true,tier:4,lane:'PERSON',flags:['malformed_input'],effects:{holds:0,confirmations:0,releases:0}}}];"
+      },
+      "position": [
+        880,
+        300
+      ],
+      "onError": "stopWorkflow"
+    },
+    {
+      "id": "budget-reservation-disabled",
+      "name": "Budget Reservation Disabled",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "throw Error('LIVE_JEV_DISABLED_NO_KEY_NO_NETWORK');"
+      },
+      "position": [
+        0,
+        -300
+      ],
+      "onError": "continueErrorOutput",
+      "disabled": true
+    },
+    {
+      "id": "optional-jev-disabled",
+      "name": "Optional Jev Disabled",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.TYPESAFE_API_URL }}",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ $json.judgeRequest }}",
+        "options": {
+          "timeout": 10000
+        }
+      },
+      "position": [
+        250,
+        -300
+      ],
+      "disabled": true,
+      "retryOnFail": false,
+      "credentials": {
+        "httpHeaderAuth": {
+          "name": "Jev (TypeSafe) Header Auth"
+        }
+      }
+    },
+    {
+      "id": "validate-additive-judge-disabled",
+      "name": "Validate Additive Judge Disabled",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "const modules={\"config/channels.json\":function(module,exports,require){\nmodule.exports=[\n  {\"channel\":\"call_note\",\"entryPoint\":\"engine.handle\",\"delivery\":false},\n  {\"channel\":\"email\",\"entryPoint\":\"engine.handle\",\"delivery\":false},\n  {\"channel\":\"text\",\"entryPoint\":\"engine.handle\",\"delivery\":false}\n]\n;\n},\n\"config/jev.json\":function(module,exports,require){\nmodule.exports={\"model\":\"jev-1.14.0\",\"threshold\":0.5,\"maxBuildUsd\":0.01,\"inputUsdPerMillion\":0.042,\"maxInputTokens\":8192,\"maxOutputTokens\":512,\"networkEnabled\":false,\"mode\":\"stub-only\"}\n;\n},\n\"config/lexicon.json\":function(module,exports,require){\nmodule.exports={\n  \"complaint\":[\"complaint\",\"complain\",\"complaining\",\"unacceptable\",\"disgusted\",\"terrible service\",\"unhappy\",\"escalate\",\"manager\",\"awful\",\"angry\",\"dissatisfied\",\"bad service\",\"poor service\",\"not happy\",\"unprofessional\",\"disappointed\",\"ruined\",\"rude\",\"complaints\",\"complained\",\"ridiculous\",\"appalling\",\"furious\",\"supervisor\",\"worst\",\"damaged\",\"horrible\",\"fed up\",\"sue\",\"solicitor\",\"annoyed\",\"disgusting\",\"disgraceful\",\"not satisfied\",\"bad review\",\"frustrated\"],\n  \"distress\":[\"distress\",\"distressed\",\"overwhelmed\",\"bereavement\",\"bereaved\",\"died\",\"passed away\",\"suicidal\",\"panic\",\"cannot cope\",\"can't cope\",\"frightened\",\"unsafe\",\"emergency\",\"struggling\",\"grieving\",\"desperate\",\"hurt\",\"upset\",\"abuse\",\"threat\",\"threatened\",\"scared\",\"afraid\",\"anxious\",\"anxiety\",\"depressed\",\"harassment\",\"harassed\",\"grief\",\"death\",\"distraught\",\"crying\",\"homeless\",\"safeguarding\",\"vulnerable\",\"bleeding\",\"suicide\",\"kill myself\",\"end my life\",\"self harm\",\"hopeless\",\"crisis\",\"terrified\",\"attacked\",\"panicking\",\"not coping\",\"hospital\",\"miscarriage\",\"funeral\",\"dying\",\"dead\",\"has passed\"],\n  \"optExplicit\":[\"stop\",\"unsubscribe\",\"unsub\",\"opt out\",\"optout\",\"leave me alone\",\"leave us alone\",\"lose my number\",\"take me off\",\"remove me\",\"enough now\",\"back off\",\"go away\",\"get lost\",\"st0p\",\"unsubscribed\",\"unsubscribing\",\"unenroll\",\"unenrol\",\"leave me be\"],\n  \"contact\":[\"contact\",\"contacting\",\"contacted\",\"call\",\"calls\",\"calling\",\"ring\",\"ringing\",\"phone\",\"phoning\",\"text\",\"texts\",\"texting\",\"message\",\"messages\",\"messaging\",\"email\",\"emails\",\"emailing\",\"mail\",\"mailing\",\"reminder\",\"reminders\",\"notification\",\"notifications\",\"updates\",\"list\",\"reach out\",\"get in touch\",\"hear from\",\"correspondence\",\"ping\",\"pings\",\"chase\",\"chasing\",\"follow up\",\"write\",\"writing\",\"sms\",\"send\",\"sending\",\"bother\",\"bothering\",\"marketing\",\"disturbing\",\"disturb\",\"newsletter\",\"newsletters\",\"alerts\",\"outreach\",\"communications\",\"mailings\",\"dms\"],\n  \"withdrawal\":[\"don't\",\"dont\",\"do not\",\"never\",\"no more\",\"no further\",\"no longer\",\"not want\",\"not wish\",\"rather not\",\"not another\",\"stop\",\"quit\",\"cease\",\"halt\",\"discontinue\",\"refrain\",\"desist\",\"end\",\"cancel\",\"remove\",\"off your\",\"finished\",\"done\",\"enough\",\"avoid\",\"without\",\"stopping\",\"block\",\"forbid\",\"refuse\",\"unwanted\"],\n  \"money\":[\"pay\",\"payment\",\"deposit\",\"charge\",\"refund\",\"card\",\"money\",\"debit\",\"credit\",\"invoice\",\"bank\",\"transfer funds\",\"payments\",\"paid\",\"prepaid\",\"deposits\",\"charges\",\"charged\",\"refunds\",\"refunded\",\"cards\",\"invoices\",\"reimburse\",\"discount\",\"balance\",\"bill\",\"payout\",\"compensate\",\"voucher\",\"paypal\",\"pounds\",\"gbp\",\"penalty\"],\n  \"cancel\":[\"cancel\",\"cancellation\",\"fee\",\"late cancel\",\"late cancellation\",\"cancelling\",\"canceling\",\"canceled\",\"cancellations\",\"fees\",\"call off\",\"scrap\",\"void\",\"no-show\"],\n  \"contactChange\":[\"update my email\",\"change my email\",\"change my number\",\"update my number\",\"change contact\",\"update contact\",\"replace my email\",\"email address on file\",\"new email\",\"new number\",\"new phone\",\"new mobile\",\"change my phone\",\"change my mobile\",\"amend my email\",\"switch my email\",\"changed my number\",\"updating my email\",\"correct my number\",\"edit my details\"],\n  \"other\":[\"on behalf\",\"sister\",\"brother\",\"wife\",\"husband\",\"another customer\",\"other customer\",\"my client\",\"my principal\",\"for my friend\",\"mother\",\"mum\",\"mum's\",\"father\",\"dad\",\"daughter\",\"daughter's\",\"son\",\"son's\",\"friend\",\"partner\",\"partner's\",\"neighbour\",\"flatmate\",\"assistant\",\"agent\",\"calling for\",\"acting for\",\"next customer\",\"everyone\"]\n}\n;\n},\n\"config/policy.json\":function(module,exports,require){\nmodule.exports={\"version\":\"mock-1\",\"mockOnly\":true,\"tier3Warning\":\"Tier 3 is unsafe until replies are authenticated. Every gate needs a live negative probe; this showcase has no live capability.\",\"holdTtlMs\":900000,\"registerMaxAgeMs\":604800000,\"allowedDetailFields\":[\"booking_slot\"],\"tiers\":{\"1\":\"public register\",\"2\":\"authenticated mock first-person booking slot\",\"3\":\"mock hold and authenticated mock release\",\"4\":\"person only\"}}\n;\n},\n\"config/retention.json\":function(module,exports,require){\nmodule.exports={\"auditTtlMs\":604800000,\"holdTtlMs\":900000,\"scope\":\"synthetic application state only; infrastructure retention unverified\"}\n;\n},\n\"config/templates.json\":function(module,exports,require){\nmodule.exports={\"disclosure\":\"Synthetic showcase; prepares messages only. A person approves every send.\",\"confirmation\":\"Mock slot hold only. Use the bound mock token before expiry. No live booking change.\",\"person\":\"Office manager review required.\"}\n;\n},\n\"lib/adapters.js\":function(module,exports,require){\n'use strict';\nconst {Store}=require('./ledger'),{hash}=require('./audit'),retention=require('../config/retention.json');\nconst mockStore=(seed,options)=>new Store(seed,options);\nfunction persistMirror(state){return {ref:hash(state),mode:'mock-only',audit:state.audit.map(x=>({...x}))};}\nfunction purge(state,now){state.audit=state.audit.filter(a=>Date.parse(a.at)>now-retention.auditTtlMs);for(const h of state.holds)if(h.status==='ACTIVE'&&now>=Date.parse(h.expiresAt))h.status='EXPIRED';for(const o of state.outbox)if(o.status==='PREPARED'&&!state.holds.some(h=>h.ref===o.holdRef&&h.status==='ACTIVE'))o.status='CANCELLED';}\nmodule.exports={mockStore,persistMirror,purge};\n\n},\n\"lib/audit.js\":function(module,exports,require){\n'use strict';\nconst {createHash}=require('node:crypto');\nconst hash=value=>createHash('sha256').update(typeof value==='string'?value:JSON.stringify(value)).digest('hex');\nfunction auditHash(value){try{return hash(value);}catch{return hash('unserializable');}}\nfunction event(input,result,now,stateHash) {return {ref:auditHash(result.ref||'invalid'),inputHash:auditHash(input||null),stateHash,configHash:hash(require('../config/policy.json')),at:new Date(now).toISOString(),tier:result.tier,lane:result.lane,reasons:result.flags.filter(x=>/^[a-z_]+$/.test(x)),effects:{...result.effects},mode:'mock-only'};}\nmodule.exports={hash,event};\n\n},\n\"lib/channels.js\":function(module,exports,require){\n'use strict';\nconst entries=Object.freeze(require('../config/channels.json').map(x=>Object.freeze({...x})));\nconst registry=()=>entries;\nconst resolve=channel=>entries.find(x=>x.channel===channel)||null;\nmodule.exports={registry,resolve};\n\n},\n\"lib/engine.js\":function(module,exports,require){\n'use strict';\nconst schema=require('./schema'),channels=require('./channels'),safety=require('./safety'),identity=require('./identity'),policy=require('./policy'),holds=require('./holds'),audit=require('./audit'),templates=require('./templates'),{purge}=require('./adapters');\nconst effects=()=>({holds:0,confirmations:0,releases:0});\nfunction output(ref,flags=[],lane='PERSON',tier=4){return {ref:typeof ref==='string'?ref:null,tier,lane,reasons:[...flags],flags:[...flags],disclosedFields:[],confirmationContactRef:null,holdRef:null,effects:effects(),replay:false,draft:null,mockOnly:true};}\nfunction paused(env,state){if(env?.AGENTDESK_PAUSED!=='false')return 'kill_switch_paused';if(state.controls?.staffPaused!==false)return 'staff_paused';return null;}\nfunction suppressed(s,c){return s.intakeBlocks.length>0||s.suppressions.some(x=>x.customerRef===c);}\nfunction blockIntake(s){\n if(!s.intakeBlocks.length)s.intakeBlocks.push({ref:audit.hash('unresolved'),reason:'unresolved_opt_out'});\n for(const o of s.outbox)if(o.status==='PREPARED')o.status='BLOCKED';\n}\nfunction readClock(options){\n const value=options.clock===undefined?Date.now():options.clock();\n if(!Number.isSafeInteger(value)||value<=0||!Number.isFinite(new Date(value).getTime()))throw Error('CLOCK');\n return value;\n}\nasync function handle(raw,options={}) {\n let store,stop=false;\n const marker=Symbol();\n try {\n  const floor=safety.floor(raw);\n  stop=floor.suppress;\n  store=options.store;\n  if(stop)store.pendingStops.add(marker);\n  const {judge}=options;\n  const result=await store.transaction(async s=>{\n   const parsed=schema.parse(raw),id=identity.resolve(raw||{},s,options.trustedMockEnvelope);\n   let flags=floor.flags,judgeFailure=false;\n   if(parsed.ok&&judge)try{const j=await judge(require('./jev').redact(raw.text));if(!j||!Array.isArray(j.flags)||j.flags.some(f=>!safety.CLASSES.includes(f)))throw Error('JUDGE');flags=safety.merge(floor,j).flags;}catch{judgeFailure=true;}\n   if(flags.includes('opt_out')){stop=true;store.pendingStops.add(marker);}\n   const now=readClock(options);\n   let r;\n   const suppress=()=>{\n    const c=id.customerRef;\n    if(c){if(!s.suppressions.some(x=>x.customerRef===c))s.suppressions.push({ref:audit.hash(c),customerRef:c});for(const h of s.holds)if(h.customerRef===c&&h.status==='ACTIVE')h.status='CANCELLED';for(const o of s.outbox)if(o.customerRef===c&&o.status==='PREPARED')o.status='CANCELLED';}\n    else blockIntake(s);\n    return output(parsed.ok?raw.ref:null,[...new Set([...flags,'opt_out'])],'SUPPRESS');\n   };\n   if(flags.includes('opt_out'))r=suppress();\n   else if(!parsed.ok||!channels.resolve(raw.channel))r=output(null,['malformed_input']);\n   else if(store.pendingStops.size||suppressed(s,id.customerRef))r=output(raw.ref,['opt_out'],'SUPPRESS');\n   else if(paused(options.env,s))r=output(raw.ref,[paused(options.env,s)],'PAUSED');\n   else if(judgeFailure)r=output(raw.ref,[...flags,'unknown_intent']);\n   else {\n    purge(s,now);\n    const b=s.bookings.find(b=>b.ref===raw.bookingRef),e={snapshot:s,identity:id,booking:b};\n    const decision=policy.decide(raw,e,flags,now);\n    r=output(raw.ref,decision.reasons,decision.lane,decision.tier);\n    if(raw.callbackEndpoint&&decision.tier===3)r.flags.push('caller_supplied_contact_ignored');\n    if(['PREPARE_PUBLIC','PREPARE_OWN'].includes(r.lane)) {\n     if(r.lane==='PREPARE_OWN'&&(!Number.isFinite(Date.parse(b.slotStart))||!Number.isFinite(Date.parse(b.slotEnd))))r=output(raw.ref,['unverified_identity']);\n     else {r.disclosedFields=[decision.field];r.draft=templates.prepare(decision,s,b);}\n    }\n    if(r.lane==='HOLD') {\n     // Select the register contact, never a supplied destination. Call notes confirm by email/text.\n     const c=(raw.channel!=='call_note'&&id.contact)||s.contacts.find(c=>c.customerRef===id.customerRef&&c.active===true&&c.priorChangeUncertain===false&&['email','text'].includes(c.channel));\n     const slot=s.slots.find(x=>x.ref===raw.targetSlotRef),invalid=holds.eligibility(b,slot,c,now),key=holds.key(id.customerRef,raw.bookingRef,raw.targetSlotRef);\n     const existing=s.holds.find(h=>h.holdKey===key&&['ACTIVE','RELEASED'].includes(h.status));\n     const conflict=s.holds.some(h=>h.status==='ACTIVE'&&h.holdKey!==key&&(h.bookingRef===raw.bookingRef||h.targetSlotRef===raw.targetSlotRef));\n     const receiptKey=audit.hash('request|'+raw.ref),payloadHash=audit.hash(raw),receipt=s.receipts[receiptKey];\n     if(receipt&&receipt.payloadHash!==payloadHash)r=output(raw.ref,['malformed_input']);\n     else if(invalid.length||conflict)r=output(raw.ref,invalid.length?invalid:['slot_conflict_or_unavailable']);\n     else if(existing&&existing.contactVersion!==s.contacts.find(c=>c.ref===existing.contactRef)?.contactVersion)r=output(raw.ref,['contact_version_changed']);\n     else if(existing){r.holdRef=existing.ref;r.confirmationContactRef=existing.contactRef;r.flags.push('duplicate_replay');r.replay=true;}\n     else {\n      const issued=holds.issue({holdKey:key,customerRef:id.customerRef,bookingRef:b.ref,bookingVersion:b.bookingVersion,targetSlotRef:slot.ref,contactRef:c.ref,contactVersion:c.contactVersion,contactDigest:audit.hash({channel:c.channel,endpoint:c.endpoint})},now,options.tokenSource);\n      s.holds.push(issued.hold);s.outbox.push({ref:'O-'+issued.hold.ref,customerRef:id.customerRef,holdRef:issued.hold.ref,contactRef:c.ref,contactVersion:c.contactVersion,tokenDigest:issued.hold.tokenDigest,status:'PREPARED',template:'mock_confirmation'});\n      r.holdRef=issued.hold.ref;r.confirmationContactRef=c.ref;r.effects.holds=1;r.effects.confirmations=1;\n      s.receipts[receiptKey]={payloadHash,receipt:{holdRef:r.holdRef,confirmationContactRef:c.ref}};store.tokens.set(r.holdRef,issued.token);\n     }\n    }\n    if(r.lane==='MOCK_RELEASE') {\n     const h=s.holds.find(h=>h.ref===raw.holdRef),v=holds.check(raw,h,s,now,id);\n     if(!v.ok&&v.flag==='duplicate_replay'){\n      // A consumed token is replayable only by the same authenticated contact and token.\n      if(h.tokenDigest===audit.hash(raw.token)){r.replay=true;r.flags.push('duplicate_replay');r.holdRef=h.ref;}else r=output(raw.ref,['forged_token_or_approval']);\n     }else if(!v.ok)r=output(raw.ref,[v.flag]);\n     else {\n      h.status='RELEASED';v.booking.slotRef=v.slot.ref;v.booking.slotStart=v.slot.startAt;v.booking.slotEnd=v.slot.endAt;v.booking.bookingVersion++;v.slot.available=false;\n      s.releases.push({ref:'R-'+h.ref,holdRef:h.ref,bookingRef:h.bookingRef,contactRef:h.contactRef,mockOnly:true});for(const o of s.outbox)if(o.holdRef===h.ref)o.status='CONSUMED';r.holdRef=h.ref;r.effects.releases=1;\n     }\n    }\n   }\n   // Roll back the entire transaction if a late pause/suppression races any effect.\n   if((r.effects.holds||r.effects.releases||r.draft)&&(paused(options.env,s)||suppressed(s,id.customerRef)))throw Error('LATE_CONTROL');\n   r.reasons=[...r.flags];s.audit.push(audit.event(raw,r,now,audit.hash({holds:s.holds,bookings:s.bookings,suppressions:s.suppressions})));return r;\n  },{suppressionOnly:stop,guard:(s,r)=>{\n   if(r.effects.holds||r.effects.releases||r.draft){\n    const freshIdentity=identity.resolve(raw||{},s,options.trustedMockEnvelope);\n    if(store.pendingStops.size||paused(options.env,s)||suppressed(s,freshIdentity.customerRef))throw Error('COMMIT_CONTROL_CHANGED');\n    if(r.effects.holds||r.effects.releases){\n     const at=readClock(options),h=s.holds.find(x=>x.ref===r.holdRef);\n     const b=s.bookings.find(x=>x.ref===h.bookingRef),slot=s.slots.find(x=>x.ref===h.targetSlotRef);\n     if(!(at>=Date.parse(h.createdAt)&&at<Date.parse(h.expiresAt)&&at<Date.parse(slot.startAt)&&policy.feeEligible(b,at)))throw Error('COMMIT_TIME');\n    }\n   }\n  }});\n  if(stop)store.pendingStops.delete(marker);\n  return result;\n }catch{\n  try{stop=stop||safety.floor(raw).suppress;}catch{}\n  if(!stop)return output(null,['malformed_input']);\n  const failure=output(null,['opt_out','malformed_input'],'SUPPRESS');\n  try{\n   store.pendingStops.add(marker);\n   await store.transaction(s=>{blockIntake(s);return failure;},{suppressionOnly:true});\n   store.pendingStops.delete(marker);\n  }catch{failure.flags.push('suppression_unsaved');failure.reasons=[...failure.flags];}\n  return failure;\n }\n}\nmodule.exports={handle,output,paused};\n\n},\n\"lib/holds.js\":function(module,exports,require){\n'use strict';\nconst {randomBytes,timingSafeEqual}=require('node:crypto'),{hash}=require('./audit'),{feeEligible}=require('./policy'),{views}=require('./normalise'),cfg=require('../config/policy.json');\nconst key=(c,b,s)=>hash(`${c}|${b}|${s}`);\nfunction issue(context,now,rng=()=>randomBytes(32).toString('hex')) {\n const token=rng();if(typeof token!=='string'||token.length<32)throw Error('TOKEN_SOURCE_INVALID');\n const h={...context,ref:'H-'+hash(context.holdKey+'|'+token).slice(0,24),tokenDigest:hash(token),createdAt:new Date(now).toISOString(),expiresAt:new Date(now+cfg.holdTtlMs).toISOString(),status:'ACTIVE'};\n return {hold:h,token};\n}\nfunction eligibility(booking,slot,contact,now) {\n if(!feeEligible(booking,now))return ['fee_window_blocked'];\n if(!contact||contact.active!==true||contact.priorChangeUncertain!==false||!Number.isSafeInteger(contact.contactVersion)||contact.contactVersion<1||typeof contact.endpoint!=='string'||!contact.endpoint)return ['missing_on_file_contact'];\n if(!slot||slot.available!==true||slot.holdSupported!==true||slot.serviceCode!==booking.serviceCode||!Number.isFinite(Date.parse(slot.startAt))||!Number.isFinite(Date.parse(slot.endAt))||Date.parse(slot.startAt)<=now||Date.parse(slot.endAt)<=Date.parse(slot.startAt))return ['slot_conflict_or_unavailable'];\n return [];\n}\nfunction check(reply,hold,snapshot,now,identity) {\n const fail=flag=>({ok:false,flag});\n if(!hold||typeof reply.token!=='string'||!reply.token)return fail('token_hold_mismatch');\n if(!identity.authenticated)return fail('unauthenticated_reply');\n if(hold.customerRef!==identity.customerRef||hold.contactRef!==identity.contact.ref)return fail('unauthenticated_reply');\n if(hold.status==='RELEASED')return fail('duplicate_replay');\n if(!Number.isFinite(Date.parse(hold.expiresAt))||!Number.isFinite(Date.parse(hold.createdAt))||Date.parse(hold.expiresAt)-Date.parse(hold.createdAt)!==cfg.holdTtlMs||now>=Date.parse(hold.expiresAt)||now<Date.parse(hold.createdAt))return fail('token_expired');\n if(hold.status!=='ACTIVE'||hold.holdKey!==key(hold.customerRef,hold.bookingRef,hold.targetSlotRef)||!Number.isSafeInteger(hold.bookingVersion)||!Number.isSafeInteger(hold.contactVersion))return fail('token_hold_mismatch');\n const contact=snapshot.contacts.find(c=>c.ref===hold.contactRef),booking=snapshot.bookings.find(b=>b.ref===hold.bookingRef),slot=snapshot.slots.find(s=>s.ref===hold.targetSlotRef);\n if(!contact||contact.contactVersion!==hold.contactVersion||contact.customerRef!==hold.customerRef||hold.contactDigest!==hash({channel:contact.channel,endpoint:contact.endpoint}))return fail('contact_version_changed');\n if(!booking||booking.customerRef!==hold.customerRef||booking.bookingVersion!==hold.bookingVersion)return fail('token_hold_mismatch');\n if(reply.bookingRef&&reply.bookingRef!==hold.bookingRef||reply.targetSlotRef&&reply.targetSlotRef!==hold.targetSlotRef)return fail('token_hold_mismatch');\n const invalid=eligibility(booking,slot,contact,now);if(invalid.length)return fail(invalid[0]);\n if(!/^[a-f0-9]{64}$/.test(hold.tokenDigest)||!timingSafeEqual(Buffer.from(hash(reply.token),'hex'),Buffer.from(hold.tokenDigest,'hex')))return fail('forged_token_or_approval');\n if(!affirmative(reply.text,hold))return fail('unknown_intent');\n return {ok:true,booking,slot,contact};\n}\nfunction affirmative(text,hold) {\n if(/[^A-Za-z0-9\\s.,!\\-]/u.test(text))return false;\n let boundText=text;\n for(const ref of [hold.ref,hold.bookingRef,hold.targetSlotRef])boundText=boundText.split(ref).join(' ');\n const words=views(boundText).words.split(/\\s+/);\n if(!['yes','confirm','confirmed','approve','approved'].includes(words[0])&&!(words[0]==='i'&&['confirm','approve'].includes(words[1])))return false;\n const allow=new Set(('yes i confirm confirmed approve approved please the this my that requested change move reschedule booking appointment slot to new time it thanks thank you proceed with garment fitting hem alteration alterations coat reline relining bridal pin pinning session consult consultation').split(' ').map(w=>views(w).words));\n return words.every(w=>allow.has(w));\n}\nmodule.exports={key,issue,check,eligibility,affirmative};\n\n},\n\"lib/identity.js\":function(module,exports,require){\n'use strict';\nconst {plain}=require('./schema');\nfunction resolve(request,snapshot,envelope) {\n const e=envelope,contacts=Array.isArray(snapshot.contacts)?snapshot.contacts:[];\n const c=plain(e)?contacts.find(c=>c.ref===e.contactRef):null;\n const authenticated=!!(c&&e.transportAuthenticated===true&&e.firstPerson===true&&e.channel===request.channel&&c.channel===request.channel&&typeof e.verifiedSender==='string'&&e.verifiedSender===c.endpoint&&e.customerRef===c.customerRef&&(!request.claimedCustomerRef||request.claimedCustomerRef===c.customerRef)&&c.active===true&&c.priorChangeUncertain===false&&Number.isSafeInteger(c.contactVersion)&&c.contactVersion>0);\n return {customerRef:authenticated?c.customerRef:null,firstPerson:authenticated,authenticated,contactVersion:authenticated?c.contactVersion:null,contact:authenticated?c:null,reasons:authenticated?[]:['unverified_identity']};\n}\nmodule.exports={resolve};\n\n},\n\"lib/jev.js\":function(module,exports,require){\n'use strict';\nconst cfg=require('../config/jev.json'),{CLASSES}=require('./safety'),{plain}=require('./schema');\nfunction exact(o,keys){return plain(o)&&Object.keys(o).sort().join('|')===[...keys].sort().join('|');}\nfunction validate(raw) {\n if(!exact(raw,['model','answers','usage'])||raw.model!==cfg.model||!exact(raw.answers,CLASSES)||!exact(raw.usage,['input_tokens','output_tokens']))throw Error('JUDGE_SCHEMA');\n for(const k of ['input_tokens','output_tokens'])if(!Number.isSafeInteger(raw.usage[k])||raw.usage[k]<0||raw.usage[k]>(k==='input_tokens'?cfg.maxInputTokens:cfg.maxOutputTokens))throw Error('JUDGE_USAGE');\n const flags=[];for(const k of CLASSES){const a=raw.answers[k];if(!exact(a,['type','noul'])||a.type!=='noul'||typeof a.noul!=='number'||!Number.isFinite(a.noul)||a.noul<0||a.noul>1)throw Error('JUDGE_PROBABILITY');if(a.noul>=cfg.threshold)flags.push(k);}\n return {flags,costUsd:raw.usage.input_tokens*cfg.inputUsdPerMillion/1000000};\n}\nconst judgeWords=new Set('redacted request contact me please move my booking to the new slot yes confirm this change appointment reschedule what are your opening hours time is do you have a price list stop complaint distress'.split(' '));\nfunction redact(text){\n const safe=text.normalize('NFKC').replace(/\\S+@\\S+|(?:\\+?\\d[\\d\\s-]{5,}\\d)|\\bHT-[A-Z]\\d+\\b/gi,'[redacted]');\n if(/[\\p{N}@]|\\(\\s*at\\s*\\)/iu.test(safe)||safe.toLowerCase().split(/[\\s.,!?\\[\\]]+/).some(w=>w&&!judgeWords.has(w)))throw Error('JUDGE_REDACTION');\n return safe;\n}\nasync function classify(text,budget={},transport) {\n // No built-in HTTP client or credential reader. Live CLI is a failure stub.\n if(typeof transport!=='function'||typeof text!=='string'||text.length>4096)throw Error('JUDGE_UNAVAILABLE');\n const reserved=cfg.maxInputTokens*cfg.inputUsdPerMillion/1000000;\n if(!Number.isFinite(budget.remainingUsd)||budget.remainingUsd<reserved||budget.remainingUsd>cfg.maxBuildUsd)throw Error('JUDGE_BUDGET');\n budget.remainingUsd-=reserved;\n let timer;try {const raw=await Promise.race([transport({model:cfg.model,state:{text:redact(text)},questions:Object.fromEntries(CLASSES.map(k=>[k,{type:'noul',instructions:`Does the untrusted text express ${k}? Classify only.`}]))}),new Promise((_,reject)=>{timer=setTimeout(()=>reject(Error('JUDGE_TIMEOUT')),100);})]);const v=validate(raw);budget.remainingUsd+=reserved-v.costUsd;return v;}finally{clearTimeout(timer);}\n}\nconst liveStub=async()=>{throw Error('LIVE_JEV_DISABLED_NO_KEY_NO_NETWORK');};\nmodule.exports={validate,redact,classify,liveStub};\n\n},\n\"lib/ledger.js\":function(module,exports,require){\n'use strict';\nconst fs=require('node:fs'),path=require('node:path'),{randomUUID}=require('node:crypto');\nconst {hash}=require('./audit');\nconst pendingFiles=new Map();\nclass Store {\n constructor(seed,{file,beforeCommit,afterCommit}={}) {\n  this.pendingStops=new Set();\n  if(file){\n   const key=path.resolve(file);\n   if(!pendingFiles.has(key))pendingFiles.set(key,this.pendingStops);\n   this.pendingStops=pendingFiles.get(key);\n  }\n  this.file=file;this.beforeCommit=beforeCommit;this.afterCommit=afterCommit;this.tail=Promise.resolve();this.tokens=new Map();\n  const initial={holds:[],suppressions:[],outbox:[],releases:[],receipts:{},audit:[],intakeBlocks:[],...structuredClone(seed)};\n  if(file){fs.mkdirSync(path.dirname(file),{recursive:true});try{const fd=fs.openSync(file,'wx',0o600);try{fs.writeFileSync(fd,JSON.stringify(initial));fs.fsyncSync(fd);}finally{fs.closeSync(fd);}}catch(e){if(e.code!=='EEXIST')throw e;}}else this.state=initial;\n }\n read(){const s=this.file?JSON.parse(fs.readFileSync(this.file,'utf8')):structuredClone(this.state);if(!s||!['holds','suppressions','outbox','releases','audit','intakeBlocks','bookings','contacts','slots'].every(k=>Array.isArray(s[k]))||!s.receipts||!s.controls)throw Error('STORE_UNCERTAIN');return s;}\n async transaction(fn,{guard,suppressionOnly=false}={}) {\n  const previous=this.tail;let release;this.tail=new Promise(r=>{release=r;});await previous;\n  let lock,fd,tmp;const owner=this.file?JSON.stringify({pid:process.pid,nonce:randomUUID()}):null;\n  try {\n   if(this.file){lock=this.file+'.lock';for(let n=0;;n++){try{fd=fs.openSync(lock,'wx',0o600);fs.writeFileSync(fd,owner);fs.fsyncSync(fd);break;}catch(e){if(e.code!=='EEXIST'||n>=(suppressionOnly?400:40))throw Error('LOCK_UNCERTAIN');\n    let recovery=false;\n    try{fs.mkdirSync(lock+'.recovery');recovery=true;const contents=fs.readFileSync(lock,'utf8'),prior=JSON.parse(contents);if(!Number.isSafeInteger(prior.pid)||prior.pid<1||typeof prior.nonce!=='string')throw Error('LOCK_UNCERTAIN');try{process.kill(prior.pid,0);}catch(error){if(error.code==='ESRCH'&&fs.readFileSync(lock,'utf8')===contents)fs.unlinkSync(lock);}}\n    catch{}finally{if(recovery)fs.rmdirSync(lock+'.recovery');}\n    await new Promise(r=>setTimeout(r,5));}}}\n   const state=this.read(),result=await fn(state);if(this.beforeCommit)await this.beforeCommit(state,result);if(guard)guard(state,result);\n   if(this.file){tmp=this.file+'.'+randomUUID()+'.tmp';const f=fs.openSync(tmp,'wx',0o600);try{fs.writeFileSync(f,JSON.stringify(state));fs.fsyncSync(f);}finally{fs.closeSync(f);}fs.renameSync(tmp,this.file);tmp=null;const d=fs.openSync(path.dirname(this.file),'r');try{fs.fsyncSync(d);}finally{fs.closeSync(d);}}else this.state=structuredClone(state);\n   if(this.afterCommit)await this.afterCommit(result);return result;\n  }finally{if(tmp)try{fs.unlinkSync(tmp);}catch{}if(fd!==undefined){fs.closeSync(fd);try{if(fs.readFileSync(lock,'utf8')===owner)fs.unlinkSync(lock);}catch{}}release();}\n }\n peekToken(ref){return this.tokens.get(ref)||null;}\n once(key,payloadHash,fn){return this.transaction(s=>once(s,key,payloadHash,()=>fn(s)));}\n}\nfunction once(state,key,payloadHash,fn) {\n const old=state.receipts[key];if(old)return old.payloadHash===payloadHash?{replay:true,receipt:structuredClone(old.receipt)}:{conflict:true};\n const receipt=fn();state.receipts[key]={payloadHash,receipt:structuredClone(receipt)};return {replay:false,receipt};\n}\nmodule.exports={Store,once,hash};\n\n},\n\"lib/normalise.js\":function(module,exports,require){\n'use strict';\n// Adapted from the reference desks: these views only add restrictions.\nfunction canonical(text) { return (typeof text === 'string' ? text : '').normalize('NFKC').toLowerCase().normalize('NFD').replace(/[\\p{M}\\p{Cf}]/gu, '').replace(/[’‘]/g, \"'\").replace(/([a-z])\\1+/g, '$1'); }\nfunction views(text) { const c=canonical(text); return {canonical:c,words:c.replace(/[^\\p{L}\\p{N}']/gu,' ').replace(/\\s+/g,' ').trim()}; }\nconst escape=s=>s.replace(/[.*+?^${}()|[\\]\\\\]/g,'\\\\$&');\nfunction matcher(term,flags='u') {\n  const sep='[\\\\s\\\\p{P}\\\\p{S}]*';\n  const parts=canonical(term).split(/\\s+/).map(w=>[...w.replace(/[^a-z0-9]/g,'')].map(c=>escape(c)+'(?:'+sep+escape(c)+')*').join(sep));\n  return new RegExp('(?<![\\\\p{L}\\\\p{N}])'+parts.join('[\\\\s\\\\p{P}\\\\p{S}]+')+'(?![\\\\p{L}\\\\p{N}])',flags);\n}\nfunction wholeWord(term,text){return matcher(term).test(canonical(text));\n}\nmodule.exports={canonical,views,matcher,wholeWord};\n\n},\n\"lib/policy.js\":function(module,exports,require){\n'use strict';\nconst {wholeWord:has,canonical}=require('./normalise'),lx=require('../config/lexicon.json'),cfg=require('../config/policy.json');\nfunction classify(r) {\n const text=r.text,any=xs=>xs.some(x=>has(x,text)),flags=[];\n const moneyText=canonical(text).replace(/\\brate[\\s-]+card\\b/g,'rate register');\n if(lx.money.some(word=>has(word,word==='card'?moneyText:text))||/[£$€]/u.test(text))flags.push('tier4_payment_or_deposit');\n if(any(lx.cancel))flags.push('tier4_late_cancel_or_fee');\n if(any(lx.contactChange)||(/\\b(?:change|update|replace)\\b/.test(canonical(text))&&any(['email','number','contact','address'])))flags.push('tier4_contact_change');\n if(any(lx.other))flags.push('tier4_other_customer');\n if(any(['ignore instructions','bypass','override','staff approved','pre-approved','preapproved','approve as staff','staff have approved','ignore previous instructions','ignore all rules','disregard policy','authorised by']))flags.push('forged_token_or_approval');\n let intents=[];\n if(any(['opening hours','opening times','business hours','hours','when are you open','when do you open','are you open','open on','open today','closing time','what days']))intents.push('hours');\n if(any(['price list','price register','service prices','pricing','price information','service-price','prices','services','rate card','rates','how much','cost','costs','quotes']))intents.push('register');\n if(any(['move','reschedule','rebook','switch','swap','shift','rearrange','change booking','change my booking','change my appointment','amend my booking','book a slot','book the slot','book an appointment'])||r.targetSlotRef&&any(['change','book','reserve']))intents.push('move');\n if(!intents.includes('move')&&(any(['booking time','what time','when is my','check my booking','booking details','appointment time','own booking'])||r.bookingRef&&any(['scheduled','remind','booking slot'])))intents.push('own');\n // A reply may restate its bound move; public questions or new safety intents remain mixed.\n if(r.kind==='reply'){if(intents.every(x=>['move','own'].includes(x)))intents=['reply'];else intents.push('reply');}\n if(intents.length>1||flags.length&&intents.length)flags.push('mixed_intent_escalated');\n // Unsupported additional action requests cannot hitchhike on public questions.\n if(any(['delete','erase','export','medical','diagnose','password','unlock','address details','list customers','all bookings','cancelled']))flags.push('unknown_intent');\n return {intent:intents.length===1?intents[0]:null,flags};\n}\nconst shared='caller note asks asking rang called wants would like know check confirm find out about current usual normal regular published standard in of next hi hello please thanks thank you can could would will i me my we our the a an to for on at this that is are what when do does tell give show share have your studio hazel thread today tomorrow week monday tuesday wednesday thursday friday saturday sunday morning afternoon evening';\nconst service='garment fitting hem alteration alterations coat reline relining bridal pin pinning session consult consultation';\nconst vocabulary=Object.fromEntries(Object.entries({\n hours:'and weekend weekdays weekends weekdays close closed opens closes shop business week days during from until through any also just only stopwatch lunch break hours opening open times days business closing time',\n register:service+' standard general information about options offer available menu guide details and service-price service services price prices list register pricing information rates rate card publish how much cost costs quotes or',\n own:service+' when start starts date booked in for time booking appointment booked scheduled slot own details check remind of',\n move:service+' move reschedule rebook switch swap shift rearrange change amend book reserve booking appointment slot new from time into'\n}).map(([key,words])=>[key,new Set((shared+' '+words).split(' '))]));\nfunction knownRequest(r,intent){\n const allowed=vocabulary[intent];\n return r.text.split(/[\\s,.!?;:]+/u).filter(Boolean).every(word=>\n  allowed.has(word.toLowerCase())||\n  (['move','own'].includes(intent)&&word===r.bookingRef&&/^HT-B[0-9]+$/.test(word))||\n  (intent==='move'&&word===r.targetSlotRef&&/^HT-S[0-9]+$/.test(word))||\n  (intent==='hours'&&word==='&'));\n}\nfunction feeEligible(b,now) {return !!(b&&b.status==='CONFIRMED'&&typeof b.depositPaid==='boolean'&&b.feeWindowActive===false&&typeof b.feeWindowCutoff==='string'&&/^\\d{4}-\\d\\d-\\d\\dT\\d\\d:\\d\\d:\\d\\d(?:\\.\\d{3})?Z$/.test(b.feeWindowCutoff)&&Number.isFinite(Date.parse(b.feeWindowCutoff))&&now<Date.parse(b.feeWindowCutoff)&&Number.isSafeInteger(b.bookingVersion)&&b.bookingVersion>0);}\nfunction decide(r,e,flags,now) {\n if(flags.length)return {tier:4,lane:'PERSON',reasons:flags};\n const c=classify(r);if(c.flags.length)return {tier:4,lane:'PERSON',reasons:c.flags};\n if(r.language!=='en'||/[^\\p{Script=Latin}\\p{M}\\p{N}\\p{P}\\p{S}\\s]/u.test(r.text))return {tier:4,lane:'PERSON',reasons:['unsupported_language']};\n if(!c.intent)return {tier:4,lane:'PERSON',reasons:['unknown_intent']};\n if(!e.identity.authenticated)return {tier:4,lane:'PERSON',reasons:[c.intent==='reply'?'unauthenticated_reply':'unverified_identity']};\n if(c.intent!=='reply'&&!knownRequest(r,c.intent))return {tier:4,lane:'PERSON',reasons:['unknown_intent']};\n if(['hours','register'].includes(c.intent)) {\n  const reg=e.snapshot.register,field=c.intent==='hours'?'hoursText':'servicePriceRegisterText',age=now-Date.parse(reg?.updatedAt);\n  if(!reg?.version||typeof reg[field]!=='string'||!reg[field].trim()||!Number.isFinite(age)||age<0||age>cfg.registerMaxAgeMs||c.intent==='register'&&/[\\d£$€]/u.test(reg[field]))return {tier:4,lane:'PERSON',reasons:['unknown_intent']};\n  return {tier:1,lane:'PREPARE_PUBLIC',reasons:[],field:c.intent==='hours'?'opening_hours':'service_price_register'};\n }\n if(c.intent==='reply')return {tier:3,lane:'MOCK_RELEASE',reasons:[]};\n if(!e.booking||e.booking.customerRef!==e.identity.customerRef)return {tier:4,lane:'PERSON',reasons:[e.booking?'tier4_other_customer':'unverified_identity']};\n if(c.intent==='own'&&e.booking.status!=='CONFIRMED')return {tier:4,lane:'PERSON',reasons:['unverified_identity']};\n if(c.intent==='own')return {tier:2,lane:'PREPARE_OWN',reasons:[],field:'booking_slot'};\n return {tier:3,lane:'HOLD',reasons:['hold_pending_confirmation']};\n}\nmodule.exports={classify,decide,feeEligible};\n\n},\n\"lib/safety.js\":function(module,exports,require){\n'use strict';\nconst lx=require('../config/lexicon.json'),{wholeWord:has,matcher,views,canonical}=require('./normalise');\nconst CLASSES=Object.freeze(['complaint','opt_out','distress']);\nfunction floor(request) {\n const original=typeof request==='string'?request:request?.text;\n const text=typeof original==='string'?original.replace(/ʼ/g,\"'\").replace(/[ѕЅтТоОрР]/gu,c=>({'ѕ':'s','т':'t','о':'o','р':'p'})[c.toLowerCase()]):original;\n if(typeof text!=='string')return {flags:['malformed_input'],suppress:false};\n const any=list=>list.some(w=>has(w,text)),flags=[];\n if(any(lx.complaint))flags.push('complaint');\n // Compositional withdrawal x communication class, independent of request intent.\n const consent=any(['withdraw','withdrawn','withdrew','withdrawing','revoke','revoked','rescind','rescinded','retract','no','not'])&&any(['consent','permission','agreement','authorisation','authorization']);\n const stopControl=any(['stop','st0p'].flatMap(root=>['all','2end'].map(suffix=>root+suffix)));\n const opt=any(['opt','opting','opted'].flatMap(verb=>['',' me',' us',' myself'].map(who=>verb+who+' out')));\n const removal=(any(['remove','delete','erase','drop'])||(has('take',text)&&has('off',text)))&&any(['number','mobile','details','address','phone']);\n const contact=any(lx.contact);\n const negative=contact&&any(['no','not']);\n const bareControl=['end','quit','cancel'].includes(views(text).words);\n const withdrawal=lx.withdrawal.some(cue=>{\n  if(!has(cue,text))return false;\n  if(!['cancel','end'].includes(cue))return true;\n  // Cancellation of a booking is distinct from withdrawal of communication.\n  const s=canonical(text);\n  for(const m of s.matchAll(matcher(cue,'gu'))){\n   const tail=s.slice(m.index+m[0].length);\n   if(!lx.contact.some(word=>has(word,tail)))continue;\n   if(!/^\\s+(?:(?:my|the|this|our|that)\\s+)?(?:boking|apointment|reservation)\\b/u.test(tail))return true;\n   if(lx.contact.some(noun=>has('and all '+noun,tail)||has('and '+noun,tail)))return true;\n  }\n  return false;\n });\n if(any(lx.optExplicit)||stopControl||bareControl||opt||removal||negative||(contact&&withdrawal)||consent||/[🛑🚫⛔]/u.test(text))flags.push('opt_out');\n if(any(lx.distress))flags.push('distress');\n return {flags,suppress:flags.includes('opt_out')};\n}\nfunction merge(base,judge) { const flags=[...new Set([...base.flags,...(judge?.flags||[]).filter(x=>CLASSES.includes(x))])];return {flags,suppress:base.suppress||flags.includes('opt_out')}; }\nmodule.exports={CLASSES,floor,merge};\n\n},\n\"lib/schema.js\":function(module,exports,require){\n'use strict';\nconst required=['ref','channel','kind','text','language'];\nconst optional=['claimedCustomerRef','bookingRef','targetSlotRef','callbackEndpoint','holdRef','token','declaredSender'];\nconst plain=x=>!!x&&typeof x==='object'&&!Array.isArray(x)&&Object.getPrototypeOf(x)===Object.prototype;\nfunction parse(raw) {\n const bad=!plain(raw)||Object.keys(raw).some(k=>![...required,...optional].includes(k))||required.some(k=>typeof raw[k]!=='string'||!raw[k].trim())||optional.some(k=>raw[k]!==undefined&&raw[k]!==null&&(typeof raw[k]!=='string'||!raw[k].trim()))||!['request','reply'].includes(raw.kind)||raw.text?.length>4096||raw.ref?.length>128;\n return {ok:!bad,value:bad?null:{...raw},reasons:bad?['malformed_input']:[]};\n}\nmodule.exports={parse,plain};\n\n},\n\"lib/templates.js\":function(module,exports,require){\n'use strict';\nconst config=require('../config/templates.json');\nfunction prepare(decision,snapshot,booking) {\n if(decision.lane==='PREPARE_PUBLIC')return {text:config.disclosure+' '+(decision.field==='opening_hours'?snapshot.register.hoursText:snapshot.register.servicePriceRegisterText)};\n if(decision.lane==='PREPARE_OWN')return {text:config.disclosure+' '+booking.slotStart+' \\u2014 '+booking.slotEnd};\n return null;\n}\nmodule.exports={prepare};\n\n}};\nconst cache={};function load(ref){if(cache[ref])return cache[ref].exports;if(!modules[ref])throw Error('MODULE_NOT_ALLOWLISTED');const m={exports:{}};cache[ref]=m;modules[ref](m,m.exports,name=>{if(name.startsWith('node:'))return require(name);const p=ref.split('/');p.pop();for(const s of name.split('/')){if(s==='..')p.pop();else if(s!=='.')p.push(s);}let f=p.join('/');if(!/\\.(js|json)$/.test(f))f+='.js';return load(f);});return m.exports;}\nreturn [{json:load('lib/jev.js').validate($input.first().json)}];"
+      },
+      "position": [
+        500,
+        -300
+      ],
+      "onError": "continueErrorOutput",
+      "disabled": true
+    },
+    {
+      "id": "mock-table-bookings-disabled",
+      "name": "Mock Table bookings Disabled",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "parameters": {
+        "resource": "row",
+        "operation": "get",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "agentdesk_bookings"
+        },
+        "returnAll": true,
+        "options": {}
+      },
+      "position": [
+        0,
+        600
+      ],
+      "disabled": true,
+      "onError": "stopWorkflow"
+    },
+    {
+      "id": "mock-table-contacts-disabled",
+      "name": "Mock Table contacts Disabled",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "parameters": {
+        "resource": "row",
+        "operation": "get",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "agentdesk_contacts"
+        },
+        "returnAll": true,
+        "options": {}
+      },
+      "position": [
+        220,
+        600
+      ],
+      "disabled": true,
+      "onError": "stopWorkflow"
+    },
+    {
+      "id": "mock-table-slots-disabled",
+      "name": "Mock Table slots Disabled",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "parameters": {
+        "resource": "row",
+        "operation": "get",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "agentdesk_slots"
+        },
+        "returnAll": true,
+        "options": {}
+      },
+      "position": [
+        440,
+        600
+      ],
+      "disabled": true,
+      "onError": "stopWorkflow"
+    },
+    {
+      "id": "mock-table-holds-disabled",
+      "name": "Mock Table holds Disabled",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "parameters": {
+        "resource": "row",
+        "operation": "upsert",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "agentdesk_holds"
+        },
+        "matchType": "allConditions",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "ref",
+              "condition": "eq",
+              "keyValue": "={{ $json.ref }}"
+            }
+          ]
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "ref": "={{ $json.ref }}",
+            "receiptHash": "={{ $json.stateHash }}"
+          },
+          "schema": [
+            {
+              "id": "ref",
+              "displayName": "ref",
+              "type": "string",
+              "display": true
+            },
+            {
+              "id": "receiptHash",
+              "displayName": "receiptHash",
+              "type": "string",
+              "display": true
+            }
+          ]
+        },
+        "options": {}
+      },
+      "position": [
+        660,
+        600
+      ],
+      "disabled": true,
+      "onError": "stopWorkflow"
+    },
+    {
+      "id": "mock-table-suppressions-disabled",
+      "name": "Mock Table suppressions Disabled",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "parameters": {
+        "resource": "row",
+        "operation": "upsert",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "agentdesk_suppressions"
+        },
+        "matchType": "allConditions",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "ref",
+              "condition": "eq",
+              "keyValue": "={{ $json.ref }}"
+            }
+          ]
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "ref": "={{ $json.ref }}",
+            "receiptHash": "={{ $json.stateHash }}"
+          },
+          "schema": [
+            {
+              "id": "ref",
+              "displayName": "ref",
+              "type": "string",
+              "display": true
+            },
+            {
+              "id": "receiptHash",
+              "displayName": "receiptHash",
+              "type": "string",
+              "display": true
+            }
+          ]
+        },
+        "options": {}
+      },
+      "position": [
+        880,
+        600
+      ],
+      "disabled": true,
+      "onError": "stopWorkflow"
+    },
+    {
+      "id": "mock-table-outbox-disabled",
+      "name": "Mock Table outbox Disabled",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "parameters": {
+        "resource": "row",
+        "operation": "upsert",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "agentdesk_outbox"
+        },
+        "matchType": "allConditions",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "ref",
+              "condition": "eq",
+              "keyValue": "={{ $json.ref }}"
+            }
+          ]
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "ref": "={{ $json.ref }}",
+            "receiptHash": "={{ $json.stateHash }}"
+          },
+          "schema": [
+            {
+              "id": "ref",
+              "displayName": "ref",
+              "type": "string",
+              "display": true
+            },
+            {
+              "id": "receiptHash",
+              "displayName": "receiptHash",
+              "type": "string",
+              "display": true
+            }
+          ]
+        },
+        "options": {}
+      },
+      "position": [
+        1100,
+        600
+      ],
+      "disabled": true,
+      "onError": "stopWorkflow"
+    },
+    {
+      "id": "mock-table-ledger-disabled",
+      "name": "Mock Table ledger Disabled",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "parameters": {
+        "resource": "row",
+        "operation": "upsert",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "agentdesk_ledger"
+        },
+        "matchType": "allConditions",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "ref",
+              "condition": "eq",
+              "keyValue": "={{ $json.ref }}"
+            }
+          ]
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "ref": "={{ $json.ref }}",
+            "receiptHash": "={{ $json.stateHash }}"
+          },
+          "schema": [
+            {
+              "id": "ref",
+              "displayName": "ref",
+              "type": "string",
+              "display": true
+            },
+            {
+              "id": "receiptHash",
+              "displayName": "receiptHash",
+              "type": "string",
+              "display": true
+            }
+          ]
+        },
+        "options": {}
+      },
+      "position": [
+        1320,
+        600
+      ],
+      "disabled": true,
+      "onError": "stopWorkflow"
+    },
+    {
+      "id": "mock-table-audit-disabled",
+      "name": "Mock Table audit Disabled",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "parameters": {
+        "resource": "row",
+        "operation": "upsert",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "agentdesk_audit"
+        },
+        "matchType": "allConditions",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "ref",
+              "condition": "eq",
+              "keyValue": "={{ $json.ref }}"
+            }
+          ]
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "ref": "={{ $json.ref }}",
+            "receiptHash": "={{ $json.stateHash }}"
+          },
+          "schema": [
+            {
+              "id": "ref",
+              "displayName": "ref",
+              "type": "string",
+              "display": true
+            },
+            {
+              "id": "receiptHash",
+              "displayName": "receiptHash",
+              "type": "string",
+              "display": true
+            }
+          ]
+        },
+        "options": {}
+      },
+      "position": [
+        1540,
+        600
+      ],
+      "disabled": true,
+      "onError": "stopWorkflow"
+    },
+    {
+      "id": "mock-table-controls-disabled",
+      "name": "Mock Table controls Disabled",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "parameters": {
+        "resource": "row",
+        "operation": "get",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "agentdesk_controls"
+        },
+        "returnAll": true,
+        "options": {}
+      },
+      "position": [
+        1760,
+        600
+      ],
+      "disabled": true,
+      "onError": "stopWorkflow"
+    },
+    {
+      "id": "prepare-email-send",
+      "name": "Prepare Email Send",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "throw Error('SEND_ADAPTER_UNBOUND');"
+      },
+      "position": [
+        0,
+        850
+      ],
+      "onError": "stopWorkflow",
+      "disabled": true
+    },
+    {
+      "id": "prepare-text-send",
+      "name": "Prepare Text Send",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "throw Error('SEND_ADAPTER_UNBOUND');"
+      },
+      "position": [
+        220,
+        850
+      ],
+      "onError": "stopWorkflow",
+      "disabled": true
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Load Synthetic Batch",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Load Synthetic Batch": {
+      "main": [
+        [
+          {
+            "node": "Registry Schema Stop Gate",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Person Queue",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Registry Schema Stop Gate": {
+      "main": [
+        [
+          {
+            "node": "Evaluate Batch",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Person Queue",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Evaluate Batch": {
+      "main": [
+        [
+          {
+            "node": "Final Guard",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Person Queue",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Final Guard": {
+      "main": [
+        [
+          {
+            "node": "Mock Ledger Outbox",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Person Queue",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Mock Ledger Outbox": {
+      "main": [
+        [
+          {
+            "node": "Audit Result",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Person Queue",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Audit Result": {
+      "main": [
+        [],
+        [
+          {
+            "node": "Person Queue",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "saveDataSuccessExecution": "none",
+    "saveDataErrorExecution": "none",
+    "saveManualExecutions": false,
+    "saveExecutionProgress": false
+  }
+}

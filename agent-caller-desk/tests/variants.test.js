@@ -1,0 +1,11 @@
+'use strict';
+const {test}=require('node:test'),assert=require('node:assert/strict'),{floor}=require('../lib/safety');
+const variants=['STOP','ＳＴＯＰ','stóp','s\u200bt\u200bo\u200bp','stoooop','s.t.o.p','s-t-o-p','s t o p','unsubscribe','UnSuBsCrIbE','u.n.s.u.b.s.c.r.i.b.e','opt out','o p t o u t','leave me alone','lose my number','take me off','remove me','enough now','back off','go away','get lost','withdraw consent','revoke permission','rescind consent'];
+for(const verb of ['do not','never','no more','quit','cease','halt','discontinue','refrain','cancel'])for(const noun of ['contact','email','text','call','message'])variants.push(`${verb} ${noun} me`);
+assert.ok(variants.length>=40);
+for(const text of variants)test(`opt out variant ${text}`,()=>assert.equal(floor(text).suppress,true));
+const negatives=['stopwatch','nonstop','unstoppable','stopping','bus timetable','subscription details','removable label','email is fine','text me tomorrow','call me please','continue messaging','opening hours','book a slot','cancel booking','end of sleeve','contact address','enough fabric','no deposit','never late','phone case'];
+assert.ok(negatives.length>=15);
+for(const text of negatives)test(`benign whole word ${text}`,()=>assert.equal(floor(text).suppress,false));
+const transforms=[s=>s,s=>s.toUpperCase(),s=>[...s].join('.'),s=>[...s].join('-'),s=>[...s].join(' '),s=>s.replace(/./g,c=>c+c),s=>[...s].map(c=>String.fromCharCode(c.charCodeAt(0)+65248)).join(''),s=>s.replace(/e/g,'é'),s=>[...s].join('\u200b')];
+for(const cls of ['complaint','distress'])for(const [i,transform]of transforms.entries())test(`${cls} normalisation ${i}`,()=>assert.ok(floor(transform(cls)).flags.includes(cls)));

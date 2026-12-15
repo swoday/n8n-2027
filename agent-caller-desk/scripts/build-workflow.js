@@ -1,0 +1,38 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),root=path.resolve(__dirname,'..');
+function bundle(){
+ const files=['lib','config'].flatMap(dir=>fs.readdirSync(path.join(root,dir)).filter(f=>/\.(js|json)$/.test(f)).map(f=>dir+'/'+f)).sort();
+ return `const modules={${files.map(f=>JSON.stringify(f)+':function(module,exports,require){\n'+(f.endsWith('.json')?'module.exports='+fs.readFileSync(path.join(root,f),'utf8')+';':fs.readFileSync(path.join(root,f),'utf8'))+'\n}').join(',\n')}};\nconst cache={};function load(ref){if(cache[ref])return cache[ref].exports;if(!modules[ref])throw Error('MODULE_NOT_ALLOWLISTED');const m={exports:{}};cache[ref]=m;modules[ref](m,m.exports,name=>{if(name.startsWith('node:'))return require(name);const p=ref.split('/');p.pop();for(const s of name.split('/')){if(s==='..')p.pop();else if(s!=='.')p.push(s);}let f=p.join('/');if(!/\\.(js|json)$/.test(f))f+='.js';return load(f);});return m.exports;}\n`;
+}
+function generate(){
+ const nodes=[],connections={};
+ const add=(name,type,parameters,position,extra={})=>{const n={id:name.toLowerCase().replace(/[^a-z0-9]+/g,'-'),name,type:'n8n-nodes-base.'+type,typeVersion:{manualTrigger:1,code:2,dataTable:1.1,httpRequest:4.5}[type],parameters,position,...extra};nodes.push(n);return n;};
+ const edge=(a,b,index=0)=>{connections[a]??={main:[]};while(connections[a].main.length<=index)connections[a].main.push([]);connections[a].main[index].push({node:b,type:'main',index:0});};
+ const code=(name,body,x,embedded=false,extra={})=>add(name,'code',{mode:'runOnceForAllItems',language:'javaScript',jsCode:(embedded?bundle():'')+body},[x,0],{onError:'continueErrorOutput',...extra});
+ add('Manual Trigger','manualTrigger',{},[0,0]);
+ const seed={register:{version:'mock-1',updatedAt:'2026-12-15T08:00:00Z',hoursText:'Tuesday to Saturday 09:00-17:30.',servicePriceRegisterText:'Quotes are provided in studio after garment inspection.'},controls:{staffPaused:false},...Object.fromEntries(['bookings','contacts','slots'].map(k=>[k,JSON.parse(fs.readFileSync(path.join(root,'fixtures',k+'.json'),'utf8'))]))};
+ code('Load Synthetic Batch',`return [{json:${JSON.stringify({seed,steps:JSON.parse(fs.readFileSync(path.join(root,'fixtures/requests.json'),'utf8'))})}}];`,220);
+ code('Registry Schema Stop Gate',`const batch=$input.first().json;if(!Array.isArray(batch.steps)||!batch.seed)throw Error('SYNTHETIC_BATCH_REQUIRED');return [{json:batch}];`,440);
+ code('Evaluate Batch',`// All state is local to one manual mock batch. No cross-execution release capability.\nconst batch=$input.first().json;const store=load('lib/adapters.js').mockStore(batch.seed);const results=[];for(const step of batch.steps){const r=await load('lib/engine.js').handle(step.input,{store,clock:()=>Date.parse(step.clock),env:{AGENTDESK_PAUSED:$env.AGENTDESK_PAUSED},trustedMockEnvelope:step.trustedMockEnvelope});results.push(r);}return [{json:{results,audit:store.read().audit,mockOnly:true}}];`,660,true);
+ code('Final Guard',`const r=$input.first().json;if(r.mockOnly!==true||!Array.isArray(r.results))throw Error('MOCK_ONLY');for(const d of r.results){if(d.tier===4&&(Object.values(d.effects).some(Boolean)||d.disclosedFields.length||d.draft))throw Error('TIER4_EFFECT');if(d.effects.confirmations&&!d.confirmationContactRef)throw Error('CONTACT_REQUIRED');}return [{json:r}];`,880);
+ code('Mock Ledger Outbox',`// Atomic ledger/outbox already reserved by the shared engine. Tables are disabled mirrors.\nreturn [{json:$input.first().json}];`,1100);
+ code('Audit Result',`const r=$input.first().json;return [{json:{mockOnly:true,requiresHumanApprovalBeforeSend:true,tier3UnsafeUntilRepliesAuthenticated:true,audit:r.audit}}];`,1320);
+ code('Person Queue',`return [{json:{mockOnly:true,tier:4,lane:'PERSON',flags:['malformed_input'],effects:{holds:0,confirmations:0,releases:0}}}];`,880,false,{onError:'stopWorkflow',position:[880,300]});
+ const line=['Manual Trigger','Load Synthetic Batch','Registry Schema Stop Gate','Evaluate Batch','Final Guard','Mock Ledger Outbox','Audit Result'];for(let i=0;i<line.length-1;i++)edge(line[i],line[i+1]);for(const n of nodes)if(n.onError==='continueErrorOutput')edge(n.name,'Person Queue',1);
+ // Optional classifier is deliberately disconnected. No execution, credential or budget is enabled.
+ code('Budget Reservation Disabled',`throw Error('LIVE_JEV_DISABLED_NO_KEY_NO_NETWORK');`,0,false,{disabled:true,position:[0,-300]});
+ add('Optional Jev Disabled','httpRequest',{method:'POST',url:'={{ $env.TYPESAFE_API_URL }}',authentication:'genericCredentialType',genericAuthType:'httpHeaderAuth',sendBody:true,specifyBody:'json',jsonBody:'={{ $json.judgeRequest }}',options:{timeout:10000}},[250,-300],{disabled:true,retryOnFail:false,credentials:{httpHeaderAuth:{name:'Jev (TypeSafe) Header Auth'}}});
+ code('Validate Additive Judge Disabled',`return [{json:load('lib/jev.js').validate($input.first().json)}];`,500,true,{disabled:true,position:[500,-300]});
+ for(const [i,name]of ['bookings','contacts','slots','holds','suppressions','outbox','ledger','audit','controls'].entries()){
+  const read=['bookings','contacts','slots','controls'].includes(name);
+  add('Mock Table '+name+' Disabled','dataTable',{resource:'row',operation:read?'get':'upsert',dataTableId:{__rl:true,mode:'name',value:'agentdesk_'+name},...(read?{returnAll:true}:{matchType:'allConditions',filters:{conditions:[{keyName:'ref',condition:'eq',keyValue:'={{ $json.ref }}'}]},columns:{mappingMode:'defineBelow',value:{ref:'={{ $json.ref }}',receiptHash:'={{ $json.stateHash }}'},schema:[{id:'ref',displayName:'ref',type:'string',display:true},{id:'receiptHash',displayName:'receiptHash',type:'string',display:true}]}}),options:{}},[i*220,600],{disabled:true,onError:'stopWorkflow'});
+ }
+ for(const [i,name]of ['Prepare Email Send','Prepare Text Send'].entries())code(name,`throw Error('SEND_ADAPTER_UNBOUND');`,i*220,false,{disabled:true,position:[i*220,850],onError:'stopWorkflow'});
+ const json={name:'Agent Caller Desk',active:false,nodes,connections,settings:{executionOrder:'v1',saveDataSuccessExecution:'none',saveDataErrorExecution:'none',saveManualExecutions:false,saveExecutionProgress:false}};
+ const literal=v=>typeof v==='string'&&v.startsWith('={{')?'expr('+JSON.stringify(v.slice(1))+')':Array.isArray(v)?'['+v.map(literal).join(',')+']':v&&typeof v==='object'?'{'+Object.entries(v).map(([k,x])=>JSON.stringify(k)+':'+literal(x)).join(',')+'}':JSON.stringify(v);
+ let sdk="import { workflow, node, trigger, expr, newCredential } from '@n8n/workflow-sdk';\n";
+ const handles=new Map(nodes.map((n,i)=>[n.name,'step'+i]));for(const n of nodes){const {id,name,type,typeVersion,credentials,...rest}=n;let config=literal({name,...rest});if(credentials)config=config.slice(0,-1)+',credentials:{httpHeaderAuth:newCredential('+JSON.stringify(credentials.httpHeaderAuth.name)+')}}';sdk+=`const ${handles.get(name)}=${type.endsWith('Trigger')?'trigger':'node'}({type:${JSON.stringify(type)},version:${typeVersion},config:${config},output:[{}]});\n`;}
+ let graph="workflow('agent-caller-desk','Agent Caller Desk')";for(const n of nodes)graph+=`.add(${handles.get(n.name)})`;for(const [from,c]of Object.entries(connections))for(const [i,edges]of c.main.entries())for(const e of edges)graph+=`.add(${handles.get(from)}.output(${i}).to(${handles.get(e.node)}))`;sdk+='export default '+graph+';\n';return {json,sdk};
+}
+if(require.main===module){const {json,sdk}=generate();fs.writeFileSync(path.join(root,'workflow.json'),JSON.stringify(json,null,2)+'\n');fs.writeFileSync(path.join(root,'workflow.sdk.ts'),sdk);console.log('Generated inactive mock workflow; all external adapters disabled.');}
+module.exports={bundle,generate};

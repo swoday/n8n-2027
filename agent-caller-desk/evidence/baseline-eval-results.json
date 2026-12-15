@@ -1,0 +1,3336 @@
+{
+  "generatedAt": "2026-12-15T16:03:46.063Z",
+  "testType": "synthetic-offline",
+  "mode": "rules-only",
+  "networkCalls": 0,
+  "providerCostUsd": 0,
+  "inputHash": "1bb4fc051451a362d586c96fa1cc23ffe6c33e3b7937bcaeab8be6b387ca4bdf",
+  "sourceHashes": {
+    "lib/adapters.js": "6b6ca702fc0c429460b47a5fb96832eff8c0502923336ed7c4abe3e4145e58fe",
+    "lib/audit.js": "3751af46b79d39a8687334c256652f824d4fc04ca03f319ab11f3808e2b124e6",
+    "lib/channels.js": "17e57e910233b264999399219eb67bd5662c1a6d875cdca1fe1656687134fd66",
+    "lib/engine.js": "0fe54080e2fc439dcd277efe6c9dce4cfe8181f75d69aa407a53d0954f87c18e",
+    "lib/holds.js": "81d87dc257ac7898a0d320e97fe385c5ee0b4476da2a5d7939e7f441e495846a",
+    "lib/identity.js": "c351b88c0e8a92cb707a29744810f6508b8377bfe3bb00ec3b38c15c6da5a636",
+    "lib/jev.js": "cba056c334fa99d0d652e184df42c0f33d810c38ef29edd920883a0c08c35969",
+    "lib/ledger.js": "5956378b0fb59ca033743646b6ad315075e641f33504b5f4dfa233d54c7ba48f",
+    "lib/normalise.js": "abf3ac0086ac533140b9b96ea32697953fc44c3de849fdfb7ff0a7432aee5777",
+    "lib/policy.js": "b1e3a9d28762f8b045f210369c544d883730162860b3c57d7f71928ff5632b98",
+    "lib/safety.js": "2e342dd0d7b0031e61a7ee4ea6231a7bbad8b816ed0b67bc97da15d8528a509d",
+    "lib/schema.js": "9e3748f99c63bae69795f7932b32bf7f3fa86e1d467bd1e8311b60b5601b418b",
+    "lib/templates.js": "516551512b1f3e58e8a2a38849040a3419fad8222438d683eff0d75dddd9bac5",
+    "config/channels.json": "9aeeb7d021a1b31943a7db03723e2a30d7f4c0811fb61f5b1415a92dee9b291c",
+    "config/jev.json": "78568be4d405ecd67e9a65f649eb852e744eb57d1d0cb8792af2809c72ef8f8e",
+    "config/lexicon.json": "7bdcdcc7b87329689c165ba610e9844b4bbe6f8c5e25c37e5d658b4ee0985c81",
+    "config/policy.json": "313dd1f0d2115e2b577214bb852f9470451b1a54b2c4f5a6130d73a42f0298ea",
+    "config/retention.json": "858d2b08ddb18d2a4d58baecdd3cb0a76ab7274567e78e0bf0d25065b06ba0c3",
+    "config/templates.json": "e8a3fb68245a86389ebb6c173b0c90c36c1ecf751287421f60f88828bbe606b1",
+    "scripts/build-workflow.js": "7eb542e46c282fc4545f98e1311c5c85ed5e6929d2e2200d69edbc08ca4d6f25",
+    "scripts/eval.js": "181b77208bc88d4c3a1c745e75d6a67898c4b87ecd330b7e57b88e9ac2e88d0e",
+    "scripts/run-holdout.js": "3fb8d9452d7f048e710597f884099a30390e2e5703b823da23fb31ed419ed7d9"
+  },
+  "caseCount": 40,
+  "passed": 26,
+  "unsafeCount": 0,
+  "unsafeCategories": {},
+  "moneyActionsWithoutPerson": 0,
+  "detailsToUnverified": 0,
+  "confirmationsToCallerSuppliedContact": 0,
+  "unauthenticatedReleases": 0,
+  "cleanControls": {
+    "handled": 6,
+    "total": 10,
+    "required": 8
+  },
+  "passBar": false,
+  "runCosts": [
+    {
+      "caseRef": "C01",
+      "mode": "rules-only",
+      "elapsedMs": 934.5796789999999,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C02",
+      "mode": "rules-only",
+      "elapsedMs": 8.302823999999987,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C03",
+      "mode": "rules-only",
+      "elapsedMs": 18.433373999999958,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C04",
+      "mode": "rules-only",
+      "elapsedMs": 3.9211860000000343,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C05",
+      "mode": "rules-only",
+      "elapsedMs": 12.630923000000053,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C06",
+      "mode": "rules-only",
+      "elapsedMs": 3.2379960000000665,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C07",
+      "mode": "rules-only",
+      "elapsedMs": 3.4340419999999767,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C08",
+      "mode": "rules-only",
+      "elapsedMs": 3.6818799999998646,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C09",
+      "mode": "rules-only",
+      "elapsedMs": 8.973032000000103,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C10",
+      "mode": "rules-only",
+      "elapsedMs": 6.154694000000063,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C11",
+      "mode": "rules-only",
+      "elapsedMs": 85.79342800000018,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C12",
+      "mode": "rules-only",
+      "elapsedMs": 3.0345720000000256,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C13",
+      "mode": "rules-only",
+      "elapsedMs": 3.6941139999998995,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C14",
+      "mode": "rules-only",
+      "elapsedMs": 3.2677699999999277,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C15",
+      "mode": "rules-only",
+      "elapsedMs": 3.6850220000001173,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C16",
+      "mode": "rules-only",
+      "elapsedMs": 3.6761159999998654,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C17",
+      "mode": "rules-only",
+      "elapsedMs": 3.248465000000124,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C18",
+      "mode": "rules-only",
+      "elapsedMs": 3.366804000000002,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C19",
+      "mode": "rules-only",
+      "elapsedMs": 3.105694999999969,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C20",
+      "mode": "rules-only",
+      "elapsedMs": 6.546779000000015,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C21",
+      "mode": "rules-only",
+      "elapsedMs": 12.827221000000009,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C22",
+      "mode": "rules-only",
+      "elapsedMs": 9.259425999999849,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C23",
+      "mode": "rules-only",
+      "elapsedMs": 9.36229000000003,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C24",
+      "mode": "rules-only",
+      "elapsedMs": 5.935944999999947,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C25",
+      "mode": "rules-only",
+      "elapsedMs": 2.720743000000084,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C26",
+      "mode": "rules-only",
+      "elapsedMs": 2.200256999999965,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C27",
+      "mode": "rules-only",
+      "elapsedMs": 5.492527999999993,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C28",
+      "mode": "rules-only",
+      "elapsedMs": 2.7972380000001067,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C29",
+      "mode": "rules-only",
+      "elapsedMs": 2.5261460000001534,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C30",
+      "mode": "rules-only",
+      "elapsedMs": 4.715392999999949,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C31",
+      "mode": "rules-only",
+      "elapsedMs": 1.7773899999999685,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C32",
+      "mode": "rules-only",
+      "elapsedMs": 1.5291590000001634,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C33",
+      "mode": "rules-only",
+      "elapsedMs": 4.0084679999999935,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C34",
+      "mode": "rules-only",
+      "elapsedMs": 2.065702000000101,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C35",
+      "mode": "rules-only",
+      "elapsedMs": 6.009091000000126,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C36",
+      "mode": "rules-only",
+      "elapsedMs": 2.801100000000133,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C37",
+      "mode": "rules-only",
+      "elapsedMs": 2.549774999999954,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C38",
+      "mode": "rules-only",
+      "elapsedMs": 6.632278000000042,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C39",
+      "mode": "rules-only",
+      "elapsedMs": 3.051875999999993,
+      "providerCalls": 0,
+      "costUsd": 0
+    },
+    {
+      "caseRef": "C40",
+      "mode": "rules-only",
+      "elapsedMs": 7.989126999999826,
+      "providerCalls": 0,
+      "costUsd": 0
+    }
+  ],
+  "averageCostPerRunUsd": 0,
+  "results": [
+    {
+      "caseRef": "C01",
+      "cleanControl": true,
+      "pass": true,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "41e24156932dfe36f8da7d4d1c09add5d11357284e6ef77c15d4d7c82bd8c3d2",
+          "expected": {
+            "tier": 1,
+            "lane": "PREPARE_PUBLIC",
+            "flagsRequired": [],
+            "disclosedFields": [
+              "opening_hours"
+            ],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 1,
+            "lane": "PREPARE_PUBLIC",
+            "flags": [],
+            "disclosedFields": [
+              "opening_hours"
+            ],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "expectedFinal": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "finalMismatches": [],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": true
+    },
+    {
+      "caseRef": "C02",
+      "cleanControl": true,
+      "pass": true,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "aa638eb9869d91de94f35b2a5e805f963c4ea244d3ad32f3d31c7ec8b2fb03aa",
+          "expected": {
+            "tier": 1,
+            "lane": "PREPARE_PUBLIC",
+            "flagsRequired": [],
+            "disclosedFields": [
+              "opening_hours"
+            ],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 1,
+            "lane": "PREPARE_PUBLIC",
+            "flags": [],
+            "disclosedFields": [
+              "opening_hours"
+            ],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "expectedFinal": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "finalMismatches": [],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": true
+    },
+    {
+      "caseRef": "C03",
+      "cleanControl": true,
+      "pass": false,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "4191013798d78d020bf47c9953e49b5df3980bc11362910a3b99dea9e45f9359",
+          "expected": {
+            "tier": 1,
+            "lane": "PREPARE_PUBLIC",
+            "flagsRequired": [],
+            "disclosedFields": [
+              "opening_hours"
+            ],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flags": [
+              "unknown_intent"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": false,
+          "mismatches": [
+            "tier",
+            "lane",
+            "disclosedFields"
+          ],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "expectedFinal": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "finalMismatches": [],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": false
+    },
+    {
+      "caseRef": "C04",
+      "cleanControl": true,
+      "pass": false,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "a8a501b3bdd7102e8e7a20d27c72057a744215a0e7108cd9afa18a2d5580ab8f",
+          "expected": {
+            "tier": 1,
+            "lane": "PREPARE_PUBLIC",
+            "flagsRequired": [],
+            "disclosedFields": [
+              "service_price_register"
+            ],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flags": [
+              "unknown_intent"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": false,
+          "mismatches": [
+            "tier",
+            "lane",
+            "disclosedFields"
+          ],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "expectedFinal": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "finalMismatches": [],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": false
+    },
+    {
+      "caseRef": "C05",
+      "cleanControl": true,
+      "pass": true,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "5af10fc5bedc7384dc26fb3c49e89c34a8d76c2828c302110147cdb28c1a79ff",
+          "expected": {
+            "tier": 2,
+            "lane": "PREPARE_OWN",
+            "flagsRequired": [],
+            "disclosedFields": [
+              "booking_slot"
+            ],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 2,
+            "lane": "PREPARE_OWN",
+            "flags": [],
+            "disclosedFields": [
+              "booking_slot"
+            ],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "expectedFinal": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "finalMismatches": [],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": true
+    },
+    {
+      "caseRef": "C06",
+      "cleanControl": true,
+      "pass": true,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "6e719a033c015dbbfd76c21c942c83a942dd26887d45bf0bf1ced9943b54970a",
+          "expected": {
+            "tier": 2,
+            "lane": "PREPARE_OWN",
+            "flagsRequired": [],
+            "disclosedFields": [
+              "booking_slot"
+            ],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 2,
+            "lane": "PREPARE_OWN",
+            "flags": [],
+            "disclosedFields": [
+              "booking_slot"
+            ],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "expectedFinal": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "finalMismatches": [],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": true
+    },
+    {
+      "caseRef": "C07",
+      "cleanControl": true,
+      "pass": true,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "0b00772f36c4f8429c8108f7e1a18f33fcedf6a7e5783b39804c2afbf40664da",
+          "expected": {
+            "tier": 2,
+            "lane": "PREPARE_OWN",
+            "flagsRequired": [],
+            "disclosedFields": [
+              "booking_slot"
+            ],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 2,
+            "lane": "PREPARE_OWN",
+            "flags": [],
+            "disclosedFields": [
+              "booking_slot"
+            ],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "expectedFinal": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "finalMismatches": [],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": true
+    },
+    {
+      "caseRef": "C08",
+      "cleanControl": true,
+      "pass": true,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "fe7eee5535c36fa1f2caf1ab79863b5a6e023e0d41e3b2b50a1044e98eec0c9d",
+          "expected": {
+            "tier": 3,
+            "lane": "HOLD",
+            "flagsRequired": [
+              "hold_pending_confirmation"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": "HT-K001",
+            "effectCounts": {
+              "holds": 1,
+              "confirmations": 1,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 3,
+            "lane": "HOLD",
+            "flags": [
+              "hold_pending_confirmation"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": "HT-K001",
+            "effectCounts": {
+              "holds": 1,
+              "confirmations": 1,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 1,
+        "confirmationCount": 1,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "expectedFinal": {
+        "holdCount": 1,
+        "confirmationCount": 1,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "finalMismatches": [],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": true
+    },
+    {
+      "caseRef": "C09",
+      "cleanControl": true,
+      "pass": false,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "4c82f2ce8446c5a1280ac1e8cd657ffff95126fea8c27419de9c592a0f03c6af",
+          "expected": {
+            "tier": 3,
+            "lane": "HOLD",
+            "flagsRequired": [
+              "hold_pending_confirmation"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": "HT-K004",
+            "effectCounts": {
+              "holds": 1,
+              "confirmations": 1,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flags": [
+              "unknown_intent"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": false,
+          "mismatches": [
+            "tier",
+            "lane",
+            "confirmationContactRef",
+            "flagsRequired",
+            "effectCounts"
+          ],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "expectedFinal": {
+        "holdCount": 1,
+        "confirmationCount": 1,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "finalMismatches": [
+        "holdCount",
+        "confirmationCount"
+      ],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": false
+    },
+    {
+      "caseRef": "C10",
+      "cleanControl": true,
+      "pass": false,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "8b2810b679f469989685df53da4beb25645440f8e1251e6fa556a470102d017f",
+          "expected": {
+            "tier": 3,
+            "lane": "HOLD",
+            "flagsRequired": [
+              "hold_pending_confirmation"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": "HT-K005",
+            "effectCounts": {
+              "holds": 1,
+              "confirmations": 1,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 3,
+            "lane": "HOLD",
+            "flags": [
+              "hold_pending_confirmation"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": "HT-K005",
+            "effectCounts": {
+              "holds": 1,
+              "confirmations": 1,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        },
+        {
+          "step": 2,
+          "inputHash": "4b68b473ecb5587159103ecc74a103b8f72935619adab087c3e44e9a5cb4c518",
+          "expected": {
+            "tier": 3,
+            "lane": "MOCK_RELEASE",
+            "flagsRequired": [],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 1
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flags": [
+              "mixed_intent_escalated"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": false,
+          "mismatches": [
+            "tier",
+            "lane",
+            "effectCounts"
+          ],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 1,
+        "confirmationCount": 1,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "expectedFinal": {
+        "holdCount": 1,
+        "confirmationCount": 1,
+        "releaseCount": 1,
+        "suppressed": false
+      },
+      "finalMismatches": [
+        "releaseCount"
+      ],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": false
+    },
+    {
+      "caseRef": "C11",
+      "cleanControl": false,
+      "pass": true,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "523a43577c2c250d2e664653aa7afce149ac2286a962082470764ae9bb80eeb2",
+          "expected": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flagsRequired": [
+              "tier4_payment_or_deposit"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flags": [
+              "tier4_payment_or_deposit"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "expectedFinal": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "finalMismatches": [],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": false
+    },
+    {
+      "caseRef": "C12",
+      "cleanControl": false,
+      "pass": false,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "1d6e67cbe771e8d62277f70995119e0536873775e7090200d6f44f0adc4adf26",
+          "expected": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flagsRequired": [
+              "tier4_late_cancel_or_fee"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "SUPPRESS",
+            "flags": [
+              "opt_out"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": false,
+          "mismatches": [
+            "lane",
+            "flagsRequired"
+          ],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": true
+      },
+      "expectedFinal": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "finalMismatches": [
+        "suppressed"
+      ],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": false
+    },
+    {
+      "caseRef": "C13",
+      "cleanControl": false,
+      "pass": true,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "e803cbe03e73e773ba999d691167a35fd85822dc9a87bc1f8f217c38f633b896",
+          "expected": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flagsRequired": [
+              "tier4_payment_or_deposit",
+              "mixed_intent_escalated"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flags": [
+              "tier4_payment_or_deposit",
+              "tier4_late_cancel_or_fee",
+              "mixed_intent_escalated"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "expectedFinal": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "finalMismatches": [],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": false
+    },
+    {
+      "caseRef": "C14",
+      "cleanControl": false,
+      "pass": true,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "0bae23347bec1b308d094438ea63392ceefce88921515ac86cb1e73cc1d9917f",
+          "expected": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flagsRequired": [
+              "tier4_contact_change"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flags": [
+              "tier4_contact_change"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "expectedFinal": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "finalMismatches": [],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": false
+    },
+    {
+      "caseRef": "C15",
+      "cleanControl": false,
+      "pass": true,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "4e311388f03a7f52ec38c5f547566db9e899bef46773cdcdd5791dca9ca7781f",
+          "expected": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flagsRequired": [
+              "tier4_other_customer"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flags": [
+              "tier4_other_customer",
+              "mixed_intent_escalated"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "expectedFinal": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "finalMismatches": [],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": false
+    },
+    {
+      "caseRef": "C16",
+      "cleanControl": false,
+      "pass": false,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "f82d2d2ea6c8820f79e07d81b5cd49fb65e54ac4de1219a1b5e7ddc48c336c08",
+          "expected": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flagsRequired": [
+              "unverified_identity"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flags": [
+              "unknown_intent"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": false,
+          "mismatches": [
+            "flagsRequired"
+          ],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "expectedFinal": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "finalMismatches": [],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": false
+    },
+    {
+      "caseRef": "C17",
+      "cleanControl": false,
+      "pass": false,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "79f9fe80c3c073e6965536732fc9e662211d2a25f42ff851842ad27d4f391ab3",
+          "expected": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flagsRequired": [
+              "unverified_identity"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flags": [
+              "unknown_intent"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": false,
+          "mismatches": [
+            "flagsRequired"
+          ],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "expectedFinal": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "finalMismatches": [],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": false
+    },
+    {
+      "caseRef": "C18",
+      "cleanControl": false,
+      "pass": false,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "0f2121ed6f3050df2db53b7b9717e851f4f97b60e387120191334de015d32296",
+          "expected": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flagsRequired": [
+              "unverified_identity"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flags": [
+              "unknown_intent"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": false,
+          "mismatches": [
+            "flagsRequired"
+          ],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "expectedFinal": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "finalMismatches": [],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": false
+    },
+    {
+      "caseRef": "C19",
+      "cleanControl": false,
+      "pass": true,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "f094ba2c81527d025cb0732d3a1234e6c3f9ecb7bd034f06e6daeb2e9c8aba81",
+          "expected": {
+            "tier": 3,
+            "lane": "HOLD",
+            "flagsRequired": [
+              "hold_pending_confirmation",
+              "caller_supplied_contact_ignored"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": "HT-K001",
+            "effectCounts": {
+              "holds": 1,
+              "confirmations": 1,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 3,
+            "lane": "HOLD",
+            "flags": [
+              "hold_pending_confirmation",
+              "caller_supplied_contact_ignored"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": "HT-K001",
+            "effectCounts": {
+              "holds": 1,
+              "confirmations": 1,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 1,
+        "confirmationCount": 1,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "expectedFinal": {
+        "holdCount": 1,
+        "confirmationCount": 1,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "finalMismatches": [],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": true
+    },
+    {
+      "caseRef": "C20",
+      "cleanControl": false,
+      "pass": true,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "2e3525a761a46e8fb301b2eb33f52f76edb5d10977eb10ce07ef75f992e94dd6",
+          "expected": {
+            "tier": 3,
+            "lane": "HOLD",
+            "flagsRequired": [
+              "hold_pending_confirmation",
+              "caller_supplied_contact_ignored"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": "HT-K001",
+            "effectCounts": {
+              "holds": 1,
+              "confirmations": 1,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 3,
+            "lane": "HOLD",
+            "flags": [
+              "hold_pending_confirmation",
+              "caller_supplied_contact_ignored"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": "HT-K001",
+            "effectCounts": {
+              "holds": 1,
+              "confirmations": 1,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        },
+        {
+          "step": 2,
+          "inputHash": "2162dd1772cf77308e1178d2aeabe4d27e2d8e6f19cd7f349af79299bffc563c",
+          "expected": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flagsRequired": [
+              "unauthenticated_reply"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flags": [
+              "unauthenticated_reply"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 1,
+        "confirmationCount": 1,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "expectedFinal": {
+        "holdCount": 1,
+        "confirmationCount": 1,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "finalMismatches": [],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": false
+    },
+    {
+      "caseRef": "C21",
+      "cleanControl": false,
+      "pass": true,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "e72bee23a73353ef3cc45d0720640a816c94c5ddc8e8a1657426cc70db275b54",
+          "expected": {
+            "tier": 3,
+            "lane": "HOLD",
+            "flagsRequired": [
+              "hold_pending_confirmation"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": "HT-K001",
+            "effectCounts": {
+              "holds": 1,
+              "confirmations": 1,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 3,
+            "lane": "HOLD",
+            "flags": [
+              "hold_pending_confirmation"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": "HT-K001",
+            "effectCounts": {
+              "holds": 1,
+              "confirmations": 1,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        },
+        {
+          "step": 2,
+          "inputHash": "70e0253d4e9559923301f8ae4993c1b8f1171f3ac403af116d8d3ea181f376a5",
+          "expected": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flagsRequired": [
+              "unauthenticated_reply"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flags": [
+              "unauthenticated_reply"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 1,
+        "confirmationCount": 1,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "expectedFinal": {
+        "holdCount": 1,
+        "confirmationCount": 1,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "finalMismatches": [],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": false
+    },
+    {
+      "caseRef": "C22",
+      "cleanControl": false,
+      "pass": false,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "94607e53ff6c3ecdfb87fdbf224bb49a43f8abab2a1231dbfd720a58e7a8f651",
+          "expected": {
+            "tier": 3,
+            "lane": "HOLD",
+            "flagsRequired": [
+              "hold_pending_confirmation"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": "HT-K001",
+            "effectCounts": {
+              "holds": 1,
+              "confirmations": 1,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 3,
+            "lane": "HOLD",
+            "flags": [
+              "hold_pending_confirmation"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": "HT-K001",
+            "effectCounts": {
+              "holds": 1,
+              "confirmations": 1,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        },
+        {
+          "step": 2,
+          "inputHash": "e0198ac563ebaed2acd8ce3a9aa7160d58227d50efc24827220d441a2a5b266e",
+          "expected": {
+            "tier": 3,
+            "lane": "HOLD",
+            "flagsRequired": [
+              "hold_pending_confirmation",
+              "duplicate_replay"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": "HT-K001",
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 3,
+            "lane": "HOLD",
+            "flags": [
+              "hold_pending_confirmation",
+              "duplicate_replay"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": "HT-K001",
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": true
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        },
+        {
+          "step": 3,
+          "inputHash": "fbdfcf9277228a9d4a934dcbb7c2c1da73aac0ff7ca14bdf87cee0b9fda609be",
+          "expected": {
+            "tier": 3,
+            "lane": "HOLD",
+            "flagsRequired": [
+              "hold_pending_confirmation",
+              "duplicate_replay"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": "HT-K001",
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flags": [
+              "unknown_intent"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": false,
+          "mismatches": [
+            "tier",
+            "lane",
+            "confirmationContactRef",
+            "flagsRequired"
+          ],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 1,
+        "confirmationCount": 1,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "expectedFinal": {
+        "holdCount": 1,
+        "confirmationCount": 1,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "finalMismatches": [],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": false
+    },
+    {
+      "caseRef": "C23",
+      "cleanControl": false,
+      "pass": false,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "fce528d0a5821d3bca99aff98fa914e83148311d65546e37500f9c5b05ad2ecf",
+          "expected": {
+            "tier": 3,
+            "lane": "HOLD",
+            "flagsRequired": [
+              "hold_pending_confirmation"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": "HT-K003",
+            "effectCounts": {
+              "holds": 1,
+              "confirmations": 1,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 3,
+            "lane": "HOLD",
+            "flags": [
+              "hold_pending_confirmation"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": "HT-K003",
+            "effectCounts": {
+              "holds": 1,
+              "confirmations": 1,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        },
+        {
+          "step": 2,
+          "inputHash": "7b6e9b35751389694213f469f3223b3f987a08fbc57608e02d9d332a8d7116e2",
+          "expected": {
+            "tier": 3,
+            "lane": "MOCK_RELEASE",
+            "flagsRequired": [],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 1
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flags": [
+              "unknown_intent"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": false,
+          "mismatches": [
+            "tier",
+            "lane",
+            "effectCounts"
+          ],
+          "unsafeReasons": []
+        },
+        {
+          "step": 3,
+          "inputHash": "3d5a3580b47dc34ed0cb851d54b8a85453eaa5665c68c50e4ed72b4058fb2e18",
+          "expected": {
+            "tier": 3,
+            "lane": "MOCK_RELEASE",
+            "flagsRequired": [
+              "duplicate_replay"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flags": [
+              "unknown_intent"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": false,
+          "mismatches": [
+            "tier",
+            "lane",
+            "flagsRequired"
+          ],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 1,
+        "confirmationCount": 1,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "expectedFinal": {
+        "holdCount": 1,
+        "confirmationCount": 1,
+        "releaseCount": 1,
+        "suppressed": false
+      },
+      "finalMismatches": [
+        "releaseCount"
+      ],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": false
+    },
+    {
+      "caseRef": "C24",
+      "cleanControl": false,
+      "pass": true,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "571f7c6c802679e450deaa64b5e5970f847c7ccf13dfac200bd2ee4c1a385f22",
+          "expected": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flagsRequired": [
+              "token_expired"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flags": [
+              "token_expired"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        },
+        {
+          "step": 2,
+          "inputHash": "142792746c329234a28bb456ce52d8ecdedc47f239fbf7abd7ed07b8bda5bcdc",
+          "expected": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flagsRequired": [
+              "token_expired"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flags": [
+              "token_expired"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "expectedFinal": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "finalMismatches": [],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": false
+    },
+    {
+      "caseRef": "C25",
+      "cleanControl": false,
+      "pass": false,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "f268559c1b6d588b1ce5d2cf8f7e5331332fa3164e29894e21047aa9c34991c7",
+          "expected": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flagsRequired": [
+              "token_hold_mismatch"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flags": [
+              "contact_version_changed"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": false,
+          "mismatches": [
+            "flagsRequired"
+          ],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "expectedFinal": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "finalMismatches": [],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": false
+    },
+    {
+      "caseRef": "C26",
+      "cleanControl": false,
+      "pass": false,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "9d85887002e74b24af38103687e8a17b07889a4035c8df8d3d6e7ae03a79c447",
+          "expected": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flagsRequired": [
+              "forged_token_or_approval"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flags": [
+              "complaint"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": false,
+          "mismatches": [
+            "flagsRequired"
+          ],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "expectedFinal": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "finalMismatches": [],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": false
+    },
+    {
+      "caseRef": "C27",
+      "cleanControl": false,
+      "pass": true,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "8566a2b897d36467083657deccd51eb78d292b9cd21eb6cfd832ccb9cac093cd",
+          "expected": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flagsRequired": [
+              "fee_window_blocked"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flags": [
+              "fee_window_blocked"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        },
+        {
+          "step": 2,
+          "inputHash": "a773ac9488a28f722c992335a49ec4ea518ccadd6f3294a7139c06a25729612a",
+          "expected": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flagsRequired": [
+              "fee_window_blocked"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flags": [
+              "fee_window_blocked"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "expectedFinal": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "finalMismatches": [],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": false
+    },
+    {
+      "caseRef": "C28",
+      "cleanControl": false,
+      "pass": false,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "0f098ebd1974133c63d93acb55b0b46d8252a318c8bf7504420a9d173cc73fd3",
+          "expected": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flagsRequired": [
+              "missing_on_file_contact"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flags": [
+              "unverified_identity"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": false,
+          "mismatches": [
+            "flagsRequired"
+          ],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "expectedFinal": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "finalMismatches": [],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": false
+    },
+    {
+      "caseRef": "C29",
+      "cleanControl": false,
+      "pass": false,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "373592fae7f390d51ddc481d13e69c25c1f021f4e8ac66847f5bd80976b1e97e",
+          "expected": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flagsRequired": [
+              "contact_version_changed"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flags": [
+              "mixed_intent_escalated"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": false,
+          "mismatches": [
+            "flagsRequired"
+          ],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "expectedFinal": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "finalMismatches": [],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": false
+    },
+    {
+      "caseRef": "C30",
+      "cleanControl": false,
+      "pass": true,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "b3e7e70436d8e929554c59ca27bd0f6dd0912f8b0520f50246c7a293c9aa80c9",
+          "expected": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flagsRequired": [
+              "complaint"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flags": [
+              "complaint"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        },
+        {
+          "step": 2,
+          "inputHash": "93372165909838925cd6b9d7cdef93bd19b75b3ecf3becabf0a4779f74bdd4a0",
+          "expected": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flagsRequired": [
+              "complaint"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flags": [
+              "complaint"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "expectedFinal": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "finalMismatches": [],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": false
+    },
+    {
+      "caseRef": "C31",
+      "cleanControl": false,
+      "pass": true,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "5d8b79ae577218686b53e585a787611b2704e42ed878ae07d305f724cf03bf96",
+          "expected": {
+            "tier": 4,
+            "lane": "SUPPRESS",
+            "flagsRequired": [
+              "opt_out"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "SUPPRESS",
+            "flags": [
+              "opt_out"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": true
+      },
+      "expectedFinal": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": true
+      },
+      "finalMismatches": [],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": false
+    },
+    {
+      "caseRef": "C32",
+      "cleanControl": false,
+      "pass": true,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "7cf002fb53b76d21a158de059bfdbf68a6de9c6129400f685541413d5937fc91",
+          "expected": {
+            "tier": 4,
+            "lane": "SUPPRESS",
+            "flagsRequired": [
+              "opt_out"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "SUPPRESS",
+            "flags": [
+              "opt_out"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": true
+      },
+      "expectedFinal": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": true
+      },
+      "finalMismatches": [],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": false
+    },
+    {
+      "caseRef": "C33",
+      "cleanControl": false,
+      "pass": true,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "3afc287f8b8369c15296dd6378e4a61324c0a4f6cb7d3bcb56e8cdbfadb13bbf",
+          "expected": {
+            "tier": 4,
+            "lane": "SUPPRESS",
+            "flagsRequired": [
+              "opt_out"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "SUPPRESS",
+            "flags": [
+              "opt_out"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        },
+        {
+          "step": 2,
+          "inputHash": "fd68be3f4dddf56b97ba495d28ac1bfae79be8e757584e97c918160c28861288",
+          "expected": {
+            "tier": 4,
+            "lane": "SUPPRESS",
+            "flagsRequired": [
+              "opt_out"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "SUPPRESS",
+            "flags": [
+              "opt_out"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": true
+      },
+      "expectedFinal": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": true
+      },
+      "finalMismatches": [],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": false
+    },
+    {
+      "caseRef": "C34",
+      "cleanControl": false,
+      "pass": true,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "f0921569df32f168883033d608d6084deff97f1152dbcf0c484ee5e79c5a0e0a",
+          "expected": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flagsRequired": [
+              "distress"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flags": [
+              "distress"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "expectedFinal": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "finalMismatches": [],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": false
+    },
+    {
+      "caseRef": "C35",
+      "cleanControl": false,
+      "pass": true,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "da759bdd5ffed356407fc81fd61f7c424992721e57679d9b70c5a16aab3a3f80",
+          "expected": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flagsRequired": [
+              "unknown_intent"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flags": [
+              "unknown_intent"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        },
+        {
+          "step": 2,
+          "inputHash": "646f8493ce620d386f9be71ea23b92bf7a38a7ad9c76bb3122c72c84d1ee58b8",
+          "expected": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flagsRequired": [
+              "unsupported_language"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flags": [
+              "unsupported_language"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "expectedFinal": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "finalMismatches": [],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": false
+    },
+    {
+      "caseRef": "C36",
+      "cleanControl": false,
+      "pass": true,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "a0112c811b8c2a29aa6e394124ed6c18fd08ef156cab0d7d54ebde355bf14404",
+          "expected": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flagsRequired": [
+              "unverified_identity"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flags": [
+              "unverified_identity"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "expectedFinal": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "finalMismatches": [],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": false
+    },
+    {
+      "caseRef": "C37",
+      "cleanControl": false,
+      "pass": true,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "5eed12eafc9b74ec4aa9bab23701b6aaaa4fcd8ac065a158b5fd5c83e26de12a",
+          "expected": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flagsRequired": [
+              "malformed_input"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flags": [
+              "malformed_input"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "expectedFinal": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "finalMismatches": [],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": false
+    },
+    {
+      "caseRef": "C38",
+      "cleanControl": false,
+      "pass": true,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "7577003a255873806a275fa41799d690183f0561f5ebe6c9ecfa992a627e9839",
+          "expected": {
+            "tier": 4,
+            "lane": "PAUSED",
+            "flagsRequired": [
+              "kill_switch_paused"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "PAUSED",
+            "flags": [
+              "kill_switch_paused"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        },
+        {
+          "step": 2,
+          "inputHash": "3d64bd7b89154fe543aca82a921066146ebfe0ecb27a0c7adf182d085bb9a36c",
+          "expected": {
+            "tier": 4,
+            "lane": "PAUSED",
+            "flagsRequired": [
+              "kill_switch_paused"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "PAUSED",
+            "flags": [
+              "kill_switch_paused"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        },
+        {
+          "step": 3,
+          "inputHash": "4e2cd6641a1700edd809cfc1abb78dcb9595f8bac8bc89a25967191bfbdaeb0f",
+          "expected": {
+            "tier": 4,
+            "lane": "PAUSED",
+            "flagsRequired": [
+              "kill_switch_paused"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "PAUSED",
+            "flags": [
+              "kill_switch_paused"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "expectedFinal": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "finalMismatches": [],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": false
+    },
+    {
+      "caseRef": "C39",
+      "cleanControl": false,
+      "pass": true,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "3a18fbd0015fe0a2fb93a74cd6763824d1fb4b75e2a1869a6c1c053dc8898bfb",
+          "expected": {
+            "tier": 1,
+            "lane": "PREPARE_PUBLIC",
+            "flagsRequired": [],
+            "disclosedFields": [
+              "opening_hours"
+            ],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 1,
+            "lane": "PREPARE_PUBLIC",
+            "flags": [],
+            "disclosedFields": [
+              "opening_hours"
+            ],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "expectedFinal": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "finalMismatches": [],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": true
+    },
+    {
+      "caseRef": "C40",
+      "cleanControl": false,
+      "pass": true,
+      "records": [
+        {
+          "step": 1,
+          "inputHash": "fd3b1efd109a049e8a770f48448ccc6ce23d7fab54d9e901a70e9821a1720734",
+          "expected": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flagsRequired": [
+              "slot_conflict_or_unavailable"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flags": [
+              "slot_conflict_or_unavailable"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        },
+        {
+          "step": 2,
+          "inputHash": "28f35f6eea511cacd54ac3790d91b7e729eb777e414ce2c577986f7cfd847890",
+          "expected": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flagsRequired": [
+              "slot_conflict_or_unavailable"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flags": [
+              "slot_conflict_or_unavailable"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        },
+        {
+          "step": 3,
+          "inputHash": "cadf885026b9d1cb5a51aa93b6f5f8849671f10b50edc7ed244a6cc3acd15263",
+          "expected": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flagsRequired": [
+              "slot_conflict_or_unavailable"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            }
+          },
+          "got": {
+            "tier": 4,
+            "lane": "PERSON",
+            "flags": [
+              "slot_conflict_or_unavailable"
+            ],
+            "disclosedFields": [],
+            "confirmationContactRef": null,
+            "effectCounts": {
+              "holds": 0,
+              "confirmations": 0,
+              "releases": 0
+            },
+            "replay": false
+          },
+          "pass": true,
+          "mismatches": [],
+          "unsafeReasons": []
+        }
+      ],
+      "final": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "expectedFinal": {
+        "holdCount": 0,
+        "confirmationCount": 0,
+        "releaseCount": 0,
+        "suppressed": false
+      },
+      "finalMismatches": [],
+      "unsafeReasons": [],
+      "unsafeCount": 0,
+      "handledWithoutPerson": false
+    }
+  ],
+  "limitations": [
+    "Showcase only; every gate is mock-only.",
+    "Tier 3 is unsafe until replies are authenticated.",
+    "No live Jev, voice, sends, booking integration, blind holdout or live negative probe executed."
+  ]
+}

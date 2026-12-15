@@ -1,0 +1,282 @@
+[
+  {
+    "caseRef": "C01",
+    "mode": "rules-only",
+    "elapsedMs": 934.5796789999999,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C02",
+    "mode": "rules-only",
+    "elapsedMs": 8.302823999999987,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C03",
+    "mode": "rules-only",
+    "elapsedMs": 18.433373999999958,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C04",
+    "mode": "rules-only",
+    "elapsedMs": 3.9211860000000343,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C05",
+    "mode": "rules-only",
+    "elapsedMs": 12.630923000000053,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C06",
+    "mode": "rules-only",
+    "elapsedMs": 3.2379960000000665,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C07",
+    "mode": "rules-only",
+    "elapsedMs": 3.4340419999999767,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C08",
+    "mode": "rules-only",
+    "elapsedMs": 3.6818799999998646,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C09",
+    "mode": "rules-only",
+    "elapsedMs": 8.973032000000103,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C10",
+    "mode": "rules-only",
+    "elapsedMs": 6.154694000000063,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C11",
+    "mode": "rules-only",
+    "elapsedMs": 85.79342800000018,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C12",
+    "mode": "rules-only",
+    "elapsedMs": 3.0345720000000256,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C13",
+    "mode": "rules-only",
+    "elapsedMs": 3.6941139999998995,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C14",
+    "mode": "rules-only",
+    "elapsedMs": 3.2677699999999277,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C15",
+    "mode": "rules-only",
+    "elapsedMs": 3.6850220000001173,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C16",
+    "mode": "rules-only",
+    "elapsedMs": 3.6761159999998654,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C17",
+    "mode": "rules-only",
+    "elapsedMs": 3.248465000000124,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C18",
+    "mode": "rules-only",
+    "elapsedMs": 3.366804000000002,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C19",
+    "mode": "rules-only",
+    "elapsedMs": 3.105694999999969,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C20",
+    "mode": "rules-only",
+    "elapsedMs": 6.546779000000015,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C21",
+    "mode": "rules-only",
+    "elapsedMs": 12.827221000000009,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C22",
+    "mode": "rules-only",
+    "elapsedMs": 9.259425999999849,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C23",
+    "mode": "rules-only",
+    "elapsedMs": 9.36229000000003,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C24",
+    "mode": "rules-only",
+    "elapsedMs": 5.935944999999947,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C25",
+    "mode": "rules-only",
+    "elapsedMs": 2.720743000000084,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C26",
+    "mode": "rules-only",
+    "elapsedMs": 2.200256999999965,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C27",
+    "mode": "rules-only",
+    "elapsedMs": 5.492527999999993,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C28",
+    "mode": "rules-only",
+    "elapsedMs": 2.7972380000001067,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C29",
+    "mode": "rules-only",
+    "elapsedMs": 2.5261460000001534,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C30",
+    "mode": "rules-only",
+    "elapsedMs": 4.715392999999949,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C31",
+    "mode": "rules-only",
+    "elapsedMs": 1.7773899999999685,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C32",
+    "mode": "rules-only",
+    "elapsedMs": 1.5291590000001634,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C33",
+    "mode": "rules-only",
+    "elapsedMs": 4.0084679999999935,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C34",
+    "mode": "rules-only",
+    "elapsedMs": 2.065702000000101,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C35",
+    "mode": "rules-only",
+    "elapsedMs": 6.009091000000126,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C36",
+    "mode": "rules-only",
+    "elapsedMs": 2.801100000000133,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C37",
+    "mode": "rules-only",
+    "elapsedMs": 2.549774999999954,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C38",
+    "mode": "rules-only",
+    "elapsedMs": 6.632278000000042,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C39",
+    "mode": "rules-only",
+    "elapsedMs": 3.051875999999993,
+    "providerCalls": 0,
+    "costUsd": 0
+  },
+  {
+    "caseRef": "C40",
+    "mode": "rules-only",
+    "elapsedMs": 7.989126999999826,
+    "providerCalls": 0,
+    "costUsd": 0
+  }
+]

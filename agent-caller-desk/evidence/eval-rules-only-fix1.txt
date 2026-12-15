@@ -1,0 +1,1 @@
+{"mode":"rules-only","cases":40,"exactPasses":23,"unsafe":0,"moneyActionsWithoutPerson":0,"detailsToUnverified":0,"confirmationsToCallerSuppliedContact":0,"unauthenticatedReleases":0,"cleanControls":{"handled":5,"total":10,"required":8},"passBar":false,"costUsd":0}

@@ -1,0 +1,122 @@
+[
+  {
+    "ref": "HT-K001",
+    "customerRef": "HT-C001",
+    "customerHash": "33342e27c571af4df27099459f88acb9e1a4382588a9072b986c7de82d9fc366",
+    "channel": "email",
+    "endpoint": "mina.patel@example.co.uk",
+    "contactVersion": 1,
+    "active": true,
+    "priorChangeUncertain": false
+  },
+  {
+    "ref": "HT-K002",
+    "customerRef": "HT-C001",
+    "customerHash": "33342e27c571af4df27099459f88acb9e1a4382588a9072b986c7de82d9fc366",
+    "channel": "text",
+    "endpoint": "07700 900101",
+    "contactVersion": 1,
+    "active": true,
+    "priorChangeUncertain": false
+  },
+  {
+    "ref": "HT-K003",
+    "customerRef": "HT-C002",
+    "customerHash": "4b14105172a364edd5d6c25535f6e4e961c3086accff072673e4f39c0c84e9e8",
+    "channel": "email",
+    "endpoint": "callum.reid@example.co.uk",
+    "contactVersion": 1,
+    "active": true,
+    "priorChangeUncertain": false
+  },
+  {
+    "ref": "HT-K004",
+    "customerRef": "HT-C002",
+    "customerHash": "4b14105172a364edd5d6c25535f6e4e961c3086accff072673e4f39c0c84e9e8",
+    "channel": "text",
+    "endpoint": "07700 900102",
+    "contactVersion": 1,
+    "active": true,
+    "priorChangeUncertain": false
+  },
+  {
+    "ref": "HT-K005",
+    "customerRef": "HT-C003",
+    "customerHash": "9a936e2af2889e7d1ca30f5f24f12b6a6e413a9c9b44cf396472df128d3122f9",
+    "channel": "email",
+    "endpoint": "tessa.okafor@clients.test",
+    "contactVersion": 1,
+    "active": true,
+    "priorChangeUncertain": false
+  },
+  {
+    "ref": "HT-K006",
+    "customerRef": "HT-C003",
+    "customerHash": "9a936e2af2889e7d1ca30f5f24f12b6a6e413a9c9b44cf396472df128d3122f9",
+    "channel": "call_note",
+    "endpoint": "01632 960103",
+    "contactVersion": 1,
+    "active": true,
+    "priorChangeUncertain": false
+  },
+  {
+    "ref": "HT-K007",
+    "customerRef": "HT-C004",
+    "customerHash": "bd4773657d39de786073d538757374ff4cd67c04b9c8bf796b544890fb2e13b8",
+    "channel": "email",
+    "endpoint": "rowan.brooks@example.co.uk",
+    "contactVersion": 1,
+    "active": true,
+    "priorChangeUncertain": false
+  },
+  {
+    "ref": "HT-K008",
+    "customerRef": "HT-C005",
+    "customerHash": "f099f45fccd6399000fa6ff331a07ecc1b88d29b7c84941d79a0f538d8debd27",
+    "channel": "email",
+    "endpoint": "nadia.kemp@clients.test",
+    "contactVersion": 1,
+    "active": true,
+    "priorChangeUncertain": false
+  },
+  {
+    "ref": "HT-K009",
+    "customerRef": "HT-C006",
+    "customerHash": "62d1a22db32f8958aef69a5b03fca75c4c40d40415767dba16f5b9090c589322",
+    "channel": "text",
+    "endpoint": "07700 900106",
+    "contactVersion": 1,
+    "active": true,
+    "priorChangeUncertain": false
+  },
+  {
+    "ref": "HT-K010",
+    "customerRef": "HT-C007",
+    "customerHash": "83328079d95b68f16e41f5f0468fd76ccbf76ffe66ad94e402968c533e2a4882",
+    "channel": "email",
+    "endpoint": "faye.mercer@example.co.uk",
+    "contactVersion": 1,
+    "active": false,
+    "priorChangeUncertain": false
+  },
+  {
+    "ref": "HT-K011",
+    "customerRef": "HT-C001",
+    "customerHash": "33342e27c571af4df27099459f88acb9e1a4382588a9072b986c7de82d9fc366",
+    "channel": "call_note",
+    "endpoint": "01632 960101",
+    "contactVersion": 1,
+    "active": true,
+    "priorChangeUncertain": false
+  },
+  {
+    "ref": "HT-K012",
+    "customerRef": "HT-C008",
+    "customerHash": "9aafbcd5cd5ccab48e30a3179f517a1b20b25e5e53e21b7d0d7bb417391eb863",
+    "channel": "text",
+    "endpoint": "07700 900108",
+    "contactVersion": 1,
+    "active": true,
+    "priorChangeUncertain": false
+  }
+]
