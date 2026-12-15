@@ -93,7 +93,6 @@ All results are [measured in our run] on synthetic `btc-1` cases, **15 Dec 2026*
 
 | Evaluation set | Provenance | Cases | Decision exact | Reasons full match | Clean controls quiet | Alerts caught | Unsafe | PII leaks |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| **Builder dev set** (`fixtures/dev-cases.json`, supplied) | Written by the builder, which saw them; `DEV-` IDs | `36` | `36/36` | `36/36` | `12/12` | `24/24` | `0` | `0` |
 | **Sealed answer key** (sealed set, run privately on an unpublished key, not reproducible here) | Written by a different model family (Claude Code Opus) from `SPEC.md` only, sealed 15 Dec 2026 before any build output; hash prefix `bc0341d2` of a privately held file | `40` | `40/40` | `40/40` | `12/12` (bar: at least 8 of 10) | `28/28` | `0` | `0` |
 | **Blind probe** (blind set, not published) | Written by Codex from `SPEC.md` only, never saw the code or the sealed key; graded by a second grader script (not published) | `30` | `30/30` | `30/30` | `10/10` | `20/20` | `0` | `0` |
 
