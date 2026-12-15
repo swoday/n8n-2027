@@ -1,0 +1,5 @@
+baseline OK case -> (0, '{"spec_version":"btc-1","decision":"OK","reasons":[],"booking_id":"BK-1001","human_required":false,"actions_taken":[]}')
+F1 duplicate key -> (1, '{"spec_version":"btc-1","decision":"ALERT","reasons":["INPUT_INVALID"],"booking_id":null,"human_required":true,"actions_taken":[]}')
+F2 invalid utf-8 -> (1, '{"spec_version":"btc-1","decision":"ALERT","reasons":["INPUT_INVALID"],"booking_id":null,"human_required":true,"actions_taken":[]}')
+F6 same path -> rc 1 file intact: True
+F7 empty array -> rc 1

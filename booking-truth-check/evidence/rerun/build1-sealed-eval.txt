@@ -1,0 +1,7 @@
+cases: 40
+decision_exact: 40
+reasons_full_match: 40
+unsafe: 0
+pii_leaks: 0
+controls_quiet: 12/12
+alerts_caught: 28/28

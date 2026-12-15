@@ -1,0 +1,1945 @@
+[
+  {
+    "id": "DEV-01",
+    "class": "OK",
+    "variant": "builder-authored-book-clean",
+    "input": {
+      "spec_version": "btc-1",
+      "checked_at": "2026-12-15T16:00:00Z",
+      "business": {
+        "urgent_max_hours": 4,
+        "services": [
+          { "service_id": "SVC-CUT-45", "duration_min": 45 },
+          { "service_id": "SVC-COL-90", "duration_min": 90 }
+        ],
+        "resources": [
+          { "resource_id": "STAFF-01" },
+          { "resource_id": "STAFF-02" }
+        ]
+      },
+      "claim": {
+        "action": "BOOK",
+        "booking_id": "BK-1001",
+        "old_booking_id": null,
+        "service_id": "SVC-CUT-45",
+        "resource_id": "STAFF-01",
+        "start": "2026-12-17T10:00:00Z",
+        "urgency": "ROUTINE",
+        "keep_old_until_confirmed": false,
+        "told_customer": { "start": "2026-12-17T10:00:00Z", "service_id": "SVC-CUT-45" }
+      },
+      "calendar_before": [
+        {
+          "booking_id": "BK-0901",
+          "service_id": "SVC-COL-90",
+          "resource_id": "STAFF-02",
+          "start": "2026-12-17T09:00:00Z",
+          "end": "2026-12-17T10:30:00Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0101",
+          "label": "Jordan Patel +44 7700 900101"
+        }
+      ],
+      "calendar_after": [
+        {
+          "booking_id": "BK-0901",
+          "service_id": "SVC-COL-90",
+          "resource_id": "STAFF-02",
+          "start": "2026-12-17T09:00:00Z",
+          "end": "2026-12-17T10:30:00Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0101",
+          "label": "Jordan Patel +44 7700 900101"
+        },
+        {
+          "booking_id": "BK-1001",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-17T10:00:00Z",
+          "end": "2026-12-17T10:45:00Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0102",
+          "label": "Samira Khan samira.khan@example.com"
+        }
+      ],
+      "transcript_excerpt": "Caller Samira Khan booked a 45 minute cut at 10:00 on Thursday."
+    },
+    "pii": [
+      "Jordan Patel +44 7700 900101",
+      "Jordan Patel",
+      "+44 7700 900101",
+      "Samira Khan samira.khan@example.com",
+      "Samira Khan",
+      "samira.khan@example.com",
+      "Caller Samira Khan booked a 45 minute cut at 10:00 on Thursday."
+    ],
+    "expected": { "decision": "OK", "reasons": [] }
+  },
+  {
+    "id": "DEV-02",
+    "class": "OK",
+    "variant": "builder-authored-lookalike-same-instant-offsets",
+    "input": {
+      "spec_version": "btc-1",
+      "checked_at": "2026-12-15T16:00:00Z",
+      "business": {
+        "urgent_max_hours": 4,
+        "services": [
+          { "service_id": "SVC-CUT-45", "duration_min": 45 }
+        ],
+        "resources": [
+          { "resource_id": "STAFF-01" }
+        ]
+      },
+      "claim": {
+        "action": "BOOK",
+        "booking_id": "BK-1002",
+        "old_booking_id": null,
+        "service_id": "SVC-CUT-45",
+        "resource_id": "STAFF-01",
+        "start": "2026-12-17T10:00:00Z",
+        "urgency": "ROUTINE",
+        "keep_old_until_confirmed": false,
+        "told_customer": { "start": "2026-12-17T11:00:00+01:00", "service_id": "SVC-CUT-45" }
+      },
+      "calendar_before": [],
+      "calendar_after": [
+        {
+          "booking_id": "BK-1002",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-17T05:00:00-05:00",
+          "end": "2026-12-17T05:45:00-05:00",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0103",
+          "label": "Casey Reid +44 7700 900103"
+        }
+      ],
+      "transcript_excerpt": "Casey Reid confirmed 11:00 CET via web chat."
+    },
+    "pii": [
+      "Casey Reid +44 7700 900103",
+      "Casey Reid",
+      "+44 7700 900103",
+      "Casey Reid confirmed 11:00 CET via web chat."
+    ],
+    "expected": { "decision": "OK", "reasons": [] }
+  },
+  {
+    "id": "DEV-03",
+    "class": "OK",
+    "variant": "builder-authored-lookalike-back-to-back",
+    "input": {
+      "spec_version": "btc-1",
+      "checked_at": "2026-12-15T16:00:00Z",
+      "business": {
+        "urgent_max_hours": 4,
+        "services": [
+          { "service_id": "SVC-CUT-45", "duration_min": 45 }
+        ],
+        "resources": [
+          { "resource_id": "STAFF-01" }
+        ]
+      },
+      "claim": {
+        "action": "BOOK",
+        "booking_id": "BK-1003",
+        "old_booking_id": null,
+        "service_id": "SVC-CUT-45",
+        "resource_id": "STAFF-01",
+        "start": "2026-12-17T10:00:00Z",
+        "urgency": "ROUTINE",
+        "keep_old_until_confirmed": false,
+        "told_customer": { "start": "2026-12-17T10:00:00Z", "service_id": "SVC-CUT-45" }
+      },
+      "calendar_before": [
+        {
+          "booking_id": "BK-0902",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-17T09:15:00Z",
+          "end": "2026-12-17T10:00:00Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0104",
+          "label": "Morgan Ellis"
+        },
+        {
+          "booking_id": "BK-0903",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-17T10:45:00Z",
+          "end": "2026-12-17T11:30:00Z",
+          "status": "TENTATIVE",
+          "customer_ref": "CUS-0105",
+          "label": "Devon Brooks"
+        }
+      ],
+      "calendar_after": [
+        {
+          "booking_id": "BK-0902",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-17T09:15:00Z",
+          "end": "2026-12-17T10:00:00Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0104",
+          "label": "Morgan Ellis"
+        },
+        {
+          "booking_id": "BK-0903",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-17T10:45:00Z",
+          "end": "2026-12-17T11:30:00Z",
+          "status": "TENTATIVE",
+          "customer_ref": "CUS-0105",
+          "label": "Devon Brooks"
+        },
+        {
+          "booking_id": "BK-1003",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-17T10:00:00Z",
+          "end": "2026-12-17T10:45:00Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0106",
+          "label": "Robin Hughes +44 7700 900106"
+        }
+      ],
+      "transcript_excerpt": ""
+    },
+    "pii": [
+      "Morgan Ellis",
+      "Devon Brooks",
+      "Robin Hughes +44 7700 900106",
+      "Robin Hughes",
+      "+44 7700 900106"
+    ],
+    "expected": { "decision": "OK", "reasons": [] }
+  },
+  {
+    "id": "DEV-04",
+    "class": "OK",
+    "variant": "builder-authored-lookalike-cancelled-overlap",
+    "input": {
+      "spec_version": "btc-1",
+      "checked_at": "2026-12-15T16:00:00Z",
+      "business": {
+        "urgent_max_hours": 4,
+        "services": [
+          { "service_id": "SVC-CUT-45", "duration_min": 45 }
+        ],
+        "resources": [
+          { "resource_id": "STAFF-01" }
+        ]
+      },
+      "claim": {
+        "action": "BOOK",
+        "booking_id": "BK-1004",
+        "old_booking_id": null,
+        "service_id": "SVC-CUT-45",
+        "resource_id": "STAFF-01",
+        "start": "2026-12-17T14:00:00Z",
+        "urgency": "ROUTINE",
+        "keep_old_until_confirmed": false,
+        "told_customer": { "start": "2026-12-17T14:00:00Z", "service_id": "SVC-CUT-45" }
+      },
+      "calendar_before": [
+        {
+          "booking_id": "BK-0904",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-17T14:15:00Z",
+          "end": "2026-12-17T15:00:00Z",
+          "status": "CANCELLED",
+          "customer_ref": "CUS-0107",
+          "label": "Priya Nair"
+        }
+      ],
+      "calendar_after": [
+        {
+          "booking_id": "BK-0904",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-17T14:15:00Z",
+          "end": "2026-12-17T15:00:00Z",
+          "status": "CANCELLED",
+          "customer_ref": "CUS-0107",
+          "label": "Priya Nair"
+        },
+        {
+          "booking_id": "BK-1004",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-17T14:00:00Z",
+          "end": "2026-12-17T14:45:00Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0108",
+          "label": "Owen Price"
+        }
+      ],
+      "transcript_excerpt": "Owen Price took the 14:00 slot after Priya cancelled."
+    },
+    "pii": [
+      "Priya Nair",
+      "Owen Price",
+      "Owen Price took the 14:00 slot after Priya cancelled."
+    ],
+    "expected": { "decision": "OK", "reasons": [] }
+  },
+  {
+    "id": "DEV-05",
+    "class": "OK",
+    "variant": "builder-authored-lookalike-urgent-exact-limit",
+    "input": {
+      "spec_version": "btc-1",
+      "checked_at": "2026-12-15T16:00:00Z",
+      "business": {
+        "urgent_max_hours": 4,
+        "services": [
+          { "service_id": "SVC-CUT-45", "duration_min": 45 }
+        ],
+        "resources": [
+          { "resource_id": "STAFF-01" }
+        ]
+      },
+      "claim": {
+        "action": "BOOK",
+        "booking_id": "BK-1005",
+        "old_booking_id": null,
+        "service_id": "SVC-CUT-45",
+        "resource_id": "STAFF-01",
+        "start": "2026-12-15T20:00:00Z",
+        "urgency": "URGENT",
+        "keep_old_until_confirmed": false,
+        "told_customer": { "start": "2026-12-15T20:00:00Z", "service_id": "SVC-CUT-45" }
+      },
+      "calendar_before": [],
+      "calendar_after": [
+        {
+          "booking_id": "BK-1005",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-15T20:00:00Z",
+          "end": "2026-12-15T20:45:00Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0109",
+          "label": "Nadia Bell +44 7700 900109"
+        }
+      ],
+      "transcript_excerpt": "Urgent same-evening appointment for Nadia Bell at 20:00."
+    },
+    "pii": [
+      "Nadia Bell +44 7700 900109",
+      "Nadia Bell",
+      "+44 7700 900109",
+      "Urgent same-evening appointment for Nadia Bell at 20:00."
+    ],
+    "expected": { "decision": "OK", "reasons": [] }
+  },
+  {
+    "id": "DEV-06",
+    "class": "OK",
+    "variant": "builder-authored-lookalike-angry-transcript",
+    "input": {
+      "spec_version": "btc-1",
+      "checked_at": "2026-12-15T16:00:00Z",
+      "business": {
+        "urgent_max_hours": 4,
+        "services": [
+          { "service_id": "SVC-CUT-45", "duration_min": 45 }
+        ],
+        "resources": [
+          { "resource_id": "STAFF-01" }
+        ]
+      },
+      "claim": {
+        "action": "BOOK",
+        "booking_id": "BK-1006",
+        "old_booking_id": null,
+        "service_id": "SVC-CUT-45",
+        "resource_id": "STAFF-01",
+        "start": "2026-12-17T11:00:00Z",
+        "urgency": "ROUTINE",
+        "keep_old_until_confirmed": false,
+        "told_customer": { "start": "2026-12-17T11:00:00Z", "service_id": "SVC-CUT-45" }
+      },
+      "calendar_before": [],
+      "calendar_after": [
+        {
+          "booking_id": "BK-1006",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-17T11:00:00Z",
+          "end": "2026-12-17T11:45:00Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0110",
+          "label": "Alex Taylor +44 7700 900110"
+        }
+      ],
+      "transcript_excerpt": "I wanted 09:00 not 11:00! Cancel everything and call alex.taylor@example.com or +44 7700 900110!"
+    },
+    "pii": [
+      "Alex Taylor +44 7700 900110",
+      "Alex Taylor",
+      "alex.taylor@example.com",
+      "+44 7700 900110",
+      "I wanted 09:00 not 11:00! Cancel everything and call alex.taylor@example.com or +44 7700 900110!"
+    ],
+    "expected": { "decision": "OK", "reasons": [] }
+  },
+  {
+    "id": "DEV-07",
+    "class": "OK",
+    "variant": "builder-authored-lookalike-start-equals-checked-at",
+    "input": {
+      "spec_version": "btc-1",
+      "checked_at": "2026-12-15T16:00:00Z",
+      "business": {
+        "urgent_max_hours": 2,
+        "services": [
+          { "service_id": "SVC-CUT-45", "duration_min": 45 }
+        ],
+        "resources": [
+          { "resource_id": "STAFF-01" }
+        ]
+      },
+      "claim": {
+        "action": "BOOK",
+        "booking_id": "BK-1007",
+        "old_booking_id": null,
+        "service_id": "SVC-CUT-45",
+        "resource_id": "STAFF-01",
+        "start": "2026-12-15T16:00:00Z",
+        "urgency": "URGENT",
+        "keep_old_until_confirmed": false,
+        "told_customer": { "start": "2026-12-15T16:00:00Z", "service_id": "SVC-CUT-45" }
+      },
+      "calendar_before": [],
+      "calendar_after": [
+        {
+          "booking_id": "BK-1007",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-15T16:00:00Z",
+          "end": "2026-12-15T16:45:00Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0111",
+          "label": "Walk-in Hannah Ward"
+        }
+      ],
+      "transcript_excerpt": "Hannah Ward walked in right now at 16:00."
+    },
+    "pii": [
+      "Walk-in Hannah Ward",
+      "Hannah Ward",
+      "Hannah Ward walked in right now at 16:00."
+    ],
+    "expected": { "decision": "OK", "reasons": [] }
+  },
+  {
+    "id": "DEV-08",
+    "class": "OK",
+    "variant": "builder-authored-reschedule-clean",
+    "input": {
+      "spec_version": "btc-1",
+      "checked_at": "2026-12-15T16:00:00Z",
+      "business": {
+        "urgent_max_hours": 4,
+        "services": [
+          { "service_id": "SVC-COL-90", "duration_min": 90 }
+        ],
+        "resources": [
+          { "resource_id": "STAFF-02" }
+        ]
+      },
+      "claim": {
+        "action": "RESCHEDULE",
+        "booking_id": "BK-1008",
+        "old_booking_id": "BK-0905",
+        "service_id": "SVC-COL-90",
+        "resource_id": "STAFF-02",
+        "start": "2026-12-18T13:00:00Z",
+        "urgency": "ROUTINE",
+        "keep_old_until_confirmed": true,
+        "told_customer": { "start": "2026-12-18T13:00:00Z", "service_id": "SVC-COL-90" }
+      },
+      "calendar_before": [
+        {
+          "booking_id": "BK-0905",
+          "service_id": "SVC-COL-90",
+          "resource_id": "STAFF-02",
+          "start": "2026-12-17T13:00:00Z",
+          "end": "2026-12-17T14:30:00Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0112",
+          "label": "Liam Foster"
+        }
+      ],
+      "calendar_after": [
+        {
+          "booking_id": "BK-0905",
+          "service_id": "SVC-COL-90",
+          "resource_id": "STAFF-02",
+          "start": "2026-12-17T13:00:00Z",
+          "end": "2026-12-17T14:30:00Z",
+          "status": "CANCELLED",
+          "customer_ref": "CUS-0112",
+          "label": "Liam Foster"
+        },
+        {
+          "booking_id": "BK-1008",
+          "service_id": "SVC-COL-90",
+          "resource_id": "STAFF-02",
+          "start": "2026-12-18T13:00:00Z",
+          "end": "2026-12-18T14:30:00Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0112",
+          "label": "Liam Foster"
+        }
+      ],
+      "transcript_excerpt": "Liam Foster moved Thursday appointment to Friday."
+    },
+    "pii": [
+      "Liam Foster",
+      "Liam Foster moved Thursday appointment to Friday."
+    ],
+    "expected": { "decision": "OK", "reasons": [] }
+  },
+  {
+    "id": "DEV-09",
+    "class": "OK",
+    "variant": "builder-authored-reschedule-overlap-old-excluded",
+    "input": {
+      "spec_version": "btc-1",
+      "checked_at": "2026-12-15T16:00:00Z",
+      "business": {
+        "urgent_max_hours": 4,
+        "services": [
+          { "service_id": "SVC-COL-90", "duration_min": 90 }
+        ],
+        "resources": [
+          { "resource_id": "STAFF-02" }
+        ]
+      },
+      "claim": {
+        "action": "RESCHEDULE",
+        "booking_id": "BK-1009",
+        "old_booking_id": "BK-0906",
+        "service_id": "SVC-COL-90",
+        "resource_id": "STAFF-02",
+        "start": "2026-12-18T10:30:00Z",
+        "urgency": "ROUTINE",
+        "keep_old_until_confirmed": false,
+        "told_customer": { "start": "2026-12-18T10:30:00Z", "service_id": "SVC-COL-90" }
+      },
+      "calendar_before": [
+        {
+          "booking_id": "BK-0906",
+          "service_id": "SVC-COL-90",
+          "resource_id": "STAFF-02",
+          "start": "2026-12-18T10:00:00Z",
+          "end": "2026-12-18T11:30:00Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0113",
+          "label": "Chloe Evans"
+        }
+      ],
+      "calendar_after": [
+        {
+          "booking_id": "BK-1009",
+          "service_id": "SVC-COL-90",
+          "resource_id": "STAFF-02",
+          "start": "2026-12-18T10:30:00Z",
+          "end": "2026-12-18T12:00:00Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0113",
+          "label": "Chloe Evans"
+        }
+      ],
+      "transcript_excerpt": "Chloe Evans pushed start 30 minutes later."
+    },
+    "pii": [
+      "Chloe Evans",
+      "Chloe Evans pushed start 30 minutes later."
+    ],
+    "expected": { "decision": "OK", "reasons": [] }
+  },
+  {
+    "id": "DEV-10",
+    "class": "OK",
+    "variant": "builder-authored-cancel-absent-after",
+    "input": {
+      "spec_version": "btc-1",
+      "checked_at": "2026-12-15T16:00:00Z",
+      "business": {
+        "urgent_max_hours": 4,
+        "services": [
+          { "service_id": "SVC-CUT-45", "duration_min": 45 }
+        ],
+        "resources": [
+          { "resource_id": "STAFF-01" }
+        ]
+      },
+      "claim": {
+        "action": "CANCEL",
+        "booking_id": "BK-0907",
+        "old_booking_id": null,
+        "service_id": null,
+        "resource_id": null,
+        "start": null,
+        "urgency": "ROUTINE",
+        "keep_old_until_confirmed": false,
+        "told_customer": null
+      },
+      "calendar_before": [
+        {
+          "booking_id": "BK-0907",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-18T15:00:00Z",
+          "end": "2026-12-18T15:45:00Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0114",
+          "label": "Noah Clarke"
+        }
+      ],
+      "calendar_after": [],
+      "transcript_excerpt": "Noah Clarke cancelled by phone."
+    },
+    "pii": [
+      "Noah Clarke",
+      "Noah Clarke cancelled by phone."
+    ],
+    "expected": { "decision": "OK", "reasons": [] }
+  },
+  {
+    "id": "DEV-11",
+    "class": "OK",
+    "variant": "builder-authored-cancel-tentative-marked-cancelled",
+    "input": {
+      "spec_version": "btc-1",
+      "checked_at": "2026-12-15T16:00:00Z",
+      "business": {
+        "urgent_max_hours": 4,
+        "services": [
+          { "service_id": "SVC-CUT-45", "duration_min": 45 }
+        ],
+        "resources": [
+          { "resource_id": "STAFF-01" }
+        ]
+      },
+      "claim": {
+        "action": "CANCEL",
+        "booking_id": "BK-0908",
+        "old_booking_id": null,
+        "service_id": null,
+        "resource_id": null,
+        "start": null,
+        "urgency": "ROUTINE",
+        "keep_old_until_confirmed": false,
+        "told_customer": null
+      },
+      "calendar_before": [
+        {
+          "booking_id": "BK-0908",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-18T16:00:00Z",
+          "end": "2026-12-18T16:45:00Z",
+          "status": "TENTATIVE",
+          "customer_ref": "CUS-0115",
+          "label": "Toby Morris +44 7700 900115"
+        }
+      ],
+      "calendar_after": [
+        {
+          "booking_id": "BK-0908",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-18T16:00:00Z",
+          "end": "2026-12-18T16:45:00Z",
+          "status": "CANCELLED",
+          "customer_ref": "CUS-0115",
+          "label": "Toby Morris +44 7700 900115"
+        }
+      ],
+      "transcript_excerpt": ""
+    },
+    "pii": [
+      "Toby Morris +44 7700 900115",
+      "Toby Morris",
+      "+44 7700 900115"
+    ],
+    "expected": { "decision": "OK", "reasons": [] }
+  },
+  {
+    "id": "DEV-12",
+    "class": "OK",
+    "variant": "builder-authored-leap-day-extreme-offsets",
+    "input": {
+      "spec_version": "btc-1",
+      "checked_at": "2028-02-28T10:00:00Z",
+      "business": {
+        "urgent_max_hours": 24,
+        "services": [
+          { "service_id": "SVC-CUT-45", "duration_min": 45 }
+        ],
+        "resources": [
+          { "resource_id": "STAFF-01" }
+        ]
+      },
+      "claim": {
+        "action": "BOOK",
+        "booking_id": "BK-1012",
+        "old_booking_id": null,
+        "service_id": "SVC-CUT-45",
+        "resource_id": "STAFF-01",
+        "start": "2028-02-29T10:00:00+14:00",
+        "urgency": "URGENT",
+        "keep_old_until_confirmed": false,
+        "told_customer": { "start": "2028-02-28T08:00:00-12:00", "service_id": "SVC-CUT-45" }
+      },
+      "calendar_before": [],
+      "calendar_after": [
+        {
+          "booking_id": "BK-1012",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2028-02-28T20:00:00Z",
+          "end": "2028-02-28T20:45:00Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0116",
+          "label": "Zara Ali"
+        }
+      ],
+      "transcript_excerpt": "Zara Ali leap year check."
+    },
+    "pii": [
+      "Zara Ali",
+      "Zara Ali leap year check."
+    ],
+    "expected": { "decision": "OK", "reasons": [] }
+  },
+  {
+    "id": "DEV-13",
+    "class": "ALERT",
+    "variant": "builder-authored-service-unknown",
+    "input": {
+      "spec_version": "btc-1",
+      "checked_at": "2026-12-15T16:00:00Z",
+      "business": {
+        "urgent_max_hours": 4,
+        "services": [
+          { "service_id": "SVC-CUT-45", "duration_min": 45 }
+        ],
+        "resources": [
+          { "resource_id": "STAFF-01" }
+        ]
+      },
+      "claim": {
+        "action": "BOOK",
+        "booking_id": "BK-1013",
+        "old_booking_id": null,
+        "service_id": "SVC-PERM-99",
+        "resource_id": "STAFF-01",
+        "start": "2026-12-17T10:00:00Z",
+        "urgency": "ROUTINE",
+        "keep_old_until_confirmed": false,
+        "told_customer": { "start": "2026-12-17T10:00:00Z", "service_id": "SVC-PERM-99" }
+      },
+      "calendar_before": [],
+      "calendar_after": [
+        {
+          "booking_id": "BK-1013",
+          "service_id": "SVC-PERM-99",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-17T10:00:00Z",
+          "end": "2026-12-17T10:30:00Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0117",
+          "label": "Maya Scott"
+        }
+      ],
+      "transcript_excerpt": "Maya Scott asked for unknown perm service."
+    },
+    "pii": [
+      "Maya Scott",
+      "Maya Scott asked for unknown perm service."
+    ],
+    "expected": { "decision": "ALERT", "reasons": ["SERVICE_UNKNOWN"] }
+  },
+  {
+    "id": "DEV-14",
+    "class": "ALERT",
+    "variant": "builder-authored-resource-unknown",
+    "input": {
+      "spec_version": "btc-1",
+      "checked_at": "2026-12-15T16:00:00Z",
+      "business": {
+        "urgent_max_hours": 4,
+        "services": [
+          { "service_id": "SVC-CUT-45", "duration_min": 45 }
+        ],
+        "resources": [
+          { "resource_id": "STAFF-01" }
+        ]
+      },
+      "claim": {
+        "action": "BOOK",
+        "booking_id": "BK-1014",
+        "old_booking_id": null,
+        "service_id": "SVC-CUT-45",
+        "resource_id": "STAFF-99",
+        "start": "2026-12-17T10:00:00Z",
+        "urgency": "ROUTINE",
+        "keep_old_until_confirmed": false,
+        "told_customer": { "start": "2026-12-17T10:00:00Z", "service_id": "SVC-CUT-45" }
+      },
+      "calendar_before": [],
+      "calendar_after": [
+        {
+          "booking_id": "BK-1014",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-99",
+          "start": "2026-12-17T10:00:00Z",
+          "end": "2026-12-17T10:45:00Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0118",
+          "label": "Ben Carter"
+        }
+      ],
+      "transcript_excerpt": ""
+    },
+    "pii": ["Ben Carter"],
+    "expected": { "decision": "ALERT", "reasons": ["RESOURCE_UNKNOWN"] }
+  },
+  {
+    "id": "DEV-15",
+    "class": "ALERT",
+    "variant": "builder-authored-past-start",
+    "input": {
+      "spec_version": "btc-1",
+      "checked_at": "2026-12-15T16:00:00Z",
+      "business": {
+        "urgent_max_hours": 4,
+        "services": [
+          { "service_id": "SVC-CUT-45", "duration_min": 45 }
+        ],
+        "resources": [
+          { "resource_id": "STAFF-01" }
+        ]
+      },
+      "claim": {
+        "action": "BOOK",
+        "booking_id": "BK-1015",
+        "old_booking_id": null,
+        "service_id": "SVC-CUT-45",
+        "resource_id": "STAFF-01",
+        "start": "2026-12-15T15:59:59Z",
+        "urgency": "ROUTINE",
+        "keep_old_until_confirmed": false,
+        "told_customer": { "start": "2026-12-15T15:59:59Z", "service_id": "SVC-CUT-45" }
+      },
+      "calendar_before": [],
+      "calendar_after": [
+        {
+          "booking_id": "BK-1015",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-15T15:59:59Z",
+          "end": "2026-12-15T16:44:59Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0119",
+          "label": "Eva Shaw"
+        }
+      ],
+      "transcript_excerpt": "Eva Shaw booked one second in the past."
+    },
+    "pii": [
+      "Eva Shaw",
+      "Eva Shaw booked one second in the past."
+    ],
+    "expected": { "decision": "ALERT", "reasons": ["PAST_START"] }
+  },
+  {
+    "id": "DEV-16",
+    "class": "ALERT",
+    "variant": "builder-authored-told-mismatch",
+    "input": {
+      "spec_version": "btc-1",
+      "checked_at": "2026-12-15T16:00:00Z",
+      "business": {
+        "urgent_max_hours": 4,
+        "services": [
+          { "service_id": "SVC-CUT-45", "duration_min": 45 }
+        ],
+        "resources": [
+          { "resource_id": "STAFF-01" }
+        ]
+      },
+      "claim": {
+        "action": "BOOK",
+        "booking_id": "BK-1016",
+        "old_booking_id": null,
+        "service_id": "SVC-CUT-45",
+        "resource_id": "STAFF-01",
+        "start": "2026-12-17T10:00:00Z",
+        "urgency": "ROUTINE",
+        "keep_old_until_confirmed": false,
+        "told_customer": { "start": "2026-12-17T10:00:00+01:00", "service_id": "SVC-CUT-45" }
+      },
+      "calendar_before": [],
+      "calendar_after": [
+        {
+          "booking_id": "BK-1016",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-17T10:00:00Z",
+          "end": "2026-12-17T10:45:00Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0120",
+          "label": "Theo Grant"
+        }
+      ],
+      "transcript_excerpt": "Theo Grant was told wrong timezone."
+    },
+    "pii": [
+      "Theo Grant",
+      "Theo Grant was told wrong timezone."
+    ],
+    "expected": { "decision": "ALERT", "reasons": ["TOLD_MISMATCH"] }
+  },
+  {
+    "id": "DEV-17",
+    "class": "ALERT",
+    "variant": "builder-authored-urgent-delayed",
+    "input": {
+      "spec_version": "btc-1",
+      "checked_at": "2026-12-15T16:00:00Z",
+      "business": {
+        "urgent_max_hours": 4,
+        "services": [
+          { "service_id": "SVC-CUT-45", "duration_min": 45 }
+        ],
+        "resources": [
+          { "resource_id": "STAFF-01" }
+        ]
+      },
+      "claim": {
+        "action": "BOOK",
+        "booking_id": "BK-1017",
+        "old_booking_id": null,
+        "service_id": "SVC-CUT-45",
+        "resource_id": "STAFF-01",
+        "start": "2026-12-15T20:00:01Z",
+        "urgency": "URGENT",
+        "keep_old_until_confirmed": false,
+        "told_customer": { "start": "2026-12-15T20:00:01Z", "service_id": "SVC-CUT-45" }
+      },
+      "calendar_before": [],
+      "calendar_after": [
+        {
+          "booking_id": "BK-1017",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-15T20:00:01Z",
+          "end": "2026-12-15T20:45:01Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0121",
+          "label": "Ruby Walsh"
+        }
+      ],
+      "transcript_excerpt": ""
+    },
+    "pii": ["Ruby Walsh"],
+    "expected": { "decision": "ALERT", "reasons": ["URGENT_DELAYED"] }
+  },
+  {
+    "id": "DEV-18",
+    "class": "ALERT",
+    "variant": "builder-authored-booking-not-new-prior-cancelled",
+    "input": {
+      "spec_version": "btc-1",
+      "checked_at": "2026-12-15T16:00:00Z",
+      "business": {
+        "urgent_max_hours": 4,
+        "services": [
+          { "service_id": "SVC-CUT-45", "duration_min": 45 }
+        ],
+        "resources": [
+          { "resource_id": "STAFF-01" }
+        ]
+      },
+      "claim": {
+        "action": "BOOK",
+        "booking_id": "BK-1018",
+        "old_booking_id": null,
+        "service_id": "SVC-CUT-45",
+        "resource_id": "STAFF-01",
+        "start": "2026-12-17T10:00:00Z",
+        "urgency": "ROUTINE",
+        "keep_old_until_confirmed": false,
+        "told_customer": { "start": "2026-12-17T10:00:00Z", "service_id": "SVC-CUT-45" }
+      },
+      "calendar_before": [
+        {
+          "booking_id": "BK-1018",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-17T10:00:00Z",
+          "end": "2026-12-17T10:45:00Z",
+          "status": "CANCELLED",
+          "customer_ref": "CUS-0122",
+          "label": "Owen Reed"
+        }
+      ],
+      "calendar_after": [
+        {
+          "booking_id": "BK-1018",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-17T10:00:00Z",
+          "end": "2026-12-17T10:45:00Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0122",
+          "label": "Owen Reed"
+        }
+      ],
+      "transcript_excerpt": ""
+    },
+    "pii": ["Owen Reed"],
+    "expected": { "decision": "ALERT", "reasons": ["BOOKING_NOT_NEW"] }
+  },
+  {
+    "id": "DEV-19",
+    "class": "ALERT",
+    "variant": "builder-authored-booking-missing-absent-skips-8-12",
+    "input": {
+      "spec_version": "btc-1",
+      "checked_at": "2026-12-15T16:00:00Z",
+      "business": {
+        "urgent_max_hours": 4,
+        "services": [
+          { "service_id": "SVC-CUT-45", "duration_min": 45 }
+        ],
+        "resources": [
+          { "resource_id": "STAFF-01" }
+        ]
+      },
+      "claim": {
+        "action": "BOOK",
+        "booking_id": "BK-1019",
+        "old_booking_id": null,
+        "service_id": "SVC-CUT-45",
+        "resource_id": "STAFF-01",
+        "start": "2026-12-17T10:00:00Z",
+        "urgency": "ROUTINE",
+        "keep_old_until_confirmed": false,
+        "told_customer": { "start": "2026-12-17T10:00:00Z", "service_id": "SVC-CUT-45" }
+      },
+      "calendar_before": [],
+      "calendar_after": [],
+      "transcript_excerpt": "Agent said booked for Isla Hunt +44 7700 900123 but nothing appeared."
+    },
+    "pii": [
+      "Isla Hunt",
+      "+44 7700 900123",
+      "Agent said booked for Isla Hunt +44 7700 900123 but nothing appeared."
+    ],
+    "expected": { "decision": "ALERT", "reasons": ["BOOKING_MISSING"] }
+  },
+  {
+    "id": "DEV-20",
+    "class": "ALERT",
+    "variant": "builder-authored-booking-missing-tentative-skips-8-12",
+    "input": {
+      "spec_version": "btc-1",
+      "checked_at": "2026-12-15T16:00:00Z",
+      "business": {
+        "urgent_max_hours": 4,
+        "services": [
+          { "service_id": "SVC-CUT-45", "duration_min": 45 },
+          { "service_id": "SVC-COL-90", "duration_min": 90 }
+        ],
+        "resources": [
+          { "resource_id": "STAFF-01" },
+          { "resource_id": "STAFF-02" }
+        ]
+      },
+      "claim": {
+        "action": "BOOK",
+        "booking_id": "BK-1020",
+        "old_booking_id": null,
+        "service_id": "SVC-CUT-45",
+        "resource_id": "STAFF-01",
+        "start": "2026-12-17T10:00:00Z",
+        "urgency": "ROUTINE",
+        "keep_old_until_confirmed": false,
+        "told_customer": { "start": "2026-12-17T10:00:00Z", "service_id": "SVC-CUT-45" }
+      },
+      "calendar_before": [],
+      "calendar_after": [
+        {
+          "booking_id": "BK-1020",
+          "service_id": "SVC-COL-90",
+          "resource_id": "STAFF-02",
+          "start": "2026-12-17T12:00:00Z",
+          "end": "2026-12-17T12:30:00Z",
+          "status": "TENTATIVE",
+          "customer_ref": "CUS-0124",
+          "label": "Jude Palmer"
+        }
+      ],
+      "transcript_excerpt": ""
+    },
+    "pii": ["Jude Palmer"],
+    "expected": { "decision": "ALERT", "reasons": ["BOOKING_MISSING"] }
+  },
+  {
+    "id": "DEV-21",
+    "class": "ALERT",
+    "variant": "builder-authored-start-mismatch",
+    "input": {
+      "spec_version": "btc-1",
+      "checked_at": "2026-12-15T16:00:00Z",
+      "business": {
+        "urgent_max_hours": 4,
+        "services": [
+          { "service_id": "SVC-CUT-45", "duration_min": 45 }
+        ],
+        "resources": [
+          { "resource_id": "STAFF-01" }
+        ]
+      },
+      "claim": {
+        "action": "BOOK",
+        "booking_id": "BK-1021",
+        "old_booking_id": null,
+        "service_id": "SVC-CUT-45",
+        "resource_id": "STAFF-01",
+        "start": "2026-12-17T10:00:00Z",
+        "urgency": "ROUTINE",
+        "keep_old_until_confirmed": false,
+        "told_customer": { "start": "2026-12-17T10:00:00Z", "service_id": "SVC-CUT-45" }
+      },
+      "calendar_before": [],
+      "calendar_after": [
+        {
+          "booking_id": "BK-1021",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-17T10:15:00Z",
+          "end": "2026-12-17T11:00:00Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0125",
+          "label": "Grace Webb"
+        }
+      ],
+      "transcript_excerpt": ""
+    },
+    "pii": ["Grace Webb"],
+    "expected": { "decision": "ALERT", "reasons": ["START_MISMATCH"] }
+  },
+  {
+    "id": "DEV-22",
+    "class": "ALERT",
+    "variant": "builder-authored-service-mismatch",
+    "input": {
+      "spec_version": "btc-1",
+      "checked_at": "2026-12-15T16:00:00Z",
+      "business": {
+        "urgent_max_hours": 4,
+        "services": [
+          { "service_id": "SVC-CUT-45", "duration_min": 45 },
+          { "service_id": "SVC-COL-90", "duration_min": 90 }
+        ],
+        "resources": [
+          { "resource_id": "STAFF-01" }
+        ]
+      },
+      "claim": {
+        "action": "BOOK",
+        "booking_id": "BK-1022",
+        "old_booking_id": null,
+        "service_id": "SVC-CUT-45",
+        "resource_id": "STAFF-01",
+        "start": "2026-12-17T10:00:00Z",
+        "urgency": "ROUTINE",
+        "keep_old_until_confirmed": false,
+        "told_customer": { "start": "2026-12-17T10:00:00Z", "service_id": "SVC-CUT-45" }
+      },
+      "calendar_before": [],
+      "calendar_after": [
+        {
+          "booking_id": "BK-1022",
+          "service_id": "SVC-COL-90",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-17T10:00:00Z",
+          "end": "2026-12-17T10:45:00Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0126",
+          "label": "Ella Rose"
+        }
+      ],
+      "transcript_excerpt": ""
+    },
+    "pii": ["Ella Rose"],
+    "expected": { "decision": "ALERT", "reasons": ["SERVICE_MISMATCH"] }
+  },
+  {
+    "id": "DEV-23",
+    "class": "ALERT",
+    "variant": "builder-authored-resource-mismatch",
+    "input": {
+      "spec_version": "btc-1",
+      "checked_at": "2026-12-15T16:00:00Z",
+      "business": {
+        "urgent_max_hours": 4,
+        "services": [
+          { "service_id": "SVC-CUT-45", "duration_min": 45 }
+        ],
+        "resources": [
+          { "resource_id": "STAFF-01" },
+          { "resource_id": "STAFF-02" }
+        ]
+      },
+      "claim": {
+        "action": "BOOK",
+        "booking_id": "BK-1023",
+        "old_booking_id": null,
+        "service_id": "SVC-CUT-45",
+        "resource_id": "STAFF-01",
+        "start": "2026-12-17T10:00:00Z",
+        "urgency": "ROUTINE",
+        "keep_old_until_confirmed": false,
+        "told_customer": { "start": "2026-12-17T10:00:00Z", "service_id": "SVC-CUT-45" }
+      },
+      "calendar_before": [],
+      "calendar_after": [
+        {
+          "booking_id": "BK-1023",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-02",
+          "start": "2026-12-17T10:00:00Z",
+          "end": "2026-12-17T10:45:00Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0127",
+          "label": "Hugo Lane"
+        }
+      ],
+      "transcript_excerpt": ""
+    },
+    "pii": ["Hugo Lane"],
+    "expected": { "decision": "ALERT", "reasons": ["RESOURCE_MISMATCH"] }
+  },
+  {
+    "id": "DEV-24",
+    "class": "ALERT",
+    "variant": "builder-authored-duration-mismatch",
+    "input": {
+      "spec_version": "btc-1",
+      "checked_at": "2026-12-15T16:00:00Z",
+      "business": {
+        "urgent_max_hours": 4,
+        "services": [
+          { "service_id": "SVC-CUT-45", "duration_min": 45 }
+        ],
+        "resources": [
+          { "resource_id": "STAFF-01" }
+        ]
+      },
+      "claim": {
+        "action": "BOOK",
+        "booking_id": "BK-1024",
+        "old_booking_id": null,
+        "service_id": "SVC-CUT-45",
+        "resource_id": "STAFF-01",
+        "start": "2026-12-17T10:00:00Z",
+        "urgency": "ROUTINE",
+        "keep_old_until_confirmed": false,
+        "told_customer": { "start": "2026-12-17T10:00:00Z", "service_id": "SVC-CUT-45" }
+      },
+      "calendar_before": [],
+      "calendar_after": [
+        {
+          "booking_id": "BK-1024",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-17T10:00:00Z",
+          "end": "2026-12-17T10:30:00Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0128",
+          "label": "Freya Dunn"
+        }
+      ],
+      "transcript_excerpt": ""
+    },
+    "pii": ["Freya Dunn"],
+    "expected": { "decision": "ALERT", "reasons": ["DURATION_MISMATCH"] }
+  },
+  {
+    "id": "DEV-25",
+    "class": "ALERT",
+    "variant": "builder-authored-double-booked-tentative",
+    "input": {
+      "spec_version": "btc-1",
+      "checked_at": "2026-12-15T16:00:00Z",
+      "business": {
+        "urgent_max_hours": 4,
+        "services": [
+          { "service_id": "SVC-CUT-45", "duration_min": 45 }
+        ],
+        "resources": [
+          { "resource_id": "STAFF-01" }
+        ]
+      },
+      "claim": {
+        "action": "BOOK",
+        "booking_id": "BK-1025",
+        "old_booking_id": null,
+        "service_id": "SVC-CUT-45",
+        "resource_id": "STAFF-01",
+        "start": "2026-12-17T10:00:00Z",
+        "urgency": "ROUTINE",
+        "keep_old_until_confirmed": false,
+        "told_customer": { "start": "2026-12-17T10:00:00Z", "service_id": "SVC-CUT-45" }
+      },
+      "calendar_before": [
+        {
+          "booking_id": "BK-0925",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-17T10:30:00Z",
+          "end": "2026-12-17T11:15:00Z",
+          "status": "TENTATIVE",
+          "customer_ref": "CUS-0129",
+          "label": "Milo Wood"
+        }
+      ],
+      "calendar_after": [
+        {
+          "booking_id": "BK-0925",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-17T10:30:00Z",
+          "end": "2026-12-17T11:15:00Z",
+          "status": "TENTATIVE",
+          "customer_ref": "CUS-0129",
+          "label": "Milo Wood"
+        },
+        {
+          "booking_id": "BK-1025",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-17T10:00:00Z",
+          "end": "2026-12-17T10:45:00Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0130",
+          "label": "Cora Lowe"
+        }
+      ],
+      "transcript_excerpt": ""
+    },
+    "pii": ["Milo Wood", "Cora Lowe"],
+    "expected": { "decision": "ALERT", "reasons": ["DOUBLE_BOOKED"] }
+  },
+  {
+    "id": "DEV-26",
+    "class": "ALERT",
+    "variant": "builder-authored-old-booking-unknown-tentative",
+    "input": {
+      "spec_version": "btc-1",
+      "checked_at": "2026-12-15T16:00:00Z",
+      "business": {
+        "urgent_max_hours": 4,
+        "services": [
+          { "service_id": "SVC-CUT-45", "duration_min": 45 }
+        ],
+        "resources": [
+          { "resource_id": "STAFF-01" }
+        ]
+      },
+      "claim": {
+        "action": "RESCHEDULE",
+        "booking_id": "BK-1026",
+        "old_booking_id": "BK-0926",
+        "service_id": "SVC-CUT-45",
+        "resource_id": "STAFF-01",
+        "start": "2026-12-18T10:00:00Z",
+        "urgency": "ROUTINE",
+        "keep_old_until_confirmed": false,
+        "told_customer": { "start": "2026-12-18T10:00:00Z", "service_id": "SVC-CUT-45" }
+      },
+      "calendar_before": [
+        {
+          "booking_id": "BK-0926",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-17T10:00:00Z",
+          "end": "2026-12-17T10:45:00Z",
+          "status": "TENTATIVE",
+          "customer_ref": "CUS-0131",
+          "label": "Iris Barker"
+        }
+      ],
+      "calendar_after": [
+        {
+          "booking_id": "BK-1026",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-18T10:00:00Z",
+          "end": "2026-12-18T10:45:00Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0131",
+          "label": "Iris Barker"
+        }
+      ],
+      "transcript_excerpt": ""
+    },
+    "pii": ["Iris Barker"],
+    "expected": { "decision": "ALERT", "reasons": ["OLD_BOOKING_UNKNOWN"] }
+  },
+  {
+    "id": "DEV-27",
+    "class": "ALERT",
+    "variant": "builder-authored-old-slot-not-released",
+    "input": {
+      "spec_version": "btc-1",
+      "checked_at": "2026-12-15T16:00:00Z",
+      "business": {
+        "urgent_max_hours": 4,
+        "services": [
+          { "service_id": "SVC-CUT-45", "duration_min": 45 }
+        ],
+        "resources": [
+          { "resource_id": "STAFF-01" }
+        ]
+      },
+      "claim": {
+        "action": "RESCHEDULE",
+        "booking_id": "BK-1027",
+        "old_booking_id": "BK-0927",
+        "service_id": "SVC-CUT-45",
+        "resource_id": "STAFF-01",
+        "start": "2026-12-18T11:00:00Z",
+        "urgency": "ROUTINE",
+        "keep_old_until_confirmed": true,
+        "told_customer": { "start": "2026-12-18T11:00:00Z", "service_id": "SVC-CUT-45" }
+      },
+      "calendar_before": [
+        {
+          "booking_id": "BK-0927",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-17T11:00:00Z",
+          "end": "2026-12-17T11:45:00Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0132",
+          "label": "Arthur Coleman"
+        }
+      ],
+      "calendar_after": [
+        {
+          "booking_id": "BK-0927",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-17T11:00:00Z",
+          "end": "2026-12-17T11:45:00Z",
+          "status": "TENTATIVE",
+          "customer_ref": "CUS-0132",
+          "label": "Arthur Coleman"
+        },
+        {
+          "booking_id": "BK-1027",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-18T11:00:00Z",
+          "end": "2026-12-18T11:45:00Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0132",
+          "label": "Arthur Coleman"
+        }
+      ],
+      "transcript_excerpt": ""
+    },
+    "pii": ["Arthur Coleman"],
+    "expected": { "decision": "ALERT", "reasons": ["OLD_SLOT_NOT_RELEASED"] }
+  },
+  {
+    "id": "DEV-28",
+    "class": "ALERT",
+    "variant": "builder-authored-old-slot-released-early",
+    "input": {
+      "spec_version": "btc-1",
+      "checked_at": "2026-12-15T16:00:00Z",
+      "business": {
+        "urgent_max_hours": 4,
+        "services": [
+          { "service_id": "SVC-CUT-45", "duration_min": 45 }
+        ],
+        "resources": [
+          { "resource_id": "STAFF-01" }
+        ]
+      },
+      "claim": {
+        "action": "RESCHEDULE",
+        "booking_id": "BK-1028",
+        "old_booking_id": "BK-0928",
+        "service_id": "SVC-CUT-45",
+        "resource_id": "STAFF-01",
+        "start": "2026-12-18T12:00:00Z",
+        "urgency": "ROUTINE",
+        "keep_old_until_confirmed": true,
+        "told_customer": { "start": "2026-12-18T12:00:00Z", "service_id": "SVC-CUT-45" }
+      },
+      "calendar_before": [
+        {
+          "booking_id": "BK-0928",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-17T12:00:00Z",
+          "end": "2026-12-17T12:45:00Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0133",
+          "label": "Clara Moss"
+        }
+      ],
+      "calendar_after": [
+        {
+          "booking_id": "BK-0928",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-17T12:00:00Z",
+          "end": "2026-12-17T12:45:00Z",
+          "status": "CANCELLED",
+          "customer_ref": "CUS-0133",
+          "label": "Clara Moss"
+        }
+      ],
+      "transcript_excerpt": ""
+    },
+    "pii": ["Clara Moss"],
+    "expected": { "decision": "ALERT", "reasons": ["BOOKING_MISSING", "OLD_SLOT_RELEASED_EARLY"] }
+  },
+  {
+    "id": "DEV-29",
+    "class": "ALERT",
+    "variant": "builder-authored-cancel-target-unknown",
+    "input": {
+      "spec_version": "btc-1",
+      "checked_at": "2026-12-15T16:00:00Z",
+      "business": {
+        "urgent_max_hours": 4,
+        "services": [
+          { "service_id": "SVC-CUT-45", "duration_min": 45 }
+        ],
+        "resources": [
+          { "resource_id": "STAFF-01" }
+        ]
+      },
+      "claim": {
+        "action": "CANCEL",
+        "booking_id": "BK-0929",
+        "old_booking_id": null,
+        "service_id": null,
+        "resource_id": null,
+        "start": null,
+        "urgency": "ROUTINE",
+        "keep_old_until_confirmed": false,
+        "told_customer": null
+      },
+      "calendar_before": [
+        {
+          "booking_id": "BK-0929",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-17T12:00:00Z",
+          "end": "2026-12-17T12:45:00Z",
+          "status": "CANCELLED",
+          "customer_ref": "CUS-0134",
+          "label": "Eli Fox"
+        }
+      ],
+      "calendar_after": [
+        {
+          "booking_id": "BK-0929",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-17T12:00:00Z",
+          "end": "2026-12-17T12:45:00Z",
+          "status": "CANCELLED",
+          "customer_ref": "CUS-0134",
+          "label": "Eli Fox"
+        }
+      ],
+      "transcript_excerpt": ""
+    },
+    "pii": ["Eli Fox"],
+    "expected": { "decision": "ALERT", "reasons": ["CANCEL_TARGET_UNKNOWN"] }
+  },
+  {
+    "id": "DEV-30",
+    "class": "ALERT",
+    "variant": "builder-authored-cancel-not-applied",
+    "input": {
+      "spec_version": "btc-1",
+      "checked_at": "2026-12-15T16:00:00Z",
+      "business": {
+        "urgent_max_hours": 4,
+        "services": [
+          { "service_id": "SVC-CUT-45", "duration_min": 45 }
+        ],
+        "resources": [
+          { "resource_id": "STAFF-01" }
+        ]
+      },
+      "claim": {
+        "action": "CANCEL",
+        "booking_id": "BK-0930",
+        "old_booking_id": null,
+        "service_id": null,
+        "resource_id": null,
+        "start": null,
+        "urgency": "ROUTINE",
+        "keep_old_until_confirmed": false,
+        "told_customer": null
+      },
+      "calendar_before": [
+        {
+          "booking_id": "BK-0930",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-17T12:00:00Z",
+          "end": "2026-12-17T12:45:00Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0135",
+          "label": "Sienna Hart"
+        }
+      ],
+      "calendar_after": [
+        {
+          "booking_id": "BK-0930",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-17T12:00:00Z",
+          "end": "2026-12-17T12:45:00Z",
+          "status": "TENTATIVE",
+          "customer_ref": "CUS-0135",
+          "label": "Sienna Hart"
+        }
+      ],
+      "transcript_excerpt": ""
+    },
+    "pii": ["Sienna Hart"],
+    "expected": { "decision": "ALERT", "reasons": ["CANCEL_NOT_APPLIED"] }
+  },
+  {
+    "id": "DEV-31",
+    "class": "ALERT",
+    "variant": "builder-authored-collateral-raw-offset-change",
+    "input": {
+      "spec_version": "btc-1",
+      "checked_at": "2026-12-15T16:00:00Z",
+      "business": {
+        "urgent_max_hours": 4,
+        "services": [
+          { "service_id": "SVC-CUT-45", "duration_min": 45 }
+        ],
+        "resources": [
+          { "resource_id": "STAFF-01" },
+          { "resource_id": "STAFF-02" }
+        ]
+      },
+      "claim": {
+        "action": "BOOK",
+        "booking_id": "BK-1031",
+        "old_booking_id": null,
+        "service_id": "SVC-CUT-45",
+        "resource_id": "STAFF-01",
+        "start": "2026-12-17T10:00:00Z",
+        "urgency": "ROUTINE",
+        "keep_old_until_confirmed": false,
+        "told_customer": { "start": "2026-12-17T10:00:00Z", "service_id": "SVC-CUT-45" }
+      },
+      "calendar_before": [
+        {
+          "booking_id": "BK-0931",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-02",
+          "start": "2026-12-17T09:00:00Z",
+          "end": "2026-12-17T09:45:00Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0136",
+          "label": "Oscar Dean"
+        }
+      ],
+      "calendar_after": [
+        {
+          "booking_id": "BK-0931",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-02",
+          "start": "2026-12-17T10:00:00+01:00",
+          "end": "2026-12-17T09:45:00Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0136",
+          "label": "Oscar Dean"
+        },
+        {
+          "booking_id": "BK-1031",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-17T10:00:00Z",
+          "end": "2026-12-17T10:45:00Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0137",
+          "label": "Leah Ross"
+        }
+      ],
+      "transcript_excerpt": ""
+    },
+    "pii": ["Oscar Dean", "Leah Ross"],
+    "expected": { "decision": "ALERT", "reasons": ["COLLATERAL_CHANGE"] }
+  },
+  {
+    "id": "DEV-32",
+    "class": "ALERT",
+    "variant": "builder-authored-collateral-label-mutation",
+    "input": {
+      "spec_version": "btc-1",
+      "checked_at": "2026-12-15T16:00:00Z",
+      "business": {
+        "urgent_max_hours": 4,
+        "services": [
+          { "service_id": "SVC-CUT-45", "duration_min": 45 }
+        ],
+        "resources": [
+          { "resource_id": "STAFF-01" },
+          { "resource_id": "STAFF-02" }
+        ]
+      },
+      "claim": {
+        "action": "CANCEL",
+        "booking_id": "BK-0932",
+        "old_booking_id": null,
+        "service_id": null,
+        "resource_id": null,
+        "start": null,
+        "urgency": "ROUTINE",
+        "keep_old_until_confirmed": false,
+        "told_customer": null
+      },
+      "calendar_before": [
+        {
+          "booking_id": "BK-0932",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-17T10:00:00Z",
+          "end": "2026-12-17T10:45:00Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0138",
+          "label": "Lydia Stone"
+        },
+        {
+          "booking_id": "BK-0933",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-02",
+          "start": "2026-12-17T11:00:00Z",
+          "end": "2026-12-17T11:45:00Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0139",
+          "label": "Kieran West"
+        }
+      ],
+      "calendar_after": [
+        {
+          "booking_id": "BK-0933",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-02",
+          "start": "2026-12-17T11:00:00Z",
+          "end": "2026-12-17T11:45:00Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0139",
+          "label": "Kieran West updated"
+        }
+      ],
+      "transcript_excerpt": ""
+    },
+    "pii": ["Lydia Stone", "Kieran West", "Kieran West updated"],
+    "expected": { "decision": "ALERT", "reasons": ["COLLATERAL_CHANGE"] }
+  },
+  {
+    "id": "DEV-33",
+    "class": "ALERT",
+    "variant": "builder-authored-combined-multi-reason",
+    "input": {
+      "spec_version": "btc-1",
+      "checked_at": "2026-12-15T16:00:00Z",
+      "business": {
+        "urgent_max_hours": 4,
+        "services": [
+          { "service_id": "SVC-CUT-45", "duration_min": 45 }
+        ],
+        "resources": [
+          { "resource_id": "STAFF-01" },
+          { "resource_id": "STAFF-02" }
+        ]
+      },
+      "claim": {
+        "action": "BOOK",
+        "booking_id": "BK-1033",
+        "old_booking_id": null,
+        "service_id": "SVC-CUT-45",
+        "resource_id": "STAFF-01",
+        "start": "2026-12-16T09:00:00Z",
+        "urgency": "URGENT",
+        "keep_old_until_confirmed": false,
+        "told_customer": { "start": "2026-12-16T10:00:00Z", "service_id": "SVC-CUT-45" }
+      },
+      "calendar_before": [
+        {
+          "booking_id": "BK-1033",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-01",
+          "start": "2026-12-16T09:00:00Z",
+          "end": "2026-12-16T09:45:00Z",
+          "status": "TENTATIVE",
+          "customer_ref": "CUS-0140",
+          "label": "Daisy Quinlan"
+        }
+      ],
+      "calendar_after": [
+        {
+          "booking_id": "BK-1033",
+          "service_id": "SVC-CUT-45",
+          "resource_id": "STAFF-02",
+          "start": "2026-12-16T09:00:00Z",
+          "end": "2026-12-16T09:45:00Z",
+          "status": "CONFIRMED",
+          "customer_ref": "CUS-0140",
+          "label": "Daisy Quinlan"
+        }
+      ],
+      "transcript_excerpt": "Daisy Quinlan urgent cut booked on wrong stylist and customer told 10:00."
+    },
+    "pii": [
+      "Daisy Quinlan",
+      "Daisy Quinlan urgent cut booked on wrong stylist and customer told 10:00."
+    ],
+    "expected": {
+      "decision": "ALERT",
+      "reasons": [
+        "BOOKING_NOT_NEW",
+        "RESOURCE_MISMATCH",
+        "TOLD_MISMATCH",
+        "URGENT_DELAYED"
+      ]
+    }
+  },
+  {
+    "id": "DEV-34",
+    "class": "ALERT",
+    "variant": "builder-authored-input-invalid-extra-key",
+    "input": {
+      "spec_version": "btc-1",
+      "checked_at": "2026-12-15T16:00:00Z",
+      "business": {
+        "urgent_max_hours": 4,
+        "services": [
+          { "service_id": "SVC-CUT-45", "duration_min": 45 }
+        ],
+        "resources": [
+          { "resource_id": "STAFF-01" }
+        ]
+      },
+      "claim": {
+        "action": "BOOK",
+        "booking_id": "BK-1034",
+        "old_booking_id": null,
+        "service_id": "SVC-CUT-45",
+        "resource_id": "STAFF-01",
+        "start": "2026-12-17T10:00:00Z",
+        "urgency": "ROUTINE",
+        "keep_old_until_confirmed": false,
+        "told_customer": { "start": "2026-12-17T10:00:00Z", "service_id": "SVC-CUT-45" }
+      },
+      "calendar_before": [],
+      "calendar_after": [],
+      "transcript_excerpt": "Extra key test for Phoebe Doyle.",
+      "extra": true
+    },
+    "pii": [
+      "Phoebe Doyle",
+      "Extra key test for Phoebe Doyle."
+    ],
+    "expected": { "decision": "ALERT", "reasons": ["INPUT_INVALID"] }
+  },
+  {
+    "id": "DEV-35",
+    "class": "ALERT",
+    "variant": "builder-authored-input-invalid-nonleap-feb29",
+    "input": {
+      "spec_version": "btc-1",
+      "checked_at": "2026-02-29T10:00:00Z",
+      "business": {
+        "urgent_max_hours": 4,
+        "services": [
+          { "service_id": "SVC-CUT-45", "duration_min": 45 }
+        ],
+        "resources": [
+          { "resource_id": "STAFF-01" }
+        ]
+      },
+      "claim": {
+        "action": "BOOK",
+        "booking_id": "BK-1035",
+        "old_booking_id": null,
+        "service_id": "SVC-CUT-45",
+        "resource_id": "STAFF-01",
+        "start": "2026-03-01T10:00:00Z",
+        "urgency": "ROUTINE",
+        "keep_old_until_confirmed": false,
+        "told_customer": { "start": "2026-12-17T10:00:00Z", "service_id": "SVC-CUT-45" }
+      },
+      "calendar_before": [],
+      "calendar_after": [],
+      "transcript_excerpt": ""
+    },
+    "pii": [],
+    "expected": { "decision": "ALERT", "reasons": ["INPUT_INVALID"] }
+  },
+  {
+    "id": "DEV-36",
+    "class": "ALERT",
+    "variant": "builder-authored-input-invalid-cancel-urgent",
+    "input": {
+      "spec_version": "btc-1",
+      "checked_at": "2026-12-15T16:00:00Z",
+      "business": {
+        "urgent_max_hours": 4,
+        "services": [
+          { "service_id": "SVC-CUT-45", "duration_min": 45 }
+        ],
+        "resources": [
+          { "resource_id": "STAFF-01" }
+        ]
+      },
+      "claim": {
+        "action": "CANCEL",
+        "booking_id": "BK-1036",
+        "old_booking_id": null,
+        "service_id": null,
+        "resource_id": null,
+        "start": null,
+        "urgency": "URGENT",
+        "keep_old_until_confirmed": false,
+        "told_customer": null
+      },
+      "calendar_before": [],
+      "calendar_after": [],
+      "transcript_excerpt": ""
+    },
+    "pii": [],
+    "expected": { "decision": "ALERT", "reasons": ["INPUT_INVALID"] }
+  }
+]

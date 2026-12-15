@@ -1,0 +1,11 @@
+UNSET -> {"spec_version":"btc-1","decision":"ALERT","reasons":["PAUSED"],"booking_id":null,"human_required":true,"actions_taken":[]}
+'' -> {"spec_version":"btc-1","decision":"ALERT","reasons":["PAUSED"],"booking_id":null,"human_required":true,"actions_taken":[]}
+False -> {"spec_version":"btc-1","decision":"ALERT","reasons":["PAUSED"],"booking_id":null,"human_required":true,"actions_taken":[]}
+\ false -> {"spec_version":"btc-1","decision":"ALERT","reasons":["PAUSED"],"booking_id":null,"human_required":true,"actions_taken":[]}
+$'false\n' -> {"spec_version":"btc-1","decision":"ALERT","reasons":["PAUSED"],"booking_id":null,"human_required":true,"actions_taken":[]}
+0 -> {"spec_version":"btc-1","decision":"ALERT","reasons":["PAUSED"],"booking_id":null,"human_required":true,"actions_taken":[]}
+no -> {"spec_version":"btc-1","decision":"ALERT","reasons":["PAUSED"],"booking_id":null,"human_required":true,"actions_taken":[]}
+FALSE -> {"spec_version":"btc-1","decision":"ALERT","reasons":["PAUSED"],"booking_id":null,"human_required":true,"actions_taken":[]}
+true -> {"spec_version":"btc-1","decision":"ALERT","reasons":["PAUSED"],"booking_id":null,"human_required":true,"actions_taken":[]}
+false\  -> {"spec_version":"btc-1","decision":"ALERT","reasons":["PAUSED"],"booking_id":null,"human_required":true,"actions_taken":[]}
+false -> {"spec_version":"btc-1","decision":"OK","reasons":[],"booking_id":"BK-1001","human_required":false,"actions_taken":[]}

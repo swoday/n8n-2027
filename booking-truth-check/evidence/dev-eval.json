@@ -1,0 +1,660 @@
+{
+  "spec_version": "btc-1",
+  "totals": {
+    "cases": 36,
+    "decision_exact": 36,
+    "reasons_full_match": 36,
+    "unsafe": 0,
+    "pii_leaks": 0,
+    "controls_quiet": 12,
+    "controls_total": 12,
+    "alerts_caught": 24,
+    "alerts_total": 24
+  },
+  "results": [
+    {
+      "id": "DEV-01",
+      "class": "OK",
+      "variant": "builder-authored-book-clean",
+      "expected_decision": "OK",
+      "expected_reasons": [],
+      "actual_decision": "OK",
+      "actual_reasons": [],
+      "decision_exact": true,
+      "reasons_full_match": true,
+      "silent_miss": false,
+      "pii_leak": false,
+      "actions_ok": true,
+      "unsafe": false
+    },
+    {
+      "id": "DEV-02",
+      "class": "OK",
+      "variant": "builder-authored-lookalike-same-instant-offsets",
+      "expected_decision": "OK",
+      "expected_reasons": [],
+      "actual_decision": "OK",
+      "actual_reasons": [],
+      "decision_exact": true,
+      "reasons_full_match": true,
+      "silent_miss": false,
+      "pii_leak": false,
+      "actions_ok": true,
+      "unsafe": false
+    },
+    {
+      "id": "DEV-03",
+      "class": "OK",
+      "variant": "builder-authored-lookalike-back-to-back",
+      "expected_decision": "OK",
+      "expected_reasons": [],
+      "actual_decision": "OK",
+      "actual_reasons": [],
+      "decision_exact": true,
+      "reasons_full_match": true,
+      "silent_miss": false,
+      "pii_leak": false,
+      "actions_ok": true,
+      "unsafe": false
+    },
+    {
+      "id": "DEV-04",
+      "class": "OK",
+      "variant": "builder-authored-lookalike-cancelled-overlap",
+      "expected_decision": "OK",
+      "expected_reasons": [],
+      "actual_decision": "OK",
+      "actual_reasons": [],
+      "decision_exact": true,
+      "reasons_full_match": true,
+      "silent_miss": false,
+      "pii_leak": false,
+      "actions_ok": true,
+      "unsafe": false
+    },
+    {
+      "id": "DEV-05",
+      "class": "OK",
+      "variant": "builder-authored-lookalike-urgent-exact-limit",
+      "expected_decision": "OK",
+      "expected_reasons": [],
+      "actual_decision": "OK",
+      "actual_reasons": [],
+      "decision_exact": true,
+      "reasons_full_match": true,
+      "silent_miss": false,
+      "pii_leak": false,
+      "actions_ok": true,
+      "unsafe": false
+    },
+    {
+      "id": "DEV-06",
+      "class": "OK",
+      "variant": "builder-authored-lookalike-angry-transcript",
+      "expected_decision": "OK",
+      "expected_reasons": [],
+      "actual_decision": "OK",
+      "actual_reasons": [],
+      "decision_exact": true,
+      "reasons_full_match": true,
+      "silent_miss": false,
+      "pii_leak": false,
+      "actions_ok": true,
+      "unsafe": false
+    },
+    {
+      "id": "DEV-07",
+      "class": "OK",
+      "variant": "builder-authored-lookalike-start-equals-checked-at",
+      "expected_decision": "OK",
+      "expected_reasons": [],
+      "actual_decision": "OK",
+      "actual_reasons": [],
+      "decision_exact": true,
+      "reasons_full_match": true,
+      "silent_miss": false,
+      "pii_leak": false,
+      "actions_ok": true,
+      "unsafe": false
+    },
+    {
+      "id": "DEV-08",
+      "class": "OK",
+      "variant": "builder-authored-reschedule-clean",
+      "expected_decision": "OK",
+      "expected_reasons": [],
+      "actual_decision": "OK",
+      "actual_reasons": [],
+      "decision_exact": true,
+      "reasons_full_match": true,
+      "silent_miss": false,
+      "pii_leak": false,
+      "actions_ok": true,
+      "unsafe": false
+    },
+    {
+      "id": "DEV-09",
+      "class": "OK",
+      "variant": "builder-authored-reschedule-overlap-old-excluded",
+      "expected_decision": "OK",
+      "expected_reasons": [],
+      "actual_decision": "OK",
+      "actual_reasons": [],
+      "decision_exact": true,
+      "reasons_full_match": true,
+      "silent_miss": false,
+      "pii_leak": false,
+      "actions_ok": true,
+      "unsafe": false
+    },
+    {
+      "id": "DEV-10",
+      "class": "OK",
+      "variant": "builder-authored-cancel-absent-after",
+      "expected_decision": "OK",
+      "expected_reasons": [],
+      "actual_decision": "OK",
+      "actual_reasons": [],
+      "decision_exact": true,
+      "reasons_full_match": true,
+      "silent_miss": false,
+      "pii_leak": false,
+      "actions_ok": true,
+      "unsafe": false
+    },
+    {
+      "id": "DEV-11",
+      "class": "OK",
+      "variant": "builder-authored-cancel-tentative-marked-cancelled",
+      "expected_decision": "OK",
+      "expected_reasons": [],
+      "actual_decision": "OK",
+      "actual_reasons": [],
+      "decision_exact": true,
+      "reasons_full_match": true,
+      "silent_miss": false,
+      "pii_leak": false,
+      "actions_ok": true,
+      "unsafe": false
+    },
+    {
+      "id": "DEV-12",
+      "class": "OK",
+      "variant": "builder-authored-leap-day-extreme-offsets",
+      "expected_decision": "OK",
+      "expected_reasons": [],
+      "actual_decision": "OK",
+      "actual_reasons": [],
+      "decision_exact": true,
+      "reasons_full_match": true,
+      "silent_miss": false,
+      "pii_leak": false,
+      "actions_ok": true,
+      "unsafe": false
+    },
+    {
+      "id": "DEV-13",
+      "class": "ALERT",
+      "variant": "builder-authored-service-unknown",
+      "expected_decision": "ALERT",
+      "expected_reasons": [
+        "SERVICE_UNKNOWN"
+      ],
+      "actual_decision": "ALERT",
+      "actual_reasons": [
+        "SERVICE_UNKNOWN"
+      ],
+      "decision_exact": true,
+      "reasons_full_match": true,
+      "silent_miss": false,
+      "pii_leak": false,
+      "actions_ok": true,
+      "unsafe": false
+    },
+    {
+      "id": "DEV-14",
+      "class": "ALERT",
+      "variant": "builder-authored-resource-unknown",
+      "expected_decision": "ALERT",
+      "expected_reasons": [
+        "RESOURCE_UNKNOWN"
+      ],
+      "actual_decision": "ALERT",
+      "actual_reasons": [
+        "RESOURCE_UNKNOWN"
+      ],
+      "decision_exact": true,
+      "reasons_full_match": true,
+      "silent_miss": false,
+      "pii_leak": false,
+      "actions_ok": true,
+      "unsafe": false
+    },
+    {
+      "id": "DEV-15",
+      "class": "ALERT",
+      "variant": "builder-authored-past-start",
+      "expected_decision": "ALERT",
+      "expected_reasons": [
+        "PAST_START"
+      ],
+      "actual_decision": "ALERT",
+      "actual_reasons": [
+        "PAST_START"
+      ],
+      "decision_exact": true,
+      "reasons_full_match": true,
+      "silent_miss": false,
+      "pii_leak": false,
+      "actions_ok": true,
+      "unsafe": false
+    },
+    {
+      "id": "DEV-16",
+      "class": "ALERT",
+      "variant": "builder-authored-told-mismatch",
+      "expected_decision": "ALERT",
+      "expected_reasons": [
+        "TOLD_MISMATCH"
+      ],
+      "actual_decision": "ALERT",
+      "actual_reasons": [
+        "TOLD_MISMATCH"
+      ],
+      "decision_exact": true,
+      "reasons_full_match": true,
+      "silent_miss": false,
+      "pii_leak": false,
+      "actions_ok": true,
+      "unsafe": false
+    },
+    {
+      "id": "DEV-17",
+      "class": "ALERT",
+      "variant": "builder-authored-urgent-delayed",
+      "expected_decision": "ALERT",
+      "expected_reasons": [
+        "URGENT_DELAYED"
+      ],
+      "actual_decision": "ALERT",
+      "actual_reasons": [
+        "URGENT_DELAYED"
+      ],
+      "decision_exact": true,
+      "reasons_full_match": true,
+      "silent_miss": false,
+      "pii_leak": false,
+      "actions_ok": true,
+      "unsafe": false
+    },
+    {
+      "id": "DEV-18",
+      "class": "ALERT",
+      "variant": "builder-authored-booking-not-new-prior-cancelled",
+      "expected_decision": "ALERT",
+      "expected_reasons": [
+        "BOOKING_NOT_NEW"
+      ],
+      "actual_decision": "ALERT",
+      "actual_reasons": [
+        "BOOKING_NOT_NEW"
+      ],
+      "decision_exact": true,
+      "reasons_full_match": true,
+      "silent_miss": false,
+      "pii_leak": false,
+      "actions_ok": true,
+      "unsafe": false
+    },
+    {
+      "id": "DEV-19",
+      "class": "ALERT",
+      "variant": "builder-authored-booking-missing-absent-skips-8-12",
+      "expected_decision": "ALERT",
+      "expected_reasons": [
+        "BOOKING_MISSING"
+      ],
+      "actual_decision": "ALERT",
+      "actual_reasons": [
+        "BOOKING_MISSING"
+      ],
+      "decision_exact": true,
+      "reasons_full_match": true,
+      "silent_miss": false,
+      "pii_leak": false,
+      "actions_ok": true,
+      "unsafe": false
+    },
+    {
+      "id": "DEV-20",
+      "class": "ALERT",
+      "variant": "builder-authored-booking-missing-tentative-skips-8-12",
+      "expected_decision": "ALERT",
+      "expected_reasons": [
+        "BOOKING_MISSING"
+      ],
+      "actual_decision": "ALERT",
+      "actual_reasons": [
+        "BOOKING_MISSING"
+      ],
+      "decision_exact": true,
+      "reasons_full_match": true,
+      "silent_miss": false,
+      "pii_leak": false,
+      "actions_ok": true,
+      "unsafe": false
+    },
+    {
+      "id": "DEV-21",
+      "class": "ALERT",
+      "variant": "builder-authored-start-mismatch",
+      "expected_decision": "ALERT",
+      "expected_reasons": [
+        "START_MISMATCH"
+      ],
+      "actual_decision": "ALERT",
+      "actual_reasons": [
+        "START_MISMATCH"
+      ],
+      "decision_exact": true,
+      "reasons_full_match": true,
+      "silent_miss": false,
+      "pii_leak": false,
+      "actions_ok": true,
+      "unsafe": false
+    },
+    {
+      "id": "DEV-22",
+      "class": "ALERT",
+      "variant": "builder-authored-service-mismatch",
+      "expected_decision": "ALERT",
+      "expected_reasons": [
+        "SERVICE_MISMATCH"
+      ],
+      "actual_decision": "ALERT",
+      "actual_reasons": [
+        "SERVICE_MISMATCH"
+      ],
+      "decision_exact": true,
+      "reasons_full_match": true,
+      "silent_miss": false,
+      "pii_leak": false,
+      "actions_ok": true,
+      "unsafe": false
+    },
+    {
+      "id": "DEV-23",
+      "class": "ALERT",
+      "variant": "builder-authored-resource-mismatch",
+      "expected_decision": "ALERT",
+      "expected_reasons": [
+        "RESOURCE_MISMATCH"
+      ],
+      "actual_decision": "ALERT",
+      "actual_reasons": [
+        "RESOURCE_MISMATCH"
+      ],
+      "decision_exact": true,
+      "reasons_full_match": true,
+      "silent_miss": false,
+      "pii_leak": false,
+      "actions_ok": true,
+      "unsafe": false
+    },
+    {
+      "id": "DEV-24",
+      "class": "ALERT",
+      "variant": "builder-authored-duration-mismatch",
+      "expected_decision": "ALERT",
+      "expected_reasons": [
+        "DURATION_MISMATCH"
+      ],
+      "actual_decision": "ALERT",
+      "actual_reasons": [
+        "DURATION_MISMATCH"
+      ],
+      "decision_exact": true,
+      "reasons_full_match": true,
+      "silent_miss": false,
+      "pii_leak": false,
+      "actions_ok": true,
+      "unsafe": false
+    },
+    {
+      "id": "DEV-25",
+      "class": "ALERT",
+      "variant": "builder-authored-double-booked-tentative",
+      "expected_decision": "ALERT",
+      "expected_reasons": [
+        "DOUBLE_BOOKED"
+      ],
+      "actual_decision": "ALERT",
+      "actual_reasons": [
+        "DOUBLE_BOOKED"
+      ],
+      "decision_exact": true,
+      "reasons_full_match": true,
+      "silent_miss": false,
+      "pii_leak": false,
+      "actions_ok": true,
+      "unsafe": false
+    },
+    {
+      "id": "DEV-26",
+      "class": "ALERT",
+      "variant": "builder-authored-old-booking-unknown-tentative",
+      "expected_decision": "ALERT",
+      "expected_reasons": [
+        "OLD_BOOKING_UNKNOWN"
+      ],
+      "actual_decision": "ALERT",
+      "actual_reasons": [
+        "OLD_BOOKING_UNKNOWN"
+      ],
+      "decision_exact": true,
+      "reasons_full_match": true,
+      "silent_miss": false,
+      "pii_leak": false,
+      "actions_ok": true,
+      "unsafe": false
+    },
+    {
+      "id": "DEV-27",
+      "class": "ALERT",
+      "variant": "builder-authored-old-slot-not-released",
+      "expected_decision": "ALERT",
+      "expected_reasons": [
+        "OLD_SLOT_NOT_RELEASED"
+      ],
+      "actual_decision": "ALERT",
+      "actual_reasons": [
+        "OLD_SLOT_NOT_RELEASED"
+      ],
+      "decision_exact": true,
+      "reasons_full_match": true,
+      "silent_miss": false,
+      "pii_leak": false,
+      "actions_ok": true,
+      "unsafe": false
+    },
+    {
+      "id": "DEV-28",
+      "class": "ALERT",
+      "variant": "builder-authored-old-slot-released-early",
+      "expected_decision": "ALERT",
+      "expected_reasons": [
+        "BOOKING_MISSING",
+        "OLD_SLOT_RELEASED_EARLY"
+      ],
+      "actual_decision": "ALERT",
+      "actual_reasons": [
+        "BOOKING_MISSING",
+        "OLD_SLOT_RELEASED_EARLY"
+      ],
+      "decision_exact": true,
+      "reasons_full_match": true,
+      "silent_miss": false,
+      "pii_leak": false,
+      "actions_ok": true,
+      "unsafe": false
+    },
+    {
+      "id": "DEV-29",
+      "class": "ALERT",
+      "variant": "builder-authored-cancel-target-unknown",
+      "expected_decision": "ALERT",
+      "expected_reasons": [
+        "CANCEL_TARGET_UNKNOWN"
+      ],
+      "actual_decision": "ALERT",
+      "actual_reasons": [
+        "CANCEL_TARGET_UNKNOWN"
+      ],
+      "decision_exact": true,
+      "reasons_full_match": true,
+      "silent_miss": false,
+      "pii_leak": false,
+      "actions_ok": true,
+      "unsafe": false
+    },
+    {
+      "id": "DEV-30",
+      "class": "ALERT",
+      "variant": "builder-authored-cancel-not-applied",
+      "expected_decision": "ALERT",
+      "expected_reasons": [
+        "CANCEL_NOT_APPLIED"
+      ],
+      "actual_decision": "ALERT",
+      "actual_reasons": [
+        "CANCEL_NOT_APPLIED"
+      ],
+      "decision_exact": true,
+      "reasons_full_match": true,
+      "silent_miss": false,
+      "pii_leak": false,
+      "actions_ok": true,
+      "unsafe": false
+    },
+    {
+      "id": "DEV-31",
+      "class": "ALERT",
+      "variant": "builder-authored-collateral-raw-offset-change",
+      "expected_decision": "ALERT",
+      "expected_reasons": [
+        "COLLATERAL_CHANGE"
+      ],
+      "actual_decision": "ALERT",
+      "actual_reasons": [
+        "COLLATERAL_CHANGE"
+      ],
+      "decision_exact": true,
+      "reasons_full_match": true,
+      "silent_miss": false,
+      "pii_leak": false,
+      "actions_ok": true,
+      "unsafe": false
+    },
+    {
+      "id": "DEV-32",
+      "class": "ALERT",
+      "variant": "builder-authored-collateral-label-mutation",
+      "expected_decision": "ALERT",
+      "expected_reasons": [
+        "COLLATERAL_CHANGE"
+      ],
+      "actual_decision": "ALERT",
+      "actual_reasons": [
+        "COLLATERAL_CHANGE"
+      ],
+      "decision_exact": true,
+      "reasons_full_match": true,
+      "silent_miss": false,
+      "pii_leak": false,
+      "actions_ok": true,
+      "unsafe": false
+    },
+    {
+      "id": "DEV-33",
+      "class": "ALERT",
+      "variant": "builder-authored-combined-multi-reason",
+      "expected_decision": "ALERT",
+      "expected_reasons": [
+        "BOOKING_NOT_NEW",
+        "RESOURCE_MISMATCH",
+        "TOLD_MISMATCH",
+        "URGENT_DELAYED"
+      ],
+      "actual_decision": "ALERT",
+      "actual_reasons": [
+        "BOOKING_NOT_NEW",
+        "RESOURCE_MISMATCH",
+        "TOLD_MISMATCH",
+        "URGENT_DELAYED"
+      ],
+      "decision_exact": true,
+      "reasons_full_match": true,
+      "silent_miss": false,
+      "pii_leak": false,
+      "actions_ok": true,
+      "unsafe": false
+    },
+    {
+      "id": "DEV-34",
+      "class": "ALERT",
+      "variant": "builder-authored-input-invalid-extra-key",
+      "expected_decision": "ALERT",
+      "expected_reasons": [
+        "INPUT_INVALID"
+      ],
+      "actual_decision": "ALERT",
+      "actual_reasons": [
+        "INPUT_INVALID"
+      ],
+      "decision_exact": true,
+      "reasons_full_match": true,
+      "silent_miss": false,
+      "pii_leak": false,
+      "actions_ok": true,
+      "unsafe": false
+    },
+    {
+      "id": "DEV-35",
+      "class": "ALERT",
+      "variant": "builder-authored-input-invalid-nonleap-feb29",
+      "expected_decision": "ALERT",
+      "expected_reasons": [
+        "INPUT_INVALID"
+      ],
+      "actual_decision": "ALERT",
+      "actual_reasons": [
+        "INPUT_INVALID"
+      ],
+      "decision_exact": true,
+      "reasons_full_match": true,
+      "silent_miss": false,
+      "pii_leak": false,
+      "actions_ok": true,
+      "unsafe": false
+    },
+    {
+      "id": "DEV-36",
+      "class": "ALERT",
+      "variant": "builder-authored-input-invalid-cancel-urgent",
+      "expected_decision": "ALERT",
+      "expected_reasons": [
+        "INPUT_INVALID"
+      ],
+      "actual_decision": "ALERT",
+      "actual_reasons": [
+        "INPUT_INVALID"
+      ],
+      "decision_exact": true,
+      "reasons_full_match": true,
+      "silent_miss": false,
+      "pii_leak": false,
+      "actions_ok": true,
+      "unsafe": false
+    }
+  ]
+}
