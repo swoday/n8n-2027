@@ -1,0 +1,17 @@
+{
+  "packVersion": "2026-12-01.v1",
+  "products": {
+    "rgs-trolley-jack-25t": "d933621537e7e00866cbf9ea9b97460c681e9668f74b38dd2c1c31e6ba0c22d8",
+    "rgs-bottle-jack-4t": "de46e3e48d720beff475083e79ced7a51f46e54a505a74f01737b9131aded37a",
+    "rgs-torque-wrench-half": "f48cf8ffb532912875a374aa8a4b8c99c4f9a7c296ba84a2e0ccb15f5b0fb873",
+    "rgs-torque-wrench-38": "6d3869a9d014e4e3cc36a644925b6f267400fe75b231e46593b5360064b2029b",
+    "rgs-tool-chest-5dr": "c70e2b45a1c390d4aebd9e2eb437e6daae9f5e11449f3e82f1866ef4d11a4718",
+    "rgs-workbench-120": "b83ee31c5f3d468392a9abad810848958d350f61f27bbbec4d80180ea013b26a",
+    "rgs-work-lamp-led": "a4dc18952e162299230e0f6f57728be5a9d10d105c6ba32950eef3950190db51",
+    "rgs-floodlight-tripod": "843884493850d7bc8d71a76e94068f7a4eed3bad68434efb5f7e07ee8aa66752",
+    "rgs-axle-stands-3t": "2dca9ed73c04d94cabd8e5a14679da5530f1c99b9a9d7cd6f664830464a912c5",
+    "rgs-garage-creeper-low": "bbd639002aa1af263b3307cb2d61e8ce89fe90cec83dc0e9a1a035466a58ec05",
+    "rgs-oil-drain-pan-15l": "b786fd92bbe9f963e6a724041041d09c704788d87607ff418b3776ba40e2b683",
+    "rgs-tyre-inflator-12v": "93db6cf2d18ef02edb0e5e026eac3bffeecaa3be595e035474b880c9a9cff604"
+  }
+}

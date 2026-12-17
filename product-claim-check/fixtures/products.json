@@ -1,0 +1,903 @@
+{
+  "schemaVersion": "1.0.0",
+  "business": "Ridgeway Garage Supplies",
+  "packVersion": "2026-12-01.v1",
+  "products": [
+    {
+      "ref": "rgs-trolley-jack-25t",
+      "name": "Ridgeway 2.5-Tonne Low-Profile Trolley Jack",
+      "aliases": [
+        "Ridgeway 2.5T Trolley Jack",
+        "2.5-Tonne Trolley Jack",
+        "RGS-JK-2500"
+      ],
+      "packVersion": "2026-12-01.v1",
+      "pagePath": "/products/rgs-trolley-jack-25t",
+      "sourceHash": "9ab6295a55e8be1770fc06ad80df2d4ce1c226857eb95ee0aa2970af26377e26",
+      "linesJson": [
+        {
+          "ref": "sl-tj25-01",
+          "productRef": "rgs-trolley-jack-25t",
+          "attribute": "part_number",
+          "text": "Part number: RGS-JK-2500.",
+          "value": "RGS-JK-2500",
+          "unit": null,
+          "readable": true
+        },
+        {
+          "ref": "sl-tj25-02",
+          "productRef": "rgs-trolley-jack-25t",
+          "attribute": "load_capacity",
+          "text": "Rated lifting capacity: 2500 kg.",
+          "value": 2500,
+          "unit": "kg",
+          "readable": true
+        },
+        {
+          "ref": "sl-tj25-03",
+          "productRef": "rgs-trolley-jack-25t",
+          "attribute": "max_lift_height",
+          "text": "Maximum lift height: 46.5 cm.",
+          "value": 46.5,
+          "unit": "cm",
+          "readable": true
+        },
+        {
+          "ref": "sl-tj25-04",
+          "productRef": "rgs-trolley-jack-25t",
+          "attribute": "min_saddle_height",
+          "text": "Minimum saddle height: 8.5 cm.",
+          "value": 8.5,
+          "unit": "cm",
+          "readable": true
+        },
+        {
+          "ref": "sl-tj25-05",
+          "productRef": "rgs-trolley-jack-25t",
+          "attribute": "handle_length",
+          "text": "Lifting handle length: 24 inches.",
+          "value": 24,
+          "unit": "in",
+          "readable": true
+        },
+        {
+          "ref": "sl-tj25-06",
+          "productRef": "rgs-trolley-jack-25t",
+          "attribute": "weight",
+          "text": "Unit weight: 31.4 kg.",
+          "value": 31.4,
+          "unit": "kg",
+          "readable": true
+        },
+        {
+          "ref": "sl-tj25-07",
+          "productRef": "rgs-trolley-jack-25t",
+          "attribute": "box_contents",
+          "text": "Box contents: 1x trolley jack, 1x two-piece lifting handle, 1x rubber saddle pad, 1x user booklet.",
+          "value": [
+            "1x trolley jack",
+            "1x two-piece lifting handle",
+            "1x rubber saddle pad",
+            "1x user booklet"
+          ],
+          "unit": null,
+          "readable": true
+        },
+        {
+          "ref": "sl-tj25-08",
+          "productRef": "rgs-trolley-jack-25t",
+          "attribute": "warranty",
+          "text": "Manufacturer warranty: 2 years.",
+          "value": 2,
+          "unit": "years",
+          "readable": true
+        }
+      ]
+    },
+    {
+      "ref": "rgs-bottle-jack-4t",
+      "name": "Cairn 4-Tonne Hydraulic Bottle Jack",
+      "aliases": [
+        "Cairn 4T Bottle Jack",
+        "4-Tonne Bottle Jack",
+        "RGS-BJ-4000"
+      ],
+      "packVersion": "2026-12-01.v1",
+      "pagePath": "/products/rgs-bottle-jack-4t",
+      "sourceHash": "64a39cd931250855b55af4b058e31015d4dad4518ad81c699aa24348e882cda5",
+      "linesJson": [
+        {
+          "ref": "sl-bj4t-01",
+          "productRef": "rgs-bottle-jack-4t",
+          "attribute": "part_number",
+          "text": "Part number: RGS-BJ-4000.",
+          "value": "RGS-BJ-4000",
+          "unit": null,
+          "readable": true
+        },
+        {
+          "ref": "sl-bj4t-02",
+          "productRef": "rgs-bottle-jack-4t",
+          "attribute": "load_capacity",
+          "text": "Rated lifting capacity: 4000 kg.",
+          "value": 4000,
+          "unit": "kg",
+          "readable": true
+        },
+        {
+          "ref": "sl-bj4t-03",
+          "productRef": "rgs-bottle-jack-4t",
+          "attribute": "max_lift_height",
+          "text": "Maximum lift height: 15 inches.",
+          "value": 15,
+          "unit": "in",
+          "readable": true
+        },
+        {
+          "ref": "sl-bj4t-04",
+          "productRef": "rgs-bottle-jack-4t",
+          "attribute": "min_height",
+          "text": "Minimum closed height: 19.5 cm.",
+          "value": 19.5,
+          "unit": "cm",
+          "readable": true
+        },
+        {
+          "ref": "sl-bj4t-05",
+          "productRef": "rgs-bottle-jack-4t",
+          "attribute": "weight",
+          "text": "Unit weight: 3.8 kg.",
+          "value": 3.8,
+          "unit": "kg",
+          "readable": true
+        },
+        {
+          "ref": "sl-bj4t-06",
+          "productRef": "rgs-bottle-jack-4t",
+          "attribute": "box_contents",
+          "text": "Box contents: 1x hydraulic bottle jack, 1x two-piece pump lever, 1x user booklet.",
+          "value": [
+            "1x hydraulic bottle jack",
+            "1x two-piece pump lever",
+            "1x user booklet"
+          ],
+          "unit": null,
+          "readable": true
+        }
+      ]
+    },
+    {
+      "ref": "rgs-torque-wrench-half",
+      "name": "Brampton 1/2-Inch Drive Click Torque Wrench",
+      "aliases": [
+        "Brampton 1/2-Inch Torque Wrench",
+        "1/2-Inch Torque Wrench",
+        "RGS-TW-210"
+      ],
+      "packVersion": "2026-12-01.v1",
+      "pagePath": "/products/rgs-torque-wrench-half",
+      "sourceHash": "81246714c7def1abc11411126165560f87a780ac183372e4813a783e4cbb3150",
+      "linesJson": [
+        {
+          "ref": "sl-tw12-01",
+          "productRef": "rgs-torque-wrench-half",
+          "attribute": "part_number",
+          "text": "Part number: RGS-TW-210.",
+          "value": "RGS-TW-210",
+          "unit": null,
+          "readable": true
+        },
+        {
+          "ref": "sl-tw12-02",
+          "productRef": "rgs-torque-wrench-half",
+          "attribute": "drive_size",
+          "text": "Square drive size: 0.5 inches.",
+          "value": 0.5,
+          "unit": "in",
+          "readable": true
+        },
+        {
+          "ref": "sl-tw12-03",
+          "productRef": "rgs-torque-wrench-half",
+          "attribute": "torque_min",
+          "text": "Minimum torque setting: 40 Nm.",
+          "value": 40,
+          "unit": "Nm",
+          "readable": true
+        },
+        {
+          "ref": "sl-tw12-04",
+          "productRef": "rgs-torque-wrench-half",
+          "attribute": "torque_max",
+          "text": "Maximum torque setting: 210 Nm.",
+          "value": 210,
+          "unit": "Nm",
+          "readable": true
+        },
+        {
+          "ref": "sl-tw12-05",
+          "productRef": "rgs-torque-wrench-half",
+          "attribute": "length",
+          "text": "Overall wrench length: 18 inches.",
+          "value": 18,
+          "unit": "in",
+          "readable": true
+        },
+        {
+          "ref": "sl-tw12-06",
+          "productRef": "rgs-torque-wrench-half",
+          "attribute": "box_contents",
+          "text": "Box contents: 1x 1/2-inch torque wrench, 1x blow-moulded storage case, 1x calibration certificate.",
+          "value": [
+            "1x 1/2-inch torque wrench",
+            "1x blow-moulded storage case",
+            "1x calibration certificate"
+          ],
+          "unit": null,
+          "readable": true
+        }
+      ]
+    },
+    {
+      "ref": "rgs-torque-wrench-38",
+      "name": "Brampton 3/8-Inch Drive Click Torque Wrench",
+      "aliases": [
+        "Brampton 3/8-Inch Torque Wrench",
+        "3/8-Inch Torque Wrench",
+        "RGS-TW-060"
+      ],
+      "packVersion": "2026-12-01.v1",
+      "pagePath": "/products/rgs-torque-wrench-38",
+      "sourceHash": "2bea5a33fc01bfe3118e7ce8a68ae4864b1cd8337c21bc9630f9da731cd3cd73",
+      "linesJson": [
+        {
+          "ref": "sl-tw38-01",
+          "productRef": "rgs-torque-wrench-38",
+          "attribute": "part_number",
+          "text": "Part number: RGS-TW-060.",
+          "value": "RGS-TW-060",
+          "unit": null,
+          "readable": true
+        },
+        {
+          "ref": "sl-tw38-02",
+          "productRef": "rgs-torque-wrench-38",
+          "attribute": "drive_size",
+          "text": "Square drive size: 0.375 inches.",
+          "value": 0.375,
+          "unit": "in",
+          "readable": true
+        },
+        {
+          "ref": "sl-tw38-03",
+          "productRef": "rgs-torque-wrench-38",
+          "attribute": "torque_min",
+          "text": "Minimum torque setting: 10 Nm.",
+          "value": 10,
+          "unit": "Nm",
+          "readable": true
+        },
+        {
+          "ref": "sl-tw38-04",
+          "productRef": "rgs-torque-wrench-38",
+          "attribute": "torque_max",
+          "text": "Maximum torque setting: 60 Nm.",
+          "value": 60,
+          "unit": "Nm",
+          "readable": true
+        },
+        {
+          "ref": "sl-tw38-05",
+          "productRef": "rgs-torque-wrench-38",
+          "attribute": "length",
+          "text": "Overall wrench length: 12 inches.",
+          "value": 12,
+          "unit": "in",
+          "readable": true
+        },
+        {
+          "ref": "sl-tw38-06",
+          "productRef": "rgs-torque-wrench-38",
+          "attribute": "box_contents",
+          "text": "Box contents: 1x 3/8-inch torque wrench, 1x blow-moulded storage case, 1x calibration certificate.",
+          "value": [
+            "1x 3/8-inch torque wrench",
+            "1x blow-moulded storage case",
+            "1x calibration certificate"
+          ],
+          "unit": null,
+          "readable": true
+        }
+      ]
+    },
+    {
+      "ref": "rgs-tool-chest-5dr",
+      "name": "Moorland 5-Drawer Steel Tool Chest",
+      "aliases": [
+        "Moorland 5-Drawer Tool Chest",
+        "5-Drawer Tool Chest",
+        "RGS-TC-505"
+      ],
+      "packVersion": "2026-12-01.v1",
+      "pagePath": "/products/rgs-tool-chest-5dr",
+      "sourceHash": "23915c9322e32053733d9e02efd52240cf3370320af4f7516340364c719cf36d",
+      "linesJson": [
+        {
+          "ref": "sl-tc5d-01",
+          "productRef": "rgs-tool-chest-5dr",
+          "attribute": "part_number",
+          "text": "Part number: RGS-TC-505.",
+          "value": "RGS-TC-505",
+          "unit": null,
+          "readable": true
+        },
+        {
+          "ref": "sl-tc5d-02",
+          "productRef": "rgs-tool-chest-5dr",
+          "attribute": "width",
+          "text": "Cabinet width: 24 inches.",
+          "value": 24,
+          "unit": "in",
+          "readable": true
+        },
+        {
+          "ref": "sl-tc5d-03",
+          "productRef": "rgs-tool-chest-5dr",
+          "attribute": "depth",
+          "text": "Cabinet depth: 30.5 cm.",
+          "value": 30.5,
+          "unit": "cm",
+          "readable": true
+        },
+        {
+          "ref": "sl-tc5d-04",
+          "productRef": "rgs-tool-chest-5dr",
+          "attribute": "drawer_count",
+          "text": "Number of lockable drawers: 5.",
+          "value": 5,
+          "unit": "count",
+          "readable": true
+        },
+        {
+          "ref": "sl-tc5d-05",
+          "productRef": "rgs-tool-chest-5dr",
+          "attribute": "drawer_load",
+          "text": "Maximum load per drawer: 25 kg.",
+          "value": 25,
+          "unit": "kg",
+          "readable": true
+        },
+        {
+          "ref": "sl-tc5d-06",
+          "productRef": "rgs-tool-chest-5dr",
+          "attribute": "material",
+          "text": "Body material: powder-coated steel.",
+          "value": "powder-coated steel",
+          "unit": null,
+          "readable": true
+        },
+        {
+          "ref": "sl-tc5d-07",
+          "productRef": "rgs-tool-chest-5dr",
+          "attribute": "box_contents",
+          "text": "Box contents: 1x 5-drawer tool chest, 5x foam drawer liners, 2x barrel keys.",
+          "value": [
+            "1x 5-drawer tool chest",
+            "5x foam drawer liners",
+            "2x barrel keys"
+          ],
+          "unit": null,
+          "readable": true
+        }
+      ]
+    },
+    {
+      "ref": "rgs-workbench-120",
+      "name": "Tarnfield 120 cm Heavy-Duty Garage Workbench",
+      "aliases": [
+        "Tarnfield 120 cm Workbench",
+        "Tarnfield Workbench",
+        "RGS-WB-120"
+      ],
+      "packVersion": "2026-12-01.v1",
+      "pagePath": "/products/rgs-workbench-120",
+      "sourceHash": "7e53600ce98d3742cca867a6a6e88c395290a5a4dd44c0224cb2021ad2010a9b",
+      "linesJson": [
+        {
+          "ref": "sl-wb120-01",
+          "productRef": "rgs-workbench-120",
+          "attribute": "part_number",
+          "text": "Part number: RGS-WB-120.",
+          "value": "RGS-WB-120",
+          "unit": null,
+          "readable": true
+        },
+        {
+          "ref": "sl-wb120-02",
+          "productRef": "rgs-workbench-120",
+          "attribute": "width",
+          "text": "Worktop width: 120 cm.",
+          "value": 120,
+          "unit": "cm",
+          "readable": true
+        },
+        {
+          "ref": "sl-wb120-03",
+          "productRef": "rgs-workbench-120",
+          "attribute": "depth",
+          "text": "Worktop depth: 60 cm.",
+          "value": 60,
+          "unit": "cm",
+          "readable": true
+        },
+        {
+          "ref": "sl-wb120-04",
+          "productRef": "rgs-workbench-120",
+          "attribute": "height",
+          "text": "Bench height: 90 cm.",
+          "value": 90,
+          "unit": "cm",
+          "readable": true
+        },
+        {
+          "ref": "sl-wb120-05",
+          "productRef": "rgs-workbench-120",
+          "attribute": "load_capacity",
+          "text": "Maximum static worktop load: 300 kg evenly distributed.",
+          "value": 300,
+          "unit": "kg",
+          "readable": true
+        },
+        {
+          "ref": "sl-wb120-06",
+          "productRef": "rgs-workbench-120",
+          "attribute": "box_contents",
+          "text": "Box contents: 1x steel workbench frame, 1x 25 mm MDF worktop, 1x lower shelf panel, 1x bolt pack, 1x assembly guide.",
+          "value": [
+            "1x steel workbench frame",
+            "1x 25 mm MDF worktop",
+            "1x lower shelf panel",
+            "1x bolt pack",
+            "1x assembly guide"
+          ],
+          "unit": null,
+          "readable": true
+        }
+      ]
+    },
+    {
+      "ref": "rgs-work-lamp-led",
+      "name": "Kestrel 800-Lumen Rechargeable Inspection Lamp",
+      "aliases": [
+        "Kestrel Inspection Lamp",
+        "800-Lumen Inspection Lamp",
+        "RGS-WL-800"
+      ],
+      "packVersion": "2026-12-01.v1",
+      "pagePath": "/products/rgs-work-lamp-led",
+      "sourceHash": "46d2942d523ae2f3a5e8e194913517b79e9761f1e30cf8fac479dc40f5416532",
+      "linesJson": [
+        {
+          "ref": "sl-wl800-01",
+          "productRef": "rgs-work-lamp-led",
+          "attribute": "part_number",
+          "text": "Part number: RGS-WL-800.",
+          "value": "RGS-WL-800",
+          "unit": null,
+          "readable": true
+        },
+        {
+          "ref": "sl-wl800-02",
+          "productRef": "rgs-work-lamp-led",
+          "attribute": "brightness",
+          "text": "Peak light output: 800 lm.",
+          "value": 800,
+          "unit": "lm",
+          "readable": true
+        },
+        {
+          "ref": "sl-wl800-03",
+          "productRef": "rgs-work-lamp-led",
+          "attribute": "runtime",
+          "text": "Battery runtime at full output: 4 hours.",
+          "value": 4,
+          "unit": "hours",
+          "readable": true
+        },
+        {
+          "ref": "sl-wl800-04",
+          "productRef": "rgs-work-lamp-led",
+          "attribute": "ingress_rating",
+          "text": "Ingress protection rating: IP54.",
+          "value": "IP54",
+          "unit": null,
+          "readable": true
+        },
+        {
+          "ref": "sl-wl800-05",
+          "productRef": "rgs-work-lamp-led",
+          "attribute": "cable_length",
+          "text": "USB-C charging cable length: 100 cm.",
+          "value": 100,
+          "unit": "cm",
+          "readable": true
+        },
+        {
+          "ref": "sl-wl800-06",
+          "productRef": "rgs-work-lamp-led",
+          "attribute": "box_contents",
+          "text": "Box contents: 1x LED inspection lamp, 1x 100 cm USB-C charging cable, 1x instruction leaflet.",
+          "value": [
+            "1x LED inspection lamp",
+            "1x 100 cm USB-C charging cable",
+            "1x instruction leaflet"
+          ],
+          "unit": null,
+          "readable": true
+        }
+      ]
+    },
+    {
+      "ref": "rgs-floodlight-tripod",
+      "name": "Kestrel 2400-Lumen Mains Tripod Floodlight",
+      "aliases": [
+        "Kestrel Tripod Floodlight",
+        "2400-Lumen Floodlight",
+        "RGS-FL-240"
+      ],
+      "packVersion": "2026-12-01.v1",
+      "pagePath": "/products/rgs-floodlight-tripod",
+      "sourceHash": "36a4495caecf4212f2b1cfe9bb8991a7b28c8d464b21cfeaedb577afc63a6206",
+      "linesJson": [
+        {
+          "ref": "sl-fl240-01",
+          "productRef": "rgs-floodlight-tripod",
+          "attribute": "part_number",
+          "text": "Part number: RGS-FL-240.",
+          "value": "RGS-FL-240",
+          "unit": null,
+          "readable": true
+        },
+        {
+          "ref": "sl-fl240-02",
+          "productRef": "rgs-floodlight-tripod",
+          "attribute": "brightness",
+          "text": "Light output: 2400 lm.",
+          "value": 2400,
+          "unit": "lm",
+          "readable": true
+        },
+        {
+          "ref": "sl-fl240-03",
+          "productRef": "rgs-floodlight-tripod",
+          "attribute": "cable_length",
+          "text": "Mains power lead length: 300 cm.",
+          "value": 300,
+          "unit": "cm",
+          "readable": true
+        },
+        {
+          "ref": "sl-fl240-04",
+          "productRef": "rgs-floodlight-tripod",
+          "attribute": "max_height",
+          "text": "Maximum tripod height: 150 cm.",
+          "value": 150,
+          "unit": "cm",
+          "readable": true
+        },
+        {
+          "ref": "sl-fl240-05",
+          "productRef": "rgs-floodlight-tripod",
+          "attribute": "ingress_rating",
+          "text": "Ingress protection rating: IP65.",
+          "value": "IP65",
+          "unit": null,
+          "readable": true
+        },
+        {
+          "ref": "sl-fl240-06",
+          "productRef": "rgs-floodlight-tripod",
+          "attribute": "box_contents",
+          "text": "Box contents: 1x LED floodlight head, 1x folding aluminium tripod, 1x 300 cm mains lead with UK plug.",
+          "value": [
+            "1x LED floodlight head",
+            "1x folding aluminium tripod",
+            "1x 300 cm mains lead with UK plug"
+          ],
+          "unit": null,
+          "readable": true
+        }
+      ]
+    },
+    {
+      "ref": "rgs-axle-stands-3t",
+      "name": "Cairn 3-Tonne Ratchet Axle Stands (Pair)",
+      "aliases": [
+        "Cairn 3-Tonne Axle Stands",
+        "3T Ratchet Axle Stands",
+        "RGS-AS-300"
+      ],
+      "packVersion": "2026-12-01.v1",
+      "pagePath": "/products/rgs-axle-stands-3t",
+      "sourceHash": "545dd28cfc1ce0ccbb3c3f9562f33efc08a8d5e577fa192ed2461d448eb58d9f",
+      "linesJson": [
+        {
+          "ref": "sl-as3t-01",
+          "productRef": "rgs-axle-stands-3t",
+          "attribute": "part_number",
+          "text": "Part number: RGS-AS-300.",
+          "value": "RGS-AS-300",
+          "unit": null,
+          "readable": true
+        },
+        {
+          "ref": "sl-as3t-02",
+          "productRef": "rgs-axle-stands-3t",
+          "attribute": "load_capacity",
+          "text": "Combined pair load capacity: 3000 kg.",
+          "value": 3000,
+          "unit": "kg",
+          "readable": true
+        },
+        {
+          "ref": "sl-as3t-03",
+          "productRef": "rgs-axle-stands-3t",
+          "attribute": "min_height",
+          "text": "Minimum height: 28 cm.",
+          "value": 28,
+          "unit": "cm",
+          "readable": true
+        },
+        {
+          "ref": "sl-as3t-04",
+          "productRef": "rgs-axle-stands-3t",
+          "attribute": "max_height",
+          "text": "Maximum height: 42 cm.",
+          "value": 42,
+          "unit": "cm",
+          "readable": true
+        },
+        {
+          "ref": "sl-as3t-05",
+          "productRef": "rgs-axle-stands-3t",
+          "attribute": "weight",
+          "text": "Pair weight: 6.4 kg.",
+          "value": 6.4,
+          "unit": "kg",
+          "readable": true
+        },
+        {
+          "ref": "sl-as3t-06",
+          "productRef": "rgs-axle-stands-3t",
+          "attribute": "box_contents",
+          "text": "Box contents: 2x 3-tonne ratchet axle stands, 2x locking safety pins, 1x user booklet.",
+          "value": [
+            "2x 3-tonne ratchet axle stands",
+            "2x locking safety pins",
+            "1x user booklet"
+          ],
+          "unit": null,
+          "readable": true
+        }
+      ]
+    },
+    {
+      "ref": "rgs-garage-creeper-low",
+      "name": "AlderBay Low-Profile Garage Creeper",
+      "aliases": [
+        "AlderBay Garage Creeper",
+        "Low-Profile Creeper",
+        "RGS-GC-130"
+      ],
+      "packVersion": "2026-12-01.v1",
+      "pagePath": "/products/rgs-garage-creeper-low",
+      "sourceHash": "fb0f21e587d668e18e104a1b7063f9063cde2b894737366fddd71c4f41ffe5b5",
+      "linesJson": [
+        {
+          "ref": "sl-gc130-01",
+          "productRef": "rgs-garage-creeper-low",
+          "attribute": "part_number",
+          "text": "Part number: RGS-GC-130.",
+          "value": "RGS-GC-130",
+          "unit": null,
+          "readable": true
+        },
+        {
+          "ref": "sl-gc130-02",
+          "productRef": "rgs-garage-creeper-low",
+          "attribute": "length",
+          "text": "Overall creeper length: 40 inches.",
+          "value": 40,
+          "unit": "in",
+          "readable": true
+        },
+        {
+          "ref": "sl-gc130-03",
+          "productRef": "rgs-garage-creeper-low",
+          "attribute": "load_capacity",
+          "text": "Maximum user load capacity: 130 kg.",
+          "value": 130,
+          "unit": "kg",
+          "readable": true
+        },
+        {
+          "ref": "sl-gc130-04",
+          "productRef": "rgs-garage-creeper-low",
+          "attribute": "castors",
+          "text": "Swivel castor count: 6.",
+          "value": 6,
+          "unit": "count",
+          "readable": true
+        },
+        {
+          "ref": "sl-gc130-05",
+          "productRef": "rgs-garage-creeper-low",
+          "attribute": "box_contents",
+          "text": "Box contents: 1x moulded garage creeper, 6x swivel castors, 1x spanner, 1x assembly sheet.",
+          "value": [
+            "1x moulded garage creeper",
+            "6x swivel castors",
+            "1x spanner",
+            "1x assembly sheet"
+          ],
+          "unit": null,
+          "readable": true
+        },
+        {
+          "ref": "sl-gc130-06",
+          "productRef": "rgs-garage-creeper-low",
+          "attribute": "foam_density",
+          "text": "[unreadable supplier scan line: headrest foam density ???]",
+          "value": null,
+          "unit": null,
+          "readable": false
+        }
+      ]
+    },
+    {
+      "ref": "rgs-oil-drain-pan-15l",
+      "name": "Moorland 15-Litre Enclosed Oil Drain Pan",
+      "aliases": [
+        "Moorland 15L Oil Drain Pan",
+        "15-Litre Oil Drain Pan",
+        "RGS-OD-015"
+      ],
+      "packVersion": "2026-12-01.v1",
+      "pagePath": "/products/rgs-oil-drain-pan-15l",
+      "sourceHash": "6d15a0c6271c36177021e1e01b4a24886bc4d080f48c6c26ea85cf3c5f325b49",
+      "linesJson": [
+        {
+          "ref": "sl-od15-01",
+          "productRef": "rgs-oil-drain-pan-15l",
+          "attribute": "part_number",
+          "text": "Part number: RGS-OD-015.",
+          "value": "RGS-OD-015",
+          "unit": null,
+          "readable": true
+        },
+        {
+          "ref": "sl-od15-02",
+          "productRef": "rgs-oil-drain-pan-15l",
+          "attribute": "capacity",
+          "text": "Drain pan capacity: 15 L.",
+          "value": 15,
+          "unit": "L",
+          "readable": true
+        },
+        {
+          "ref": "sl-od15-03",
+          "productRef": "rgs-oil-drain-pan-15l",
+          "attribute": "diameter",
+          "text": "Pan diameter: 40 cm.",
+          "value": 40,
+          "unit": "cm",
+          "readable": true
+        },
+        {
+          "ref": "sl-od15-04",
+          "productRef": "rgs-oil-drain-pan-15l",
+          "attribute": "material",
+          "text": "Body material: HDPE.",
+          "value": "HDPE",
+          "unit": null,
+          "readable": true
+        },
+        {
+          "ref": "sl-od15-05",
+          "productRef": "rgs-oil-drain-pan-15l",
+          "attribute": "box_contents",
+          "text": "Box contents: 1x 15-litre oil drain pan, 1x threaded drain cap, 1x breather plug.",
+          "value": [
+            "1x 15-litre oil drain pan",
+            "1x threaded drain cap",
+            "1x breather plug"
+          ],
+          "unit": null,
+          "readable": true
+        },
+        {
+          "ref": "sl-od15-06",
+          "productRef": "rgs-oil-drain-pan-15l",
+          "attribute": "chemical_resistance",
+          "text": "[unreadable supplier table cell: solvent compatibility chart omitted]",
+          "value": null,
+          "unit": null,
+          "readable": false
+        }
+      ]
+    },
+    {
+      "ref": "rgs-tyre-inflator-12v",
+      "name": "Ridgeway 12V Portable Tyre Inflator",
+      "aliases": [
+        "Ridgeway 12V Tyre Inflator",
+        "12V Tyre Inflator",
+        "RGS-TI-100"
+      ],
+      "packVersion": "2026-12-01.v1",
+      "pagePath": "/products/rgs-tyre-inflator-12v",
+      "sourceHash": "58bc5b28ee922c26738736b0698d49a819fa3811bae3d8ebdd514d787eea5338",
+      "linesJson": [
+        {
+          "ref": "sl-ti100-01",
+          "productRef": "rgs-tyre-inflator-12v",
+          "attribute": "part_number",
+          "text": "Part number: RGS-TI-100.",
+          "value": "RGS-TI-100",
+          "unit": null,
+          "readable": true
+        },
+        {
+          "ref": "sl-ti100-02",
+          "productRef": "rgs-tyre-inflator-12v",
+          "attribute": "max_pressure",
+          "text": "Maximum inflation pressure: 100 PSI.",
+          "value": 100,
+          "unit": "PSI",
+          "readable": true
+        },
+        {
+          "ref": "sl-ti100-03",
+          "productRef": "rgs-tyre-inflator-12v",
+          "attribute": "hose_length",
+          "text": "Braided air hose length: 20 inches.",
+          "value": 20,
+          "unit": "in",
+          "readable": true
+        },
+        {
+          "ref": "sl-ti100-04",
+          "productRef": "rgs-tyre-inflator-12v",
+          "attribute": "cable_length",
+          "text": "12V power lead length: 300 cm.",
+          "value": 300,
+          "unit": "cm",
+          "readable": true
+        },
+        {
+          "ref": "sl-ti100-05",
+          "productRef": "rgs-tyre-inflator-12v",
+          "attribute": "voltage",
+          "text": "Supply voltage: 12 V DC.",
+          "value": 12,
+          "unit": "V",
+          "readable": true
+        },
+        {
+          "ref": "sl-ti100-06",
+          "productRef": "rgs-tyre-inflator-12v",
+          "attribute": "box_contents",
+          "text": "Box contents: 1x 12V tyre inflator, 3x nozzle adaptors, 1x spare 15A fuse, 1x zip carry pouch.",
+          "value": [
+            "1x 12V tyre inflator",
+            "3x nozzle adaptors",
+            "1x spare 15A fuse",
+            "1x zip carry pouch"
+          ],
+          "unit": null,
+          "readable": true
+        }
+      ]
+    }
+  ]
+}

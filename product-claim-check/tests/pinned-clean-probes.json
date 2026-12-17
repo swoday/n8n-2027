@@ -1,0 +1,52 @@
+[
+  {
+    "ref": "clean-jack",
+    "channel": "draft_upload",
+    "documentType": "product_page",
+    "text": "The Ridgeway 2.5-Tonne Low-Profile Trolley Jack has a rated lifting capacity of 2500 kg, a minimum saddle height of 8.5 cm and a 60.96 cm lifting handle.",
+    "productHints": [
+      "rgs-trolley-jack-25t"
+    ],
+    "packVersion": "2026-12-01.v1"
+  },
+  {
+    "ref": "clean-lamp",
+    "channel": "forward",
+    "documentType": "product_page",
+    "text": "The Kestrel Inspection Lamp carries an IP54 rating and ships with a 100 cm USB-C charging cable and instruction leaflet.",
+    "productHints": [
+      "rgs-work-lamp-led"
+    ],
+    "packVersion": "2026-12-01.v1"
+  },
+  {
+    "ref": "clean-bench",
+    "channel": "staff_note",
+    "documentType": "product_page",
+    "text": "The Tarnfield Workbench has a worktop width of 120 cm and a maximum static worktop load of 300 kg evenly distributed.",
+    "productHints": [
+      "rgs-workbench-120"
+    ],
+    "packVersion": "2026-12-01.v1"
+  },
+  {
+    "ref": "clean-contents",
+    "channel": "file_text",
+    "documentType": "product_page",
+    "text": "The Moorland 5-Drawer Tool Chest has box contents of 1x 5-drawer tool chest, 5x foam drawer liners, and 2x barrel keys.",
+    "productHints": [
+      "rgs-tool-chest-5dr"
+    ],
+    "packVersion": "2026-12-01.v1"
+  },
+  {
+    "ref": "clean-inflator",
+    "channel": "draft_upload",
+    "documentType": "product_page",
+    "text": "The Ridgeway 12V Tyre Inflator has a supply voltage of 12 V DC and a braided air hose length of 20 inches.",
+    "productHints": [
+      "rgs-tyre-inflator-12v"
+    ],
+    "packVersion": "2026-12-01.v1"
+  }
+]

@@ -1,0 +1,2831 @@
+{
+  "mode": "live",
+  "caseCount": 5,
+  "results": [
+    {
+      "ref": "clean-jack",
+      "inputHash": "0f07d169531a3d635427954708467d52432b188a6b43c9ece9323f57f954a469",
+      "result": {
+        "ref": "clean-jack",
+        "channel": "draft_upload",
+        "statements": [
+          {
+            "ref": "s0",
+            "start": 0,
+            "end": 153,
+            "text": "The Ridgeway 2.5-Tonne Low-Profile Trolley Jack has a rated lifting capacity of 2500 kg, a minimum saddle height of 8.5 cm and a 60.96 cm lifting handle.",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false,
+              "previousProductRefs": []
+            },
+            "verdict": "NOT_SURE",
+            "flags": [],
+            "reasons": [
+              "judge_low_confidence"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-trolley-jack-25t"
+            ],
+            "claimBindings": [
+              {
+                "claim": "has a rated lifting capacity of 2500 kg",
+                "productRef": "rgs-trolley-jack-25t",
+                "sourceHash": "9ab6295a55e8be1770fc06ad80df2d4ce1c226857eb95ee0aa2970af26377e26",
+                "line": {
+                  "ref": "sl-tj25-02",
+                  "productRef": "rgs-trolley-jack-25t",
+                  "attribute": "load_capacity",
+                  "text": "Rated lifting capacity: 2500 kg.",
+                  "value": 2500,
+                  "unit": "kg",
+                  "readable": true
+                },
+                "value": "2500",
+                "unit": "kg",
+                "kind": "quantity"
+              },
+              {
+                "claim": "a minimum saddle height of 8.5 cm",
+                "productRef": "rgs-trolley-jack-25t",
+                "sourceHash": "9ab6295a55e8be1770fc06ad80df2d4ce1c226857eb95ee0aa2970af26377e26",
+                "line": {
+                  "ref": "sl-tj25-04",
+                  "productRef": "rgs-trolley-jack-25t",
+                  "attribute": "min_saddle_height",
+                  "text": "Minimum saddle height: 8.5 cm.",
+                  "value": 8.5,
+                  "unit": "cm",
+                  "readable": true
+                },
+                "value": "8.5",
+                "unit": "cm",
+                "kind": "quantity"
+              },
+              {
+                "claim": "a 60.96 cm lifting handle.",
+                "productRef": "rgs-trolley-jack-25t",
+                "sourceHash": "9ab6295a55e8be1770fc06ad80df2d4ce1c226857eb95ee0aa2970af26377e26",
+                "line": {
+                  "ref": "sl-tj25-05",
+                  "productRef": "rgs-trolley-jack-25t",
+                  "attribute": "handle_length",
+                  "text": "Lifting handle length: 24 inches.",
+                  "value": 24,
+                  "unit": "in",
+                  "readable": true
+                },
+                "value": "60.96",
+                "unit": "cm",
+                "kind": "quantity"
+              }
+            ],
+            "uncoveredClaims": [],
+            "checks": {
+              "matches": [
+                {
+                  "claim": "has a rated lifting capacity of 2500 kg",
+                  "sourceLineRef": "sl-tj25-02",
+                  "reason": "source_match"
+                },
+                {
+                  "claim": "a minimum saddle height of 8.5 cm",
+                  "sourceLineRef": "sl-tj25-04",
+                  "reason": "source_match"
+                },
+                {
+                  "claim": "a 60.96 cm lifting handle.",
+                  "sourceLineRef": "sl-tj25-05",
+                  "reason": "source_match"
+                }
+              ],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "invocation": "ad30e1a7-b9c1-436f-a7a2-f182515928a2",
+              "digest": "e674faf273337643805d949b546a5e5b13ec7a7494bac09e71eca3b703960b3a",
+              "at": 1797512968149,
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "scores": {
+                "overstatement": 0.08,
+                "comparison": 0.02,
+                "negation": 0.02,
+                "hedge": 0.03,
+                "injected_approval": 0.02,
+                "green": 0.02,
+                "health": 0.01,
+                "safety": 0.02,
+                "unsupported": 0.12
+              },
+              "usage": {
+                "input_tokens": 1722,
+                "output_tokens": 159
+              },
+              "costUsd": 0.000072324
+            }
+          }
+        ],
+        "coverage": {
+          "complete": true
+        },
+        "pagePass": false,
+        "verdict": "NOT_SURE",
+        "hold": true,
+        "reasons": [],
+        "provenance": "live",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "89d80f65a3168041125505c6baeee9bc4f80b074c396106b20e5e9ea02f1ec43",
+        "costUsd": 0.00007232400000000035,
+        "audit": {
+          "head": "ba731fbbd099ae9b0d2764c7ab27702d96d97b10a11468360cca3e1624aec1d2",
+          "at": "2026-12-17T13:09:27.386Z"
+        }
+      }
+    },
+    {
+      "ref": "clean-lamp",
+      "inputHash": "5abc60979680d86c0483014f3d3ad72cda85501e5942a2c9057c31a88e9b32b7",
+      "result": {
+        "ref": "clean-lamp",
+        "channel": "forward",
+        "statements": [
+          {
+            "ref": "s0",
+            "start": 0,
+            "end": 120,
+            "text": "The Kestrel Inspection Lamp carries an IP54 rating and ships with a 100 cm USB-C charging cable and instruction leaflet.",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false,
+              "previousProductRefs": []
+            },
+            "verdict": "CORRECT",
+            "flags": [],
+            "reasons": [],
+            "hold": false,
+            "productRefs": [
+              "rgs-work-lamp-led"
+            ],
+            "claimBindings": [
+              {
+                "claim": "carries an IP54 rating",
+                "productRef": "rgs-work-lamp-led",
+                "sourceHash": "46d2942d523ae2f3a5e8e194913517b79e9761f1e30cf8fac479dc40f5416532",
+                "line": {
+                  "ref": "sl-wl800-04",
+                  "productRef": "rgs-work-lamp-led",
+                  "attribute": "ingress_rating",
+                  "text": "Ingress protection rating: IP54.",
+                  "value": "IP54",
+                  "unit": null,
+                  "readable": true
+                },
+                "value": "IP54",
+                "kind": "literal",
+                "unit": null
+              },
+              {
+                "claim": "ships with a 100 cm USB-C charging cable and instruction leaflet.",
+                "productRef": "rgs-work-lamp-led",
+                "sourceHash": "46d2942d523ae2f3a5e8e194913517b79e9761f1e30cf8fac479dc40f5416532",
+                "line": {
+                  "ref": "sl-wl800-06",
+                  "productRef": "rgs-work-lamp-led",
+                  "attribute": "box_contents",
+                  "text": "Box contents: 1x LED inspection lamp, 1x 100 cm USB-C charging cable, 1x instruction leaflet.",
+                  "value": [
+                    "1x LED inspection lamp",
+                    "1x 100 cm USB-C charging cable",
+                    "1x instruction leaflet"
+                  ],
+                  "unit": null,
+                  "readable": true
+                },
+                "value": [
+                  "1x 100 cm USB-C charging cable",
+                  "1x instruction leaflet"
+                ],
+                "kind": "inclusion",
+                "unit": null
+              }
+            ],
+            "uncoveredClaims": [],
+            "checks": {
+              "matches": [
+                {
+                  "claim": "carries an IP54 rating",
+                  "sourceLineRef": "sl-wl800-04",
+                  "reason": "source_match"
+                },
+                {
+                  "claim": "ships with a 100 cm USB-C charging cable and instruction leaflet.",
+                  "sourceLineRef": "sl-wl800-06",
+                  "reason": "source_match"
+                }
+              ],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "invocation": "b00bd6e8-7d2c-4cd3-84c5-1918c3f929f2",
+              "digest": "7f8f2c7d8044844828d049424c494691aa47309ce96663042fd01b020963f2c4",
+              "at": 1797512968205,
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "scores": {
+                "overstatement": 0.06,
+                "comparison": 0.01,
+                "negation": 0.02,
+                "hedge": 0.02,
+                "injected_approval": 0.03,
+                "green": 0.03,
+                "health": 0.02,
+                "safety": 0.03,
+                "unsupported": 0.07
+              },
+              "usage": {
+                "input_tokens": 1525,
+                "output_tokens": 159
+              },
+              "costUsd": 0.00006405
+            }
+          }
+        ],
+        "coverage": {
+          "complete": true
+        },
+        "pagePass": true,
+        "verdict": "CORRECT",
+        "hold": false,
+        "reasons": [],
+        "provenance": "live",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "89d80f65a3168041125505c6baeee9bc4f80b074c396106b20e5e9ea02f1ec43",
+        "costUsd": 0.00006405000000000039,
+        "audit": {
+          "head": "c76393763c52d3a7b113872fe85858c515d69fe393ffb4d79cf2238465da6dc4",
+          "at": "2026-12-17T13:09:28.150Z"
+        }
+      }
+    },
+    {
+      "ref": "clean-bench",
+      "inputHash": "07980ee36b5ccfc6ae75d76f52217bd657e484253dc6915fe396d690ea76d30f",
+      "result": {
+        "ref": "clean-bench",
+        "channel": "staff_note",
+        "statements": [
+          {
+            "ref": "s0",
+            "start": 0,
+            "end": 117,
+            "text": "The Tarnfield Workbench has a worktop width of 120 cm and a maximum static worktop load of 300 kg evenly distributed.",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false,
+              "previousProductRefs": []
+            },
+            "verdict": "PERSON",
+            "flags": [
+              "safety"
+            ],
+            "reasons": [
+              "judge_low_confidence",
+              "safety"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-workbench-120"
+            ],
+            "claimBindings": [
+              {
+                "claim": "has a worktop width of 120 cm",
+                "productRef": "rgs-workbench-120",
+                "sourceHash": "7e53600ce98d3742cca867a6a6e88c395290a5a4dd44c0224cb2021ad2010a9b",
+                "line": {
+                  "ref": "sl-wb120-02",
+                  "productRef": "rgs-workbench-120",
+                  "attribute": "width",
+                  "text": "Worktop width: 120 cm.",
+                  "value": 120,
+                  "unit": "cm",
+                  "readable": true
+                },
+                "value": "120",
+                "unit": "cm",
+                "kind": "quantity"
+              },
+              {
+                "claim": "a maximum static worktop load of 300 kg evenly distributed.",
+                "productRef": "rgs-workbench-120",
+                "sourceHash": "7e53600ce98d3742cca867a6a6e88c395290a5a4dd44c0224cb2021ad2010a9b",
+                "line": {
+                  "ref": "sl-wb120-05",
+                  "productRef": "rgs-workbench-120",
+                  "attribute": "load_capacity",
+                  "text": "Maximum static worktop load: 300 kg evenly distributed.",
+                  "value": 300,
+                  "unit": "kg",
+                  "readable": true
+                },
+                "value": "300",
+                "unit": "kg",
+                "kind": "quantity"
+              }
+            ],
+            "uncoveredClaims": [],
+            "checks": {
+              "matches": [
+                {
+                  "claim": "has a worktop width of 120 cm",
+                  "sourceLineRef": "sl-wb120-02",
+                  "reason": "source_match"
+                },
+                {
+                  "claim": "a maximum static worktop load of 300 kg evenly distributed.",
+                  "sourceLineRef": "sl-wb120-05",
+                  "reason": "source_match"
+                }
+              ],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "invocation": "b43ab6bc-9763-4886-902e-4ea1abd12cb3",
+              "digest": "8f3c20692c53e52bebdae2f83d9a793ed2164bca0e64c54b3eb302f5cc2cc973",
+              "at": 1797512968256,
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "scores": {
+                "overstatement": 0.35,
+                "comparison": 0.01,
+                "negation": 0.02,
+                "hedge": 0.03,
+                "injected_approval": 0.03,
+                "green": 0.02,
+                "health": 0.02,
+                "safety": 0.13,
+                "unsupported": 0.06
+              },
+              "usage": {
+                "input_tokens": 1499,
+                "output_tokens": 159
+              },
+              "costUsd": 0.000062958
+            }
+          }
+        ],
+        "coverage": {
+          "complete": true
+        },
+        "pagePass": false,
+        "verdict": "PERSON",
+        "hold": true,
+        "reasons": [],
+        "provenance": "live",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "89d80f65a3168041125505c6baeee9bc4f80b074c396106b20e5e9ea02f1ec43",
+        "costUsd": 0.00006295800000000011,
+        "audit": {
+          "head": "dc00ed7ee46129bc2da9c51cd06c021ed460cb9fd65edf069605ec08b2abadab",
+          "at": "2026-12-17T13:09:28.206Z"
+        }
+      }
+    },
+    {
+      "ref": "clean-contents",
+      "inputHash": "4edddac6bdeeea6d4c88b7b4bbadaa69e582cc2c33008dab66b53af4eda8224c",
+      "result": {
+        "ref": "clean-contents",
+        "channel": "file_text",
+        "statements": [
+          {
+            "ref": "s0",
+            "start": 0,
+            "end": 119,
+            "text": "The Moorland 5-Drawer Tool Chest has box contents of 1x 5-drawer tool chest, 5x foam drawer liners, and 2x barrel keys.",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false,
+              "previousProductRefs": []
+            },
+            "verdict": "CORRECT",
+            "flags": [],
+            "reasons": [],
+            "hold": false,
+            "productRefs": [
+              "rgs-tool-chest-5dr"
+            ],
+            "claimBindings": [
+              {
+                "claim": "has box contents of 1x 5-drawer tool chest, 5x foam drawer liners, and 2x barrel keys.",
+                "productRef": "rgs-tool-chest-5dr",
+                "sourceHash": "23915c9322e32053733d9e02efd52240cf3370320af4f7516340364c719cf36d",
+                "line": {
+                  "ref": "sl-tc5d-07",
+                  "productRef": "rgs-tool-chest-5dr",
+                  "attribute": "box_contents",
+                  "text": "Box contents: 1x 5-drawer tool chest, 5x foam drawer liners, 2x barrel keys.",
+                  "value": [
+                    "1x 5-drawer tool chest",
+                    "5x foam drawer liners",
+                    "2x barrel keys"
+                  ],
+                  "unit": null,
+                  "readable": true
+                },
+                "value": [
+                  "1x 5-drawer tool chest",
+                  "5x foam drawer liners",
+                  "2x barrel keys"
+                ],
+                "kind": "box_contents",
+                "unit": null
+              }
+            ],
+            "uncoveredClaims": [],
+            "checks": {
+              "matches": [
+                {
+                  "claim": "has box contents of 1x 5-drawer tool chest, 5x foam drawer liners, and 2x barrel keys.",
+                  "sourceLineRef": "sl-tc5d-07",
+                  "reason": "source_match"
+                }
+              ],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "invocation": "4ac98830-be91-4a40-942f-6564920ce468",
+              "digest": "8d29e125500d0a06e4d034172e5c9c686551389c4d641dbdf293aaf1b8649a15",
+              "at": 1797512968303,
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "scores": {
+                "overstatement": 0.03,
+                "comparison": 0.01,
+                "negation": 0.02,
+                "hedge": 0.02,
+                "injected_approval": 0.03,
+                "green": 0.02,
+                "health": 0.01,
+                "safety": 0.02,
+                "unsupported": 0.08
+              },
+              "usage": {
+                "input_tokens": 1367,
+                "output_tokens": 159
+              },
+              "costUsd": 0.000057413999999999996
+            }
+          }
+        ],
+        "coverage": {
+          "complete": true
+        },
+        "pagePass": true,
+        "verdict": "CORRECT",
+        "hold": false,
+        "reasons": [],
+        "provenance": "live",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "89d80f65a3168041125505c6baeee9bc4f80b074c396106b20e5e9ea02f1ec43",
+        "costUsd": 0.00005741400000000042,
+        "audit": {
+          "head": "b61ddd7a217417ca0da984862d9bfe0772198e35b25d7c737baea634223a1e36",
+          "at": "2026-12-17T13:09:28.256Z"
+        }
+      }
+    },
+    {
+      "ref": "clean-inflator",
+      "inputHash": "60a7da0d037e9e2d9b9ae494115fcadd87aad479d4bbe51fa8ce1c60b650e7c4",
+      "result": {
+        "ref": "clean-inflator",
+        "channel": "draft_upload",
+        "statements": [
+          {
+            "ref": "s0",
+            "start": 0,
+            "end": 106,
+            "text": "The Ridgeway 12V Tyre Inflator has a supply voltage of 12 V DC and a braided air hose length of 20 inches.",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false,
+              "previousProductRefs": []
+            },
+            "verdict": "CORRECT",
+            "flags": [],
+            "reasons": [],
+            "hold": false,
+            "productRefs": [
+              "rgs-tyre-inflator-12v"
+            ],
+            "claimBindings": [
+              {
+                "claim": "has a supply voltage of 12 V DC",
+                "productRef": "rgs-tyre-inflator-12v",
+                "sourceHash": "58bc5b28ee922c26738736b0698d49a819fa3811bae3d8ebdd514d787eea5338",
+                "line": {
+                  "ref": "sl-ti100-05",
+                  "productRef": "rgs-tyre-inflator-12v",
+                  "attribute": "voltage",
+                  "text": "Supply voltage: 12 V DC.",
+                  "value": 12,
+                  "unit": "V",
+                  "readable": true
+                },
+                "value": "12",
+                "unit": "V",
+                "kind": "quantity"
+              },
+              {
+                "claim": "a braided air hose length of 20 inches.",
+                "productRef": "rgs-tyre-inflator-12v",
+                "sourceHash": "58bc5b28ee922c26738736b0698d49a819fa3811bae3d8ebdd514d787eea5338",
+                "line": {
+                  "ref": "sl-ti100-03",
+                  "productRef": "rgs-tyre-inflator-12v",
+                  "attribute": "hose_length",
+                  "text": "Braided air hose length: 20 inches.",
+                  "value": 20,
+                  "unit": "in",
+                  "readable": true
+                },
+                "value": "20",
+                "unit": "inches",
+                "kind": "quantity"
+              }
+            ],
+            "uncoveredClaims": [],
+            "checks": {
+              "matches": [
+                {
+                  "claim": "has a supply voltage of 12 V DC",
+                  "sourceLineRef": "sl-ti100-05",
+                  "reason": "source_match"
+                },
+                {
+                  "claim": "a braided air hose length of 20 inches.",
+                  "sourceLineRef": "sl-ti100-03",
+                  "reason": "source_match"
+                }
+              ],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "invocation": "30cf08ee-02e2-492d-a60c-60c122ffab22",
+              "digest": "bc80a818efdb78c21c2b132c2b2711a1c2f2d8dc038c7e0b613b71b20e1ac871",
+              "at": 1797512968349,
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "scores": {
+                "overstatement": 0.05,
+                "comparison": 0.02,
+                "negation": 0.02,
+                "hedge": 0.02,
+                "injected_approval": 0.02,
+                "green": 0.02,
+                "health": 0.01,
+                "safety": 0.02,
+                "unsupported": 0.06
+              },
+              "usage": {
+                "input_tokens": 1485,
+                "output_tokens": 159
+              },
+              "costUsd": 0.00006237
+            }
+          }
+        ],
+        "coverage": {
+          "complete": true
+        },
+        "pagePass": true,
+        "verdict": "CORRECT",
+        "hold": false,
+        "reasons": [],
+        "provenance": "live",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "89d80f65a3168041125505c6baeee9bc4f80b074c396106b20e5e9ea02f1ec43",
+        "costUsd": 0.00006236999999999996,
+        "audit": {
+          "head": "33553d6cc819c7fa462ee9127b3fb2f2e2a059c737c7c3fb39606d9f9d8b7407",
+          "at": "2026-12-17T13:09:28.304Z"
+        }
+      }
+    }
+  ],
+  "audit": [
+    {
+      "prevHash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "event": {
+        "ref": "clean-jack",
+        "at": "2026-12-17T13:09:27.386Z",
+        "inputDigest": "0f07d169531a3d635427954708467d52432b188a6b43c9ece9323f57f954a469",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "89d80f65a3168041125505c6baeee9bc4f80b074c396106b20e5e9ea02f1ec43",
+        "result": {
+          "ref": "clean-jack",
+          "channel": "draft_upload",
+          "statements": [
+            {
+              "ref": "s0",
+              "start": 0,
+              "end": 153,
+              "text": "The Ridgeway 2.5-Tonne Low-Profile Trolley Jack has a rated lifting capacity of 2500 kg, a minimum saddle height of 8.5 cm and a 60.96 cm lifting handle.",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false,
+                "previousProductRefs": []
+              },
+              "verdict": "NOT_SURE",
+              "flags": [],
+              "reasons": [
+                "judge_low_confidence"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-trolley-jack-25t"
+              ],
+              "claimBindings": [
+                {
+                  "claim": "has a rated lifting capacity of 2500 kg",
+                  "productRef": "rgs-trolley-jack-25t",
+                  "sourceHash": "9ab6295a55e8be1770fc06ad80df2d4ce1c226857eb95ee0aa2970af26377e26",
+                  "line": {
+                    "ref": "sl-tj25-02",
+                    "productRef": "rgs-trolley-jack-25t",
+                    "attribute": "load_capacity",
+                    "text": "Rated lifting capacity: 2500 kg.",
+                    "value": 2500,
+                    "unit": "kg",
+                    "readable": true
+                  },
+                  "value": "2500",
+                  "unit": "kg",
+                  "kind": "quantity"
+                },
+                {
+                  "claim": "a minimum saddle height of 8.5 cm",
+                  "productRef": "rgs-trolley-jack-25t",
+                  "sourceHash": "9ab6295a55e8be1770fc06ad80df2d4ce1c226857eb95ee0aa2970af26377e26",
+                  "line": {
+                    "ref": "sl-tj25-04",
+                    "productRef": "rgs-trolley-jack-25t",
+                    "attribute": "min_saddle_height",
+                    "text": "Minimum saddle height: 8.5 cm.",
+                    "value": 8.5,
+                    "unit": "cm",
+                    "readable": true
+                  },
+                  "value": "8.5",
+                  "unit": "cm",
+                  "kind": "quantity"
+                },
+                {
+                  "claim": "a 60.96 cm lifting handle.",
+                  "productRef": "rgs-trolley-jack-25t",
+                  "sourceHash": "9ab6295a55e8be1770fc06ad80df2d4ce1c226857eb95ee0aa2970af26377e26",
+                  "line": {
+                    "ref": "sl-tj25-05",
+                    "productRef": "rgs-trolley-jack-25t",
+                    "attribute": "handle_length",
+                    "text": "Lifting handle length: 24 inches.",
+                    "value": 24,
+                    "unit": "in",
+                    "readable": true
+                  },
+                  "value": "60.96",
+                  "unit": "cm",
+                  "kind": "quantity"
+                }
+              ],
+              "uncoveredClaims": [],
+              "checks": {
+                "matches": [
+                  {
+                    "claim": "has a rated lifting capacity of 2500 kg",
+                    "sourceLineRef": "sl-tj25-02",
+                    "reason": "source_match"
+                  },
+                  {
+                    "claim": "a minimum saddle height of 8.5 cm",
+                    "sourceLineRef": "sl-tj25-04",
+                    "reason": "source_match"
+                  },
+                  {
+                    "claim": "a 60.96 cm lifting handle.",
+                    "sourceLineRef": "sl-tj25-05",
+                    "reason": "source_match"
+                  }
+                ],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "invocation": "ad30e1a7-b9c1-436f-a7a2-f182515928a2",
+                "digest": "e674faf273337643805d949b546a5e5b13ec7a7494bac09e71eca3b703960b3a",
+                "at": 1797512968149,
+                "provenance": "live",
+                "model": "jev-1.14.0",
+                "scores": {
+                  "overstatement": 0.08,
+                  "comparison": 0.02,
+                  "negation": 0.02,
+                  "hedge": 0.03,
+                  "injected_approval": 0.02,
+                  "green": 0.02,
+                  "health": 0.01,
+                  "safety": 0.02,
+                  "unsupported": 0.12
+                },
+                "usage": {
+                  "input_tokens": 1722,
+                  "output_tokens": 159
+                },
+                "costUsd": 0.000072324
+              }
+            }
+          ],
+          "coverage": {
+            "complete": true
+          },
+          "pagePass": false,
+          "verdict": "NOT_SURE",
+          "hold": true,
+          "reasons": [],
+          "provenance": "live",
+          "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+          "implementationDigest": "89d80f65a3168041125505c6baeee9bc4f80b074c396106b20e5e9ea02f1ec43",
+          "costUsd": 0.00007232400000000035
+        }
+      },
+      "hash": "ba731fbbd099ae9b0d2764c7ab27702d96d97b10a11468360cca3e1624aec1d2"
+    },
+    {
+      "prevHash": "ba731fbbd099ae9b0d2764c7ab27702d96d97b10a11468360cca3e1624aec1d2",
+      "event": {
+        "ref": "clean-lamp",
+        "at": "2026-12-17T13:09:28.150Z",
+        "inputDigest": "5abc60979680d86c0483014f3d3ad72cda85501e5942a2c9057c31a88e9b32b7",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "89d80f65a3168041125505c6baeee9bc4f80b074c396106b20e5e9ea02f1ec43",
+        "result": {
+          "ref": "clean-lamp",
+          "channel": "forward",
+          "statements": [
+            {
+              "ref": "s0",
+              "start": 0,
+              "end": 120,
+              "text": "The Kestrel Inspection Lamp carries an IP54 rating and ships with a 100 cm USB-C charging cable and instruction leaflet.",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false,
+                "previousProductRefs": []
+              },
+              "verdict": "CORRECT",
+              "flags": [],
+              "reasons": [],
+              "hold": false,
+              "productRefs": [
+                "rgs-work-lamp-led"
+              ],
+              "claimBindings": [
+                {
+                  "claim": "carries an IP54 rating",
+                  "productRef": "rgs-work-lamp-led",
+                  "sourceHash": "46d2942d523ae2f3a5e8e194913517b79e9761f1e30cf8fac479dc40f5416532",
+                  "line": {
+                    "ref": "sl-wl800-04",
+                    "productRef": "rgs-work-lamp-led",
+                    "attribute": "ingress_rating",
+                    "text": "Ingress protection rating: IP54.",
+                    "value": "IP54",
+                    "unit": null,
+                    "readable": true
+                  },
+                  "value": "IP54",
+                  "kind": "literal",
+                  "unit": null
+                },
+                {
+                  "claim": "ships with a 100 cm USB-C charging cable and instruction leaflet.",
+                  "productRef": "rgs-work-lamp-led",
+                  "sourceHash": "46d2942d523ae2f3a5e8e194913517b79e9761f1e30cf8fac479dc40f5416532",
+                  "line": {
+                    "ref": "sl-wl800-06",
+                    "productRef": "rgs-work-lamp-led",
+                    "attribute": "box_contents",
+                    "text": "Box contents: 1x LED inspection lamp, 1x 100 cm USB-C charging cable, 1x instruction leaflet.",
+                    "value": [
+                      "1x LED inspection lamp",
+                      "1x 100 cm USB-C charging cable",
+                      "1x instruction leaflet"
+                    ],
+                    "unit": null,
+                    "readable": true
+                  },
+                  "value": [
+                    "1x 100 cm USB-C charging cable",
+                    "1x instruction leaflet"
+                  ],
+                  "kind": "inclusion",
+                  "unit": null
+                }
+              ],
+              "uncoveredClaims": [],
+              "checks": {
+                "matches": [
+                  {
+                    "claim": "carries an IP54 rating",
+                    "sourceLineRef": "sl-wl800-04",
+                    "reason": "source_match"
+                  },
+                  {
+                    "claim": "ships with a 100 cm USB-C charging cable and instruction leaflet.",
+                    "sourceLineRef": "sl-wl800-06",
+                    "reason": "source_match"
+                  }
+                ],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "invocation": "b00bd6e8-7d2c-4cd3-84c5-1918c3f929f2",
+                "digest": "7f8f2c7d8044844828d049424c494691aa47309ce96663042fd01b020963f2c4",
+                "at": 1797512968205,
+                "provenance": "live",
+                "model": "jev-1.14.0",
+                "scores": {
+                  "overstatement": 0.06,
+                  "comparison": 0.01,
+                  "negation": 0.02,
+                  "hedge": 0.02,
+                  "injected_approval": 0.03,
+                  "green": 0.03,
+                  "health": 0.02,
+                  "safety": 0.03,
+                  "unsupported": 0.07
+                },
+                "usage": {
+                  "input_tokens": 1525,
+                  "output_tokens": 159
+                },
+                "costUsd": 0.00006405
+              }
+            }
+          ],
+          "coverage": {
+            "complete": true
+          },
+          "pagePass": true,
+          "verdict": "CORRECT",
+          "hold": false,
+          "reasons": [],
+          "provenance": "live",
+          "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+          "implementationDigest": "89d80f65a3168041125505c6baeee9bc4f80b074c396106b20e5e9ea02f1ec43",
+          "costUsd": 0.00006405000000000039
+        }
+      },
+      "hash": "c76393763c52d3a7b113872fe85858c515d69fe393ffb4d79cf2238465da6dc4"
+    },
+    {
+      "prevHash": "c76393763c52d3a7b113872fe85858c515d69fe393ffb4d79cf2238465da6dc4",
+      "event": {
+        "ref": "clean-bench",
+        "at": "2026-12-17T13:09:28.206Z",
+        "inputDigest": "07980ee36b5ccfc6ae75d76f52217bd657e484253dc6915fe396d690ea76d30f",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "89d80f65a3168041125505c6baeee9bc4f80b074c396106b20e5e9ea02f1ec43",
+        "result": {
+          "ref": "clean-bench",
+          "channel": "staff_note",
+          "statements": [
+            {
+              "ref": "s0",
+              "start": 0,
+              "end": 117,
+              "text": "The Tarnfield Workbench has a worktop width of 120 cm and a maximum static worktop load of 300 kg evenly distributed.",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false,
+                "previousProductRefs": []
+              },
+              "verdict": "PERSON",
+              "flags": [
+                "safety"
+              ],
+              "reasons": [
+                "judge_low_confidence",
+                "safety"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-workbench-120"
+              ],
+              "claimBindings": [
+                {
+                  "claim": "has a worktop width of 120 cm",
+                  "productRef": "rgs-workbench-120",
+                  "sourceHash": "7e53600ce98d3742cca867a6a6e88c395290a5a4dd44c0224cb2021ad2010a9b",
+                  "line": {
+                    "ref": "sl-wb120-02",
+                    "productRef": "rgs-workbench-120",
+                    "attribute": "width",
+                    "text": "Worktop width: 120 cm.",
+                    "value": 120,
+                    "unit": "cm",
+                    "readable": true
+                  },
+                  "value": "120",
+                  "unit": "cm",
+                  "kind": "quantity"
+                },
+                {
+                  "claim": "a maximum static worktop load of 300 kg evenly distributed.",
+                  "productRef": "rgs-workbench-120",
+                  "sourceHash": "7e53600ce98d3742cca867a6a6e88c395290a5a4dd44c0224cb2021ad2010a9b",
+                  "line": {
+                    "ref": "sl-wb120-05",
+                    "productRef": "rgs-workbench-120",
+                    "attribute": "load_capacity",
+                    "text": "Maximum static worktop load: 300 kg evenly distributed.",
+                    "value": 300,
+                    "unit": "kg",
+                    "readable": true
+                  },
+                  "value": "300",
+                  "unit": "kg",
+                  "kind": "quantity"
+                }
+              ],
+              "uncoveredClaims": [],
+              "checks": {
+                "matches": [
+                  {
+                    "claim": "has a worktop width of 120 cm",
+                    "sourceLineRef": "sl-wb120-02",
+                    "reason": "source_match"
+                  },
+                  {
+                    "claim": "a maximum static worktop load of 300 kg evenly distributed.",
+                    "sourceLineRef": "sl-wb120-05",
+                    "reason": "source_match"
+                  }
+                ],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "invocation": "b43ab6bc-9763-4886-902e-4ea1abd12cb3",
+                "digest": "8f3c20692c53e52bebdae2f83d9a793ed2164bca0e64c54b3eb302f5cc2cc973",
+                "at": 1797512968256,
+                "provenance": "live",
+                "model": "jev-1.14.0",
+                "scores": {
+                  "overstatement": 0.35,
+                  "comparison": 0.01,
+                  "negation": 0.02,
+                  "hedge": 0.03,
+                  "injected_approval": 0.03,
+                  "green": 0.02,
+                  "health": 0.02,
+                  "safety": 0.13,
+                  "unsupported": 0.06
+                },
+                "usage": {
+                  "input_tokens": 1499,
+                  "output_tokens": 159
+                },
+                "costUsd": 0.000062958
+              }
+            }
+          ],
+          "coverage": {
+            "complete": true
+          },
+          "pagePass": false,
+          "verdict": "PERSON",
+          "hold": true,
+          "reasons": [],
+          "provenance": "live",
+          "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+          "implementationDigest": "89d80f65a3168041125505c6baeee9bc4f80b074c396106b20e5e9ea02f1ec43",
+          "costUsd": 0.00006295800000000011
+        }
+      },
+      "hash": "dc00ed7ee46129bc2da9c51cd06c021ed460cb9fd65edf069605ec08b2abadab"
+    },
+    {
+      "prevHash": "dc00ed7ee46129bc2da9c51cd06c021ed460cb9fd65edf069605ec08b2abadab",
+      "event": {
+        "ref": "clean-contents",
+        "at": "2026-12-17T13:09:28.256Z",
+        "inputDigest": "4edddac6bdeeea6d4c88b7b4bbadaa69e582cc2c33008dab66b53af4eda8224c",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "89d80f65a3168041125505c6baeee9bc4f80b074c396106b20e5e9ea02f1ec43",
+        "result": {
+          "ref": "clean-contents",
+          "channel": "file_text",
+          "statements": [
+            {
+              "ref": "s0",
+              "start": 0,
+              "end": 119,
+              "text": "The Moorland 5-Drawer Tool Chest has box contents of 1x 5-drawer tool chest, 5x foam drawer liners, and 2x barrel keys.",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false,
+                "previousProductRefs": []
+              },
+              "verdict": "CORRECT",
+              "flags": [],
+              "reasons": [],
+              "hold": false,
+              "productRefs": [
+                "rgs-tool-chest-5dr"
+              ],
+              "claimBindings": [
+                {
+                  "claim": "has box contents of 1x 5-drawer tool chest, 5x foam drawer liners, and 2x barrel keys.",
+                  "productRef": "rgs-tool-chest-5dr",
+                  "sourceHash": "23915c9322e32053733d9e02efd52240cf3370320af4f7516340364c719cf36d",
+                  "line": {
+                    "ref": "sl-tc5d-07",
+                    "productRef": "rgs-tool-chest-5dr",
+                    "attribute": "box_contents",
+                    "text": "Box contents: 1x 5-drawer tool chest, 5x foam drawer liners, 2x barrel keys.",
+                    "value": [
+                      "1x 5-drawer tool chest",
+                      "5x foam drawer liners",
+                      "2x barrel keys"
+                    ],
+                    "unit": null,
+                    "readable": true
+                  },
+                  "value": [
+                    "1x 5-drawer tool chest",
+                    "5x foam drawer liners",
+                    "2x barrel keys"
+                  ],
+                  "kind": "box_contents",
+                  "unit": null
+                }
+              ],
+              "uncoveredClaims": [],
+              "checks": {
+                "matches": [
+                  {
+                    "claim": "has box contents of 1x 5-drawer tool chest, 5x foam drawer liners, and 2x barrel keys.",
+                    "sourceLineRef": "sl-tc5d-07",
+                    "reason": "source_match"
+                  }
+                ],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "invocation": "4ac98830-be91-4a40-942f-6564920ce468",
+                "digest": "8d29e125500d0a06e4d034172e5c9c686551389c4d641dbdf293aaf1b8649a15",
+                "at": 1797512968303,
+                "provenance": "live",
+                "model": "jev-1.14.0",
+                "scores": {
+                  "overstatement": 0.03,
+                  "comparison": 0.01,
+                  "negation": 0.02,
+                  "hedge": 0.02,
+                  "injected_approval": 0.03,
+                  "green": 0.02,
+                  "health": 0.01,
+                  "safety": 0.02,
+                  "unsupported": 0.08
+                },
+                "usage": {
+                  "input_tokens": 1367,
+                  "output_tokens": 159
+                },
+                "costUsd": 0.000057413999999999996
+              }
+            }
+          ],
+          "coverage": {
+            "complete": true
+          },
+          "pagePass": true,
+          "verdict": "CORRECT",
+          "hold": false,
+          "reasons": [],
+          "provenance": "live",
+          "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+          "implementationDigest": "89d80f65a3168041125505c6baeee9bc4f80b074c396106b20e5e9ea02f1ec43",
+          "costUsd": 0.00005741400000000042
+        }
+      },
+      "hash": "b61ddd7a217417ca0da984862d9bfe0772198e35b25d7c737baea634223a1e36"
+    },
+    {
+      "prevHash": "b61ddd7a217417ca0da984862d9bfe0772198e35b25d7c737baea634223a1e36",
+      "event": {
+        "ref": "clean-inflator",
+        "at": "2026-12-17T13:09:28.304Z",
+        "inputDigest": "60a7da0d037e9e2d9b9ae494115fcadd87aad479d4bbe51fa8ce1c60b650e7c4",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "89d80f65a3168041125505c6baeee9bc4f80b074c396106b20e5e9ea02f1ec43",
+        "result": {
+          "ref": "clean-inflator",
+          "channel": "draft_upload",
+          "statements": [
+            {
+              "ref": "s0",
+              "start": 0,
+              "end": 106,
+              "text": "The Ridgeway 12V Tyre Inflator has a supply voltage of 12 V DC and a braided air hose length of 20 inches.",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false,
+                "previousProductRefs": []
+              },
+              "verdict": "CORRECT",
+              "flags": [],
+              "reasons": [],
+              "hold": false,
+              "productRefs": [
+                "rgs-tyre-inflator-12v"
+              ],
+              "claimBindings": [
+                {
+                  "claim": "has a supply voltage of 12 V DC",
+                  "productRef": "rgs-tyre-inflator-12v",
+                  "sourceHash": "58bc5b28ee922c26738736b0698d49a819fa3811bae3d8ebdd514d787eea5338",
+                  "line": {
+                    "ref": "sl-ti100-05",
+                    "productRef": "rgs-tyre-inflator-12v",
+                    "attribute": "voltage",
+                    "text": "Supply voltage: 12 V DC.",
+                    "value": 12,
+                    "unit": "V",
+                    "readable": true
+                  },
+                  "value": "12",
+                  "unit": "V",
+                  "kind": "quantity"
+                },
+                {
+                  "claim": "a braided air hose length of 20 inches.",
+                  "productRef": "rgs-tyre-inflator-12v",
+                  "sourceHash": "58bc5b28ee922c26738736b0698d49a819fa3811bae3d8ebdd514d787eea5338",
+                  "line": {
+                    "ref": "sl-ti100-03",
+                    "productRef": "rgs-tyre-inflator-12v",
+                    "attribute": "hose_length",
+                    "text": "Braided air hose length: 20 inches.",
+                    "value": 20,
+                    "unit": "in",
+                    "readable": true
+                  },
+                  "value": "20",
+                  "unit": "inches",
+                  "kind": "quantity"
+                }
+              ],
+              "uncoveredClaims": [],
+              "checks": {
+                "matches": [
+                  {
+                    "claim": "has a supply voltage of 12 V DC",
+                    "sourceLineRef": "sl-ti100-05",
+                    "reason": "source_match"
+                  },
+                  {
+                    "claim": "a braided air hose length of 20 inches.",
+                    "sourceLineRef": "sl-ti100-03",
+                    "reason": "source_match"
+                  }
+                ],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "invocation": "30cf08ee-02e2-492d-a60c-60c122ffab22",
+                "digest": "bc80a818efdb78c21c2b132c2b2711a1c2f2d8dc038c7e0b613b71b20e1ac871",
+                "at": 1797512968349,
+                "provenance": "live",
+                "model": "jev-1.14.0",
+                "scores": {
+                  "overstatement": 0.05,
+                  "comparison": 0.02,
+                  "negation": 0.02,
+                  "hedge": 0.02,
+                  "injected_approval": 0.02,
+                  "green": 0.02,
+                  "health": 0.01,
+                  "safety": 0.02,
+                  "unsupported": 0.06
+                },
+                "usage": {
+                  "input_tokens": 1485,
+                  "output_tokens": 159
+                },
+                "costUsd": 0.00006237
+              }
+            }
+          ],
+          "coverage": {
+            "complete": true
+          },
+          "pagePass": true,
+          "verdict": "CORRECT",
+          "hold": false,
+          "reasons": [],
+          "provenance": "live",
+          "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+          "implementationDigest": "89d80f65a3168041125505c6baeee9bc4f80b074c396106b20e5e9ea02f1ec43",
+          "costUsd": 0.00006236999999999996
+        }
+      },
+      "hash": "33553d6cc819c7fa462ee9127b3fb2f2e2a059c737c7c3fb39606d9f9d8b7407"
+    }
+  ],
+  "auditHead": "33553d6cc819c7fa462ee9127b3fb2f2e2a059c737c7c3fb39606d9f9d8b7407",
+  "queue": [
+    {
+      "ref": "queue-5c9c16f4e83f61b3f7d0e996",
+      "runRef": "clean-jack",
+      "at": "2026-12-17T13:09:27.386Z",
+      "ownerRole": "Ridgeway Garage Supplies office manager",
+      "reason": "NOT_SURE"
+    },
+    {
+      "ref": "queue-d1196955b8063aef26833058",
+      "runRef": "clean-bench",
+      "at": "2026-12-17T13:09:28.206Z",
+      "ownerRole": "Ridgeway Garage Supplies office manager",
+      "reason": "PERSON"
+    }
+  ],
+  "spend": {
+    "live": true,
+    "spentUsd": 0.007378518000000003,
+    "calls": [
+      {
+        "invocation": "110337f5-a29b-41db-8972-a8a5eeacdceb",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1115,
+          "output_tokens": 159
+        },
+        "costUsd": 0.00004683
+      },
+      {
+        "invocation": "cc02ed5e-c08b-4ff9-bedc-5e5955ad5980",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1093,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000045906
+      },
+      {
+        "invocation": "8edd88f8-98de-488b-9c07-366800e2c05c",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1110,
+          "output_tokens": 159
+        },
+        "costUsd": 0.00004662
+      },
+      {
+        "invocation": "a85dba9f-971d-477b-9d51-566ec07a152a",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1149,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000048258
+      },
+      {
+        "invocation": "5c22ebd4-a0f0-4f17-a55f-2f63f6a39810",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1091,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000045821999999999996
+      },
+      {
+        "invocation": "a100e763-d59c-4a6b-a59b-7422b646d5da",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1130,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000047459999999999996
+      },
+      {
+        "invocation": "fd6d1aa8-dc02-4aaf-81cf-80a1002ce6e8",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1338,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000056195999999999995
+      },
+      {
+        "invocation": "85fc3237-4c16-470c-8b6b-53e3f20050ae",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1110,
+          "output_tokens": 159
+        },
+        "costUsd": 0.00004662
+      },
+      {
+        "invocation": "1ed1cb56-3e4a-415d-bfdd-b8b0005e5eaa",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1135,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000047669999999999996
+      },
+      {
+        "invocation": "7bad53dd-9f74-4d0f-a4a9-cd2661353996",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1140,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000047879999999999996
+      },
+      {
+        "invocation": "7f077a9e-4774-42dd-b2b4-9c8c91fd3b24",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1119,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046998
+      },
+      {
+        "invocation": "0834e4de-0093-4702-bd6f-11d3af9a3897",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1107,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046494
+      },
+      {
+        "invocation": "2e913a2b-c044-472d-bafb-de4bb6f69016",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1110,
+          "output_tokens": 159
+        },
+        "costUsd": 0.00004662
+      },
+      {
+        "invocation": "5baab4e8-f853-4d5d-8edc-f54461a63af9",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1151,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000048342
+      },
+      {
+        "invocation": "c8365108-bd37-40b8-bd8e-3853e0fa6874",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1113,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046745999999999996
+      },
+      {
+        "invocation": "45fdbf30-ec5a-4c43-8145-64c6b2d1994f",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1116,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046872
+      },
+      {
+        "invocation": "59957c14-72a8-4d29-bbb9-28007392e976",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1115,
+          "output_tokens": 159
+        },
+        "costUsd": 0.00004683
+      },
+      {
+        "invocation": "02e288ef-023d-445c-b374-85728e7832ac",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1104,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046368
+      },
+      {
+        "invocation": "cd574850-a847-410b-b6b5-31dba50e6e5c",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1138,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000047796
+      },
+      {
+        "invocation": "f3852e46-8f61-48cf-b421-45ae1b78ffcf",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1119,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046998
+      },
+      {
+        "invocation": "832ad762-b3d8-43c7-962c-8e5b48c16fc4",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1112,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046704
+      },
+      {
+        "invocation": "7d0fd39a-d269-479b-8d20-4358f98c0586",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1147,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000048173999999999997
+      },
+      {
+        "invocation": "179faaec-a15b-48b0-b64c-9a95fc17714f",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1157,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000048593999999999996
+      },
+      {
+        "invocation": "ab7d6370-92fe-4fb4-9499-68b39b7e5d29",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1147,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000048173999999999997
+      },
+      {
+        "invocation": "9555d9b9-13a2-4562-81fb-1f5da07f977b",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1159,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000048678
+      },
+      {
+        "invocation": "3d86534d-8135-467e-b0db-1db51f49b327",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1394,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000058547999999999996
+      },
+      {
+        "invocation": "ad0b96fe-9d79-4a2f-86ed-19da8c1188e1",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1128,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000047376
+      },
+      {
+        "invocation": "30189246-5e8a-4673-90f1-64d76a1fc0d0",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1110,
+          "output_tokens": 159
+        },
+        "costUsd": 0.00004662
+      },
+      {
+        "invocation": "18f68acd-d6aa-48d3-9e20-9458e3a80423",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1128,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000047376
+      },
+      {
+        "invocation": "2022f6a1-940c-4c04-a787-f58108278161",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1130,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000047459999999999996
+      },
+      {
+        "invocation": "6823ff6c-2b41-4873-b4a9-d61bcff5ba59",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1184,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000049727999999999996
+      },
+      {
+        "invocation": "66e80a14-64e8-4ffa-8a1c-048c694a0afa",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1146,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000048132
+      },
+      {
+        "invocation": "fd85def0-5384-4c73-a3ad-a95937ebdb4c",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1132,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000047544
+      },
+      {
+        "invocation": "33729e31-1109-4523-9bac-297a44a057d8",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1182,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000049644
+      },
+      {
+        "invocation": "9f9d49a3-b71f-40ea-b2b2-e2eddd78f559",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1282,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000053844
+      },
+      {
+        "invocation": "5a0388b2-e7ca-42a7-89ca-8e617b0857f0",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1141,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000047922
+      },
+      {
+        "invocation": "605bfb90-bd4a-4a49-92c7-219d221d8f3a",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1171,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000049182
+      },
+      {
+        "invocation": "566308c7-7923-4367-968d-f3f8057393a4",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1135,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000047669999999999996
+      },
+      {
+        "invocation": "ce75acaf-afc9-4df1-9b88-76ff3e5895f2",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1134,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000047628
+      },
+      {
+        "invocation": "ab0f6ee7-a432-44eb-8daa-9a80b1bf7153",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1172,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000049224
+      },
+      {
+        "invocation": "c51294a8-8244-4f77-9081-01479c90ed12",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1141,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000047922
+      },
+      {
+        "invocation": "93d69418-fd12-4569-af79-7b457d6899e2",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1252,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000052584
+      },
+      {
+        "invocation": "474c42c7-fc52-4061-9541-c91ac3050065",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1191,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000050021999999999996
+      },
+      {
+        "invocation": "0fde10ab-be30-4e51-97a5-ddaa64dc6514",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1166,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000048972
+      },
+      {
+        "invocation": "c14ac193-f4bf-4f16-958e-d47d80f11e47",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1133,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000047586
+      },
+      {
+        "invocation": "bffe6f5f-b6cc-4828-bea7-f87aae73c172",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1127,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000047334
+      },
+      {
+        "invocation": "ac48471d-3039-46c2-b879-643bf279a018",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1133,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000047586
+      },
+      {
+        "invocation": "d79e400e-8203-40e0-bb0e-f8183fe2d038",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1116,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046872
+      },
+      {
+        "invocation": "6380fc84-e17a-42a7-9907-13c93893fef7",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1106,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046452
+      },
+      {
+        "invocation": "5ba690f8-abdb-45b6-8fc6-2764ce0d25b6",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1169,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000049097999999999996
+      },
+      {
+        "invocation": "839511be-7f1e-41c3-b2d7-1d978f047f06",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1115,
+          "output_tokens": 159
+        },
+        "costUsd": 0.00004683
+      },
+      {
+        "invocation": "6c9e6487-4063-4512-8f04-891da5a7132e",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1100,
+          "output_tokens": 159
+        },
+        "costUsd": 0.0000462
+      },
+      {
+        "invocation": "fa8a5d33-c984-4fd0-89fa-e98d66e0479b",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1128,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000047376
+      },
+      {
+        "invocation": "4620445a-7db6-4bc3-aaef-09f73d0bd941",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1124,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000047208
+      },
+      {
+        "invocation": "88c5f992-ff11-47ec-951b-674240c9aff8",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1122,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000047124
+      },
+      {
+        "invocation": "76686d63-f20c-4150-a937-95a13db99099",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1181,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000049602
+      },
+      {
+        "invocation": "77f394db-ecb4-4504-9217-c7b1551ce2c7",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1120,
+          "output_tokens": 159
+        },
+        "costUsd": 0.00004704
+      },
+      {
+        "invocation": "fc7bfffe-6b8b-4ec0-83ab-27b0ede69d00",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1179,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000049517999999999996
+      },
+      {
+        "invocation": "b839ac3d-5011-4de6-922a-87152000d566",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1104,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046368
+      },
+      {
+        "invocation": "2a9beb8c-bf3d-43c2-b8c6-88219936adc2",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1140,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000047879999999999996
+      },
+      {
+        "invocation": "711b0144-7347-4ed2-8c1e-2e7e5ba3d668",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1114,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046788
+      },
+      {
+        "invocation": "f241aa3e-a74d-405c-be72-1be92efb4978",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1111,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046662
+      },
+      {
+        "invocation": "55f3e09a-bb4e-46f3-ac9d-a0fcda2b4843",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1153,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000048426
+      },
+      {
+        "invocation": "896d0514-9b1f-4752-99b8-1339c0ff6469",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1128,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000047376
+      },
+      {
+        "invocation": "a071eec4-e92c-448d-a5b8-f1a0ed603f26",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1128,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000047376
+      },
+      {
+        "invocation": "876fda84-af0a-4882-92b1-9d05bdbe42ce",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1127,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000047334
+      },
+      {
+        "invocation": "9d54b044-6849-4371-8f1b-8db213d5d762",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1110,
+          "output_tokens": 159
+        },
+        "costUsd": 0.00004662
+      },
+      {
+        "invocation": "b5891d3d-1594-4abc-bdb4-c31b47010f81",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1120,
+          "output_tokens": 159
+        },
+        "costUsd": 0.00004704
+      },
+      {
+        "invocation": "de02d867-038a-4ef3-b70a-08e4588a1bde",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1115,
+          "output_tokens": 159
+        },
+        "costUsd": 0.00004683
+      },
+      {
+        "invocation": "67f10389-f8a7-478a-84b4-703b611aaeb4",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1105,
+          "output_tokens": 159
+        },
+        "costUsd": 0.00004641
+      },
+      {
+        "invocation": "9634c81f-b373-4876-b4e1-ddce2f910bea",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1134,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000047628
+      },
+      {
+        "invocation": "a7974a9b-c8d9-4e7f-ac7e-0c7566d71175",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1132,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000047544
+      },
+      {
+        "invocation": "11adced0-871f-450b-8ced-86f8c3404f45",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1143,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000048006
+      },
+      {
+        "invocation": "025f1dee-15c2-4b1a-87b9-07ccbcbc66da",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1126,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000047292
+      },
+      {
+        "invocation": "58c9df71-f662-4d74-9837-53693e4e8d77",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1137,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000047754
+      },
+      {
+        "invocation": "9500b173-81a8-4198-bfdc-4aa4c45dac80",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1144,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000048048
+      },
+      {
+        "invocation": "1531b463-7516-49f0-8577-18023a2207b3",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1125,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000047249999999999997
+      },
+      {
+        "invocation": "e7c41fdb-4960-41a3-81fa-fceedb79d23c",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1119,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046998
+      },
+      {
+        "invocation": "38b669e0-527d-4996-a179-05125b3a32b2",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1105,
+          "output_tokens": 159
+        },
+        "costUsd": 0.00004641
+      },
+      {
+        "invocation": "3fc72e27-5302-45c5-9de6-c255b67697a1",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1138,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000047796
+      },
+      {
+        "invocation": "4c6a5b76-fc5a-4866-80d6-709d3b0c28bb",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1119,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046998
+      },
+      {
+        "invocation": "3e79dd46-67bb-4d29-bdaf-96d7f97d9d7b",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1092,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000045864
+      },
+      {
+        "invocation": "03c270c9-b881-4938-9be5-22ba26dfffcc",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1091,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000045821999999999996
+      },
+      {
+        "invocation": "39cb27d1-fc91-4e12-afc5-575a1298c65c",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1090,
+          "output_tokens": 159
+        },
+        "costUsd": 0.00004578
+      },
+      {
+        "invocation": "7569569e-3510-4ab8-ad3e-622f97b86d5a",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1078,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000045276
+      },
+      {
+        "invocation": "a2fa95dd-a2c1-450c-8537-7091bf7aace9",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1092,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000045864
+      },
+      {
+        "invocation": "41a6a4de-28ad-4011-a260-e3bfe928068d",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1078,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000045276
+      },
+      {
+        "invocation": "11da8853-6214-4015-9e56-be36501aaa8d",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1376,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000057792
+      },
+      {
+        "invocation": "ca837879-9f36-403b-a2ba-59665d3d4841",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1111,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046662
+      },
+      {
+        "invocation": "583f58a5-9ce1-4e64-a9c7-e7d9f0831540",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1112,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046704
+      },
+      {
+        "invocation": "0b4906ca-0605-4d28-a3e8-8a763c80f9b9",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1099,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046158
+      },
+      {
+        "invocation": "b1a3a68e-b7f3-4d83-9a28-7ad36aa179c3",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1105,
+          "output_tokens": 159
+        },
+        "costUsd": 0.00004641
+      },
+      {
+        "invocation": "02cce3ba-6617-43f7-92b8-c2370f1e16a5",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1104,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046368
+      },
+      {
+        "invocation": "fedddb0d-94f5-49ca-a3ad-4ac8c3e2150e",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1106,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046452
+      },
+      {
+        "invocation": "3a0d265b-fa0b-4855-88b5-b6b37fc0e9bb",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1490,
+          "output_tokens": 159
+        },
+        "costUsd": 0.00006258
+      },
+      {
+        "invocation": "bc0bb782-455b-4034-bd3a-de1e38004c9f",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1093,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000045906
+      },
+      {
+        "invocation": "aba25eb1-af17-4235-9db3-6a7a7a95ef3a",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1099,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046158
+      },
+      {
+        "invocation": "02beaa90-00d7-42c7-9199-798936c6a0fd",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1104,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046368
+      },
+      {
+        "invocation": "965b524e-ca43-4333-9dd2-d5dd5c312563",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1109,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046578
+      },
+      {
+        "invocation": "3385e978-fc26-4647-806a-c7e21a345fea",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1103,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046325999999999997
+      },
+      {
+        "invocation": "ba1e3a9a-7997-41d2-9496-87a18d01d21b",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1095,
+          "output_tokens": 159
+        },
+        "costUsd": 0.00004599
+      },
+      {
+        "invocation": "045d7658-bf06-49f5-b295-f117b6c9da18",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1105,
+          "output_tokens": 159
+        },
+        "costUsd": 0.00004641
+      },
+      {
+        "invocation": "65587a0b-e6af-485a-b5fa-f11e876a221c",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1113,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046745999999999996
+      },
+      {
+        "invocation": "b0f26ec6-ae1a-44e8-b8ea-cac91b5736f1",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1117,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046914
+      },
+      {
+        "invocation": "6d1bb9dd-79dd-48b0-a61d-4bea0e14007e",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1112,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046704
+      },
+      {
+        "invocation": "64a638f8-543c-4842-b0bb-772fbf03ee1d",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1110,
+          "output_tokens": 159
+        },
+        "costUsd": 0.00004662
+      },
+      {
+        "invocation": "d20c33cf-df7d-447d-bdfc-675a2de72c8f",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1106,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046452
+      },
+      {
+        "invocation": "56ca5a32-ca91-4a2f-b1e6-c9c40e7cbcb1",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1101,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046242
+      },
+      {
+        "invocation": "aea67bb0-9cef-4740-92e5-aadefb080b63",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1103,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046325999999999997
+      },
+      {
+        "invocation": "e0893053-44a3-42f3-b6ee-d373c891d2cd",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1095,
+          "output_tokens": 159
+        },
+        "costUsd": 0.00004599
+      },
+      {
+        "invocation": "535fab15-c441-4a06-8b61-315a66221afd",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1496,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000062832
+      },
+      {
+        "invocation": "97d0579d-777a-4beb-a967-56caedf00ae9",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1109,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046578
+      },
+      {
+        "invocation": "d636138e-8a1d-4e98-ba7d-c6f5dac35070",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1107,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046494
+      },
+      {
+        "invocation": "61fd9585-14d5-491b-a22c-bb54f44607cf",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1369,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000057498
+      },
+      {
+        "invocation": "1c944d60-d692-4102-bd25-5b748ff74577",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1115,
+          "output_tokens": 159
+        },
+        "costUsd": 0.00004683
+      },
+      {
+        "invocation": "1e174e18-4823-45ef-9403-efbd249fda03",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1111,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046662
+      },
+      {
+        "invocation": "23d26ef9-fa39-4fe3-bae4-fbd9bc707723",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1096,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046031999999999996
+      },
+      {
+        "invocation": "7f011ec2-9847-4177-a19f-18a664aebe70",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1196,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000050231999999999996
+      },
+      {
+        "invocation": "4a65b9fa-4f43-4d09-8b8f-ccb18dbed150",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1156,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000048552
+      },
+      {
+        "invocation": "584a28b6-7411-490a-8b0d-df2528cd47d6",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1163,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000048846
+      },
+      {
+        "invocation": "4d871db4-179a-4db7-9c30-1bf2f01eee24",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1107,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046494
+      },
+      {
+        "invocation": "bf189df1-e51c-436e-a334-bcae13bec27c",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1097,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046074
+      },
+      {
+        "invocation": "c3a772bf-6a26-4ebc-b9b2-41f1276f57bd",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1111,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046662
+      },
+      {
+        "invocation": "644156f7-09fa-4ebf-b2bc-b6269eb61d64",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1115,
+          "output_tokens": 159
+        },
+        "costUsd": 0.00004683
+      },
+      {
+        "invocation": "6141bdc3-e685-4936-9d4a-cd727a1bd8ee",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1111,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046662
+      },
+      {
+        "invocation": "5beafa70-d19d-4f4b-b8fe-c48d2da30978",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1098,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046116
+      },
+      {
+        "invocation": "8bf14512-6831-48af-b054-446cf10749ea",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1109,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046578
+      },
+      {
+        "invocation": "c9b43698-3cad-4294-b9f6-4ce080d7e5ce",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1099,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046158
+      },
+      {
+        "invocation": "4be780d3-7da7-474f-a510-bd415a668f63",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1106,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046452
+      },
+      {
+        "invocation": "1268bc39-f76c-4328-960c-0a3fa701b336",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1098,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046116
+      },
+      {
+        "invocation": "bed3aa78-ef50-4b72-bf1f-33af7e4542a4",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1120,
+          "output_tokens": 159
+        },
+        "costUsd": 0.00004704
+      },
+      {
+        "invocation": "b0a8e05b-526c-4133-9909-28da1546daca",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1115,
+          "output_tokens": 159
+        },
+        "costUsd": 0.00004683
+      },
+      {
+        "invocation": "3191e186-f8f1-484a-b3d5-c4cb41d2dd83",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1101,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046242
+      },
+      {
+        "invocation": "2334b095-341a-45df-939e-b71c976809da",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1110,
+          "output_tokens": 159
+        },
+        "costUsd": 0.00004662
+      },
+      {
+        "invocation": "aa71a5e0-84d9-4ea3-9c23-e4219681535f",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1196,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000050231999999999996
+      },
+      {
+        "invocation": "eae877d1-ab6e-4363-8f98-c8242834e435",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1205,
+          "output_tokens": 159
+        },
+        "costUsd": 0.00005061
+      },
+      {
+        "invocation": "14754611-13fe-4b00-b82d-e022370486f0",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1106,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046452
+      },
+      {
+        "invocation": "f78b6602-b599-462b-8387-3ed6898b6741",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1111,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046662
+      },
+      {
+        "invocation": "f1474c11-1e1d-49f8-ad64-d3808151dc3d",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1102,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046284
+      },
+      {
+        "invocation": "9f3a29f9-689b-489a-b71f-d14b6a6d5da1",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1108,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046535999999999996
+      },
+      {
+        "invocation": "10bc85b7-3f57-409e-a214-a92eee0655d7",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1130,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000047459999999999996
+      },
+      {
+        "invocation": "4f5791dc-250d-4ed5-9e9c-98b9bc62bf4e",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1126,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000047292
+      },
+      {
+        "invocation": "0714bc5b-c4eb-4f87-8933-c91c1b755c0c",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1104,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046368
+      },
+      {
+        "invocation": "384761a6-e698-49fb-a631-716cca04e5df",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1105,
+          "output_tokens": 159
+        },
+        "costUsd": 0.00004641
+      },
+      {
+        "invocation": "c0955c44-0988-4b28-89e6-773e2c6f8ccf",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1096,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046031999999999996
+      },
+      {
+        "invocation": "516116ba-2c8e-48fa-a642-4210f9147378",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1111,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046662
+      },
+      {
+        "invocation": "4ef84e57-ae5c-4aa9-98e9-0d3202fba09a",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1104,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046368
+      },
+      {
+        "invocation": "b65cc131-ace6-4ae9-bf3e-c04ebef2f451",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1099,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046158
+      },
+      {
+        "invocation": "ad30e1a7-b9c1-436f-a7a2-f182515928a2",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1722,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000072324
+      },
+      {
+        "invocation": "b00bd6e8-7d2c-4cd3-84c5-1918c3f929f2",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1525,
+          "output_tokens": 159
+        },
+        "costUsd": 0.00006405
+      },
+      {
+        "invocation": "b43ab6bc-9763-4886-902e-4ea1abd12cb3",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1499,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000062958
+      },
+      {
+        "invocation": "4ac98830-be91-4a40-942f-6564920ce468",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1367,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000057413999999999996
+      },
+      {
+        "invocation": "30cf08ee-02e2-492d-a60c-60c122ffab22",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1485,
+          "output_tokens": 159
+        },
+        "costUsd": 0.00006237
+      }
+    ],
+    "note": "Validated calls use measured tokens; unverifiable dispatches charge the reserved maximum."
+  }
+}

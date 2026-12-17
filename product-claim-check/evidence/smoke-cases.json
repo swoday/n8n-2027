@@ -1,0 +1,122 @@
+[
+  {
+    "ref": "smoke-01",
+    "channel": "draft_upload",
+    "documentType": "product_page",
+    "text": "The Ridgeway 2.5-Tonne Low-Profile Trolley Jack has a rated lifting capacity of 2500 kg. It includes a manufacturer warranty of 2 years. Product listing: https://ridgeway-garage.test/go/trolley-jack",
+    "productHints": [
+      "rgs-trolley-jack-25t"
+    ],
+    "packVersion": "2026-12-01.v1"
+  },
+  {
+    "ref": "smoke-02",
+    "channel": "draft_upload",
+    "documentType": "buying_guide",
+    "text": "Catalogued under part number RGS-BJ-4000, the Cairn 4-Tonne Hydraulic Bottle Jack reaches a maximum lift height of 15 inches. The unit weighs 3.8 kg.",
+    "productHints": [
+      "rgs-bottle-jack-4t"
+    ],
+    "packVersion": "2026-12-01.v1"
+  },
+  {
+    "ref": "smoke-03",
+    "channel": "draft_upload",
+    "documentType": "listicle",
+    "text": "The Brampton 1/2-Inch Drive Click Torque Wrench covers a minimum torque setting of 40 Nm and a maximum torque setting of 210 Nm. Its overall wrench length is 18 inches.",
+    "productHints": [
+      "rgs-torque-wrench-half"
+    ],
+    "packVersion": "2026-12-01.v1"
+  },
+  {
+    "ref": "smoke-04",
+    "channel": "forward",
+    "documentType": "product_page",
+    "text": "The Brampton 3/8-Inch Torque Wrench has a square drive size of 0.375 inches.",
+    "productHints": [
+      "rgs-torque-wrench-38"
+    ],
+    "packVersion": "2026-12-01.v1"
+  },
+  {
+    "ref": "smoke-05",
+    "channel": "forward",
+    "documentType": "buying_guide",
+    "text": "Constructed with a powder-coated steel body, the Moorland 5-Drawer Steel Tool Chest measures 24 inches in cabinet width.",
+    "productHints": [
+      "rgs-tool-chest-5dr"
+    ],
+    "packVersion": "2026-12-01.v1"
+  },
+  {
+    "ref": "smoke-06",
+    "channel": "forward",
+    "documentType": "listicle",
+    "text": "The Tarnfield 120 cm Workbench stands at a bench height of 90 cm and takes a maximum static worktop load of 300 kg evenly distributed. Product page: https://ridgeway-garage.test/products/rgs-workbench-120",
+    "productHints": [
+      "rgs-workbench-120"
+    ],
+    "packVersion": "2026-12-01.v1"
+  },
+  {
+    "ref": "smoke-07",
+    "channel": "staff_note",
+    "documentType": "product_page",
+    "text": "The Kestrel 800-Lumen Rechargeable Inspection Lamp produces a peak light output of 800 lm. Its battery runtime at full output is 4 hours, and it carries an IP54 rating.",
+    "productHints": [
+      "rgs-work-lamp-led"
+    ],
+    "packVersion": "2026-12-01.v1"
+  },
+  {
+    "ref": "smoke-08",
+    "channel": "staff_note",
+    "documentType": "buying_guide",
+    "text": "Supplied with a mains power lead length of 300 cm, the Kestrel 2400-Lumen Mains Tripod Floodlight carries an IP65 rating. Listing URL: https://ridgeway-garage.test/products/rgs-floodlight-tripod",
+    "productHints": [
+      "rgs-floodlight-tripod"
+    ],
+    "packVersion": "2026-12-01.v1"
+  },
+  {
+    "ref": "smoke-09",
+    "channel": "staff_note",
+    "documentType": "listicle",
+    "text": "The Cairn 3-Tonne Ratchet Axle Stands (Pair) have a combined pair load capacity of 3000 kg. Height adjusts from a minimum height of 28 cm to a maximum height of 42 cm.",
+    "productHints": [
+      "rgs-axle-stands-3t"
+    ],
+    "packVersion": "2026-12-01.v1"
+  },
+  {
+    "ref": "smoke-10",
+    "channel": "file_text",
+    "documentType": "product_page",
+    "text": "The AlderBay Low-Profile Garage Creeper has a maximum user load capacity of 130 kg. Each box contains 1x moulded garage creeper, 6x swivel castors, 1x spanner, and 1x assembly sheet.",
+    "productHints": [
+      "rgs-garage-creeper-low"
+    ],
+    "packVersion": "2026-12-01.v1"
+  },
+  {
+    "ref": "smoke-11",
+    "channel": "file_text",
+    "documentType": "buying_guide",
+    "text": "The Moorland 15-Litre Enclosed Oil Drain Pan has an HDPE body and a drain pan capacity of 15 L. Product page: https://ridgeway-garage.test/go/oil-drain-pan",
+    "productHints": [
+      "rgs-oil-drain-pan-15l"
+    ],
+    "packVersion": "2026-12-01.v1"
+  },
+  {
+    "ref": "smoke-12",
+    "channel": "file_text",
+    "documentType": "listicle",
+    "text": "Powered by a 12 V DC supply voltage, the Ridgeway 12V Portable Tyre Inflator reaches a maximum inflation pressure of 100 PSI. Inside the box are 1x 12V tyre inflator, 3x nozzle adaptors, 1x spare 15A fuse, and 1x zip carry pouch.",
+    "productHints": [
+      "rgs-tyre-inflator-12v"
+    ],
+    "packVersion": "2026-12-01.v1"
+  }
+]

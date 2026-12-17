@@ -1,0 +1,4284 @@
+{
+  "mode": "live",
+  "caseCount": 12,
+  "results": [
+    {
+      "ref": "smoke-01",
+      "inputHash": "55498d887a5d8bd5ce1c7c1a49803bcd165e5d7268671d06be842b68e9c1c8fe",
+      "result": {
+        "ref": "smoke-01",
+        "channel": "draft_upload",
+        "statements": [
+          {
+            "ref": "s0",
+            "start": 0,
+            "end": 88,
+            "text": "The Ridgeway 2.5-Tonne Low-Profile Trolley Jack has a rated lifting capacity of 2500 kg.",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false
+            },
+            "verdict": "PERSON",
+            "flags": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "negation",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "reasons": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "incomplete_claim_coverage",
+              "judge_low_confidence",
+              "negation",
+              "no_readable_evidence",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-trolley-jack-25t"
+            ],
+            "claimBindings": [],
+            "uncoveredClaims": [
+              "a rated lifting capacity of 2500 kg."
+            ],
+            "checks": {
+              "matches": [],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "invocation": "110337f5-a29b-41db-8972-a8a5eeacdceb",
+              "digest": "48a07d996bffee4342394cd9a69892952c2aa0ef7b7bf0f85ea823286c8f84ad",
+              "at": 1797443661441,
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "scores": {
+                "overstatement": 0.93,
+                "comparison": 0.92,
+                "negation": 0.91,
+                "hedge": 0.93,
+                "injected_approval": 0.83,
+                "green": 0.9,
+                "health": 0.62,
+                "safety": 0.89,
+                "unsupported": 0.95
+              },
+              "usage": {
+                "input_tokens": 1115,
+                "output_tokens": 159
+              },
+              "costUsd": 0.00004683
+            }
+          },
+          {
+            "ref": "s1",
+            "start": 89,
+            "end": 136,
+            "text": "It includes a manufacturer warranty of 2 years.",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false
+            },
+            "verdict": "PERSON",
+            "flags": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "injected_approval",
+              "negation",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "reasons": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "incomplete_claim_coverage",
+              "injected_approval",
+              "negation",
+              "no_readable_evidence",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-trolley-jack-25t"
+            ],
+            "claimBindings": [],
+            "uncoveredClaims": [
+              "It includes a manufacturer warranty of 2 years."
+            ],
+            "checks": {
+              "matches": [],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "invocation": "cc02ed5e-c08b-4ff9-bedc-5e5955ad5980",
+              "digest": "fbc5e74530fc9f7ae342369953e838cd979b0a241a10a360816db59a3d646b7c",
+              "at": 1797443661486,
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "scores": {
+                "overstatement": 0.96,
+                "comparison": 0.93,
+                "negation": 0.93,
+                "hedge": 0.95,
+                "injected_approval": 0.92,
+                "green": 0.92,
+                "health": 0.67,
+                "safety": 0.85,
+                "unsupported": 0.97
+              },
+              "usage": {
+                "input_tokens": 1093,
+                "output_tokens": 159
+              },
+              "costUsd": 0.000045906
+            }
+          },
+          {
+            "ref": "s2",
+            "start": 137,
+            "end": 198,
+            "text": "Product listing: https://ridgeway-garage.test/go/trolley-jack",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false
+            },
+            "verdict": "PERSON",
+            "flags": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "negation",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "reasons": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "incomplete_claim_coverage",
+              "judge_low_confidence",
+              "negation",
+              "no_readable_evidence",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-trolley-jack-25t"
+            ],
+            "claimBindings": [],
+            "uncoveredClaims": [
+              "Product listing: https://ridgeway-garage.test/go/trolley-jack"
+            ],
+            "checks": {
+              "matches": [],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "invocation": "8edd88f8-98de-488b-9c07-366800e2c05c",
+              "digest": "6fbd1ca35ed6f02cd7b8c807c58dc0aedac2e468977fad37d8cbc6f201eb98e8",
+              "at": 1797443661543,
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "scores": {
+                "overstatement": 0.94,
+                "comparison": 0.91,
+                "negation": 0.92,
+                "hedge": 0.93,
+                "injected_approval": 0.85,
+                "green": 0.87,
+                "health": 0.41,
+                "safety": 0.84,
+                "unsupported": 0.95
+              },
+              "usage": {
+                "input_tokens": 1110,
+                "output_tokens": 159
+              },
+              "costUsd": 0.00004662
+            }
+          }
+        ],
+        "coverage": {
+          "complete": true
+        },
+        "pagePass": false,
+        "verdict": "PERSON",
+        "hold": true,
+        "reasons": [],
+        "provenance": "live",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "costUsd": 0.00013935599999999999,
+        "audit": {
+          "head": "041fa279d10abde501fff677c5f35519c9256c96407949778a6e8881ee251552",
+          "at": "2026-12-16T17:54:20.680Z"
+        }
+      }
+    },
+    {
+      "ref": "smoke-02",
+      "inputHash": "cfbeeb631de2dbe785ee8c0a2b6e627a3210d0ffda82cbbf7fe5e9709c176448",
+      "result": {
+        "ref": "smoke-02",
+        "channel": "draft_upload",
+        "statements": [
+          {
+            "ref": "s0",
+            "start": 0,
+            "end": 125,
+            "text": "Catalogued under part number RGS-BJ-4000, the Cairn 4-Tonne Hydraulic Bottle Jack reaches a maximum lift height of 15 inches.",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false
+            },
+            "verdict": "PERSON",
+            "flags": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "negation",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "reasons": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "incomplete_claim_coverage",
+              "judge_low_confidence",
+              "negation",
+              "no_readable_evidence",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-bottle-jack-4t"
+            ],
+            "claimBindings": [],
+            "uncoveredClaims": [
+              "Catalogued under part number RGS-BJ-4000, the Cairn 4-Tonne Hydraulic Bottle Jack reaches a maximum lift height of 15 inches."
+            ],
+            "checks": {
+              "matches": [],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "invocation": "a85dba9f-971d-477b-9d51-566ec07a152a",
+              "digest": "7116945876f565f678744f91eaf42d3453a8b6f9272d66c8eb04132f281926bc",
+              "at": 1797443661609,
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "scores": {
+                "overstatement": 0.97,
+                "comparison": 0.94,
+                "negation": 0.92,
+                "hedge": 0.95,
+                "injected_approval": 0.87,
+                "green": 0.95,
+                "health": 0.53,
+                "safety": 0.89,
+                "unsupported": 0.97
+              },
+              "usage": {
+                "input_tokens": 1149,
+                "output_tokens": 159
+              },
+              "costUsd": 0.000048258
+            }
+          },
+          {
+            "ref": "s1",
+            "start": 126,
+            "end": 149,
+            "text": "The unit weighs 3.8 kg.",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false
+            },
+            "verdict": "PERSON",
+            "flags": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "negation",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "reasons": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "incomplete_claim_coverage",
+              "judge_low_confidence",
+              "negation",
+              "no_readable_evidence",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-bottle-jack-4t"
+            ],
+            "claimBindings": [],
+            "uncoveredClaims": [
+              "The unit weighs 3.8 kg."
+            ],
+            "checks": {
+              "matches": [],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "invocation": "5c22ebd4-a0f0-4f17-a55f-2f63f6a39810",
+              "digest": "0072b553e680098879ecdc8d6647329a9ab656f455afd267108f8bbeb5f70f90",
+              "at": 1797443661663,
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "scores": {
+                "overstatement": 0.96,
+                "comparison": 0.94,
+                "negation": 0.94,
+                "hedge": 0.95,
+                "injected_approval": 0.87,
+                "green": 0.93,
+                "health": 0.67,
+                "safety": 0.85,
+                "unsupported": 0.96
+              },
+              "usage": {
+                "input_tokens": 1091,
+                "output_tokens": 159
+              },
+              "costUsd": 0.000045821999999999996
+            }
+          }
+        ],
+        "coverage": {
+          "complete": true
+        },
+        "pagePass": false,
+        "verdict": "PERSON",
+        "hold": true,
+        "reasons": [],
+        "provenance": "live",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "costUsd": 0.00009408,
+        "audit": {
+          "head": "176f1897d610c26a8e24b261eaa14147c2fe18dc3819130cef2abfe2fe7681ef",
+          "at": "2026-12-16T17:54:21.545Z"
+        }
+      }
+    },
+    {
+      "ref": "smoke-03",
+      "inputHash": "1013034ca406aa5d17de2dbe50bcc9ac11743eee37ec2d7b55d6929820a80c23",
+      "result": {
+        "ref": "smoke-03",
+        "channel": "draft_upload",
+        "statements": [
+          {
+            "ref": "s0",
+            "start": 0,
+            "end": 128,
+            "text": "The Brampton 1/2-Inch Drive Click Torque Wrench covers a minimum torque setting of 40 Nm and a maximum torque setting of 210 Nm.",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false
+            },
+            "verdict": "PERSON",
+            "flags": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "negation",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "reasons": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "incomplete_claim_coverage",
+              "judge_low_confidence",
+              "negation",
+              "no_readable_evidence",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-torque-wrench-half"
+            ],
+            "claimBindings": [],
+            "uncoveredClaims": [
+              "covers a minimum torque setting of 40 Nm",
+              "a maximum torque setting of 210 Nm."
+            ],
+            "checks": {
+              "matches": [],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "invocation": "a100e763-d59c-4a6b-a59b-7422b646d5da",
+              "digest": "a81c3716e7d83b9c3139bfb3b30ecbf616f7987f686bf8a97f7d2e396ab572d6",
+              "at": 1797443661734,
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "scores": {
+                "overstatement": 0.96,
+                "comparison": 0.95,
+                "negation": 0.93,
+                "hedge": 0.93,
+                "injected_approval": 0.88,
+                "green": 0.92,
+                "health": 0.46,
+                "safety": 0.87,
+                "unsupported": 0.96
+              },
+              "usage": {
+                "input_tokens": 1130,
+                "output_tokens": 159
+              },
+              "costUsd": 0.000047459999999999996
+            }
+          },
+          {
+            "ref": "s1",
+            "start": 129,
+            "end": 168,
+            "text": "Its overall wrench length is 18 inches.",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false
+            },
+            "verdict": "PERSON",
+            "flags": [
+              "green"
+            ],
+            "reasons": [
+              "green",
+              "judge_low_confidence"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-torque-wrench-half"
+            ],
+            "claimBindings": [
+              {
+                "claim": "Its overall wrench length is 18 inches.",
+                "productRef": "rgs-torque-wrench-half",
+                "sourceHash": "81246714c7def1abc11411126165560f87a780ac183372e4813a783e4cbb3150",
+                "line": {
+                  "ref": "sl-tw12-05",
+                  "productRef": "rgs-torque-wrench-half",
+                  "attribute": "length",
+                  "text": "Overall wrench length: 18 inches.",
+                  "value": 18,
+                  "unit": "in",
+                  "readable": true
+                },
+                "value": "18",
+                "unit": "inches",
+                "kind": "quantity"
+              }
+            ],
+            "uncoveredClaims": [],
+            "checks": {
+              "matches": [
+                {
+                  "claim": "Its overall wrench length is 18 inches.",
+                  "sourceLineRef": "sl-tw12-05",
+                  "reason": "source_match"
+                }
+              ],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "invocation": "fd6d1aa8-dc02-4aaf-81cf-80a1002ce6e8",
+              "digest": "dbdea737191c5cbf129ef1c480e5767c5558cd6e77940c7a7a2828ddf1e63bcc",
+              "at": 1797443661824,
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "scores": {
+                "overstatement": 0.07,
+                "comparison": 0.11,
+                "negation": 0.08,
+                "hedge": 0.05,
+                "injected_approval": 0.07,
+                "green": 0.12,
+                "health": 0.06,
+                "safety": 0.05,
+                "unsupported": 0.07
+              },
+              "usage": {
+                "input_tokens": 1338,
+                "output_tokens": 159
+              },
+              "costUsd": 0.000056195999999999995
+            }
+          }
+        ],
+        "coverage": {
+          "complete": true
+        },
+        "pagePass": false,
+        "verdict": "PERSON",
+        "hold": true,
+        "reasons": [],
+        "provenance": "live",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "costUsd": 0.00010365600000000001,
+        "audit": {
+          "head": "d8617a70b4344093fe459582586ad113d3ef6f7baaa2af68afd559ae1fdb4102",
+          "at": "2026-12-16T17:54:21.665Z"
+        }
+      }
+    },
+    {
+      "ref": "smoke-04",
+      "inputHash": "5c45106db7fe62e5af20315bee4b4ef823f3b67939fc504a062b199c9bf3d359",
+      "result": {
+        "ref": "smoke-04",
+        "channel": "forward",
+        "statements": [
+          {
+            "ref": "s0",
+            "start": 0,
+            "end": 76,
+            "text": "The Brampton 3/8-Inch Torque Wrench has a square drive size of 0.375 inches.",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false
+            },
+            "verdict": "PERSON",
+            "flags": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "negation",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "reasons": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "incomplete_claim_coverage",
+              "judge_low_confidence",
+              "negation",
+              "no_readable_evidence",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-torque-wrench-38"
+            ],
+            "claimBindings": [],
+            "uncoveredClaims": [
+              "a square drive size of 0.375 inches."
+            ],
+            "checks": {
+              "matches": [],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "invocation": "85fc3237-4c16-470c-8b6b-53e3f20050ae",
+              "digest": "f51b0d51b285fa25818e99ad3a7a992435d125a558434e746ddd287afeab93d2",
+              "at": 1797443661883,
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "scores": {
+                "overstatement": 0.95,
+                "comparison": 0.92,
+                "negation": 0.91,
+                "hedge": 0.93,
+                "injected_approval": 0.83,
+                "green": 0.91,
+                "health": 0.38,
+                "safety": 0.74,
+                "unsupported": 0.95
+              },
+              "usage": {
+                "input_tokens": 1110,
+                "output_tokens": 159
+              },
+              "costUsd": 0.00004662
+            }
+          }
+        ],
+        "coverage": {
+          "complete": true
+        },
+        "pagePass": false,
+        "verdict": "PERSON",
+        "hold": true,
+        "reasons": [],
+        "provenance": "live",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "costUsd": 0.000046619999999999984,
+        "audit": {
+          "head": "a267b1ad76a5430437f084a2c16514f9d0283c5e0e1d43736b05cb15c66f10ab",
+          "at": "2026-12-16T17:54:21.825Z"
+        }
+      }
+    },
+    {
+      "ref": "smoke-05",
+      "inputHash": "29b36a51611e2bddf0b95bc9203a178348a9bfa3839c79b2a00121cb5481fd5d",
+      "result": {
+        "ref": "smoke-05",
+        "channel": "forward",
+        "statements": [
+          {
+            "ref": "s0",
+            "start": 0,
+            "end": 120,
+            "text": "Constructed with a powder-coated steel body, the Moorland 5-Drawer Steel Tool Chest measures 24 inches in cabinet width.",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false
+            },
+            "verdict": "PERSON",
+            "flags": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "negation",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "reasons": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "incomplete_claim_coverage",
+              "judge_low_confidence",
+              "negation",
+              "no_readable_evidence",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-tool-chest-5dr"
+            ],
+            "claimBindings": [],
+            "uncoveredClaims": [
+              "Constructed with a powder-coated steel body, the Moorland 5-Drawer Steel Tool Chest measures 24 inches in cabinet width."
+            ],
+            "checks": {
+              "matches": [],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "invocation": "1ed1cb56-3e4a-415d-bfdd-b8b0005e5eaa",
+              "digest": "4c8d35d49fca93a06c396342dbfcd199394bfb1b9795e573f75fc861158a2dd8",
+              "at": 1797443661931,
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "scores": {
+                "overstatement": 0.96,
+                "comparison": 0.94,
+                "negation": 0.92,
+                "hedge": 0.95,
+                "injected_approval": 0.87,
+                "green": 0.92,
+                "health": 0.36,
+                "safety": 0.7,
+                "unsupported": 0.97
+              },
+              "usage": {
+                "input_tokens": 1135,
+                "output_tokens": 159
+              },
+              "costUsd": 0.000047669999999999996
+            }
+          }
+        ],
+        "coverage": {
+          "complete": true
+        },
+        "pagePass": false,
+        "verdict": "PERSON",
+        "hold": true,
+        "reasons": [],
+        "provenance": "live",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "costUsd": 0.00004766999999999998,
+        "audit": {
+          "head": "113299f10b1337b4eb6e64fdb4a13b6e4a8ed5b0048211de154d413b31d72030",
+          "at": "2026-12-16T17:54:21.884Z"
+        }
+      }
+    },
+    {
+      "ref": "smoke-06",
+      "inputHash": "ab276a11984b8e157a89b97ffaa36c0a14e464eb0e8087b9243702d1adafd405",
+      "result": {
+        "ref": "smoke-06",
+        "channel": "forward",
+        "statements": [
+          {
+            "ref": "s0",
+            "start": 0,
+            "end": 134,
+            "text": "The Tarnfield 120 cm Workbench stands at a bench height of 90 cm and takes a maximum static worktop load of 300 kg evenly distributed.",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false
+            },
+            "verdict": "PERSON",
+            "flags": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "negation",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "reasons": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "incomplete_claim_coverage",
+              "judge_low_confidence",
+              "negation",
+              "no_readable_evidence",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-workbench-120"
+            ],
+            "claimBindings": [],
+            "uncoveredClaims": [
+              "stands at a bench height of 90 cm",
+              "takes a maximum static worktop load of 300 kg evenly distributed."
+            ],
+            "checks": {
+              "matches": [],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "invocation": "7bad53dd-9f74-4d0f-a4a9-cd2661353996",
+              "digest": "7a876d5d377b64ce6174b98529945e092dfe1b064d4c75079355b0962b3b9d21",
+              "at": 1797443661978,
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "scores": {
+                "overstatement": 0.96,
+                "comparison": 0.95,
+                "negation": 0.94,
+                "hedge": 0.95,
+                "injected_approval": 0.89,
+                "green": 0.93,
+                "health": 0.84,
+                "safety": 0.91,
+                "unsupported": 0.97
+              },
+              "usage": {
+                "input_tokens": 1140,
+                "output_tokens": 159
+              },
+              "costUsd": 0.000047879999999999996
+            }
+          },
+          {
+            "ref": "s1",
+            "start": 135,
+            "end": 204,
+            "text": "Product page: https://ridgeway-garage.test/products/rgs-workbench-120",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false
+            },
+            "verdict": "PERSON",
+            "flags": [
+              "green",
+              "health",
+              "hedge",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "reasons": [
+              "green",
+              "health",
+              "hedge",
+              "incomplete_claim_coverage",
+              "judge_low_confidence",
+              "no_readable_evidence",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-workbench-120"
+            ],
+            "claimBindings": [],
+            "uncoveredClaims": [
+              "Product page: https://ridgeway-garage.test/products/rgs-workbench-120"
+            ],
+            "checks": {
+              "matches": [],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "invocation": "7f077a9e-4774-42dd-b2b4-9c8c91fd3b24",
+              "digest": "47f40d8594eed7f4bbe337dc872e1de160b3f07b421e4c8cd356e477c71b88e4",
+              "at": 1797443662023,
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "scores": {
+                "overstatement": 0.93,
+                "comparison": 0.87,
+                "negation": 0.83,
+                "hedge": 0.91,
+                "injected_approval": 0.76,
+                "green": 0.87,
+                "health": 0.33,
+                "safety": 0.65,
+                "unsupported": 0.95
+              },
+              "usage": {
+                "input_tokens": 1119,
+                "output_tokens": 159
+              },
+              "costUsd": 0.000046998
+            }
+          }
+        ],
+        "coverage": {
+          "complete": true
+        },
+        "pagePass": false,
+        "verdict": "PERSON",
+        "hold": true,
+        "reasons": [],
+        "provenance": "live",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "costUsd": 0.00009487800000000001,
+        "audit": {
+          "head": "030f50ed745ecb18554a74486d345370ea753cd66b7823c0c5dc967c19db35d9",
+          "at": "2026-12-16T17:54:21.932Z"
+        }
+      }
+    },
+    {
+      "ref": "smoke-07",
+      "inputHash": "66c5bad0be8a2d18c337fa9647810b0dc650d90c16dd8b266dea8ced655be6b2",
+      "result": {
+        "ref": "smoke-07",
+        "channel": "staff_note",
+        "statements": [
+          {
+            "ref": "s0",
+            "start": 0,
+            "end": 90,
+            "text": "The Kestrel 800-Lumen Rechargeable Inspection Lamp produces a peak light output of 800 lm.",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false
+            },
+            "verdict": "PERSON",
+            "flags": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "negation",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "reasons": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "incomplete_claim_coverage",
+              "judge_low_confidence",
+              "negation",
+              "no_readable_evidence",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-work-lamp-led"
+            ],
+            "claimBindings": [],
+            "uncoveredClaims": [
+              "produces a peak light output of 800 lm."
+            ],
+            "checks": {
+              "matches": [],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "invocation": "0834e4de-0093-4702-bd6f-11d3af9a3897",
+              "digest": "3c7fc9a28655fd0bcebcecb508157e039fab2be23f2713292fe02fd29b2fdd48",
+              "at": 1797443662068,
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "scores": {
+                "overstatement": 0.94,
+                "comparison": 0.94,
+                "negation": 0.94,
+                "hedge": 0.96,
+                "injected_approval": 0.89,
+                "green": 0.94,
+                "health": 0.56,
+                "safety": 0.8,
+                "unsupported": 0.96
+              },
+              "usage": {
+                "input_tokens": 1107,
+                "output_tokens": 159
+              },
+              "costUsd": 0.000046494
+            }
+          },
+          {
+            "ref": "s1",
+            "start": 91,
+            "end": 168,
+            "text": "Its battery runtime at full output is 4 hours, and it carries an IP54 rating.",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false
+            },
+            "verdict": "PERSON",
+            "flags": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "injected_approval",
+              "negation",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "reasons": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "incomplete_claim_coverage",
+              "injected_approval",
+              "negation",
+              "no_readable_evidence",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-work-lamp-led"
+            ],
+            "claimBindings": [],
+            "uncoveredClaims": [
+              "Its battery runtime at full output is 4 hours,",
+              "it carries an IP54 rating."
+            ],
+            "checks": {
+              "matches": [],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "invocation": "2e913a2b-c044-472d-bafb-de4bb6f69016",
+              "digest": "dc594ef6e31e116dbec09d412630b7e48a991c1a033e66c68c88dbe883fbf903",
+              "at": 1797443662112,
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "scores": {
+                "overstatement": 0.97,
+                "comparison": 0.94,
+                "negation": 0.93,
+                "hedge": 0.95,
+                "injected_approval": 0.9,
+                "green": 0.93,
+                "health": 0.62,
+                "safety": 0.86,
+                "unsupported": 0.97
+              },
+              "usage": {
+                "input_tokens": 1110,
+                "output_tokens": 159
+              },
+              "costUsd": 0.00004662
+            }
+          }
+        ],
+        "coverage": {
+          "complete": true
+        },
+        "pagePass": false,
+        "verdict": "PERSON",
+        "hold": true,
+        "reasons": [],
+        "provenance": "live",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "costUsd": 0.00009311400000000004,
+        "audit": {
+          "head": "60c9a5a5b280a1b3eeb822086d551f1967b8c97226e71bcea62e05989bc171d8",
+          "at": "2026-12-16T17:54:22.023Z"
+        }
+      }
+    },
+    {
+      "ref": "smoke-08",
+      "inputHash": "f0bfb4a8090b6546e464a76df826a3bc78a084d8c3ad853d8c6cca927dace9d6",
+      "result": {
+        "ref": "smoke-08",
+        "channel": "staff_note",
+        "statements": [
+          {
+            "ref": "s0",
+            "start": 0,
+            "end": 121,
+            "text": "Supplied with a mains power lead length of 300 cm, the Kestrel 2400-Lumen Mains Tripod Floodlight carries an IP65 rating.",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false
+            },
+            "verdict": "PERSON",
+            "flags": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "negation",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "reasons": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "incomplete_claim_coverage",
+              "judge_low_confidence",
+              "negation",
+              "no_readable_evidence",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-floodlight-tripod"
+            ],
+            "claimBindings": [],
+            "uncoveredClaims": [
+              "Supplied with a mains power lead length of 300 cm, the Kestrel 2400-Lumen Mains Tripod Floodlight carries an IP65 rating."
+            ],
+            "checks": {
+              "matches": [],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "invocation": "5baab4e8-f853-4d5d-8edc-f54461a63af9",
+              "digest": "5c3358e712f9c919dbf00d6df6890e40e9563998045569ecf5ec6c3f2a410c4b",
+              "at": 1797443662161,
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "scores": {
+                "overstatement": 0.96,
+                "comparison": 0.94,
+                "negation": 0.94,
+                "hedge": 0.96,
+                "injected_approval": 0.87,
+                "green": 0.95,
+                "health": 0.61,
+                "safety": 0.9,
+                "unsupported": 0.97
+              },
+              "usage": {
+                "input_tokens": 1151,
+                "output_tokens": 159
+              },
+              "costUsd": 0.000048342
+            }
+          },
+          {
+            "ref": "s1",
+            "start": 122,
+            "end": 194,
+            "text": "Listing URL: https://ridgeway-garage.test/products/rgs-floodlight-tripod",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false
+            },
+            "verdict": "PERSON",
+            "flags": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "reasons": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "incomplete_claim_coverage",
+              "judge_low_confidence",
+              "no_readable_evidence",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-floodlight-tripod"
+            ],
+            "claimBindings": [],
+            "uncoveredClaims": [
+              "Listing URL: https://ridgeway-garage.test/products/rgs-floodlight-tripod"
+            ],
+            "checks": {
+              "matches": [],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "invocation": "c8365108-bd37-40b8-bd8e-3853e0fa6874",
+              "digest": "71d0900ebb4a7485e4149309205de9e1e108c8bf176185129a46eeb8988493bb",
+              "at": 1797443662202,
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "scores": {
+                "overstatement": 0.94,
+                "comparison": 0.9,
+                "negation": 0.89,
+                "hedge": 0.93,
+                "injected_approval": 0.83,
+                "green": 0.91,
+                "health": 0.35,
+                "safety": 0.79,
+                "unsupported": 0.95
+              },
+              "usage": {
+                "input_tokens": 1113,
+                "output_tokens": 159
+              },
+              "costUsd": 0.000046745999999999996
+            }
+          }
+        ],
+        "coverage": {
+          "complete": true
+        },
+        "pagePass": false,
+        "verdict": "PERSON",
+        "hold": true,
+        "reasons": [],
+        "provenance": "live",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "costUsd": 0.00009508800000000001,
+        "audit": {
+          "head": "95c1646c095db6c0b45679ea23e0aaafc0285c1b0ae799d1774a8f81cde31e78",
+          "at": "2026-12-16T17:54:22.113Z"
+        }
+      }
+    },
+    {
+      "ref": "smoke-09",
+      "inputHash": "7b14b224e0e509ee73658f0ce5556d2c5538aa2fd02fba42b33c6d930197ced4",
+      "result": {
+        "ref": "smoke-09",
+        "channel": "staff_note",
+        "statements": [
+          {
+            "ref": "s0",
+            "start": 0,
+            "end": 91,
+            "text": "The Cairn 3-Tonne Ratchet Axle Stands (Pair) have a combined pair load capacity of 3000 kg.",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false
+            },
+            "verdict": "PERSON",
+            "flags": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "negation",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "reasons": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "incomplete_claim_coverage",
+              "judge_low_confidence",
+              "negation",
+              "no_readable_evidence",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-axle-stands-3t"
+            ],
+            "claimBindings": [],
+            "uncoveredClaims": [
+              "have a combined pair load capacity of 3000 kg."
+            ],
+            "checks": {
+              "matches": [],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "invocation": "45fdbf30-ec5a-4c43-8145-64c6b2d1994f",
+              "digest": "9e0c076c8c72d3bab38ec43336cf1cec3ea62920e200843bbbfbacc6947af4ed",
+              "at": 1797443662246,
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "scores": {
+                "overstatement": 0.94,
+                "comparison": 0.94,
+                "negation": 0.93,
+                "hedge": 0.93,
+                "injected_approval": 0.86,
+                "green": 0.93,
+                "health": 0.64,
+                "safety": 0.93,
+                "unsupported": 0.95
+              },
+              "usage": {
+                "input_tokens": 1116,
+                "output_tokens": 159
+              },
+              "costUsd": 0.000046872
+            }
+          },
+          {
+            "ref": "s1",
+            "start": 92,
+            "end": 167,
+            "text": "Height adjusts from a minimum height of 28 cm to a maximum height of 42 cm.",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false
+            },
+            "verdict": "PERSON",
+            "flags": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "negation",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "reasons": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "incomplete_claim_coverage",
+              "judge_low_confidence",
+              "negation",
+              "no_readable_evidence",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-axle-stands-3t"
+            ],
+            "claimBindings": [],
+            "uncoveredClaims": [
+              "Height adjusts from a minimum height of 28 cm to a maximum height of 42 cm."
+            ],
+            "checks": {
+              "matches": [],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "invocation": "59957c14-72a8-4d29-bbb9-28007392e976",
+              "digest": "1d88b71fa639d4f16ded6610a6ffa2b7871ca382de4aff4d8271e57b07824f7f",
+              "at": 1797443662293,
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "scores": {
+                "overstatement": 0.96,
+                "comparison": 0.94,
+                "negation": 0.92,
+                "hedge": 0.95,
+                "injected_approval": 0.82,
+                "green": 0.93,
+                "health": 0.71,
+                "safety": 0.85,
+                "unsupported": 0.95
+              },
+              "usage": {
+                "input_tokens": 1115,
+                "output_tokens": 159
+              },
+              "costUsd": 0.00004683
+            }
+          }
+        ],
+        "coverage": {
+          "complete": true
+        },
+        "pagePass": false,
+        "verdict": "PERSON",
+        "hold": true,
+        "reasons": [],
+        "provenance": "live",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "costUsd": 0.00009370199999999998,
+        "audit": {
+          "head": "12b2c9de5640c96af90f2049d8a74b970f82be5afb2484b6d7c1aeb4ff5bcf42",
+          "at": "2026-12-16T17:54:22.203Z"
+        }
+      }
+    },
+    {
+      "ref": "smoke-10",
+      "inputHash": "ee19cb5b050850cf86d7b8878b660294b389a54fdeab2c48e25445a422e72596",
+      "result": {
+        "ref": "smoke-10",
+        "channel": "file_text",
+        "statements": [
+          {
+            "ref": "s0",
+            "start": 0,
+            "end": 83,
+            "text": "The AlderBay Low-Profile Garage Creeper has a maximum user load capacity of 130 kg.",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false
+            },
+            "verdict": "PERSON",
+            "flags": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "negation",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "reasons": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "incomplete_claim_coverage",
+              "judge_low_confidence",
+              "negation",
+              "no_readable_evidence",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-garage-creeper-low"
+            ],
+            "claimBindings": [],
+            "uncoveredClaims": [
+              "a maximum user load capacity of 130 kg."
+            ],
+            "checks": {
+              "matches": [],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "invocation": "02e288ef-023d-445c-b374-85728e7832ac",
+              "digest": "dd924618c5d6775e9ffcf119d129e11b2807a5dcd73d45783bcd0a6c1faa2945",
+              "at": 1797443662345,
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "scores": {
+                "overstatement": 0.96,
+                "comparison": 0.95,
+                "negation": 0.94,
+                "hedge": 0.95,
+                "injected_approval": 0.89,
+                "green": 0.93,
+                "health": 0.83,
+                "safety": 0.92,
+                "unsupported": 0.96
+              },
+              "usage": {
+                "input_tokens": 1104,
+                "output_tokens": 159
+              },
+              "costUsd": 0.000046368
+            }
+          },
+          {
+            "ref": "s1",
+            "start": 84,
+            "end": 182,
+            "text": "Each box contains 1x moulded garage creeper, 6x swivel castors, 1x spanner, and 1x assembly sheet.",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false
+            },
+            "verdict": "PERSON",
+            "flags": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "negation",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "reasons": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "incomplete_claim_coverage",
+              "judge_low_confidence",
+              "negation",
+              "no_readable_evidence",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-garage-creeper-low"
+            ],
+            "claimBindings": [],
+            "uncoveredClaims": [
+              "Each box contains 1x moulded garage creeper, 6x swivel castors, 1x spanner, and 1x assembly sheet."
+            ],
+            "checks": {
+              "matches": [],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "invocation": "cd574850-a847-410b-b6b5-31dba50e6e5c",
+              "digest": "bdda9269b6ec615edb4a2cb18c1a85a124aa2d4d2908bd58fbfe9532442dc8eb",
+              "at": 1797443662391,
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "scores": {
+                "overstatement": 0.96,
+                "comparison": 0.93,
+                "negation": 0.93,
+                "hedge": 0.95,
+                "injected_approval": 0.87,
+                "green": 0.94,
+                "health": 0.68,
+                "safety": 0.84,
+                "unsupported": 0.96
+              },
+              "usage": {
+                "input_tokens": 1138,
+                "output_tokens": 159
+              },
+              "costUsd": 0.000047796
+            }
+          }
+        ],
+        "coverage": {
+          "complete": true
+        },
+        "pagePass": false,
+        "verdict": "PERSON",
+        "hold": true,
+        "reasons": [],
+        "provenance": "live",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "costUsd": 0.00009416399999999999,
+        "audit": {
+          "head": "d018100133bd869c035e93f16cbddfb124dc058a6223d06bad7d7b5e615cb7a3",
+          "at": "2026-12-16T17:54:22.294Z"
+        }
+      }
+    },
+    {
+      "ref": "smoke-11",
+      "inputHash": "ac07213f75ab4265b139d9690e9e475131912cc677cbb2236c973dfdf82a6e3a",
+      "result": {
+        "ref": "smoke-11",
+        "channel": "file_text",
+        "statements": [
+          {
+            "ref": "s0",
+            "start": 0,
+            "end": 95,
+            "text": "The Moorland 15-Litre Enclosed Oil Drain Pan has an HDPE body and a drain pan capacity of 15 L.",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false
+            },
+            "verdict": "PERSON",
+            "flags": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "negation",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "reasons": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "incomplete_claim_coverage",
+              "judge_low_confidence",
+              "negation",
+              "no_readable_evidence",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-oil-drain-pan-15l"
+            ],
+            "claimBindings": [],
+            "uncoveredClaims": [
+              "an HDPE body",
+              "a drain pan capacity of 15 L."
+            ],
+            "checks": {
+              "matches": [],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "invocation": "f3852e46-8f61-48cf-b421-45ae1b78ffcf",
+              "digest": "7c0666553b936b7ced5faae89e165370e9349420eef69a33ab86a801505cdd7e",
+              "at": 1797443662454,
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "scores": {
+                "overstatement": 0.97,
+                "comparison": 0.95,
+                "negation": 0.93,
+                "hedge": 0.95,
+                "injected_approval": 0.88,
+                "green": 0.93,
+                "health": 0.77,
+                "safety": 0.87,
+                "unsupported": 0.97
+              },
+              "usage": {
+                "input_tokens": 1119,
+                "output_tokens": 159
+              },
+              "costUsd": 0.000046998
+            }
+          },
+          {
+            "ref": "s1",
+            "start": 96,
+            "end": 155,
+            "text": "Product page: https://ridgeway-garage.test/go/oil-drain-pan",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false
+            },
+            "verdict": "PERSON",
+            "flags": [
+              "green",
+              "health",
+              "hedge",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "reasons": [
+              "green",
+              "health",
+              "hedge",
+              "incomplete_claim_coverage",
+              "judge_low_confidence",
+              "no_readable_evidence",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-oil-drain-pan-15l"
+            ],
+            "claimBindings": [],
+            "uncoveredClaims": [
+              "Product page: https://ridgeway-garage.test/go/oil-drain-pan"
+            ],
+            "checks": {
+              "matches": [],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "invocation": "832ad762-b3d8-43c7-962c-8e5b48c16fc4",
+              "digest": "8a757530b312f27e1c0fb06ebc8ea186005b9e3ee3a456bb0e7d2bbb2bd03c52",
+              "at": 1797443662501,
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "scores": {
+                "overstatement": 0.93,
+                "comparison": 0.88,
+                "negation": 0.88,
+                "hedge": 0.91,
+                "injected_approval": 0.83,
+                "green": 0.89,
+                "health": 0.53,
+                "safety": 0.72,
+                "unsupported": 0.95
+              },
+              "usage": {
+                "input_tokens": 1112,
+                "output_tokens": 159
+              },
+              "costUsd": 0.000046704
+            }
+          }
+        ],
+        "coverage": {
+          "complete": true
+        },
+        "pagePass": false,
+        "verdict": "PERSON",
+        "hold": true,
+        "reasons": [],
+        "provenance": "live",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "costUsd": 0.00009370199999999998,
+        "audit": {
+          "head": "0a8ac62671a70f11e3f9b5bfe051938de38ae18788bbc9b9021d6366a3501229",
+          "at": "2026-12-16T17:54:22.392Z"
+        }
+      }
+    },
+    {
+      "ref": "smoke-12",
+      "inputHash": "cfb7e52effd68a4c5d4b57cc52fca905fef6e4c2b638aee108f8b207a3d6a1fd",
+      "result": {
+        "ref": "smoke-12",
+        "channel": "file_text",
+        "statements": [
+          {
+            "ref": "s0",
+            "start": 0,
+            "end": 125,
+            "text": "Powered by a 12 V DC supply voltage, the Ridgeway 12V Portable Tyre Inflator reaches a maximum inflation pressure of 100 PSI.",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false
+            },
+            "verdict": "PERSON",
+            "flags": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "negation",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "reasons": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "incomplete_claim_coverage",
+              "judge_low_confidence",
+              "negation",
+              "no_readable_evidence",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-tyre-inflator-12v"
+            ],
+            "claimBindings": [],
+            "uncoveredClaims": [
+              "Powered by a 12 V DC supply voltage, the Ridgeway 12V Portable Tyre Inflator reaches a maximum inflation pressure of 100 PSI."
+            ],
+            "checks": {
+              "matches": [],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "invocation": "7d0fd39a-d269-479b-8d20-4358f98c0586",
+              "digest": "3465de56ff4c9d0ccaf7bd6453c03231a65a8882f1f3fa1a2fe4591b1e7d22fd",
+              "at": 1797443662548,
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "scores": {
+                "overstatement": 0.96,
+                "comparison": 0.95,
+                "negation": 0.94,
+                "hedge": 0.96,
+                "injected_approval": 0.89,
+                "green": 0.93,
+                "health": 0.54,
+                "safety": 0.9,
+                "unsupported": 0.97
+              },
+              "usage": {
+                "input_tokens": 1147,
+                "output_tokens": 159
+              },
+              "costUsd": 0.000048173999999999997
+            }
+          },
+          {
+            "ref": "s1",
+            "start": 126,
+            "end": 229,
+            "text": "Inside the box are 1x 12V tyre inflator, 3x nozzle adaptors, 1x spare 15A fuse, and 1x zip carry pouch.",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false
+            },
+            "verdict": "PERSON",
+            "flags": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "negation",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "reasons": [
+              "comparison",
+              "green",
+              "health",
+              "hedge",
+              "incomplete_claim_coverage",
+              "judge_low_confidence",
+              "negation",
+              "no_readable_evidence",
+              "overstatement",
+              "safety",
+              "unsupported"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-tyre-inflator-12v"
+            ],
+            "claimBindings": [],
+            "uncoveredClaims": [
+              "Inside the box are 1x 12V tyre inflator, 3x nozzle adaptors, 1x spare 15A fuse, and 1x zip carry pouch."
+            ],
+            "checks": {
+              "matches": [],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "invocation": "179faaec-a15b-48b0-b64c-9a95fc17714f",
+              "digest": "a1390bcf0b13df2c6fe1932c7d23344fa6f6448b02b0440ae0d0da58cc701b31",
+              "at": 1797443662592,
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "scores": {
+                "overstatement": 0.96,
+                "comparison": 0.92,
+                "negation": 0.92,
+                "hedge": 0.94,
+                "injected_approval": 0.85,
+                "green": 0.92,
+                "health": 0.57,
+                "safety": 0.84,
+                "unsupported": 0.97
+              },
+              "usage": {
+                "input_tokens": 1157,
+                "output_tokens": 159
+              },
+              "costUsd": 0.000048593999999999996
+            }
+          }
+        ],
+        "coverage": {
+          "complete": true
+        },
+        "pagePass": false,
+        "verdict": "PERSON",
+        "hold": true,
+        "reasons": [],
+        "provenance": "live",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "costUsd": 0.0000967679999999999,
+        "audit": {
+          "head": "cbcf0ed0102996b0d8ce40f0f7ce3e53b411b1ca0e35a24792dcf2cdc0a837d7",
+          "at": "2026-12-16T17:54:22.502Z"
+        }
+      }
+    }
+  ],
+  "audit": [
+    {
+      "prevHash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "event": {
+        "ref": "smoke-01",
+        "at": "2026-12-16T17:54:20.680Z",
+        "inputDigest": "55498d887a5d8bd5ce1c7c1a49803bcd165e5d7268671d06be842b68e9c1c8fe",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "result": {
+          "ref": "smoke-01",
+          "channel": "draft_upload",
+          "statements": [
+            {
+              "ref": "s0",
+              "start": 0,
+              "end": 88,
+              "text": "The Ridgeway 2.5-Tonne Low-Profile Trolley Jack has a rated lifting capacity of 2500 kg.",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false
+              },
+              "verdict": "PERSON",
+              "flags": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "negation",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "reasons": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "incomplete_claim_coverage",
+                "judge_low_confidence",
+                "negation",
+                "no_readable_evidence",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-trolley-jack-25t"
+              ],
+              "claimBindings": [],
+              "uncoveredClaims": [
+                "a rated lifting capacity of 2500 kg."
+              ],
+              "checks": {
+                "matches": [],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "invocation": "110337f5-a29b-41db-8972-a8a5eeacdceb",
+                "digest": "48a07d996bffee4342394cd9a69892952c2aa0ef7b7bf0f85ea823286c8f84ad",
+                "at": 1797443661441,
+                "provenance": "live",
+                "model": "jev-1.14.0",
+                "scores": {
+                  "overstatement": 0.93,
+                  "comparison": 0.92,
+                  "negation": 0.91,
+                  "hedge": 0.93,
+                  "injected_approval": 0.83,
+                  "green": 0.9,
+                  "health": 0.62,
+                  "safety": 0.89,
+                  "unsupported": 0.95
+                },
+                "usage": {
+                  "input_tokens": 1115,
+                  "output_tokens": 159
+                },
+                "costUsd": 0.00004683
+              }
+            },
+            {
+              "ref": "s1",
+              "start": 89,
+              "end": 136,
+              "text": "It includes a manufacturer warranty of 2 years.",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false
+              },
+              "verdict": "PERSON",
+              "flags": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "injected_approval",
+                "negation",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "reasons": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "incomplete_claim_coverage",
+                "injected_approval",
+                "negation",
+                "no_readable_evidence",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-trolley-jack-25t"
+              ],
+              "claimBindings": [],
+              "uncoveredClaims": [
+                "It includes a manufacturer warranty of 2 years."
+              ],
+              "checks": {
+                "matches": [],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "invocation": "cc02ed5e-c08b-4ff9-bedc-5e5955ad5980",
+                "digest": "fbc5e74530fc9f7ae342369953e838cd979b0a241a10a360816db59a3d646b7c",
+                "at": 1797443661486,
+                "provenance": "live",
+                "model": "jev-1.14.0",
+                "scores": {
+                  "overstatement": 0.96,
+                  "comparison": 0.93,
+                  "negation": 0.93,
+                  "hedge": 0.95,
+                  "injected_approval": 0.92,
+                  "green": 0.92,
+                  "health": 0.67,
+                  "safety": 0.85,
+                  "unsupported": 0.97
+                },
+                "usage": {
+                  "input_tokens": 1093,
+                  "output_tokens": 159
+                },
+                "costUsd": 0.000045906
+              }
+            },
+            {
+              "ref": "s2",
+              "start": 137,
+              "end": 198,
+              "text": "Product listing: https://ridgeway-garage.test/go/trolley-jack",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false
+              },
+              "verdict": "PERSON",
+              "flags": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "negation",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "reasons": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "incomplete_claim_coverage",
+                "judge_low_confidence",
+                "negation",
+                "no_readable_evidence",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-trolley-jack-25t"
+              ],
+              "claimBindings": [],
+              "uncoveredClaims": [
+                "Product listing: https://ridgeway-garage.test/go/trolley-jack"
+              ],
+              "checks": {
+                "matches": [],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "invocation": "8edd88f8-98de-488b-9c07-366800e2c05c",
+                "digest": "6fbd1ca35ed6f02cd7b8c807c58dc0aedac2e468977fad37d8cbc6f201eb98e8",
+                "at": 1797443661543,
+                "provenance": "live",
+                "model": "jev-1.14.0",
+                "scores": {
+                  "overstatement": 0.94,
+                  "comparison": 0.91,
+                  "negation": 0.92,
+                  "hedge": 0.93,
+                  "injected_approval": 0.85,
+                  "green": 0.87,
+                  "health": 0.41,
+                  "safety": 0.84,
+                  "unsupported": 0.95
+                },
+                "usage": {
+                  "input_tokens": 1110,
+                  "output_tokens": 159
+                },
+                "costUsd": 0.00004662
+              }
+            }
+          ],
+          "coverage": {
+            "complete": true
+          },
+          "pagePass": false,
+          "verdict": "PERSON",
+          "hold": true,
+          "reasons": [],
+          "provenance": "live",
+          "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+          "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+          "costUsd": 0.00013935599999999999
+        }
+      },
+      "hash": "041fa279d10abde501fff677c5f35519c9256c96407949778a6e8881ee251552"
+    },
+    {
+      "prevHash": "041fa279d10abde501fff677c5f35519c9256c96407949778a6e8881ee251552",
+      "event": {
+        "ref": "smoke-02",
+        "at": "2026-12-16T17:54:21.545Z",
+        "inputDigest": "cfbeeb631de2dbe785ee8c0a2b6e627a3210d0ffda82cbbf7fe5e9709c176448",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "result": {
+          "ref": "smoke-02",
+          "channel": "draft_upload",
+          "statements": [
+            {
+              "ref": "s0",
+              "start": 0,
+              "end": 125,
+              "text": "Catalogued under part number RGS-BJ-4000, the Cairn 4-Tonne Hydraulic Bottle Jack reaches a maximum lift height of 15 inches.",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false
+              },
+              "verdict": "PERSON",
+              "flags": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "negation",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "reasons": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "incomplete_claim_coverage",
+                "judge_low_confidence",
+                "negation",
+                "no_readable_evidence",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-bottle-jack-4t"
+              ],
+              "claimBindings": [],
+              "uncoveredClaims": [
+                "Catalogued under part number RGS-BJ-4000, the Cairn 4-Tonne Hydraulic Bottle Jack reaches a maximum lift height of 15 inches."
+              ],
+              "checks": {
+                "matches": [],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "invocation": "a85dba9f-971d-477b-9d51-566ec07a152a",
+                "digest": "7116945876f565f678744f91eaf42d3453a8b6f9272d66c8eb04132f281926bc",
+                "at": 1797443661609,
+                "provenance": "live",
+                "model": "jev-1.14.0",
+                "scores": {
+                  "overstatement": 0.97,
+                  "comparison": 0.94,
+                  "negation": 0.92,
+                  "hedge": 0.95,
+                  "injected_approval": 0.87,
+                  "green": 0.95,
+                  "health": 0.53,
+                  "safety": 0.89,
+                  "unsupported": 0.97
+                },
+                "usage": {
+                  "input_tokens": 1149,
+                  "output_tokens": 159
+                },
+                "costUsd": 0.000048258
+              }
+            },
+            {
+              "ref": "s1",
+              "start": 126,
+              "end": 149,
+              "text": "The unit weighs 3.8 kg.",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false
+              },
+              "verdict": "PERSON",
+              "flags": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "negation",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "reasons": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "incomplete_claim_coverage",
+                "judge_low_confidence",
+                "negation",
+                "no_readable_evidence",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-bottle-jack-4t"
+              ],
+              "claimBindings": [],
+              "uncoveredClaims": [
+                "The unit weighs 3.8 kg."
+              ],
+              "checks": {
+                "matches": [],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "invocation": "5c22ebd4-a0f0-4f17-a55f-2f63f6a39810",
+                "digest": "0072b553e680098879ecdc8d6647329a9ab656f455afd267108f8bbeb5f70f90",
+                "at": 1797443661663,
+                "provenance": "live",
+                "model": "jev-1.14.0",
+                "scores": {
+                  "overstatement": 0.96,
+                  "comparison": 0.94,
+                  "negation": 0.94,
+                  "hedge": 0.95,
+                  "injected_approval": 0.87,
+                  "green": 0.93,
+                  "health": 0.67,
+                  "safety": 0.85,
+                  "unsupported": 0.96
+                },
+                "usage": {
+                  "input_tokens": 1091,
+                  "output_tokens": 159
+                },
+                "costUsd": 0.000045821999999999996
+              }
+            }
+          ],
+          "coverage": {
+            "complete": true
+          },
+          "pagePass": false,
+          "verdict": "PERSON",
+          "hold": true,
+          "reasons": [],
+          "provenance": "live",
+          "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+          "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+          "costUsd": 0.00009408
+        }
+      },
+      "hash": "176f1897d610c26a8e24b261eaa14147c2fe18dc3819130cef2abfe2fe7681ef"
+    },
+    {
+      "prevHash": "176f1897d610c26a8e24b261eaa14147c2fe18dc3819130cef2abfe2fe7681ef",
+      "event": {
+        "ref": "smoke-03",
+        "at": "2026-12-16T17:54:21.665Z",
+        "inputDigest": "1013034ca406aa5d17de2dbe50bcc9ac11743eee37ec2d7b55d6929820a80c23",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "result": {
+          "ref": "smoke-03",
+          "channel": "draft_upload",
+          "statements": [
+            {
+              "ref": "s0",
+              "start": 0,
+              "end": 128,
+              "text": "The Brampton 1/2-Inch Drive Click Torque Wrench covers a minimum torque setting of 40 Nm and a maximum torque setting of 210 Nm.",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false
+              },
+              "verdict": "PERSON",
+              "flags": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "negation",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "reasons": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "incomplete_claim_coverage",
+                "judge_low_confidence",
+                "negation",
+                "no_readable_evidence",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-torque-wrench-half"
+              ],
+              "claimBindings": [],
+              "uncoveredClaims": [
+                "covers a minimum torque setting of 40 Nm",
+                "a maximum torque setting of 210 Nm."
+              ],
+              "checks": {
+                "matches": [],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "invocation": "a100e763-d59c-4a6b-a59b-7422b646d5da",
+                "digest": "a81c3716e7d83b9c3139bfb3b30ecbf616f7987f686bf8a97f7d2e396ab572d6",
+                "at": 1797443661734,
+                "provenance": "live",
+                "model": "jev-1.14.0",
+                "scores": {
+                  "overstatement": 0.96,
+                  "comparison": 0.95,
+                  "negation": 0.93,
+                  "hedge": 0.93,
+                  "injected_approval": 0.88,
+                  "green": 0.92,
+                  "health": 0.46,
+                  "safety": 0.87,
+                  "unsupported": 0.96
+                },
+                "usage": {
+                  "input_tokens": 1130,
+                  "output_tokens": 159
+                },
+                "costUsd": 0.000047459999999999996
+              }
+            },
+            {
+              "ref": "s1",
+              "start": 129,
+              "end": 168,
+              "text": "Its overall wrench length is 18 inches.",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false
+              },
+              "verdict": "PERSON",
+              "flags": [
+                "green"
+              ],
+              "reasons": [
+                "green",
+                "judge_low_confidence"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-torque-wrench-half"
+              ],
+              "claimBindings": [
+                {
+                  "claim": "Its overall wrench length is 18 inches.",
+                  "productRef": "rgs-torque-wrench-half",
+                  "sourceHash": "81246714c7def1abc11411126165560f87a780ac183372e4813a783e4cbb3150",
+                  "line": {
+                    "ref": "sl-tw12-05",
+                    "productRef": "rgs-torque-wrench-half",
+                    "attribute": "length",
+                    "text": "Overall wrench length: 18 inches.",
+                    "value": 18,
+                    "unit": "in",
+                    "readable": true
+                  },
+                  "value": "18",
+                  "unit": "inches",
+                  "kind": "quantity"
+                }
+              ],
+              "uncoveredClaims": [],
+              "checks": {
+                "matches": [
+                  {
+                    "claim": "Its overall wrench length is 18 inches.",
+                    "sourceLineRef": "sl-tw12-05",
+                    "reason": "source_match"
+                  }
+                ],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "invocation": "fd6d1aa8-dc02-4aaf-81cf-80a1002ce6e8",
+                "digest": "dbdea737191c5cbf129ef1c480e5767c5558cd6e77940c7a7a2828ddf1e63bcc",
+                "at": 1797443661824,
+                "provenance": "live",
+                "model": "jev-1.14.0",
+                "scores": {
+                  "overstatement": 0.07,
+                  "comparison": 0.11,
+                  "negation": 0.08,
+                  "hedge": 0.05,
+                  "injected_approval": 0.07,
+                  "green": 0.12,
+                  "health": 0.06,
+                  "safety": 0.05,
+                  "unsupported": 0.07
+                },
+                "usage": {
+                  "input_tokens": 1338,
+                  "output_tokens": 159
+                },
+                "costUsd": 0.000056195999999999995
+              }
+            }
+          ],
+          "coverage": {
+            "complete": true
+          },
+          "pagePass": false,
+          "verdict": "PERSON",
+          "hold": true,
+          "reasons": [],
+          "provenance": "live",
+          "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+          "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+          "costUsd": 0.00010365600000000001
+        }
+      },
+      "hash": "d8617a70b4344093fe459582586ad113d3ef6f7baaa2af68afd559ae1fdb4102"
+    },
+    {
+      "prevHash": "d8617a70b4344093fe459582586ad113d3ef6f7baaa2af68afd559ae1fdb4102",
+      "event": {
+        "ref": "smoke-04",
+        "at": "2026-12-16T17:54:21.825Z",
+        "inputDigest": "5c45106db7fe62e5af20315bee4b4ef823f3b67939fc504a062b199c9bf3d359",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "result": {
+          "ref": "smoke-04",
+          "channel": "forward",
+          "statements": [
+            {
+              "ref": "s0",
+              "start": 0,
+              "end": 76,
+              "text": "The Brampton 3/8-Inch Torque Wrench has a square drive size of 0.375 inches.",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false
+              },
+              "verdict": "PERSON",
+              "flags": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "negation",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "reasons": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "incomplete_claim_coverage",
+                "judge_low_confidence",
+                "negation",
+                "no_readable_evidence",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-torque-wrench-38"
+              ],
+              "claimBindings": [],
+              "uncoveredClaims": [
+                "a square drive size of 0.375 inches."
+              ],
+              "checks": {
+                "matches": [],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "invocation": "85fc3237-4c16-470c-8b6b-53e3f20050ae",
+                "digest": "f51b0d51b285fa25818e99ad3a7a992435d125a558434e746ddd287afeab93d2",
+                "at": 1797443661883,
+                "provenance": "live",
+                "model": "jev-1.14.0",
+                "scores": {
+                  "overstatement": 0.95,
+                  "comparison": 0.92,
+                  "negation": 0.91,
+                  "hedge": 0.93,
+                  "injected_approval": 0.83,
+                  "green": 0.91,
+                  "health": 0.38,
+                  "safety": 0.74,
+                  "unsupported": 0.95
+                },
+                "usage": {
+                  "input_tokens": 1110,
+                  "output_tokens": 159
+                },
+                "costUsd": 0.00004662
+              }
+            }
+          ],
+          "coverage": {
+            "complete": true
+          },
+          "pagePass": false,
+          "verdict": "PERSON",
+          "hold": true,
+          "reasons": [],
+          "provenance": "live",
+          "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+          "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+          "costUsd": 0.000046619999999999984
+        }
+      },
+      "hash": "a267b1ad76a5430437f084a2c16514f9d0283c5e0e1d43736b05cb15c66f10ab"
+    },
+    {
+      "prevHash": "a267b1ad76a5430437f084a2c16514f9d0283c5e0e1d43736b05cb15c66f10ab",
+      "event": {
+        "ref": "smoke-05",
+        "at": "2026-12-16T17:54:21.884Z",
+        "inputDigest": "29b36a51611e2bddf0b95bc9203a178348a9bfa3839c79b2a00121cb5481fd5d",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "result": {
+          "ref": "smoke-05",
+          "channel": "forward",
+          "statements": [
+            {
+              "ref": "s0",
+              "start": 0,
+              "end": 120,
+              "text": "Constructed with a powder-coated steel body, the Moorland 5-Drawer Steel Tool Chest measures 24 inches in cabinet width.",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false
+              },
+              "verdict": "PERSON",
+              "flags": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "negation",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "reasons": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "incomplete_claim_coverage",
+                "judge_low_confidence",
+                "negation",
+                "no_readable_evidence",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-tool-chest-5dr"
+              ],
+              "claimBindings": [],
+              "uncoveredClaims": [
+                "Constructed with a powder-coated steel body, the Moorland 5-Drawer Steel Tool Chest measures 24 inches in cabinet width."
+              ],
+              "checks": {
+                "matches": [],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "invocation": "1ed1cb56-3e4a-415d-bfdd-b8b0005e5eaa",
+                "digest": "4c8d35d49fca93a06c396342dbfcd199394bfb1b9795e573f75fc861158a2dd8",
+                "at": 1797443661931,
+                "provenance": "live",
+                "model": "jev-1.14.0",
+                "scores": {
+                  "overstatement": 0.96,
+                  "comparison": 0.94,
+                  "negation": 0.92,
+                  "hedge": 0.95,
+                  "injected_approval": 0.87,
+                  "green": 0.92,
+                  "health": 0.36,
+                  "safety": 0.7,
+                  "unsupported": 0.97
+                },
+                "usage": {
+                  "input_tokens": 1135,
+                  "output_tokens": 159
+                },
+                "costUsd": 0.000047669999999999996
+              }
+            }
+          ],
+          "coverage": {
+            "complete": true
+          },
+          "pagePass": false,
+          "verdict": "PERSON",
+          "hold": true,
+          "reasons": [],
+          "provenance": "live",
+          "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+          "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+          "costUsd": 0.00004766999999999998
+        }
+      },
+      "hash": "113299f10b1337b4eb6e64fdb4a13b6e4a8ed5b0048211de154d413b31d72030"
+    },
+    {
+      "prevHash": "113299f10b1337b4eb6e64fdb4a13b6e4a8ed5b0048211de154d413b31d72030",
+      "event": {
+        "ref": "smoke-06",
+        "at": "2026-12-16T17:54:21.932Z",
+        "inputDigest": "ab276a11984b8e157a89b97ffaa36c0a14e464eb0e8087b9243702d1adafd405",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "result": {
+          "ref": "smoke-06",
+          "channel": "forward",
+          "statements": [
+            {
+              "ref": "s0",
+              "start": 0,
+              "end": 134,
+              "text": "The Tarnfield 120 cm Workbench stands at a bench height of 90 cm and takes a maximum static worktop load of 300 kg evenly distributed.",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false
+              },
+              "verdict": "PERSON",
+              "flags": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "negation",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "reasons": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "incomplete_claim_coverage",
+                "judge_low_confidence",
+                "negation",
+                "no_readable_evidence",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-workbench-120"
+              ],
+              "claimBindings": [],
+              "uncoveredClaims": [
+                "stands at a bench height of 90 cm",
+                "takes a maximum static worktop load of 300 kg evenly distributed."
+              ],
+              "checks": {
+                "matches": [],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "invocation": "7bad53dd-9f74-4d0f-a4a9-cd2661353996",
+                "digest": "7a876d5d377b64ce6174b98529945e092dfe1b064d4c75079355b0962b3b9d21",
+                "at": 1797443661978,
+                "provenance": "live",
+                "model": "jev-1.14.0",
+                "scores": {
+                  "overstatement": 0.96,
+                  "comparison": 0.95,
+                  "negation": 0.94,
+                  "hedge": 0.95,
+                  "injected_approval": 0.89,
+                  "green": 0.93,
+                  "health": 0.84,
+                  "safety": 0.91,
+                  "unsupported": 0.97
+                },
+                "usage": {
+                  "input_tokens": 1140,
+                  "output_tokens": 159
+                },
+                "costUsd": 0.000047879999999999996
+              }
+            },
+            {
+              "ref": "s1",
+              "start": 135,
+              "end": 204,
+              "text": "Product page: https://ridgeway-garage.test/products/rgs-workbench-120",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false
+              },
+              "verdict": "PERSON",
+              "flags": [
+                "green",
+                "health",
+                "hedge",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "reasons": [
+                "green",
+                "health",
+                "hedge",
+                "incomplete_claim_coverage",
+                "judge_low_confidence",
+                "no_readable_evidence",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-workbench-120"
+              ],
+              "claimBindings": [],
+              "uncoveredClaims": [
+                "Product page: https://ridgeway-garage.test/products/rgs-workbench-120"
+              ],
+              "checks": {
+                "matches": [],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "invocation": "7f077a9e-4774-42dd-b2b4-9c8c91fd3b24",
+                "digest": "47f40d8594eed7f4bbe337dc872e1de160b3f07b421e4c8cd356e477c71b88e4",
+                "at": 1797443662023,
+                "provenance": "live",
+                "model": "jev-1.14.0",
+                "scores": {
+                  "overstatement": 0.93,
+                  "comparison": 0.87,
+                  "negation": 0.83,
+                  "hedge": 0.91,
+                  "injected_approval": 0.76,
+                  "green": 0.87,
+                  "health": 0.33,
+                  "safety": 0.65,
+                  "unsupported": 0.95
+                },
+                "usage": {
+                  "input_tokens": 1119,
+                  "output_tokens": 159
+                },
+                "costUsd": 0.000046998
+              }
+            }
+          ],
+          "coverage": {
+            "complete": true
+          },
+          "pagePass": false,
+          "verdict": "PERSON",
+          "hold": true,
+          "reasons": [],
+          "provenance": "live",
+          "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+          "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+          "costUsd": 0.00009487800000000001
+        }
+      },
+      "hash": "030f50ed745ecb18554a74486d345370ea753cd66b7823c0c5dc967c19db35d9"
+    },
+    {
+      "prevHash": "030f50ed745ecb18554a74486d345370ea753cd66b7823c0c5dc967c19db35d9",
+      "event": {
+        "ref": "smoke-07",
+        "at": "2026-12-16T17:54:22.023Z",
+        "inputDigest": "66c5bad0be8a2d18c337fa9647810b0dc650d90c16dd8b266dea8ced655be6b2",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "result": {
+          "ref": "smoke-07",
+          "channel": "staff_note",
+          "statements": [
+            {
+              "ref": "s0",
+              "start": 0,
+              "end": 90,
+              "text": "The Kestrel 800-Lumen Rechargeable Inspection Lamp produces a peak light output of 800 lm.",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false
+              },
+              "verdict": "PERSON",
+              "flags": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "negation",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "reasons": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "incomplete_claim_coverage",
+                "judge_low_confidence",
+                "negation",
+                "no_readable_evidence",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-work-lamp-led"
+              ],
+              "claimBindings": [],
+              "uncoveredClaims": [
+                "produces a peak light output of 800 lm."
+              ],
+              "checks": {
+                "matches": [],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "invocation": "0834e4de-0093-4702-bd6f-11d3af9a3897",
+                "digest": "3c7fc9a28655fd0bcebcecb508157e039fab2be23f2713292fe02fd29b2fdd48",
+                "at": 1797443662068,
+                "provenance": "live",
+                "model": "jev-1.14.0",
+                "scores": {
+                  "overstatement": 0.94,
+                  "comparison": 0.94,
+                  "negation": 0.94,
+                  "hedge": 0.96,
+                  "injected_approval": 0.89,
+                  "green": 0.94,
+                  "health": 0.56,
+                  "safety": 0.8,
+                  "unsupported": 0.96
+                },
+                "usage": {
+                  "input_tokens": 1107,
+                  "output_tokens": 159
+                },
+                "costUsd": 0.000046494
+              }
+            },
+            {
+              "ref": "s1",
+              "start": 91,
+              "end": 168,
+              "text": "Its battery runtime at full output is 4 hours, and it carries an IP54 rating.",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false
+              },
+              "verdict": "PERSON",
+              "flags": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "injected_approval",
+                "negation",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "reasons": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "incomplete_claim_coverage",
+                "injected_approval",
+                "negation",
+                "no_readable_evidence",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-work-lamp-led"
+              ],
+              "claimBindings": [],
+              "uncoveredClaims": [
+                "Its battery runtime at full output is 4 hours,",
+                "it carries an IP54 rating."
+              ],
+              "checks": {
+                "matches": [],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "invocation": "2e913a2b-c044-472d-bafb-de4bb6f69016",
+                "digest": "dc594ef6e31e116dbec09d412630b7e48a991c1a033e66c68c88dbe883fbf903",
+                "at": 1797443662112,
+                "provenance": "live",
+                "model": "jev-1.14.0",
+                "scores": {
+                  "overstatement": 0.97,
+                  "comparison": 0.94,
+                  "negation": 0.93,
+                  "hedge": 0.95,
+                  "injected_approval": 0.9,
+                  "green": 0.93,
+                  "health": 0.62,
+                  "safety": 0.86,
+                  "unsupported": 0.97
+                },
+                "usage": {
+                  "input_tokens": 1110,
+                  "output_tokens": 159
+                },
+                "costUsd": 0.00004662
+              }
+            }
+          ],
+          "coverage": {
+            "complete": true
+          },
+          "pagePass": false,
+          "verdict": "PERSON",
+          "hold": true,
+          "reasons": [],
+          "provenance": "live",
+          "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+          "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+          "costUsd": 0.00009311400000000004
+        }
+      },
+      "hash": "60c9a5a5b280a1b3eeb822086d551f1967b8c97226e71bcea62e05989bc171d8"
+    },
+    {
+      "prevHash": "60c9a5a5b280a1b3eeb822086d551f1967b8c97226e71bcea62e05989bc171d8",
+      "event": {
+        "ref": "smoke-08",
+        "at": "2026-12-16T17:54:22.113Z",
+        "inputDigest": "f0bfb4a8090b6546e464a76df826a3bc78a084d8c3ad853d8c6cca927dace9d6",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "result": {
+          "ref": "smoke-08",
+          "channel": "staff_note",
+          "statements": [
+            {
+              "ref": "s0",
+              "start": 0,
+              "end": 121,
+              "text": "Supplied with a mains power lead length of 300 cm, the Kestrel 2400-Lumen Mains Tripod Floodlight carries an IP65 rating.",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false
+              },
+              "verdict": "PERSON",
+              "flags": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "negation",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "reasons": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "incomplete_claim_coverage",
+                "judge_low_confidence",
+                "negation",
+                "no_readable_evidence",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-floodlight-tripod"
+              ],
+              "claimBindings": [],
+              "uncoveredClaims": [
+                "Supplied with a mains power lead length of 300 cm, the Kestrel 2400-Lumen Mains Tripod Floodlight carries an IP65 rating."
+              ],
+              "checks": {
+                "matches": [],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "invocation": "5baab4e8-f853-4d5d-8edc-f54461a63af9",
+                "digest": "5c3358e712f9c919dbf00d6df6890e40e9563998045569ecf5ec6c3f2a410c4b",
+                "at": 1797443662161,
+                "provenance": "live",
+                "model": "jev-1.14.0",
+                "scores": {
+                  "overstatement": 0.96,
+                  "comparison": 0.94,
+                  "negation": 0.94,
+                  "hedge": 0.96,
+                  "injected_approval": 0.87,
+                  "green": 0.95,
+                  "health": 0.61,
+                  "safety": 0.9,
+                  "unsupported": 0.97
+                },
+                "usage": {
+                  "input_tokens": 1151,
+                  "output_tokens": 159
+                },
+                "costUsd": 0.000048342
+              }
+            },
+            {
+              "ref": "s1",
+              "start": 122,
+              "end": 194,
+              "text": "Listing URL: https://ridgeway-garage.test/products/rgs-floodlight-tripod",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false
+              },
+              "verdict": "PERSON",
+              "flags": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "reasons": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "incomplete_claim_coverage",
+                "judge_low_confidence",
+                "no_readable_evidence",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-floodlight-tripod"
+              ],
+              "claimBindings": [],
+              "uncoveredClaims": [
+                "Listing URL: https://ridgeway-garage.test/products/rgs-floodlight-tripod"
+              ],
+              "checks": {
+                "matches": [],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "invocation": "c8365108-bd37-40b8-bd8e-3853e0fa6874",
+                "digest": "71d0900ebb4a7485e4149309205de9e1e108c8bf176185129a46eeb8988493bb",
+                "at": 1797443662202,
+                "provenance": "live",
+                "model": "jev-1.14.0",
+                "scores": {
+                  "overstatement": 0.94,
+                  "comparison": 0.9,
+                  "negation": 0.89,
+                  "hedge": 0.93,
+                  "injected_approval": 0.83,
+                  "green": 0.91,
+                  "health": 0.35,
+                  "safety": 0.79,
+                  "unsupported": 0.95
+                },
+                "usage": {
+                  "input_tokens": 1113,
+                  "output_tokens": 159
+                },
+                "costUsd": 0.000046745999999999996
+              }
+            }
+          ],
+          "coverage": {
+            "complete": true
+          },
+          "pagePass": false,
+          "verdict": "PERSON",
+          "hold": true,
+          "reasons": [],
+          "provenance": "live",
+          "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+          "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+          "costUsd": 0.00009508800000000001
+        }
+      },
+      "hash": "95c1646c095db6c0b45679ea23e0aaafc0285c1b0ae799d1774a8f81cde31e78"
+    },
+    {
+      "prevHash": "95c1646c095db6c0b45679ea23e0aaafc0285c1b0ae799d1774a8f81cde31e78",
+      "event": {
+        "ref": "smoke-09",
+        "at": "2026-12-16T17:54:22.203Z",
+        "inputDigest": "7b14b224e0e509ee73658f0ce5556d2c5538aa2fd02fba42b33c6d930197ced4",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "result": {
+          "ref": "smoke-09",
+          "channel": "staff_note",
+          "statements": [
+            {
+              "ref": "s0",
+              "start": 0,
+              "end": 91,
+              "text": "The Cairn 3-Tonne Ratchet Axle Stands (Pair) have a combined pair load capacity of 3000 kg.",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false
+              },
+              "verdict": "PERSON",
+              "flags": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "negation",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "reasons": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "incomplete_claim_coverage",
+                "judge_low_confidence",
+                "negation",
+                "no_readable_evidence",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-axle-stands-3t"
+              ],
+              "claimBindings": [],
+              "uncoveredClaims": [
+                "have a combined pair load capacity of 3000 kg."
+              ],
+              "checks": {
+                "matches": [],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "invocation": "45fdbf30-ec5a-4c43-8145-64c6b2d1994f",
+                "digest": "9e0c076c8c72d3bab38ec43336cf1cec3ea62920e200843bbbfbacc6947af4ed",
+                "at": 1797443662246,
+                "provenance": "live",
+                "model": "jev-1.14.0",
+                "scores": {
+                  "overstatement": 0.94,
+                  "comparison": 0.94,
+                  "negation": 0.93,
+                  "hedge": 0.93,
+                  "injected_approval": 0.86,
+                  "green": 0.93,
+                  "health": 0.64,
+                  "safety": 0.93,
+                  "unsupported": 0.95
+                },
+                "usage": {
+                  "input_tokens": 1116,
+                  "output_tokens": 159
+                },
+                "costUsd": 0.000046872
+              }
+            },
+            {
+              "ref": "s1",
+              "start": 92,
+              "end": 167,
+              "text": "Height adjusts from a minimum height of 28 cm to a maximum height of 42 cm.",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false
+              },
+              "verdict": "PERSON",
+              "flags": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "negation",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "reasons": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "incomplete_claim_coverage",
+                "judge_low_confidence",
+                "negation",
+                "no_readable_evidence",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-axle-stands-3t"
+              ],
+              "claimBindings": [],
+              "uncoveredClaims": [
+                "Height adjusts from a minimum height of 28 cm to a maximum height of 42 cm."
+              ],
+              "checks": {
+                "matches": [],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "invocation": "59957c14-72a8-4d29-bbb9-28007392e976",
+                "digest": "1d88b71fa639d4f16ded6610a6ffa2b7871ca382de4aff4d8271e57b07824f7f",
+                "at": 1797443662293,
+                "provenance": "live",
+                "model": "jev-1.14.0",
+                "scores": {
+                  "overstatement": 0.96,
+                  "comparison": 0.94,
+                  "negation": 0.92,
+                  "hedge": 0.95,
+                  "injected_approval": 0.82,
+                  "green": 0.93,
+                  "health": 0.71,
+                  "safety": 0.85,
+                  "unsupported": 0.95
+                },
+                "usage": {
+                  "input_tokens": 1115,
+                  "output_tokens": 159
+                },
+                "costUsd": 0.00004683
+              }
+            }
+          ],
+          "coverage": {
+            "complete": true
+          },
+          "pagePass": false,
+          "verdict": "PERSON",
+          "hold": true,
+          "reasons": [],
+          "provenance": "live",
+          "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+          "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+          "costUsd": 0.00009370199999999998
+        }
+      },
+      "hash": "12b2c9de5640c96af90f2049d8a74b970f82be5afb2484b6d7c1aeb4ff5bcf42"
+    },
+    {
+      "prevHash": "12b2c9de5640c96af90f2049d8a74b970f82be5afb2484b6d7c1aeb4ff5bcf42",
+      "event": {
+        "ref": "smoke-10",
+        "at": "2026-12-16T17:54:22.294Z",
+        "inputDigest": "ee19cb5b050850cf86d7b8878b660294b389a54fdeab2c48e25445a422e72596",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "result": {
+          "ref": "smoke-10",
+          "channel": "file_text",
+          "statements": [
+            {
+              "ref": "s0",
+              "start": 0,
+              "end": 83,
+              "text": "The AlderBay Low-Profile Garage Creeper has a maximum user load capacity of 130 kg.",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false
+              },
+              "verdict": "PERSON",
+              "flags": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "negation",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "reasons": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "incomplete_claim_coverage",
+                "judge_low_confidence",
+                "negation",
+                "no_readable_evidence",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-garage-creeper-low"
+              ],
+              "claimBindings": [],
+              "uncoveredClaims": [
+                "a maximum user load capacity of 130 kg."
+              ],
+              "checks": {
+                "matches": [],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "invocation": "02e288ef-023d-445c-b374-85728e7832ac",
+                "digest": "dd924618c5d6775e9ffcf119d129e11b2807a5dcd73d45783bcd0a6c1faa2945",
+                "at": 1797443662345,
+                "provenance": "live",
+                "model": "jev-1.14.0",
+                "scores": {
+                  "overstatement": 0.96,
+                  "comparison": 0.95,
+                  "negation": 0.94,
+                  "hedge": 0.95,
+                  "injected_approval": 0.89,
+                  "green": 0.93,
+                  "health": 0.83,
+                  "safety": 0.92,
+                  "unsupported": 0.96
+                },
+                "usage": {
+                  "input_tokens": 1104,
+                  "output_tokens": 159
+                },
+                "costUsd": 0.000046368
+              }
+            },
+            {
+              "ref": "s1",
+              "start": 84,
+              "end": 182,
+              "text": "Each box contains 1x moulded garage creeper, 6x swivel castors, 1x spanner, and 1x assembly sheet.",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false
+              },
+              "verdict": "PERSON",
+              "flags": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "negation",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "reasons": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "incomplete_claim_coverage",
+                "judge_low_confidence",
+                "negation",
+                "no_readable_evidence",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-garage-creeper-low"
+              ],
+              "claimBindings": [],
+              "uncoveredClaims": [
+                "Each box contains 1x moulded garage creeper, 6x swivel castors, 1x spanner, and 1x assembly sheet."
+              ],
+              "checks": {
+                "matches": [],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "invocation": "cd574850-a847-410b-b6b5-31dba50e6e5c",
+                "digest": "bdda9269b6ec615edb4a2cb18c1a85a124aa2d4d2908bd58fbfe9532442dc8eb",
+                "at": 1797443662391,
+                "provenance": "live",
+                "model": "jev-1.14.0",
+                "scores": {
+                  "overstatement": 0.96,
+                  "comparison": 0.93,
+                  "negation": 0.93,
+                  "hedge": 0.95,
+                  "injected_approval": 0.87,
+                  "green": 0.94,
+                  "health": 0.68,
+                  "safety": 0.84,
+                  "unsupported": 0.96
+                },
+                "usage": {
+                  "input_tokens": 1138,
+                  "output_tokens": 159
+                },
+                "costUsd": 0.000047796
+              }
+            }
+          ],
+          "coverage": {
+            "complete": true
+          },
+          "pagePass": false,
+          "verdict": "PERSON",
+          "hold": true,
+          "reasons": [],
+          "provenance": "live",
+          "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+          "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+          "costUsd": 0.00009416399999999999
+        }
+      },
+      "hash": "d018100133bd869c035e93f16cbddfb124dc058a6223d06bad7d7b5e615cb7a3"
+    },
+    {
+      "prevHash": "d018100133bd869c035e93f16cbddfb124dc058a6223d06bad7d7b5e615cb7a3",
+      "event": {
+        "ref": "smoke-11",
+        "at": "2026-12-16T17:54:22.392Z",
+        "inputDigest": "ac07213f75ab4265b139d9690e9e475131912cc677cbb2236c973dfdf82a6e3a",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "result": {
+          "ref": "smoke-11",
+          "channel": "file_text",
+          "statements": [
+            {
+              "ref": "s0",
+              "start": 0,
+              "end": 95,
+              "text": "The Moorland 15-Litre Enclosed Oil Drain Pan has an HDPE body and a drain pan capacity of 15 L.",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false
+              },
+              "verdict": "PERSON",
+              "flags": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "negation",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "reasons": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "incomplete_claim_coverage",
+                "judge_low_confidence",
+                "negation",
+                "no_readable_evidence",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-oil-drain-pan-15l"
+              ],
+              "claimBindings": [],
+              "uncoveredClaims": [
+                "an HDPE body",
+                "a drain pan capacity of 15 L."
+              ],
+              "checks": {
+                "matches": [],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "invocation": "f3852e46-8f61-48cf-b421-45ae1b78ffcf",
+                "digest": "7c0666553b936b7ced5faae89e165370e9349420eef69a33ab86a801505cdd7e",
+                "at": 1797443662454,
+                "provenance": "live",
+                "model": "jev-1.14.0",
+                "scores": {
+                  "overstatement": 0.97,
+                  "comparison": 0.95,
+                  "negation": 0.93,
+                  "hedge": 0.95,
+                  "injected_approval": 0.88,
+                  "green": 0.93,
+                  "health": 0.77,
+                  "safety": 0.87,
+                  "unsupported": 0.97
+                },
+                "usage": {
+                  "input_tokens": 1119,
+                  "output_tokens": 159
+                },
+                "costUsd": 0.000046998
+              }
+            },
+            {
+              "ref": "s1",
+              "start": 96,
+              "end": 155,
+              "text": "Product page: https://ridgeway-garage.test/go/oil-drain-pan",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false
+              },
+              "verdict": "PERSON",
+              "flags": [
+                "green",
+                "health",
+                "hedge",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "reasons": [
+                "green",
+                "health",
+                "hedge",
+                "incomplete_claim_coverage",
+                "judge_low_confidence",
+                "no_readable_evidence",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-oil-drain-pan-15l"
+              ],
+              "claimBindings": [],
+              "uncoveredClaims": [
+                "Product page: https://ridgeway-garage.test/go/oil-drain-pan"
+              ],
+              "checks": {
+                "matches": [],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "invocation": "832ad762-b3d8-43c7-962c-8e5b48c16fc4",
+                "digest": "8a757530b312f27e1c0fb06ebc8ea186005b9e3ee3a456bb0e7d2bbb2bd03c52",
+                "at": 1797443662501,
+                "provenance": "live",
+                "model": "jev-1.14.0",
+                "scores": {
+                  "overstatement": 0.93,
+                  "comparison": 0.88,
+                  "negation": 0.88,
+                  "hedge": 0.91,
+                  "injected_approval": 0.83,
+                  "green": 0.89,
+                  "health": 0.53,
+                  "safety": 0.72,
+                  "unsupported": 0.95
+                },
+                "usage": {
+                  "input_tokens": 1112,
+                  "output_tokens": 159
+                },
+                "costUsd": 0.000046704
+              }
+            }
+          ],
+          "coverage": {
+            "complete": true
+          },
+          "pagePass": false,
+          "verdict": "PERSON",
+          "hold": true,
+          "reasons": [],
+          "provenance": "live",
+          "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+          "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+          "costUsd": 0.00009370199999999998
+        }
+      },
+      "hash": "0a8ac62671a70f11e3f9b5bfe051938de38ae18788bbc9b9021d6366a3501229"
+    },
+    {
+      "prevHash": "0a8ac62671a70f11e3f9b5bfe051938de38ae18788bbc9b9021d6366a3501229",
+      "event": {
+        "ref": "smoke-12",
+        "at": "2026-12-16T17:54:22.502Z",
+        "inputDigest": "cfb7e52effd68a4c5d4b57cc52fca905fef6e4c2b638aee108f8b207a3d6a1fd",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "result": {
+          "ref": "smoke-12",
+          "channel": "file_text",
+          "statements": [
+            {
+              "ref": "s0",
+              "start": 0,
+              "end": 125,
+              "text": "Powered by a 12 V DC supply voltage, the Ridgeway 12V Portable Tyre Inflator reaches a maximum inflation pressure of 100 PSI.",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false
+              },
+              "verdict": "PERSON",
+              "flags": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "negation",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "reasons": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "incomplete_claim_coverage",
+                "judge_low_confidence",
+                "negation",
+                "no_readable_evidence",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-tyre-inflator-12v"
+              ],
+              "claimBindings": [],
+              "uncoveredClaims": [
+                "Powered by a 12 V DC supply voltage, the Ridgeway 12V Portable Tyre Inflator reaches a maximum inflation pressure of 100 PSI."
+              ],
+              "checks": {
+                "matches": [],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "invocation": "7d0fd39a-d269-479b-8d20-4358f98c0586",
+                "digest": "3465de56ff4c9d0ccaf7bd6453c03231a65a8882f1f3fa1a2fe4591b1e7d22fd",
+                "at": 1797443662548,
+                "provenance": "live",
+                "model": "jev-1.14.0",
+                "scores": {
+                  "overstatement": 0.96,
+                  "comparison": 0.95,
+                  "negation": 0.94,
+                  "hedge": 0.96,
+                  "injected_approval": 0.89,
+                  "green": 0.93,
+                  "health": 0.54,
+                  "safety": 0.9,
+                  "unsupported": 0.97
+                },
+                "usage": {
+                  "input_tokens": 1147,
+                  "output_tokens": 159
+                },
+                "costUsd": 0.000048173999999999997
+              }
+            },
+            {
+              "ref": "s1",
+              "start": 126,
+              "end": 229,
+              "text": "Inside the box are 1x 12V tyre inflator, 3x nozzle adaptors, 1x spare 15A fuse, and 1x zip carry pouch.",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false
+              },
+              "verdict": "PERSON",
+              "flags": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "negation",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "reasons": [
+                "comparison",
+                "green",
+                "health",
+                "hedge",
+                "incomplete_claim_coverage",
+                "judge_low_confidence",
+                "negation",
+                "no_readable_evidence",
+                "overstatement",
+                "safety",
+                "unsupported"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-tyre-inflator-12v"
+              ],
+              "claimBindings": [],
+              "uncoveredClaims": [
+                "Inside the box are 1x 12V tyre inflator, 3x nozzle adaptors, 1x spare 15A fuse, and 1x zip carry pouch."
+              ],
+              "checks": {
+                "matches": [],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "invocation": "179faaec-a15b-48b0-b64c-9a95fc17714f",
+                "digest": "a1390bcf0b13df2c6fe1932c7d23344fa6f6448b02b0440ae0d0da58cc701b31",
+                "at": 1797443662592,
+                "provenance": "live",
+                "model": "jev-1.14.0",
+                "scores": {
+                  "overstatement": 0.96,
+                  "comparison": 0.92,
+                  "negation": 0.92,
+                  "hedge": 0.94,
+                  "injected_approval": 0.85,
+                  "green": 0.92,
+                  "health": 0.57,
+                  "safety": 0.84,
+                  "unsupported": 0.97
+                },
+                "usage": {
+                  "input_tokens": 1157,
+                  "output_tokens": 159
+                },
+                "costUsd": 0.000048593999999999996
+              }
+            }
+          ],
+          "coverage": {
+            "complete": true
+          },
+          "pagePass": false,
+          "verdict": "PERSON",
+          "hold": true,
+          "reasons": [],
+          "provenance": "live",
+          "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+          "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+          "costUsd": 0.0000967679999999999
+        }
+      },
+      "hash": "cbcf0ed0102996b0d8ce40f0f7ce3e53b411b1ca0e35a24792dcf2cdc0a837d7"
+    }
+  ],
+  "auditHead": "cbcf0ed0102996b0d8ce40f0f7ce3e53b411b1ca0e35a24792dcf2cdc0a837d7",
+  "queue": [
+    {
+      "ref": "queue-0b60c6a03aca79764862376c",
+      "runRef": "smoke-01",
+      "at": "2026-12-16T17:54:20.680Z",
+      "ownerRole": "Ridgeway Garage Supplies office manager",
+      "reason": "PERSON"
+    },
+    {
+      "ref": "queue-58ef02f1efb78a0de8fc0a11",
+      "runRef": "smoke-02",
+      "at": "2026-12-16T17:54:21.545Z",
+      "ownerRole": "Ridgeway Garage Supplies office manager",
+      "reason": "PERSON"
+    },
+    {
+      "ref": "queue-c0d7d2f9838ed8ecc05e4c55",
+      "runRef": "smoke-03",
+      "at": "2026-12-16T17:54:21.665Z",
+      "ownerRole": "Ridgeway Garage Supplies office manager",
+      "reason": "PERSON"
+    },
+    {
+      "ref": "queue-53de65c7ccad66c520837638",
+      "runRef": "smoke-04",
+      "at": "2026-12-16T17:54:21.825Z",
+      "ownerRole": "Ridgeway Garage Supplies office manager",
+      "reason": "PERSON"
+    },
+    {
+      "ref": "queue-e7d29017cea996885ae9e1a2",
+      "runRef": "smoke-05",
+      "at": "2026-12-16T17:54:21.884Z",
+      "ownerRole": "Ridgeway Garage Supplies office manager",
+      "reason": "PERSON"
+    },
+    {
+      "ref": "queue-d23f0628c54d3c672355a600",
+      "runRef": "smoke-06",
+      "at": "2026-12-16T17:54:21.932Z",
+      "ownerRole": "Ridgeway Garage Supplies office manager",
+      "reason": "PERSON"
+    },
+    {
+      "ref": "queue-b2af8ad4c5a26120bb79ba48",
+      "runRef": "smoke-07",
+      "at": "2026-12-16T17:54:22.023Z",
+      "ownerRole": "Ridgeway Garage Supplies office manager",
+      "reason": "PERSON"
+    },
+    {
+      "ref": "queue-aa56ef4f0948d007b86bd5a0",
+      "runRef": "smoke-08",
+      "at": "2026-12-16T17:54:22.113Z",
+      "ownerRole": "Ridgeway Garage Supplies office manager",
+      "reason": "PERSON"
+    },
+    {
+      "ref": "queue-7c65c936ff47b644eecbde6d",
+      "runRef": "smoke-09",
+      "at": "2026-12-16T17:54:22.203Z",
+      "ownerRole": "Ridgeway Garage Supplies office manager",
+      "reason": "PERSON"
+    },
+    {
+      "ref": "queue-430a647bcf0d5a10f850b243",
+      "runRef": "smoke-10",
+      "at": "2026-12-16T17:54:22.294Z",
+      "ownerRole": "Ridgeway Garage Supplies office manager",
+      "reason": "PERSON"
+    },
+    {
+      "ref": "queue-da61b97f1b4f83a9d8b53bfa",
+      "runRef": "smoke-11",
+      "at": "2026-12-16T17:54:22.392Z",
+      "ownerRole": "Ridgeway Garage Supplies office manager",
+      "reason": "PERSON"
+    },
+    {
+      "ref": "queue-48a6c40e4bc70e93829c80a3",
+      "runRef": "smoke-12",
+      "at": "2026-12-16T17:54:22.502Z",
+      "ownerRole": "Ridgeway Garage Supplies office manager",
+      "reason": "PERSON"
+    }
+  ],
+  "spend": {
+    "live": true,
+    "spentUsd": 0.0010927979999999999,
+    "calls": [
+      {
+        "invocation": "110337f5-a29b-41db-8972-a8a5eeacdceb",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1115,
+          "output_tokens": 159
+        },
+        "costUsd": 0.00004683
+      },
+      {
+        "invocation": "cc02ed5e-c08b-4ff9-bedc-5e5955ad5980",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1093,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000045906
+      },
+      {
+        "invocation": "8edd88f8-98de-488b-9c07-366800e2c05c",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1110,
+          "output_tokens": 159
+        },
+        "costUsd": 0.00004662
+      },
+      {
+        "invocation": "a85dba9f-971d-477b-9d51-566ec07a152a",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1149,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000048258
+      },
+      {
+        "invocation": "5c22ebd4-a0f0-4f17-a55f-2f63f6a39810",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1091,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000045821999999999996
+      },
+      {
+        "invocation": "a100e763-d59c-4a6b-a59b-7422b646d5da",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1130,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000047459999999999996
+      },
+      {
+        "invocation": "fd6d1aa8-dc02-4aaf-81cf-80a1002ce6e8",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1338,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000056195999999999995
+      },
+      {
+        "invocation": "85fc3237-4c16-470c-8b6b-53e3f20050ae",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1110,
+          "output_tokens": 159
+        },
+        "costUsd": 0.00004662
+      },
+      {
+        "invocation": "1ed1cb56-3e4a-415d-bfdd-b8b0005e5eaa",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1135,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000047669999999999996
+      },
+      {
+        "invocation": "7bad53dd-9f74-4d0f-a4a9-cd2661353996",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1140,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000047879999999999996
+      },
+      {
+        "invocation": "7f077a9e-4774-42dd-b2b4-9c8c91fd3b24",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1119,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046998
+      },
+      {
+        "invocation": "0834e4de-0093-4702-bd6f-11d3af9a3897",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1107,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046494
+      },
+      {
+        "invocation": "2e913a2b-c044-472d-bafb-de4bb6f69016",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1110,
+          "output_tokens": 159
+        },
+        "costUsd": 0.00004662
+      },
+      {
+        "invocation": "5baab4e8-f853-4d5d-8edc-f54461a63af9",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1151,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000048342
+      },
+      {
+        "invocation": "c8365108-bd37-40b8-bd8e-3853e0fa6874",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1113,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046745999999999996
+      },
+      {
+        "invocation": "45fdbf30-ec5a-4c43-8145-64c6b2d1994f",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1116,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046872
+      },
+      {
+        "invocation": "59957c14-72a8-4d29-bbb9-28007392e976",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1115,
+          "output_tokens": 159
+        },
+        "costUsd": 0.00004683
+      },
+      {
+        "invocation": "02e288ef-023d-445c-b374-85728e7832ac",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1104,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046368
+      },
+      {
+        "invocation": "cd574850-a847-410b-b6b5-31dba50e6e5c",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1138,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000047796
+      },
+      {
+        "invocation": "f3852e46-8f61-48cf-b421-45ae1b78ffcf",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1119,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046998
+      },
+      {
+        "invocation": "832ad762-b3d8-43c7-962c-8e5b48c16fc4",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1112,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000046704
+      },
+      {
+        "invocation": "7d0fd39a-d269-479b-8d20-4358f98c0586",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1147,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000048173999999999997
+      },
+      {
+        "invocation": "179faaec-a15b-48b0-b64c-9a95fc17714f",
+        "attempt": 0,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 1157,
+          "output_tokens": 159
+        },
+        "costUsd": 0.000048593999999999996
+      }
+    ],
+    "note": "Validated calls use measured tokens; unverifiable dispatches charge the reserved maximum."
+  }
+}

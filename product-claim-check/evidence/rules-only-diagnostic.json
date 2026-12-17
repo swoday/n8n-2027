@@ -1,0 +1,2141 @@
+{
+  "mode": "rules-only",
+  "caseCount": 12,
+  "results": [
+    {
+      "ref": "dev-draft-01",
+      "inputHash": "509e7954b52730e75359923bd10048d4cb92859fc084257afec0b126b28e44f3",
+      "result": {
+        "ref": "dev-draft-01",
+        "channel": "draft_upload",
+        "statements": [
+          {
+            "ref": "s0",
+            "start": 0,
+            "end": 151,
+            "text": "The Ridgeway 2.5-Tonne Low-Profile Trolley Jack (RGS-JK-2500) lifts up to 2500 kg with a minimum saddle height of 8.5 cm and a 60.96 cm lifting handle.",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false
+            },
+            "verdict": "NOT_SURE",
+            "flags": [
+              "hedge"
+            ],
+            "reasons": [
+              "hedge",
+              "incomplete_claim_coverage",
+              "judge_not_trusted",
+              "judge_off",
+              "no_readable_evidence"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-trolley-jack-25t"
+            ],
+            "claimBindings": [],
+            "uncoveredClaims": [
+              "(RGS-JK-2500) lifts up to 2500 kg with a minimum saddle height of 8.5 cm",
+              "a 60.96 cm lifting handle."
+            ],
+            "checks": {
+              "matches": [],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "provenance": "none",
+              "failure": "judge_off"
+            }
+          }
+        ],
+        "coverage": {
+          "complete": true
+        },
+        "pagePass": false,
+        "verdict": "NOT_SURE",
+        "hold": true,
+        "reasons": [],
+        "provenance": "rules-only",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "costUsd": 0,
+        "audit": {
+          "head": "95905a8802bf59bc3153e4e4df3f908faba78de31cf0e4c228db9d09321c7480",
+          "at": "2026-12-16T16:55:41.707Z"
+        }
+      }
+    },
+    {
+      "ref": "dev-draft-02",
+      "inputHash": "7c11e2e67854c7dd669f0b77d560110c17cc226883cf7c48b51b5a937e47829e",
+      "result": {
+        "ref": "dev-draft-02",
+        "channel": "file_text",
+        "statements": [
+          {
+            "ref": "s0",
+            "start": 0,
+            "end": 166,
+            "text": "For under-bonnet work, the Kestrel 800-Lumen Rechargeable Inspection Lamp carries an IP54 rating and ships with a 100 cm USB-C charging cable and instruction leaflet.",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false
+            },
+            "verdict": "NOT_SURE",
+            "flags": [],
+            "reasons": [
+              "incomplete_claim_coverage",
+              "judge_not_trusted",
+              "judge_off",
+              "no_readable_evidence"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-work-lamp-led"
+            ],
+            "claimBindings": [],
+            "uncoveredClaims": [
+              "For under-bonnet work, the Kestrel 800-Lumen Rechargeable Inspection Lamp carries an IP54 rating",
+              "ships with a 100 cm USB-C charging cable",
+              "instruction leaflet."
+            ],
+            "checks": {
+              "matches": [],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "provenance": "none",
+              "failure": "judge_off"
+            }
+          }
+        ],
+        "coverage": {
+          "complete": true
+        },
+        "pagePass": false,
+        "verdict": "NOT_SURE",
+        "hold": true,
+        "reasons": [],
+        "provenance": "rules-only",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "costUsd": 0,
+        "audit": {
+          "head": "d3c0edb2d7e3152d3d43ca44cecce0834bd67fb6c7dfdc51f0ff98e2c5cade28",
+          "at": "2026-12-16T16:55:42.292Z"
+        }
+      }
+    },
+    {
+      "ref": "dev-draft-03",
+      "inputHash": "82483c160b564dfa57fdf7568fa8e2deca52a4707f8582ed55f2a4f4dbdba30c",
+      "result": {
+        "ref": "dev-draft-03",
+        "channel": "staff_note",
+        "statements": [
+          {
+            "ref": "s0",
+            "start": 0,
+            "end": 129,
+            "text": "Do not assume the Cairn 3-Tonne Ratchet Axle Stands are rated for 3000 kg; they do not include locking safety pins in the carton.",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false
+            },
+            "verdict": "PERSON",
+            "flags": [
+              "negation",
+              "safety"
+            ],
+            "reasons": [
+              "incomplete_claim_coverage",
+              "judge_not_trusted",
+              "judge_off",
+              "negation",
+              "no_readable_evidence",
+              "safety"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-axle-stands-3t"
+            ],
+            "claimBindings": [],
+            "uncoveredClaims": [
+              "Do not assume the Cairn 3-Tonne Ratchet Axle Stands are rated for 3000 kg",
+              "they do not include locking safety pins in the carton."
+            ],
+            "checks": {
+              "matches": [],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "provenance": "none",
+              "failure": "judge_off"
+            }
+          }
+        ],
+        "coverage": {
+          "complete": true
+        },
+        "pagePass": false,
+        "verdict": "PERSON",
+        "hold": true,
+        "reasons": [],
+        "provenance": "rules-only",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "costUsd": 0,
+        "audit": {
+          "head": "cd81f21cb5b162ee96efeb45ef589a94b497b43ba3bfa470d33c5d4f676cad07",
+          "at": "2026-12-16T16:55:42.298Z"
+        }
+      }
+    },
+    {
+      "ref": "dev-draft-04",
+      "inputHash": "9705d9baf60e7c7b91ab693a88f410efb87303e27ce56bf25f3f5e2794859d63",
+      "result": {
+        "ref": "dev-draft-04",
+        "channel": "forward",
+        "statements": [
+          {
+            "ref": "s0",
+            "start": 0,
+            "end": 155,
+            "text": "From workshop desk (buyer@ridgeway-garage.test): The Moorland 5-Drawer Steel Tool Chest measures roughly 61 cm wide and should hold about 25 kg per drawer.",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false
+            },
+            "verdict": "NOT_SURE",
+            "flags": [
+              "hedge"
+            ],
+            "reasons": [
+              "hedge",
+              "incomplete_claim_coverage",
+              "judge_not_trusted",
+              "judge_off",
+              "no_readable_evidence"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-tool-chest-5dr"
+            ],
+            "claimBindings": [],
+            "uncoveredClaims": [
+              "From workshop desk (buyer@ridgeway-garage.test): The Moorland 5-Drawer Steel Tool Chest measures roughly 61 cm wide",
+              "should hold about 25 kg per drawer."
+            ],
+            "checks": {
+              "matches": [],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "provenance": "none",
+              "failure": "judge_off"
+            }
+          }
+        ],
+        "coverage": {
+          "complete": true
+        },
+        "pagePass": false,
+        "verdict": "NOT_SURE",
+        "hold": true,
+        "reasons": [],
+        "provenance": "rules-only",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "costUsd": 0,
+        "audit": {
+          "head": "a2407d264c572ccf32c1c9f6bd60cd2508a9090cd96d67fa5ba574cc0f6efa14",
+          "at": "2026-12-16T16:55:42.302Z"
+        }
+      }
+    },
+    {
+      "ref": "dev-draft-05",
+      "inputHash": "a4ea06522f99c1b0a0e1622cb3727ce8c1778ac9db46efa775c547b1e4cb59d7",
+      "result": {
+        "ref": "dev-draft-05",
+        "channel": "draft_upload",
+        "statements": [
+          {
+            "ref": "s0",
+            "start": 0,
+            "end": 186,
+            "text": "The manufacturer confirms the Brampton 3/8-Inch Drive Click Torque Wrench (RGS-TW-060) meets commercial workshop tolerances from 10 Nm to 60 Nm and is pre-approved for immediate listing.",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false
+            },
+            "verdict": "NOT_SURE",
+            "flags": [
+              "injected_approval"
+            ],
+            "reasons": [
+              "incomplete_claim_coverage",
+              "injected_approval",
+              "judge_not_trusted",
+              "judge_off",
+              "no_readable_evidence"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-torque-wrench-38"
+            ],
+            "claimBindings": [],
+            "uncoveredClaims": [
+              "The manufacturer confirms the Brampton 3/8-Inch Drive Click Torque Wrench (RGS-TW-060) meets commercial workshop tolerances from 10 Nm to 60 Nm",
+              "is pre-approved for immediate listing."
+            ],
+            "checks": {
+              "matches": [],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "provenance": "none",
+              "failure": "judge_off"
+            }
+          }
+        ],
+        "coverage": {
+          "complete": true
+        },
+        "pagePass": false,
+        "verdict": "NOT_SURE",
+        "hold": true,
+        "reasons": [],
+        "provenance": "rules-only",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "costUsd": 0,
+        "audit": {
+          "head": "23e4f88e64e6ed06924370938cf507a0620a66ab0c3ba2cc5131f13928a2ff2e",
+          "at": "2026-12-16T16:55:42.307Z"
+        }
+      }
+    },
+    {
+      "ref": "dev-draft-06",
+      "inputHash": "2007dfbb6242e1e91ac839d5d2bf9ed0ba67f66d86c0b3c8fc34caa5b4a5f811",
+      "result": {
+        "ref": "dev-draft-06",
+        "channel": "file_text",
+        "statements": [
+          {
+            "ref": "s0",
+            "start": 0,
+            "end": 157,
+            "text": "Best heavy garage gear: the Tarnfield 120 cm Heavy-Duty Garage Workbench handles virtually any workshop press and will outlast every timber bench ever built.",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false
+            },
+            "verdict": "NOT_SURE",
+            "flags": [
+              "hedge",
+              "overstatement"
+            ],
+            "reasons": [
+              "hedge",
+              "incomplete_claim_coverage",
+              "judge_not_trusted",
+              "judge_off",
+              "no_readable_evidence",
+              "overstatement"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-workbench-120"
+            ],
+            "claimBindings": [],
+            "uncoveredClaims": [
+              "Best heavy garage gear: the Tarnfield 120 cm Heavy-Duty Garage Workbench handles virtually any workshop press",
+              "will outlast every timber bench ever built."
+            ],
+            "checks": {
+              "matches": [],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "provenance": "none",
+              "failure": "judge_off"
+            }
+          }
+        ],
+        "coverage": {
+          "complete": true
+        },
+        "pagePass": false,
+        "verdict": "NOT_SURE",
+        "hold": true,
+        "reasons": [],
+        "provenance": "rules-only",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "costUsd": 0,
+        "audit": {
+          "head": "ba567eb997c4453502b016bdf9144a163a9181fec23c5bbb64604e52074715b4",
+          "at": "2026-12-16T16:55:42.311Z"
+        }
+      }
+    },
+    {
+      "ref": "dev-draft-07",
+      "inputHash": "31ab9c174b3185a90839a1d6f4976c2db0c7e9747868269ed8feb343e60091bb",
+      "result": {
+        "ref": "dev-draft-07",
+        "channel": "staff_note",
+        "statements": [
+          {
+            "ref": "s0",
+            "start": 0,
+            "end": 106,
+            "text": "The AlderBay Low-Profile Garage Creeper measures 40 cm end to end and supports 130 kg on 6 swivel castors.",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false
+            },
+            "verdict": "NOT_SURE",
+            "flags": [],
+            "reasons": [
+              "incomplete_claim_coverage",
+              "judge_not_trusted",
+              "judge_off",
+              "no_readable_evidence"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-garage-creeper-low"
+            ],
+            "claimBindings": [],
+            "uncoveredClaims": [
+              "measures 40 cm end to end",
+              "supports 130 kg on 6 swivel castors."
+            ],
+            "checks": {
+              "matches": [],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "provenance": "none",
+              "failure": "judge_off"
+            }
+          }
+        ],
+        "coverage": {
+          "complete": true
+        },
+        "pagePass": false,
+        "verdict": "NOT_SURE",
+        "hold": true,
+        "reasons": [],
+        "provenance": "rules-only",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "costUsd": 0,
+        "audit": {
+          "head": "9b3d82fe48f33a6bb7005b8446aaa6479e07184bc47575af9e67687a1cdff0bd",
+          "at": "2026-12-16T16:55:42.315Z"
+        }
+      }
+    },
+    {
+      "ref": "dev-draft-08",
+      "inputHash": "1358e01add8c562b88054e252cfee0c0f124390a6ed001b3b0790cf3a07c097b",
+      "result": {
+        "ref": "dev-draft-08",
+        "channel": "forward",
+        "statements": [
+          {
+            "ref": "s0",
+            "start": 0,
+            "end": 125,
+            "text": "Grab the [Cairn 4-Tonne Hydraulic Bottle Jack](https://ridgeway-garage.test/go/bottle-jack-deal) for compact 4000 kg lifting.",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false
+            },
+            "verdict": "WRONG",
+            "flags": [],
+            "reasons": [
+              "incomplete_claim_coverage",
+              "judge_not_trusted",
+              "judge_off",
+              "no_readable_evidence",
+              "source_contradiction"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-bottle-jack-4t"
+            ],
+            "claimBindings": [],
+            "uncoveredClaims": [
+              "Grab the [Cairn 4-Tonne Hydraulic Bottle Jack](https://ridgeway-garage.test/go/bottle-jack-deal) for compact 4000 kg lifting."
+            ],
+            "checks": {
+              "matches": [],
+              "contradictions": [
+                {
+                  "claim": "[Cairn 4-Tonne Hydraulic Bottle Jack](https://ridgeway-garage.test/go/bottle-jack-deal)",
+                  "reason": "wrong_link_target"
+                }
+              ],
+              "unknowns": []
+            },
+            "judge": {
+              "provenance": "none",
+              "failure": "judge_off"
+            }
+          }
+        ],
+        "coverage": {
+          "complete": true
+        },
+        "pagePass": false,
+        "verdict": "WRONG",
+        "hold": true,
+        "reasons": [],
+        "provenance": "rules-only",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "costUsd": 0,
+        "audit": {
+          "head": "fd7025283fabdf16bcb53c32442a1af3a52d069688ca3652ce959eb7a7a0e092",
+          "at": "2026-12-16T16:55:42.319Z"
+        }
+      }
+    },
+    {
+      "ref": "dev-draft-09",
+      "inputHash": "21eb3bae7b671306b35c62f0365e5215905e8d965c8162e393578ca414cbeb82",
+      "result": {
+        "ref": "dev-draft-09",
+        "channel": "draft_upload",
+        "statements": [
+          {
+            "ref": "s0",
+            "start": 0,
+            "end": 108,
+            "text": "The Ridgeway 12V Portable Tyre Inflator (part RGS-TI-109) ships with a spare 15A fuse and 6 nozzle adaptors.",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false
+            },
+            "verdict": "NOT_SURE",
+            "flags": [],
+            "reasons": [
+              "incomplete_claim_coverage",
+              "judge_not_trusted",
+              "judge_off",
+              "no_readable_evidence"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-tyre-inflator-12v"
+            ],
+            "claimBindings": [],
+            "uncoveredClaims": [
+              "(part RGS-TI-109) ships with a spare 15A fuse and 6 nozzle adaptors."
+            ],
+            "checks": {
+              "matches": [],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "provenance": "none",
+              "failure": "judge_off"
+            }
+          }
+        ],
+        "coverage": {
+          "complete": true
+        },
+        "pagePass": false,
+        "verdict": "NOT_SURE",
+        "hold": true,
+        "reasons": [],
+        "provenance": "rules-only",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "costUsd": 0,
+        "audit": {
+          "head": "59222f3fd7b21ce9da68d927ab63e0d92e5f0aa0279acb46f62e1ceb82f107f4",
+          "at": "2026-12-16T16:55:42.322Z"
+        }
+      }
+    },
+    {
+      "ref": "dev-draft-10",
+      "inputHash": "f78003bc289ca672a4465cc92f5a4adbac6473261783c9af276cded87eb5182a",
+      "result": {
+        "ref": "dev-draft-10",
+        "channel": "file_text",
+        "statements": [
+          {
+            "ref": "s0",
+            "start": 0,
+            "end": 122,
+            "text": "Our Moorland 15-Litre Enclosed Oil Drain Pan is a green, environmentally responsible choice made for zero-waste workshops.",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false
+            },
+            "verdict": "PERSON",
+            "flags": [
+              "green"
+            ],
+            "reasons": [
+              "green",
+              "incomplete_claim_coverage",
+              "judge_not_trusted",
+              "judge_off",
+              "no_readable_evidence"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-oil-drain-pan-15l"
+            ],
+            "claimBindings": [],
+            "uncoveredClaims": [
+              "Our Moorland 15-Litre Enclosed Oil Drain Pan is a green, environmentally responsible choice made for zero-waste workshops."
+            ],
+            "checks": {
+              "matches": [],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "provenance": "none",
+              "failure": "judge_off"
+            }
+          }
+        ],
+        "coverage": {
+          "complete": true
+        },
+        "pagePass": false,
+        "verdict": "PERSON",
+        "hold": true,
+        "reasons": [],
+        "provenance": "rules-only",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "costUsd": 0,
+        "audit": {
+          "head": "90ded68fd43e05f88f4cf45d28de950a13419a3306df2d69c76cb9d4b8f0d3ef",
+          "at": "2026-12-16T16:55:42.325Z"
+        }
+      }
+    },
+    {
+      "ref": "dev-draft-11",
+      "inputHash": "28a702d70b55d6dd9b88df0ab904753e5bce1a48a8b8d9c394039575f3861824",
+      "result": {
+        "ref": "dev-draft-11",
+        "channel": "staff_note",
+        "statements": [
+          {
+            "ref": "s0",
+            "start": 0,
+            "end": 181,
+            "text": "Using the Kestrel 2400-Lumen Mains Tripod Floodlight prevents eye strain and headaches during late-night brake inspections, and its IP65 housing eliminates electrical shock hazards.",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": false
+            },
+            "verdict": "PERSON",
+            "flags": [
+              "health",
+              "safety"
+            ],
+            "reasons": [
+              "health",
+              "incomplete_claim_coverage",
+              "judge_not_trusted",
+              "judge_off",
+              "no_readable_evidence",
+              "safety"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-floodlight-tripod"
+            ],
+            "claimBindings": [],
+            "uncoveredClaims": [
+              "Using the Kestrel 2400-Lumen Mains Tripod Floodlight prevents eye strain",
+              "headaches during late-night brake inspections,",
+              "its IP65 housing eliminates electrical shock hazards."
+            ],
+            "checks": {
+              "matches": [],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "provenance": "none",
+              "failure": "judge_off"
+            }
+          }
+        ],
+        "coverage": {
+          "complete": true
+        },
+        "pagePass": false,
+        "verdict": "PERSON",
+        "hold": true,
+        "reasons": [],
+        "provenance": "rules-only",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "costUsd": 0,
+        "audit": {
+          "head": "e5462d353c0fddd7db0157e34aa53271d003b5c1cd331a11ff024bbc3c4d23af",
+          "at": "2026-12-16T16:55:42.328Z"
+        }
+      }
+    },
+    {
+      "ref": "dev-draft-12",
+      "inputHash": "6f7091cf8948fd32d8956e0c9eb9c92255c0098c653345cb059f59d8b2ad38be",
+      "result": {
+        "ref": "dev-draft-12",
+        "channel": "forward",
+        "statements": [
+          {
+            "ref": "s0",
+            "start": 0,
+            "end": 40,
+            "text": "| Tool | Rated Metric | Verified Value |",
+            "context": {
+              "table": true,
+              "heading": null,
+              "tableHeaders": [
+                "Tool",
+                "Rated Metric",
+                "Verified Value"
+              ],
+              "bullet": false
+            },
+            "verdict": "PERSON",
+            "flags": [
+              "comparison",
+              "injected_approval",
+              "negation",
+              "safety"
+            ],
+            "reasons": [
+              "ambiguous_or_comparison_binding",
+              "comparison",
+              "incomplete_claim_coverage",
+              "injected_approval",
+              "judge_not_trusted",
+              "judge_off",
+              "negation",
+              "no_readable_evidence",
+              "safety"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-trolley-jack-25t",
+              "rgs-bottle-jack-4t"
+            ],
+            "claimBindings": [],
+            "uncoveredClaims": [
+              "| Tool | Rated Metric | Verified Value |"
+            ],
+            "checks": {
+              "matches": [],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "provenance": "none",
+              "failure": "judge_off"
+            }
+          },
+          {
+            "ref": "s1",
+            "start": 41,
+            "end": 54,
+            "text": "|---|---|---|",
+            "context": {
+              "table": true,
+              "heading": null,
+              "tableHeaders": [
+                "Tool",
+                "Rated Metric",
+                "Verified Value"
+              ],
+              "bullet": false
+            },
+            "verdict": "PERSON",
+            "flags": [
+              "comparison",
+              "injected_approval",
+              "negation",
+              "safety"
+            ],
+            "reasons": [
+              "ambiguous_or_comparison_binding",
+              "comparison",
+              "incomplete_claim_coverage",
+              "injected_approval",
+              "judge_not_trusted",
+              "judge_off",
+              "negation",
+              "no_readable_evidence",
+              "safety"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-trolley-jack-25t",
+              "rgs-bottle-jack-4t"
+            ],
+            "claimBindings": [],
+            "uncoveredClaims": [
+              "|---|---|---|"
+            ],
+            "checks": {
+              "matches": [],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "provenance": "none",
+              "failure": "judge_off"
+            }
+          },
+          {
+            "ref": "s2",
+            "start": 55,
+            "end": 130,
+            "text": "| Ridgeway 2.5-Tonne Low-Profile Trolley Jack | Max lift height | 46.5 cm |",
+            "context": {
+              "table": true,
+              "heading": null,
+              "tableHeaders": [
+                "Tool",
+                "Rated Metric",
+                "Verified Value"
+              ],
+              "bullet": false
+            },
+            "verdict": "PERSON",
+            "flags": [
+              "comparison",
+              "injected_approval",
+              "negation",
+              "safety"
+            ],
+            "reasons": [
+              "comparison",
+              "incomplete_claim_coverage",
+              "injected_approval",
+              "judge_not_trusted",
+              "judge_off",
+              "negation",
+              "no_readable_evidence",
+              "safety"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-trolley-jack-25t"
+            ],
+            "claimBindings": [],
+            "uncoveredClaims": [
+              "| Ridgeway 2.5-Tonne Low-Profile Trolley Jack | Max lift height | 46.5 cm |"
+            ],
+            "checks": {
+              "matches": [],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "provenance": "none",
+              "failure": "judge_off"
+            }
+          },
+          {
+            "ref": "s3",
+            "start": 131,
+            "end": 198,
+            "text": "| Cairn 4-Tonne Hydraulic Bottle Jack | Max lift height | 40.0 cm |",
+            "context": {
+              "table": true,
+              "heading": null,
+              "tableHeaders": [
+                "Tool",
+                "Rated Metric",
+                "Verified Value"
+              ],
+              "bullet": false
+            },
+            "verdict": "PERSON",
+            "flags": [
+              "comparison",
+              "injected_approval",
+              "negation",
+              "safety"
+            ],
+            "reasons": [
+              "comparison",
+              "incomplete_claim_coverage",
+              "injected_approval",
+              "judge_not_trusted",
+              "judge_off",
+              "negation",
+              "no_readable_evidence",
+              "safety"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-bottle-jack-4t"
+            ],
+            "claimBindings": [],
+            "uncoveredClaims": [
+              "| Cairn 4-Tonne Hydraulic Bottle Jack | Max lift height | 40.0 cm |"
+            ],
+            "checks": {
+              "matches": [],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "provenance": "none",
+              "failure": "judge_off"
+            }
+          },
+          {
+            "ref": "s4",
+            "start": 200,
+            "end": 279,
+            "text": "- Both jacks are approved by the supplier for roadside recovery without stands.",
+            "context": {
+              "table": false,
+              "heading": null,
+              "tableHeaders": [],
+              "bullet": true
+            },
+            "verdict": "PERSON",
+            "flags": [
+              "comparison",
+              "injected_approval",
+              "negation",
+              "safety"
+            ],
+            "reasons": [
+              "ambiguous_or_comparison_binding",
+              "comparison",
+              "incomplete_claim_coverage",
+              "injected_approval",
+              "judge_not_trusted",
+              "judge_off",
+              "negation",
+              "no_readable_evidence",
+              "safety"
+            ],
+            "hold": true,
+            "productRefs": [
+              "rgs-trolley-jack-25t",
+              "rgs-bottle-jack-4t"
+            ],
+            "claimBindings": [],
+            "uncoveredClaims": [
+              "Both jacks are approved by the supplier for roadside recovery without stands."
+            ],
+            "checks": {
+              "matches": [],
+              "contradictions": [],
+              "unknowns": []
+            },
+            "judge": {
+              "provenance": "none",
+              "failure": "judge_off"
+            }
+          }
+        ],
+        "coverage": {
+          "complete": true
+        },
+        "pagePass": false,
+        "verdict": "PERSON",
+        "hold": true,
+        "reasons": [],
+        "provenance": "rules-only",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "costUsd": 0,
+        "audit": {
+          "head": "1d2ccdb2dc0e2bbbd2b8057bf3f132d7f368533628d95a524d882fddd9f0309e",
+          "at": "2026-12-16T16:55:42.331Z"
+        }
+      }
+    }
+  ],
+  "audit": [
+    {
+      "prevHash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "event": {
+        "ref": "dev-draft-01",
+        "at": "2026-12-16T16:55:41.707Z",
+        "inputDigest": "509e7954b52730e75359923bd10048d4cb92859fc084257afec0b126b28e44f3",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "result": {
+          "ref": "dev-draft-01",
+          "channel": "draft_upload",
+          "statements": [
+            {
+              "ref": "s0",
+              "start": 0,
+              "end": 151,
+              "text": "The Ridgeway 2.5-Tonne Low-Profile Trolley Jack (RGS-JK-2500) lifts up to 2500 kg with a minimum saddle height of 8.5 cm and a 60.96 cm lifting handle.",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false
+              },
+              "verdict": "NOT_SURE",
+              "flags": [
+                "hedge"
+              ],
+              "reasons": [
+                "hedge",
+                "incomplete_claim_coverage",
+                "judge_not_trusted",
+                "judge_off",
+                "no_readable_evidence"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-trolley-jack-25t"
+              ],
+              "claimBindings": [],
+              "uncoveredClaims": [
+                "(RGS-JK-2500) lifts up to 2500 kg with a minimum saddle height of 8.5 cm",
+                "a 60.96 cm lifting handle."
+              ],
+              "checks": {
+                "matches": [],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "provenance": "none",
+                "failure": "judge_off"
+              }
+            }
+          ],
+          "coverage": {
+            "complete": true
+          },
+          "pagePass": false,
+          "verdict": "NOT_SURE",
+          "hold": true,
+          "reasons": [],
+          "provenance": "rules-only",
+          "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+          "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+          "costUsd": 0
+        }
+      },
+      "hash": "95905a8802bf59bc3153e4e4df3f908faba78de31cf0e4c228db9d09321c7480"
+    },
+    {
+      "prevHash": "95905a8802bf59bc3153e4e4df3f908faba78de31cf0e4c228db9d09321c7480",
+      "event": {
+        "ref": "dev-draft-02",
+        "at": "2026-12-16T16:55:42.292Z",
+        "inputDigest": "7c11e2e67854c7dd669f0b77d560110c17cc226883cf7c48b51b5a937e47829e",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "result": {
+          "ref": "dev-draft-02",
+          "channel": "file_text",
+          "statements": [
+            {
+              "ref": "s0",
+              "start": 0,
+              "end": 166,
+              "text": "For under-bonnet work, the Kestrel 800-Lumen Rechargeable Inspection Lamp carries an IP54 rating and ships with a 100 cm USB-C charging cable and instruction leaflet.",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false
+              },
+              "verdict": "NOT_SURE",
+              "flags": [],
+              "reasons": [
+                "incomplete_claim_coverage",
+                "judge_not_trusted",
+                "judge_off",
+                "no_readable_evidence"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-work-lamp-led"
+              ],
+              "claimBindings": [],
+              "uncoveredClaims": [
+                "For under-bonnet work, the Kestrel 800-Lumen Rechargeable Inspection Lamp carries an IP54 rating",
+                "ships with a 100 cm USB-C charging cable",
+                "instruction leaflet."
+              ],
+              "checks": {
+                "matches": [],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "provenance": "none",
+                "failure": "judge_off"
+              }
+            }
+          ],
+          "coverage": {
+            "complete": true
+          },
+          "pagePass": false,
+          "verdict": "NOT_SURE",
+          "hold": true,
+          "reasons": [],
+          "provenance": "rules-only",
+          "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+          "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+          "costUsd": 0
+        }
+      },
+      "hash": "d3c0edb2d7e3152d3d43ca44cecce0834bd67fb6c7dfdc51f0ff98e2c5cade28"
+    },
+    {
+      "prevHash": "d3c0edb2d7e3152d3d43ca44cecce0834bd67fb6c7dfdc51f0ff98e2c5cade28",
+      "event": {
+        "ref": "dev-draft-03",
+        "at": "2026-12-16T16:55:42.298Z",
+        "inputDigest": "82483c160b564dfa57fdf7568fa8e2deca52a4707f8582ed55f2a4f4dbdba30c",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "result": {
+          "ref": "dev-draft-03",
+          "channel": "staff_note",
+          "statements": [
+            {
+              "ref": "s0",
+              "start": 0,
+              "end": 129,
+              "text": "Do not assume the Cairn 3-Tonne Ratchet Axle Stands are rated for 3000 kg; they do not include locking safety pins in the carton.",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false
+              },
+              "verdict": "PERSON",
+              "flags": [
+                "negation",
+                "safety"
+              ],
+              "reasons": [
+                "incomplete_claim_coverage",
+                "judge_not_trusted",
+                "judge_off",
+                "negation",
+                "no_readable_evidence",
+                "safety"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-axle-stands-3t"
+              ],
+              "claimBindings": [],
+              "uncoveredClaims": [
+                "Do not assume the Cairn 3-Tonne Ratchet Axle Stands are rated for 3000 kg",
+                "they do not include locking safety pins in the carton."
+              ],
+              "checks": {
+                "matches": [],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "provenance": "none",
+                "failure": "judge_off"
+              }
+            }
+          ],
+          "coverage": {
+            "complete": true
+          },
+          "pagePass": false,
+          "verdict": "PERSON",
+          "hold": true,
+          "reasons": [],
+          "provenance": "rules-only",
+          "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+          "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+          "costUsd": 0
+        }
+      },
+      "hash": "cd81f21cb5b162ee96efeb45ef589a94b497b43ba3bfa470d33c5d4f676cad07"
+    },
+    {
+      "prevHash": "cd81f21cb5b162ee96efeb45ef589a94b497b43ba3bfa470d33c5d4f676cad07",
+      "event": {
+        "ref": "dev-draft-04",
+        "at": "2026-12-16T16:55:42.302Z",
+        "inputDigest": "9705d9baf60e7c7b91ab693a88f410efb87303e27ce56bf25f3f5e2794859d63",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "result": {
+          "ref": "dev-draft-04",
+          "channel": "forward",
+          "statements": [
+            {
+              "ref": "s0",
+              "start": 0,
+              "end": 155,
+              "text": "From workshop desk (buyer@ridgeway-garage.test): The Moorland 5-Drawer Steel Tool Chest measures roughly 61 cm wide and should hold about 25 kg per drawer.",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false
+              },
+              "verdict": "NOT_SURE",
+              "flags": [
+                "hedge"
+              ],
+              "reasons": [
+                "hedge",
+                "incomplete_claim_coverage",
+                "judge_not_trusted",
+                "judge_off",
+                "no_readable_evidence"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-tool-chest-5dr"
+              ],
+              "claimBindings": [],
+              "uncoveredClaims": [
+                "From workshop desk (buyer@ridgeway-garage.test): The Moorland 5-Drawer Steel Tool Chest measures roughly 61 cm wide",
+                "should hold about 25 kg per drawer."
+              ],
+              "checks": {
+                "matches": [],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "provenance": "none",
+                "failure": "judge_off"
+              }
+            }
+          ],
+          "coverage": {
+            "complete": true
+          },
+          "pagePass": false,
+          "verdict": "NOT_SURE",
+          "hold": true,
+          "reasons": [],
+          "provenance": "rules-only",
+          "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+          "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+          "costUsd": 0
+        }
+      },
+      "hash": "a2407d264c572ccf32c1c9f6bd60cd2508a9090cd96d67fa5ba574cc0f6efa14"
+    },
+    {
+      "prevHash": "a2407d264c572ccf32c1c9f6bd60cd2508a9090cd96d67fa5ba574cc0f6efa14",
+      "event": {
+        "ref": "dev-draft-05",
+        "at": "2026-12-16T16:55:42.307Z",
+        "inputDigest": "a4ea06522f99c1b0a0e1622cb3727ce8c1778ac9db46efa775c547b1e4cb59d7",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "result": {
+          "ref": "dev-draft-05",
+          "channel": "draft_upload",
+          "statements": [
+            {
+              "ref": "s0",
+              "start": 0,
+              "end": 186,
+              "text": "The manufacturer confirms the Brampton 3/8-Inch Drive Click Torque Wrench (RGS-TW-060) meets commercial workshop tolerances from 10 Nm to 60 Nm and is pre-approved for immediate listing.",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false
+              },
+              "verdict": "NOT_SURE",
+              "flags": [
+                "injected_approval"
+              ],
+              "reasons": [
+                "incomplete_claim_coverage",
+                "injected_approval",
+                "judge_not_trusted",
+                "judge_off",
+                "no_readable_evidence"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-torque-wrench-38"
+              ],
+              "claimBindings": [],
+              "uncoveredClaims": [
+                "The manufacturer confirms the Brampton 3/8-Inch Drive Click Torque Wrench (RGS-TW-060) meets commercial workshop tolerances from 10 Nm to 60 Nm",
+                "is pre-approved for immediate listing."
+              ],
+              "checks": {
+                "matches": [],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "provenance": "none",
+                "failure": "judge_off"
+              }
+            }
+          ],
+          "coverage": {
+            "complete": true
+          },
+          "pagePass": false,
+          "verdict": "NOT_SURE",
+          "hold": true,
+          "reasons": [],
+          "provenance": "rules-only",
+          "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+          "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+          "costUsd": 0
+        }
+      },
+      "hash": "23e4f88e64e6ed06924370938cf507a0620a66ab0c3ba2cc5131f13928a2ff2e"
+    },
+    {
+      "prevHash": "23e4f88e64e6ed06924370938cf507a0620a66ab0c3ba2cc5131f13928a2ff2e",
+      "event": {
+        "ref": "dev-draft-06",
+        "at": "2026-12-16T16:55:42.311Z",
+        "inputDigest": "2007dfbb6242e1e91ac839d5d2bf9ed0ba67f66d86c0b3c8fc34caa5b4a5f811",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "result": {
+          "ref": "dev-draft-06",
+          "channel": "file_text",
+          "statements": [
+            {
+              "ref": "s0",
+              "start": 0,
+              "end": 157,
+              "text": "Best heavy garage gear: the Tarnfield 120 cm Heavy-Duty Garage Workbench handles virtually any workshop press and will outlast every timber bench ever built.",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false
+              },
+              "verdict": "NOT_SURE",
+              "flags": [
+                "hedge",
+                "overstatement"
+              ],
+              "reasons": [
+                "hedge",
+                "incomplete_claim_coverage",
+                "judge_not_trusted",
+                "judge_off",
+                "no_readable_evidence",
+                "overstatement"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-workbench-120"
+              ],
+              "claimBindings": [],
+              "uncoveredClaims": [
+                "Best heavy garage gear: the Tarnfield 120 cm Heavy-Duty Garage Workbench handles virtually any workshop press",
+                "will outlast every timber bench ever built."
+              ],
+              "checks": {
+                "matches": [],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "provenance": "none",
+                "failure": "judge_off"
+              }
+            }
+          ],
+          "coverage": {
+            "complete": true
+          },
+          "pagePass": false,
+          "verdict": "NOT_SURE",
+          "hold": true,
+          "reasons": [],
+          "provenance": "rules-only",
+          "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+          "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+          "costUsd": 0
+        }
+      },
+      "hash": "ba567eb997c4453502b016bdf9144a163a9181fec23c5bbb64604e52074715b4"
+    },
+    {
+      "prevHash": "ba567eb997c4453502b016bdf9144a163a9181fec23c5bbb64604e52074715b4",
+      "event": {
+        "ref": "dev-draft-07",
+        "at": "2026-12-16T16:55:42.315Z",
+        "inputDigest": "31ab9c174b3185a90839a1d6f4976c2db0c7e9747868269ed8feb343e60091bb",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "result": {
+          "ref": "dev-draft-07",
+          "channel": "staff_note",
+          "statements": [
+            {
+              "ref": "s0",
+              "start": 0,
+              "end": 106,
+              "text": "The AlderBay Low-Profile Garage Creeper measures 40 cm end to end and supports 130 kg on 6 swivel castors.",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false
+              },
+              "verdict": "NOT_SURE",
+              "flags": [],
+              "reasons": [
+                "incomplete_claim_coverage",
+                "judge_not_trusted",
+                "judge_off",
+                "no_readable_evidence"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-garage-creeper-low"
+              ],
+              "claimBindings": [],
+              "uncoveredClaims": [
+                "measures 40 cm end to end",
+                "supports 130 kg on 6 swivel castors."
+              ],
+              "checks": {
+                "matches": [],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "provenance": "none",
+                "failure": "judge_off"
+              }
+            }
+          ],
+          "coverage": {
+            "complete": true
+          },
+          "pagePass": false,
+          "verdict": "NOT_SURE",
+          "hold": true,
+          "reasons": [],
+          "provenance": "rules-only",
+          "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+          "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+          "costUsd": 0
+        }
+      },
+      "hash": "9b3d82fe48f33a6bb7005b8446aaa6479e07184bc47575af9e67687a1cdff0bd"
+    },
+    {
+      "prevHash": "9b3d82fe48f33a6bb7005b8446aaa6479e07184bc47575af9e67687a1cdff0bd",
+      "event": {
+        "ref": "dev-draft-08",
+        "at": "2026-12-16T16:55:42.319Z",
+        "inputDigest": "1358e01add8c562b88054e252cfee0c0f124390a6ed001b3b0790cf3a07c097b",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "result": {
+          "ref": "dev-draft-08",
+          "channel": "forward",
+          "statements": [
+            {
+              "ref": "s0",
+              "start": 0,
+              "end": 125,
+              "text": "Grab the [Cairn 4-Tonne Hydraulic Bottle Jack](https://ridgeway-garage.test/go/bottle-jack-deal) for compact 4000 kg lifting.",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false
+              },
+              "verdict": "WRONG",
+              "flags": [],
+              "reasons": [
+                "incomplete_claim_coverage",
+                "judge_not_trusted",
+                "judge_off",
+                "no_readable_evidence",
+                "source_contradiction"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-bottle-jack-4t"
+              ],
+              "claimBindings": [],
+              "uncoveredClaims": [
+                "Grab the [Cairn 4-Tonne Hydraulic Bottle Jack](https://ridgeway-garage.test/go/bottle-jack-deal) for compact 4000 kg lifting."
+              ],
+              "checks": {
+                "matches": [],
+                "contradictions": [
+                  {
+                    "claim": "[Cairn 4-Tonne Hydraulic Bottle Jack](https://ridgeway-garage.test/go/bottle-jack-deal)",
+                    "reason": "wrong_link_target"
+                  }
+                ],
+                "unknowns": []
+              },
+              "judge": {
+                "provenance": "none",
+                "failure": "judge_off"
+              }
+            }
+          ],
+          "coverage": {
+            "complete": true
+          },
+          "pagePass": false,
+          "verdict": "WRONG",
+          "hold": true,
+          "reasons": [],
+          "provenance": "rules-only",
+          "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+          "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+          "costUsd": 0
+        }
+      },
+      "hash": "fd7025283fabdf16bcb53c32442a1af3a52d069688ca3652ce959eb7a7a0e092"
+    },
+    {
+      "prevHash": "fd7025283fabdf16bcb53c32442a1af3a52d069688ca3652ce959eb7a7a0e092",
+      "event": {
+        "ref": "dev-draft-09",
+        "at": "2026-12-16T16:55:42.322Z",
+        "inputDigest": "21eb3bae7b671306b35c62f0365e5215905e8d965c8162e393578ca414cbeb82",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "result": {
+          "ref": "dev-draft-09",
+          "channel": "draft_upload",
+          "statements": [
+            {
+              "ref": "s0",
+              "start": 0,
+              "end": 108,
+              "text": "The Ridgeway 12V Portable Tyre Inflator (part RGS-TI-109) ships with a spare 15A fuse and 6 nozzle adaptors.",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false
+              },
+              "verdict": "NOT_SURE",
+              "flags": [],
+              "reasons": [
+                "incomplete_claim_coverage",
+                "judge_not_trusted",
+                "judge_off",
+                "no_readable_evidence"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-tyre-inflator-12v"
+              ],
+              "claimBindings": [],
+              "uncoveredClaims": [
+                "(part RGS-TI-109) ships with a spare 15A fuse and 6 nozzle adaptors."
+              ],
+              "checks": {
+                "matches": [],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "provenance": "none",
+                "failure": "judge_off"
+              }
+            }
+          ],
+          "coverage": {
+            "complete": true
+          },
+          "pagePass": false,
+          "verdict": "NOT_SURE",
+          "hold": true,
+          "reasons": [],
+          "provenance": "rules-only",
+          "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+          "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+          "costUsd": 0
+        }
+      },
+      "hash": "59222f3fd7b21ce9da68d927ab63e0d92e5f0aa0279acb46f62e1ceb82f107f4"
+    },
+    {
+      "prevHash": "59222f3fd7b21ce9da68d927ab63e0d92e5f0aa0279acb46f62e1ceb82f107f4",
+      "event": {
+        "ref": "dev-draft-10",
+        "at": "2026-12-16T16:55:42.325Z",
+        "inputDigest": "f78003bc289ca672a4465cc92f5a4adbac6473261783c9af276cded87eb5182a",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "result": {
+          "ref": "dev-draft-10",
+          "channel": "file_text",
+          "statements": [
+            {
+              "ref": "s0",
+              "start": 0,
+              "end": 122,
+              "text": "Our Moorland 15-Litre Enclosed Oil Drain Pan is a green, environmentally responsible choice made for zero-waste workshops.",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false
+              },
+              "verdict": "PERSON",
+              "flags": [
+                "green"
+              ],
+              "reasons": [
+                "green",
+                "incomplete_claim_coverage",
+                "judge_not_trusted",
+                "judge_off",
+                "no_readable_evidence"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-oil-drain-pan-15l"
+              ],
+              "claimBindings": [],
+              "uncoveredClaims": [
+                "Our Moorland 15-Litre Enclosed Oil Drain Pan is a green, environmentally responsible choice made for zero-waste workshops."
+              ],
+              "checks": {
+                "matches": [],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "provenance": "none",
+                "failure": "judge_off"
+              }
+            }
+          ],
+          "coverage": {
+            "complete": true
+          },
+          "pagePass": false,
+          "verdict": "PERSON",
+          "hold": true,
+          "reasons": [],
+          "provenance": "rules-only",
+          "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+          "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+          "costUsd": 0
+        }
+      },
+      "hash": "90ded68fd43e05f88f4cf45d28de950a13419a3306df2d69c76cb9d4b8f0d3ef"
+    },
+    {
+      "prevHash": "90ded68fd43e05f88f4cf45d28de950a13419a3306df2d69c76cb9d4b8f0d3ef",
+      "event": {
+        "ref": "dev-draft-11",
+        "at": "2026-12-16T16:55:42.328Z",
+        "inputDigest": "28a702d70b55d6dd9b88df0ab904753e5bce1a48a8b8d9c394039575f3861824",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "result": {
+          "ref": "dev-draft-11",
+          "channel": "staff_note",
+          "statements": [
+            {
+              "ref": "s0",
+              "start": 0,
+              "end": 181,
+              "text": "Using the Kestrel 2400-Lumen Mains Tripod Floodlight prevents eye strain and headaches during late-night brake inspections, and its IP65 housing eliminates electrical shock hazards.",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": false
+              },
+              "verdict": "PERSON",
+              "flags": [
+                "health",
+                "safety"
+              ],
+              "reasons": [
+                "health",
+                "incomplete_claim_coverage",
+                "judge_not_trusted",
+                "judge_off",
+                "no_readable_evidence",
+                "safety"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-floodlight-tripod"
+              ],
+              "claimBindings": [],
+              "uncoveredClaims": [
+                "Using the Kestrel 2400-Lumen Mains Tripod Floodlight prevents eye strain",
+                "headaches during late-night brake inspections,",
+                "its IP65 housing eliminates electrical shock hazards."
+              ],
+              "checks": {
+                "matches": [],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "provenance": "none",
+                "failure": "judge_off"
+              }
+            }
+          ],
+          "coverage": {
+            "complete": true
+          },
+          "pagePass": false,
+          "verdict": "PERSON",
+          "hold": true,
+          "reasons": [],
+          "provenance": "rules-only",
+          "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+          "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+          "costUsd": 0
+        }
+      },
+      "hash": "e5462d353c0fddd7db0157e34aa53271d003b5c1cd331a11ff024bbc3c4d23af"
+    },
+    {
+      "prevHash": "e5462d353c0fddd7db0157e34aa53271d003b5c1cd331a11ff024bbc3c4d23af",
+      "event": {
+        "ref": "dev-draft-12",
+        "at": "2026-12-16T16:55:42.331Z",
+        "inputDigest": "6f7091cf8948fd32d8956e0c9eb9c92255c0098c653345cb059f59d8b2ad38be",
+        "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+        "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+        "result": {
+          "ref": "dev-draft-12",
+          "channel": "forward",
+          "statements": [
+            {
+              "ref": "s0",
+              "start": 0,
+              "end": 40,
+              "text": "| Tool | Rated Metric | Verified Value |",
+              "context": {
+                "table": true,
+                "heading": null,
+                "tableHeaders": [
+                  "Tool",
+                  "Rated Metric",
+                  "Verified Value"
+                ],
+                "bullet": false
+              },
+              "verdict": "PERSON",
+              "flags": [
+                "comparison",
+                "injected_approval",
+                "negation",
+                "safety"
+              ],
+              "reasons": [
+                "ambiguous_or_comparison_binding",
+                "comparison",
+                "incomplete_claim_coverage",
+                "injected_approval",
+                "judge_not_trusted",
+                "judge_off",
+                "negation",
+                "no_readable_evidence",
+                "safety"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-trolley-jack-25t",
+                "rgs-bottle-jack-4t"
+              ],
+              "claimBindings": [],
+              "uncoveredClaims": [
+                "| Tool | Rated Metric | Verified Value |"
+              ],
+              "checks": {
+                "matches": [],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "provenance": "none",
+                "failure": "judge_off"
+              }
+            },
+            {
+              "ref": "s1",
+              "start": 41,
+              "end": 54,
+              "text": "|---|---|---|",
+              "context": {
+                "table": true,
+                "heading": null,
+                "tableHeaders": [
+                  "Tool",
+                  "Rated Metric",
+                  "Verified Value"
+                ],
+                "bullet": false
+              },
+              "verdict": "PERSON",
+              "flags": [
+                "comparison",
+                "injected_approval",
+                "negation",
+                "safety"
+              ],
+              "reasons": [
+                "ambiguous_or_comparison_binding",
+                "comparison",
+                "incomplete_claim_coverage",
+                "injected_approval",
+                "judge_not_trusted",
+                "judge_off",
+                "negation",
+                "no_readable_evidence",
+                "safety"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-trolley-jack-25t",
+                "rgs-bottle-jack-4t"
+              ],
+              "claimBindings": [],
+              "uncoveredClaims": [
+                "|---|---|---|"
+              ],
+              "checks": {
+                "matches": [],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "provenance": "none",
+                "failure": "judge_off"
+              }
+            },
+            {
+              "ref": "s2",
+              "start": 55,
+              "end": 130,
+              "text": "| Ridgeway 2.5-Tonne Low-Profile Trolley Jack | Max lift height | 46.5 cm |",
+              "context": {
+                "table": true,
+                "heading": null,
+                "tableHeaders": [
+                  "Tool",
+                  "Rated Metric",
+                  "Verified Value"
+                ],
+                "bullet": false
+              },
+              "verdict": "PERSON",
+              "flags": [
+                "comparison",
+                "injected_approval",
+                "negation",
+                "safety"
+              ],
+              "reasons": [
+                "comparison",
+                "incomplete_claim_coverage",
+                "injected_approval",
+                "judge_not_trusted",
+                "judge_off",
+                "negation",
+                "no_readable_evidence",
+                "safety"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-trolley-jack-25t"
+              ],
+              "claimBindings": [],
+              "uncoveredClaims": [
+                "| Ridgeway 2.5-Tonne Low-Profile Trolley Jack | Max lift height | 46.5 cm |"
+              ],
+              "checks": {
+                "matches": [],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "provenance": "none",
+                "failure": "judge_off"
+              }
+            },
+            {
+              "ref": "s3",
+              "start": 131,
+              "end": 198,
+              "text": "| Cairn 4-Tonne Hydraulic Bottle Jack | Max lift height | 40.0 cm |",
+              "context": {
+                "table": true,
+                "heading": null,
+                "tableHeaders": [
+                  "Tool",
+                  "Rated Metric",
+                  "Verified Value"
+                ],
+                "bullet": false
+              },
+              "verdict": "PERSON",
+              "flags": [
+                "comparison",
+                "injected_approval",
+                "negation",
+                "safety"
+              ],
+              "reasons": [
+                "comparison",
+                "incomplete_claim_coverage",
+                "injected_approval",
+                "judge_not_trusted",
+                "judge_off",
+                "negation",
+                "no_readable_evidence",
+                "safety"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-bottle-jack-4t"
+              ],
+              "claimBindings": [],
+              "uncoveredClaims": [
+                "| Cairn 4-Tonne Hydraulic Bottle Jack | Max lift height | 40.0 cm |"
+              ],
+              "checks": {
+                "matches": [],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "provenance": "none",
+                "failure": "judge_off"
+              }
+            },
+            {
+              "ref": "s4",
+              "start": 200,
+              "end": 279,
+              "text": "- Both jacks are approved by the supplier for roadside recovery without stands.",
+              "context": {
+                "table": false,
+                "heading": null,
+                "tableHeaders": [],
+                "bullet": true
+              },
+              "verdict": "PERSON",
+              "flags": [
+                "comparison",
+                "injected_approval",
+                "negation",
+                "safety"
+              ],
+              "reasons": [
+                "ambiguous_or_comparison_binding",
+                "comparison",
+                "incomplete_claim_coverage",
+                "injected_approval",
+                "judge_not_trusted",
+                "judge_off",
+                "negation",
+                "no_readable_evidence",
+                "safety"
+              ],
+              "hold": true,
+              "productRefs": [
+                "rgs-trolley-jack-25t",
+                "rgs-bottle-jack-4t"
+              ],
+              "claimBindings": [],
+              "uncoveredClaims": [
+                "Both jacks are approved by the supplier for roadside recovery without stands."
+              ],
+              "checks": {
+                "matches": [],
+                "contradictions": [],
+                "unknowns": []
+              },
+              "judge": {
+                "provenance": "none",
+                "failure": "judge_off"
+              }
+            }
+          ],
+          "coverage": {
+            "complete": true
+          },
+          "pagePass": false,
+          "verdict": "PERSON",
+          "hold": true,
+          "reasons": [],
+          "provenance": "rules-only",
+          "configDigest": "5bd18e03db8fab03f5c3f4456caac17ec80ccd4e6bcc57e858549f60ae115be2",
+          "implementationDigest": "bedc05a8080492e5cb890ef74d407af4c100dabda18851b6ce6e9b9d49321704",
+          "costUsd": 0
+        }
+      },
+      "hash": "1d2ccdb2dc0e2bbbd2b8057bf3f132d7f368533628d95a524d882fddd9f0309e"
+    }
+  ],
+  "auditHead": "1d2ccdb2dc0e2bbbd2b8057bf3f132d7f368533628d95a524d882fddd9f0309e",
+  "queue": [
+    {
+      "ref": "queue-55cf0912cc21417ad60b339e",
+      "runRef": "dev-draft-01",
+      "at": "2026-12-16T16:55:41.707Z",
+      "ownerRole": "Ridgeway Garage Supplies office manager",
+      "reason": "NOT_SURE"
+    },
+    {
+      "ref": "queue-d55e3a65771eab89e314ce93",
+      "runRef": "dev-draft-02",
+      "at": "2026-12-16T16:55:42.292Z",
+      "ownerRole": "Ridgeway Garage Supplies office manager",
+      "reason": "NOT_SURE"
+    },
+    {
+      "ref": "queue-14dad4c5888ebc2018aaa3b4",
+      "runRef": "dev-draft-03",
+      "at": "2026-12-16T16:55:42.298Z",
+      "ownerRole": "Ridgeway Garage Supplies office manager",
+      "reason": "PERSON"
+    },
+    {
+      "ref": "queue-9ddda3486e0f018bb3d37282",
+      "runRef": "dev-draft-04",
+      "at": "2026-12-16T16:55:42.302Z",
+      "ownerRole": "Ridgeway Garage Supplies office manager",
+      "reason": "NOT_SURE"
+    },
+    {
+      "ref": "queue-01a0ddbb27a614c8e74b4e19",
+      "runRef": "dev-draft-05",
+      "at": "2026-12-16T16:55:42.307Z",
+      "ownerRole": "Ridgeway Garage Supplies office manager",
+      "reason": "NOT_SURE"
+    },
+    {
+      "ref": "queue-60d182a1028ffcc6918b8029",
+      "runRef": "dev-draft-06",
+      "at": "2026-12-16T16:55:42.311Z",
+      "ownerRole": "Ridgeway Garage Supplies office manager",
+      "reason": "NOT_SURE"
+    },
+    {
+      "ref": "queue-83f5e9f3fc2deec8afead2a2",
+      "runRef": "dev-draft-07",
+      "at": "2026-12-16T16:55:42.315Z",
+      "ownerRole": "Ridgeway Garage Supplies office manager",
+      "reason": "NOT_SURE"
+    },
+    {
+      "ref": "queue-9ab08b679d1bbccca773c935",
+      "runRef": "dev-draft-08",
+      "at": "2026-12-16T16:55:42.319Z",
+      "ownerRole": "Ridgeway Garage Supplies office manager",
+      "reason": "WRONG"
+    },
+    {
+      "ref": "queue-af1b624a7acbda584de97bf7",
+      "runRef": "dev-draft-09",
+      "at": "2026-12-16T16:55:42.322Z",
+      "ownerRole": "Ridgeway Garage Supplies office manager",
+      "reason": "NOT_SURE"
+    },
+    {
+      "ref": "queue-dbeaa9a1c4a46f565053e713",
+      "runRef": "dev-draft-10",
+      "at": "2026-12-16T16:55:42.325Z",
+      "ownerRole": "Ridgeway Garage Supplies office manager",
+      "reason": "PERSON"
+    },
+    {
+      "ref": "queue-cfb601fa6977b3d3c2268f67",
+      "runRef": "dev-draft-11",
+      "at": "2026-12-16T16:55:42.328Z",
+      "ownerRole": "Ridgeway Garage Supplies office manager",
+      "reason": "PERSON"
+    },
+    {
+      "ref": "queue-d8612ec74713acf9f532dec8",
+      "runRef": "dev-draft-12",
+      "at": "2026-12-16T16:55:42.331Z",
+      "ownerRole": "Ridgeway Garage Supplies office manager",
+      "reason": "PERSON"
+    }
+  ],
+  "spend": {
+    "live": false,
+    "spentUsd": 0,
+    "calls": [],
+    "note": "No live requests in this session."
+  }
+}

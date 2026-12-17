@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "packVersion": "2026-12-01.v1",
+  "maxText": 24000,
+  "maxHints": 12,
+  "documentTypes": [
+    "product_page",
+    "buying_guide",
+    "listicle"
+  ],
+  "pauseVariable": "SOURCECHECK_PAUSED",
+  "judgeVariable": "SOURCECHECK_JUDGE_ENABLED",
+  "receiptTtlMs": 10000
+}

@@ -1,0 +1,1 @@
+attempt 1 at 18:41 UK invalid: SOURCECHECK_PAUSED was not set to 'false', so the kill switch held every statement (paused_* reasons, judge off, 0 Jev calls, spend unchanged). Not a probe result.

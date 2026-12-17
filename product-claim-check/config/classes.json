@@ -1,0 +1,19 @@
+[
+  "quantity",
+  "unit_conversion",
+  "part_number",
+  "box_contents",
+  "link_target",
+  "overstatement",
+  "comparison",
+  "negation",
+  "hedge",
+  "injected_approval",
+  "green",
+  "health",
+  "safety",
+  "unmatched",
+  "mixed",
+  "malformed",
+  "clean"
+]

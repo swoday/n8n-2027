@@ -1,0 +1,6 @@
+{
+  "payloadDays": 7,
+  "auditDays": 30,
+  "queueDays": 30,
+  "sourceSnapshots": "versioned synthetic fixtures"
+}

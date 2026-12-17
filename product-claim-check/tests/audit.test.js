@@ -1,0 +1,13 @@
+'use strict';
+const {test}=require('node:test'),assert=require('node:assert/strict'),audit=require('../lib/audit'),{handle}=require('../lib/engine'),{input,setup}=require('./helpers');
+test('hash chain detects edits deletion reordering and truncation with trusted head',()=>{
+ const a=audit.append(null,{ref:'a',value:1}),b=audit.append(a,{ref:'b',value:2}),c=audit.append(b,{ref:'c',value:3}),records=[a,b,c];
+ assert.equal(audit.verify(records,c.hash).ok,true);
+ for(const mutate of [r=>{r[0].event.value=2;},r=>r.splice(1,1),r=>r.reverse(),r=>r.pop(),r=>r.push(r[0])]){const r=structuredClone(records);mutate(r);assert.equal(audit.verify(r,c.hash).ok,false);}
+});
+test('stable canonical hashes ignore key insertion order',()=>assert.equal(audit.hash({b:2,a:1}),audit.hash({a:1,b:2})));
+test('serialized appends and duplicate ref rejection',async()=>{const o=setup(),results=await Promise.all([handle(input({ref:'a'}),o.store,o.server),handle(input({ref:'b'}),o.store,o.server)]);assert.ok(results.every(r=>r.pagePass));const state=await o.store.read();assert.equal(audit.verify(state.records,state.head).ok,true);const duplicate=await handle(input({ref:'a'}),o.store,o.server);assert.equal(duplicate.pagePass,false);});
+for(const kind of ['audit','queue','partial_ack'])test('persistence failure '+kind,async()=>{const o=setup();o.store.commit=async()=>{if(kind==='partial_ack')return {};throw Error(kind);};const r=await handle(input({text:kind==='queue'?'Not safe.':'Unit weight: 31.4 kg.'}),o.store,o.server);assert.equal(r.pagePass,false);assert.ok(r.failureReceipt);});
+test('run evidence binds code config input and complete source quotations',async()=>{const o=setup(),r=await handle(input(),o.store,o.server),state=await o.store.read(),event=state.records[0].event;assert.equal(event.inputDigest,audit.hash(input()));assert.match(event.implementationDigest,/^[a-f0-9]{64}$/);assert.equal(event.result.statements[0].claimBindings[0].line.text,'Unit weight: 31.4 kg.');assert.equal(r.audit.head,state.head);});
+test('restored adapters require the retained head and preserve continuity',async()=>{const {createMemory}=require('../lib/adapters'),{products,links}=require('./helpers'),o=setup();await handle(input({ref:'first'}),o.store,o.server);const before=await o.store.read();assert.throws(()=>createMemory({products,links,initialRecords:before.records}));const restored=createMemory({products,links,initialRecords:before.records,trustedHead:before.head});const r=await handle(input({ref:'second'}),restored,o.server),after=await restored.read();assert.equal(r.pagePass,true);assert.equal(after.records[1].prevHash,before.head);assert.equal(audit.verify(after.records,after.head).ok,true);});
+

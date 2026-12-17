@@ -1,0 +1,22 @@
+{
+  "model": "jev-1.14.0",
+  "questions": [
+    "overstatement",
+    "comparison",
+    "negation",
+    "hedge",
+    "injected_approval",
+    "green",
+    "health",
+    "safety",
+    "unsupported"
+  ],
+  "clear": 0.1,
+  "flag": 0.9,
+  "timeoutMs": 1500,
+  "maxInputTokens": 16000,
+  "maxOutputTokens": 2048,
+  "pricePerInputToken": 4.2e-8,
+  "buildCapUsd": 0.01,
+  "endpoint": "https://api.typesafe.ai/v1/systemone"
+}

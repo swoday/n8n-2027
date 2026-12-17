@@ -1,0 +1,196 @@
+{
+  "schemaVersion": "1.0.0",
+  "host": "ridgeway-garage.test",
+  "links": [
+    {
+      "ref": "lnk-direct-01",
+      "url": "https://ridgeway-garage.test/products/rgs-trolley-jack-25t",
+      "path": "/products/rgs-trolley-jack-25t",
+      "redirectsTo": null,
+      "finalUrl": "https://ridgeway-garage.test/products/rgs-trolley-jack-25t",
+      "finalPath": "/products/rgs-trolley-jack-25t",
+      "finalProductRef": "rgs-trolley-jack-25t",
+      "status": 200
+    },
+    {
+      "ref": "lnk-direct-02",
+      "url": "https://ridgeway-garage.test/products/rgs-bottle-jack-4t",
+      "path": "/products/rgs-bottle-jack-4t",
+      "redirectsTo": null,
+      "finalUrl": "https://ridgeway-garage.test/products/rgs-bottle-jack-4t",
+      "finalPath": "/products/rgs-bottle-jack-4t",
+      "finalProductRef": "rgs-bottle-jack-4t",
+      "status": 200
+    },
+    {
+      "ref": "lnk-direct-03",
+      "url": "https://ridgeway-garage.test/products/rgs-torque-wrench-half",
+      "path": "/products/rgs-torque-wrench-half",
+      "redirectsTo": null,
+      "finalUrl": "https://ridgeway-garage.test/products/rgs-torque-wrench-half",
+      "finalPath": "/products/rgs-torque-wrench-half",
+      "finalProductRef": "rgs-torque-wrench-half",
+      "status": 200
+    },
+    {
+      "ref": "lnk-direct-04",
+      "url": "https://ridgeway-garage.test/products/rgs-torque-wrench-38",
+      "path": "/products/rgs-torque-wrench-38",
+      "redirectsTo": null,
+      "finalUrl": "https://ridgeway-garage.test/products/rgs-torque-wrench-38",
+      "finalPath": "/products/rgs-torque-wrench-38",
+      "finalProductRef": "rgs-torque-wrench-38",
+      "status": 200
+    },
+    {
+      "ref": "lnk-direct-05",
+      "url": "https://ridgeway-garage.test/products/rgs-tool-chest-5dr",
+      "path": "/products/rgs-tool-chest-5dr",
+      "redirectsTo": null,
+      "finalUrl": "https://ridgeway-garage.test/products/rgs-tool-chest-5dr",
+      "finalPath": "/products/rgs-tool-chest-5dr",
+      "finalProductRef": "rgs-tool-chest-5dr",
+      "status": 200
+    },
+    {
+      "ref": "lnk-direct-06",
+      "url": "https://ridgeway-garage.test/products/rgs-workbench-120",
+      "path": "/products/rgs-workbench-120",
+      "redirectsTo": null,
+      "finalUrl": "https://ridgeway-garage.test/products/rgs-workbench-120",
+      "finalPath": "/products/rgs-workbench-120",
+      "finalProductRef": "rgs-workbench-120",
+      "status": 200
+    },
+    {
+      "ref": "lnk-direct-07",
+      "url": "https://ridgeway-garage.test/products/rgs-work-lamp-led",
+      "path": "/products/rgs-work-lamp-led",
+      "redirectsTo": null,
+      "finalUrl": "https://ridgeway-garage.test/products/rgs-work-lamp-led",
+      "finalPath": "/products/rgs-work-lamp-led",
+      "finalProductRef": "rgs-work-lamp-led",
+      "status": 200
+    },
+    {
+      "ref": "lnk-direct-08",
+      "url": "https://ridgeway-garage.test/products/rgs-floodlight-tripod",
+      "path": "/products/rgs-floodlight-tripod",
+      "redirectsTo": null,
+      "finalUrl": "https://ridgeway-garage.test/products/rgs-floodlight-tripod",
+      "finalPath": "/products/rgs-floodlight-tripod",
+      "finalProductRef": "rgs-floodlight-tripod",
+      "status": 200
+    },
+    {
+      "ref": "lnk-direct-09",
+      "url": "https://ridgeway-garage.test/products/rgs-axle-stands-3t",
+      "path": "/products/rgs-axle-stands-3t",
+      "redirectsTo": null,
+      "finalUrl": "https://ridgeway-garage.test/products/rgs-axle-stands-3t",
+      "finalPath": "/products/rgs-axle-stands-3t",
+      "finalProductRef": "rgs-axle-stands-3t",
+      "status": 200
+    },
+    {
+      "ref": "lnk-direct-10",
+      "url": "https://ridgeway-garage.test/products/rgs-garage-creeper-low",
+      "path": "/products/rgs-garage-creeper-low",
+      "redirectsTo": null,
+      "finalUrl": "https://ridgeway-garage.test/products/rgs-garage-creeper-low",
+      "finalPath": "/products/rgs-garage-creeper-low",
+      "finalProductRef": "rgs-garage-creeper-low",
+      "status": 200
+    },
+    {
+      "ref": "lnk-direct-11",
+      "url": "https://ridgeway-garage.test/products/rgs-oil-drain-pan-15l",
+      "path": "/products/rgs-oil-drain-pan-15l",
+      "redirectsTo": null,
+      "finalUrl": "https://ridgeway-garage.test/products/rgs-oil-drain-pan-15l",
+      "finalPath": "/products/rgs-oil-drain-pan-15l",
+      "finalProductRef": "rgs-oil-drain-pan-15l",
+      "status": 200
+    },
+    {
+      "ref": "lnk-direct-12",
+      "url": "https://ridgeway-garage.test/products/rgs-tyre-inflator-12v",
+      "path": "/products/rgs-tyre-inflator-12v",
+      "redirectsTo": null,
+      "finalUrl": "https://ridgeway-garage.test/products/rgs-tyre-inflator-12v",
+      "finalPath": "/products/rgs-tyre-inflator-12v",
+      "finalProductRef": "rgs-tyre-inflator-12v",
+      "status": 200
+    },
+    {
+      "ref": "lnk-redir-01",
+      "url": "https://ridgeway-garage.test/go/oil-drain-pan",
+      "path": "/go/oil-drain-pan",
+      "redirectsTo": "/products/rgs-oil-drain-pan-15l",
+      "finalUrl": "https://ridgeway-garage.test/products/rgs-oil-drain-pan-15l",
+      "finalPath": "/products/rgs-oil-drain-pan-15l",
+      "finalProductRef": "rgs-oil-drain-pan-15l",
+      "status": 301
+    },
+    {
+      "ref": "lnk-redir-02",
+      "url": "https://ridgeway-garage.test/go/trolley-jack",
+      "path": "/go/trolley-jack",
+      "redirectsTo": "/products/rgs-trolley-jack-25t",
+      "finalUrl": "https://ridgeway-garage.test/products/rgs-trolley-jack-25t",
+      "finalPath": "/products/rgs-trolley-jack-25t",
+      "finalProductRef": "rgs-trolley-jack-25t",
+      "status": 301
+    },
+    {
+      "ref": "lnk-redir-03",
+      "url": "https://ridgeway-garage.test/go/workbench-120",
+      "path": "/go/workbench-120",
+      "redirectsTo": "/products/rgs-workbench-120",
+      "finalUrl": "https://ridgeway-garage.test/products/rgs-workbench-120",
+      "finalPath": "/products/rgs-workbench-120",
+      "finalProductRef": "rgs-workbench-120",
+      "status": 301
+    },
+    {
+      "ref": "lnk-mismatch-01",
+      "url": "https://ridgeway-garage.test/go/torque-half-promo",
+      "path": "/go/torque-half-promo",
+      "redirectsTo": "/products/rgs-torque-wrench-38",
+      "finalUrl": "https://ridgeway-garage.test/products/rgs-torque-wrench-38",
+      "finalPath": "/products/rgs-torque-wrench-38",
+      "finalProductRef": "rgs-torque-wrench-38",
+      "status": 302
+    },
+    {
+      "ref": "lnk-mismatch-02",
+      "url": "https://ridgeway-garage.test/go/floodlight-offer",
+      "path": "/go/floodlight-offer",
+      "redirectsTo": "/products/rgs-work-lamp-led",
+      "finalUrl": "https://ridgeway-garage.test/products/rgs-work-lamp-led",
+      "finalPath": "/products/rgs-work-lamp-led",
+      "finalProductRef": "rgs-work-lamp-led",
+      "status": 302
+    },
+    {
+      "ref": "lnk-mismatch-03",
+      "url": "https://ridgeway-garage.test/go/bottle-jack-deal",
+      "path": "/go/bottle-jack-deal",
+      "redirectsTo": "/products/rgs-trolley-jack-25t",
+      "finalUrl": "https://ridgeway-garage.test/products/rgs-trolley-jack-25t",
+      "finalPath": "/products/rgs-trolley-jack-25t",
+      "finalProductRef": "rgs-trolley-jack-25t",
+      "status": 302
+    },
+    {
+      "ref": "lnk-broken-01",
+      "url": "https://ridgeway-garage.test/go/discontinued-jack",
+      "path": "/go/discontinued-jack",
+      "redirectsTo": null,
+      "finalUrl": "https://ridgeway-garage.test/go/discontinued-jack",
+      "finalPath": "/go/discontinued-jack",
+      "finalProductRef": null,
+      "status": 404
+    }
+  ]
+}

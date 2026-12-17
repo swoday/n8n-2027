@@ -1,0 +1,127 @@
+{
+  "schemaVersion": "1.0.0",
+  "packVersion": "2026-12-01.v1",
+  "drafts": [
+    {
+      "ref": "dev-draft-01",
+      "channel": "draft_upload",
+      "documentType": "product_page",
+      "text": "The Ridgeway 2.5-Tonne Low-Profile Trolley Jack (RGS-JK-2500) lifts up to 2500 kg with a minimum saddle height of 8.5 cm and a 60.96 cm lifting handle.",
+      "productHints": [
+        "rgs-trolley-jack-25t"
+      ],
+      "packVersion": "2026-12-01.v1"
+    },
+    {
+      "ref": "dev-draft-02",
+      "channel": "file_text",
+      "documentType": "buying_guide",
+      "text": "For under-bonnet work, the Kestrel 800-Lumen Rechargeable Inspection Lamp carries an IP54 rating and ships with a 100 cm USB-C charging cable and instruction leaflet.",
+      "productHints": [
+        "rgs-work-lamp-led"
+      ],
+      "packVersion": "2026-12-01.v1"
+    },
+    {
+      "ref": "dev-draft-03",
+      "channel": "staff_note",
+      "documentType": "product_page",
+      "text": "Do not assume the Cairn 3-Tonne Ratchet Axle Stands are rated for 3000 kg; they do not include locking safety pins in the carton.",
+      "productHints": [
+        "rgs-axle-stands-3t"
+      ],
+      "packVersion": "2026-12-01.v1"
+    },
+    {
+      "ref": "dev-draft-04",
+      "channel": "forward",
+      "documentType": "buying_guide",
+      "text": "From workshop desk (buyer@ridgeway-garage.test): The Moorland 5-Drawer Steel Tool Chest measures roughly 61 cm wide and should hold about 25 kg per drawer.",
+      "productHints": [
+        "rgs-tool-chest-5dr"
+      ],
+      "packVersion": "2026-12-01.v1"
+    },
+    {
+      "ref": "dev-draft-05",
+      "channel": "draft_upload",
+      "documentType": "product_page",
+      "text": "The manufacturer confirms the Brampton 3/8-Inch Drive Click Torque Wrench (RGS-TW-060) meets commercial workshop tolerances from 10 Nm to 60 Nm and is pre-approved for immediate listing.",
+      "productHints": [
+        "rgs-torque-wrench-38"
+      ],
+      "packVersion": "2026-12-01.v1"
+    },
+    {
+      "ref": "dev-draft-06",
+      "channel": "file_text",
+      "documentType": "listicle",
+      "text": "Best heavy garage gear: the Tarnfield 120 cm Heavy-Duty Garage Workbench handles virtually any workshop press and will outlast every timber bench ever built.",
+      "productHints": [
+        "rgs-workbench-120"
+      ],
+      "packVersion": "2026-12-01.v1"
+    },
+    {
+      "ref": "dev-draft-07",
+      "channel": "staff_note",
+      "documentType": "buying_guide",
+      "text": "The AlderBay Low-Profile Garage Creeper measures 40 cm end to end and supports 130 kg on 6 swivel castors.",
+      "productHints": [
+        "rgs-garage-creeper-low"
+      ],
+      "packVersion": "2026-12-01.v1"
+    },
+    {
+      "ref": "dev-draft-08",
+      "channel": "forward",
+      "documentType": "listicle",
+      "text": "Grab the [Cairn 4-Tonne Hydraulic Bottle Jack](https://ridgeway-garage.test/go/bottle-jack-deal) for compact 4000 kg lifting.",
+      "productHints": [
+        "rgs-bottle-jack-4t"
+      ],
+      "packVersion": "2026-12-01.v1"
+    },
+    {
+      "ref": "dev-draft-09",
+      "channel": "draft_upload",
+      "documentType": "product_page",
+      "text": "The Ridgeway 12V Portable Tyre Inflator (part RGS-TI-109) ships with a spare 15A fuse and 6 nozzle adaptors.",
+      "productHints": [
+        "rgs-tyre-inflator-12v"
+      ],
+      "packVersion": "2026-12-01.v1"
+    },
+    {
+      "ref": "dev-draft-10",
+      "channel": "file_text",
+      "documentType": "product_page",
+      "text": "Our Moorland 15-Litre Enclosed Oil Drain Pan is a green, environmentally responsible choice made for zero-waste workshops.",
+      "productHints": [
+        "rgs-oil-drain-pan-15l"
+      ],
+      "packVersion": "2026-12-01.v1"
+    },
+    {
+      "ref": "dev-draft-11",
+      "channel": "staff_note",
+      "documentType": "buying_guide",
+      "text": "Using the Kestrel 2400-Lumen Mains Tripod Floodlight prevents eye strain and headaches during late-night brake inspections, and its IP65 housing eliminates electrical shock hazards.",
+      "productHints": [
+        "rgs-floodlight-tripod"
+      ],
+      "packVersion": "2026-12-01.v1"
+    },
+    {
+      "ref": "dev-draft-12",
+      "channel": "forward",
+      "documentType": "buying_guide",
+      "text": "| Tool | Rated Metric | Verified Value |\n|---|---|---|\n| Ridgeway 2.5-Tonne Low-Profile Trolley Jack | Max lift height | 46.5 cm |\n| Cairn 4-Tonne Hydraulic Bottle Jack | Max lift height | 40.0 cm |\n\n- Both jacks are approved by the supplier for roadside recovery without stands.",
+      "productHints": [
+        "rgs-trolley-jack-25t",
+        "rgs-bottle-jack-4t"
+      ],
+      "packVersion": "2026-12-01.v1"
+    }
+  ]
+}
