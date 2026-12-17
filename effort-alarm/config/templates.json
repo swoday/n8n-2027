@@ -1,0 +1,5 @@
+{
+  "lead": "mock_lead_channel",
+  "triage": "mock_lead_triage",
+  "ticketBase": "https://crumb-till.test/tickets/"
+}

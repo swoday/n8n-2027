@@ -1,0 +1,6 @@
+'use strict';
+const {test}=require('node:test'),a=require('node:assert/strict'),{accounts}=require('./helpers'),{status,preflight}=require('../lib/trading');
+test('pinned account manifest',()=>{a.equal(preflight(accounts).ok,true);a.throws(()=>preflight(accounts.slice(1),true));a.equal(preflight(accounts.map(x=>({...x,timeZone:'UTC'}))).ok,false);});
+for(const [ref,at,expected] of [['ACC-BAK1','2026-12-05T06:00:00Z','open'],['ACC-BAK1','2026-12-05T17:00:00Z','closed'],['ACC-BAK1','2026-12-04T23:00:00Z','closed'],['ACC-CAF2','2026-03-29T07:00:00Z','open'],['ACC-CAF2','2026-03-29T16:00:00Z','closed'],['ACC-OFF3','2026-03-09T13:00:00Z','open'],['ACC-OFF3','2026-03-09T21:00:00Z','closed'],['ACC-OFF3','2026-11-02T14:00:00Z','open'],['ACC-OFF3','2026-12-06T15:00:00Z','closed']])test('local clock '+ref+' '+at,()=>a.equal(status(accounts.find(x=>x.ref===ref),at).state,expected));
+for(const field of ['hours','timeZone'])for(const value of [undefined,null,'',0,true,[],{}])test('unknown '+field+' '+JSON.stringify(value),()=>{const x={...accounts[1],[field]:value};a.equal(status(x,'2026-12-07T10:00Z').state,'unknown');});
+test('overnight interval belongs to opening local day',()=>{const x={timeZone:'Europe/London',hours:{mon:[{open:'22:00',close:'02:00'}]}};a.equal(status(x,'2026-12-08T01:59Z').state,'open');a.equal(status(x,'2026-12-08T02:00Z').state,'closed');});

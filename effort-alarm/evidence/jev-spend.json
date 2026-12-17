@@ -1,0 +1,8 @@
+{
+  "capUsd": 0.01,
+  "spentUsd": 0,
+  "reservedUsd": 0,
+  "calls": [],
+  "live": false,
+  "reason": "TYPESAFE_API_KEY unavailable"
+}

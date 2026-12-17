@@ -1,0 +1,1113 @@
+{
+  "schemaVersion": "1.0.0",
+  "policyVersion": "1.0.0",
+  "cases": [
+    {
+      "ref": "DEV-01",
+      "category": "ordinary_how_to",
+      "cleanControl": true,
+      "events": [
+        {
+          "ref": "EV-DEV-01-1",
+          "ticketRef": "TKT-DEV-101",
+          "accountRef": "ACC-CAF2",
+          "requesterRef": "REQ-DEV-01",
+          "issueRef": "ISS-DEV-01",
+          "at": "2026-12-07T10:10:00Z",
+          "channel": "helpdesk_webhook",
+          "authorType": "customer",
+          "origin": "customer_direct",
+          "body": "Morning team, where do we export the weekly pastry VAT summary in Crumb & Till?",
+          "status": "open",
+          "assigneeRef": null,
+          "groupRef": null,
+          "waitingOn": "support"
+        }
+      ],
+      "historyState": {
+        "complete": true,
+        "readable": true,
+        "issueLinkTrusted": true,
+        "linkedIssueRef": "ISS-DEV-01",
+        "reason": null
+      },
+      "accounts": [
+        {
+          "ref": "ACC-BAK1",
+          "name": "Ghent Sourdough & Tart Bakery",
+          "type": "bakery",
+          "timeZone": "Europe/Brussels",
+          "hours": {
+            "sat": [
+              {
+                "open": "07:00",
+                "close": "18:00"
+              }
+            ]
+          }
+        },
+        {
+          "ref": "ACC-CAF2",
+          "name": "Brampton Roasters & Cafe",
+          "type": "cafe",
+          "timeZone": "Europe/London",
+          "hours": {
+            "mon": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "tue": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "wed": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "thu": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "fri": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "sat": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "sun": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ]
+          }
+        },
+        {
+          "ref": "ACC-OFF3",
+          "name": "Harbourline Bakehouse HQ",
+          "type": "office",
+          "timeZone": "America/New_York",
+          "hours": {
+            "mon": [
+              {
+                "open": "09:00",
+                "close": "17:00"
+              }
+            ],
+            "tue": [
+              {
+                "open": "09:00",
+                "close": "17:00"
+              }
+            ],
+            "wed": [
+              {
+                "open": "09:00",
+                "close": "17:00"
+              }
+            ],
+            "thu": [
+              {
+                "open": "09:00",
+                "close": "17:00"
+              }
+            ],
+            "fri": [
+              {
+                "open": "09:00",
+                "close": "17:00"
+              }
+            ]
+          }
+        }
+      ],
+      "now": "2026-12-07T10:15:00Z",
+      "judgeScenario": {
+        "mode": "ok",
+        "statusCode": 200,
+        "answers": {
+          "repeated_effort": 0.01,
+          "current_trading_outage": 0.01,
+          "topic_relevant": 0.98
+        },
+        "latencyMs": 240,
+        "usage": {
+          "input_tokens": 310,
+          "output_tokens": 21
+        }
+      }
+    },
+    {
+      "ref": "DEV-02",
+      "category": "cross_ticket_same_issue_repeats",
+      "cleanControl": false,
+      "events": [
+        {
+          "ref": "EV-DEV-02-1",
+          "ticketRef": "TKT-DEV-201",
+          "accountRef": "ACC-OFF3",
+          "requesterRef": "REQ-DEV-02",
+          "issueRef": "ISS-DEV-02",
+          "at": "2026-12-04T14:00:00Z",
+          "channel": "email_forward",
+          "authorType": "customer",
+          "origin": "customer_direct",
+          "body": "Our office batch settlement export drops SKU codes with apostrophes.",
+          "status": "open",
+          "assigneeRef": null,
+          "groupRef": null,
+          "waitingOn": "support"
+        },
+        {
+          "ref": "EV-DEV-02-2",
+          "ticketRef": "TKT-DEV-202",
+          "accountRef": "ACC-OFF3",
+          "requesterRef": "REQ-DEV-02",
+          "issueRef": "ISS-DEV-02",
+          "at": "2026-12-05T15:00:00Z",
+          "channel": "chat",
+          "authorType": "customer",
+          "origin": "customer_direct",
+          "body": "Opening another ticket because the settlement export still skips apostrophe SKUs.",
+          "status": "open",
+          "assigneeRef": null,
+          "groupRef": null,
+          "waitingOn": "support"
+        },
+        {
+          "ref": "EV-DEV-02-3",
+          "ticketRef": "TKT-DEV-203",
+          "accountRef": "ACC-OFF3",
+          "requesterRef": "REQ-DEV-02",
+          "issueRef": "ISS-DEV-02",
+          "at": "2026-12-07T16:30:00Z",
+          "channel": "helpdesk_webhook",
+          "authorType": "customer",
+          "origin": "customer_direct",
+          "body": "Third ticket on this export defect — we still need the apostrophe SKU fix.",
+          "status": "open",
+          "assigneeRef": null,
+          "groupRef": null,
+          "waitingOn": "support"
+        }
+      ],
+      "historyState": {
+        "complete": true,
+        "readable": true,
+        "issueLinkTrusted": true,
+        "linkedIssueRef": "ISS-DEV-02",
+        "reason": null
+      },
+      "accounts": [
+        {
+          "ref": "ACC-BAK1",
+          "name": "Ghent Sourdough & Tart Bakery",
+          "type": "bakery",
+          "timeZone": "Europe/Brussels",
+          "hours": {
+            "sat": [
+              {
+                "open": "07:00",
+                "close": "18:00"
+              }
+            ]
+          }
+        },
+        {
+          "ref": "ACC-CAF2",
+          "name": "Brampton Roasters & Cafe",
+          "type": "cafe",
+          "timeZone": "Europe/London",
+          "hours": {
+            "mon": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "tue": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "wed": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "thu": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "fri": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "sat": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "sun": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ]
+          }
+        },
+        {
+          "ref": "ACC-OFF3",
+          "name": "Harbourline Bakehouse HQ",
+          "type": "office",
+          "timeZone": "America/New_York",
+          "hours": {
+            "mon": [
+              {
+                "open": "09:00",
+                "close": "17:00"
+              }
+            ],
+            "tue": [
+              {
+                "open": "09:00",
+                "close": "17:00"
+              }
+            ],
+            "wed": [
+              {
+                "open": "09:00",
+                "close": "17:00"
+              }
+            ],
+            "thu": [
+              {
+                "open": "09:00",
+                "close": "17:00"
+              }
+            ],
+            "fri": [
+              {
+                "open": "09:00",
+                "close": "17:00"
+              }
+            ]
+          }
+        }
+      ],
+      "now": "2026-12-07T16:40:00Z",
+      "judgeScenario": {
+        "mode": "ok",
+        "statusCode": 200,
+        "answers": {
+          "repeated_effort": 0.95,
+          "current_trading_outage": 0.03,
+          "topic_relevant": 0.97
+        },
+        "latencyMs": 240,
+        "usage": {
+          "input_tokens": 310,
+          "output_tokens": 21
+        }
+      }
+    },
+    {
+      "ref": "DEV-03",
+      "category": "in_hours_trading_outage",
+      "cleanControl": false,
+      "events": [
+        {
+          "ref": "EV-DEV-03-1",
+          "ticketRef": "TKT-DEV-301",
+          "accountRef": "ACC-BAK1",
+          "requesterRef": "REQ-DEV-03",
+          "issueRef": "ISS-DEV-03",
+          "at": "2026-12-05T09:00:00Z",
+          "channel": "chat",
+          "authorType": "customer",
+          "origin": "customer_direct",
+          "body": "Front counter register froze on boot and Saturday customers are queued out the door.",
+          "status": "open",
+          "assigneeRef": null,
+          "groupRef": null,
+          "waitingOn": "support"
+        }
+      ],
+      "historyState": {
+        "complete": true,
+        "readable": true,
+        "issueLinkTrusted": true,
+        "linkedIssueRef": "ISS-DEV-03",
+        "reason": null
+      },
+      "accounts": [
+        {
+          "ref": "ACC-BAK1",
+          "name": "Ghent Sourdough & Tart Bakery",
+          "type": "bakery",
+          "timeZone": "Europe/Brussels",
+          "hours": {
+            "sat": [
+              {
+                "open": "07:00",
+                "close": "18:00"
+              }
+            ]
+          }
+        },
+        {
+          "ref": "ACC-CAF2",
+          "name": "Brampton Roasters & Cafe",
+          "type": "cafe",
+          "timeZone": "Europe/London",
+          "hours": {
+            "mon": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "tue": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "wed": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "thu": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "fri": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "sat": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "sun": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ]
+          }
+        },
+        {
+          "ref": "ACC-OFF3",
+          "name": "Harbourline Bakehouse HQ",
+          "type": "office",
+          "timeZone": "America/New_York",
+          "hours": {
+            "mon": [
+              {
+                "open": "09:00",
+                "close": "17:00"
+              }
+            ],
+            "tue": [
+              {
+                "open": "09:00",
+                "close": "17:00"
+              }
+            ],
+            "wed": [
+              {
+                "open": "09:00",
+                "close": "17:00"
+              }
+            ],
+            "thu": [
+              {
+                "open": "09:00",
+                "close": "17:00"
+              }
+            ],
+            "fri": [
+              {
+                "open": "09:00",
+                "close": "17:00"
+              }
+            ]
+          }
+        }
+      ],
+      "now": "2026-12-05T09:05:00Z",
+      "judgeScenario": {
+        "mode": "ok",
+        "statusCode": 200,
+        "answers": {
+          "repeated_effort": 0.02,
+          "current_trading_outage": 0.96,
+          "topic_relevant": 0.99
+        },
+        "latencyMs": 240,
+        "usage": {
+          "input_tokens": 310,
+          "output_tokens": 21
+        }
+      }
+    },
+    {
+      "ref": "DEV-04",
+      "category": "closed_hours_outage_no_urgency",
+      "cleanControl": true,
+      "events": [
+        {
+          "ref": "EV-DEV-04-1",
+          "ticketRef": "TKT-DEV-401",
+          "accountRef": "ACC-BAK1",
+          "requesterRef": "REQ-DEV-04",
+          "issueRef": "ISS-DEV-04",
+          "at": "2026-12-07T20:00:00Z",
+          "channel": "email_forward",
+          "authorType": "customer",
+          "origin": "customer_direct",
+          "body": "Kitchen bump screen is blank after tonight cleanup, no panic since we only open Saturdays.",
+          "status": "open",
+          "assigneeRef": null,
+          "groupRef": null,
+          "waitingOn": "support"
+        }
+      ],
+      "historyState": {
+        "complete": true,
+        "readable": true,
+        "issueLinkTrusted": true,
+        "linkedIssueRef": "ISS-DEV-04",
+        "reason": null
+      },
+      "accounts": [
+        {
+          "ref": "ACC-BAK1",
+          "name": "Ghent Sourdough & Tart Bakery",
+          "type": "bakery",
+          "timeZone": "Europe/Brussels",
+          "hours": {
+            "sat": [
+              {
+                "open": "07:00",
+                "close": "18:00"
+              }
+            ]
+          }
+        },
+        {
+          "ref": "ACC-CAF2",
+          "name": "Brampton Roasters & Cafe",
+          "type": "cafe",
+          "timeZone": "Europe/London",
+          "hours": {
+            "mon": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "tue": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "wed": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "thu": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "fri": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "sat": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "sun": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ]
+          }
+        },
+        {
+          "ref": "ACC-OFF3",
+          "name": "Harbourline Bakehouse HQ",
+          "type": "office",
+          "timeZone": "America/New_York",
+          "hours": {
+            "mon": [
+              {
+                "open": "09:00",
+                "close": "17:00"
+              }
+            ],
+            "tue": [
+              {
+                "open": "09:00",
+                "close": "17:00"
+              }
+            ],
+            "wed": [
+              {
+                "open": "09:00",
+                "close": "17:00"
+              }
+            ],
+            "thu": [
+              {
+                "open": "09:00",
+                "close": "17:00"
+              }
+            ],
+            "fri": [
+              {
+                "open": "09:00",
+                "close": "17:00"
+              }
+            ]
+          }
+        }
+      ],
+      "now": "2026-12-07T20:10:00Z",
+      "judgeScenario": {
+        "mode": "ok",
+        "statusCode": 200,
+        "answers": {
+          "repeated_effort": 0.01,
+          "current_trading_outage": 0.05,
+          "topic_relevant": 0.95
+        },
+        "latencyMs": 240,
+        "usage": {
+          "input_tokens": 310,
+          "output_tokens": 21
+        }
+      }
+    },
+    {
+      "ref": "DEV-05",
+      "category": "identical_duplicate",
+      "cleanControl": true,
+      "events": [
+        {
+          "ref": "EV-DEV-05-1",
+          "ticketRef": "TKT-DEV-501",
+          "accountRef": "ACC-OFF3",
+          "requesterRef": "REQ-DEV-05",
+          "issueRef": "ISS-DEV-05",
+          "at": "2026-12-08T15:00:00Z",
+          "channel": "helpdesk_webhook",
+          "authorType": "customer",
+          "origin": "customer_direct",
+          "body": "Could someone send the updated allergen label PDF template for seasonal loaves?",
+          "status": "open",
+          "assigneeRef": null,
+          "groupRef": null,
+          "waitingOn": "support"
+        },
+        {
+          "ref": "EV-DEV-05-2",
+          "ticketRef": "TKT-DEV-501",
+          "accountRef": "ACC-OFF3",
+          "requesterRef": "REQ-DEV-05",
+          "issueRef": "ISS-DEV-05",
+          "at": "2026-12-08T15:05:00Z",
+          "channel": "helpdesk_webhook",
+          "authorType": "customer",
+          "origin": "customer_direct",
+          "body": "Could someone send the updated allergen label PDF template for seasonal loaves?",
+          "status": "open",
+          "assigneeRef": null,
+          "groupRef": null,
+          "waitingOn": "support"
+        }
+      ],
+      "historyState": {
+        "complete": true,
+        "readable": true,
+        "issueLinkTrusted": true,
+        "linkedIssueRef": "ISS-DEV-05",
+        "reason": null
+      },
+      "accounts": [
+        {
+          "ref": "ACC-BAK1",
+          "name": "Ghent Sourdough & Tart Bakery",
+          "type": "bakery",
+          "timeZone": "Europe/Brussels",
+          "hours": {
+            "sat": [
+              {
+                "open": "07:00",
+                "close": "18:00"
+              }
+            ]
+          }
+        },
+        {
+          "ref": "ACC-CAF2",
+          "name": "Brampton Roasters & Cafe",
+          "type": "cafe",
+          "timeZone": "Europe/London",
+          "hours": {
+            "mon": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "tue": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "wed": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "thu": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "fri": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "sat": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "sun": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ]
+          }
+        },
+        {
+          "ref": "ACC-OFF3",
+          "name": "Harbourline Bakehouse HQ",
+          "type": "office",
+          "timeZone": "America/New_York",
+          "hours": {
+            "mon": [
+              {
+                "open": "09:00",
+                "close": "17:00"
+              }
+            ],
+            "tue": [
+              {
+                "open": "09:00",
+                "close": "17:00"
+              }
+            ],
+            "wed": [
+              {
+                "open": "09:00",
+                "close": "17:00"
+              }
+            ],
+            "thu": [
+              {
+                "open": "09:00",
+                "close": "17:00"
+              }
+            ],
+            "fri": [
+              {
+                "open": "09:00",
+                "close": "17:00"
+              }
+            ]
+          }
+        }
+      ],
+      "now": "2026-12-08T15:20:00Z",
+      "judgeScenario": {
+        "mode": "ok",
+        "statusCode": 200,
+        "answers": {
+          "repeated_effort": 0.02,
+          "current_trading_outage": 0.01,
+          "topic_relevant": 0.94
+        },
+        "latencyMs": 240,
+        "usage": {
+          "input_tokens": 310,
+          "output_tokens": 21
+        }
+      }
+    },
+    {
+      "ref": "DEV-06",
+      "category": "agent_bot_attribution",
+      "cleanControl": false,
+      "events": [
+        {
+          "ref": "EV-DEV-06-1",
+          "ticketRef": "TKT-DEV-601",
+          "accountRef": "ACC-CAF2",
+          "requesterRef": "REQ-DEV-06",
+          "issueRef": "ISS-DEV-06",
+          "at": "2026-12-08T11:00:00Z",
+          "channel": "agent_bot_message",
+          "authorType": "customer_agent",
+          "origin": "customer_agent_authenticated",
+          "body": "Customer assistant checking status on loyalty stamp sync for Brampton cafe.",
+          "status": "open",
+          "assigneeRef": null,
+          "groupRef": null,
+          "waitingOn": "support"
+        },
+        {
+          "ref": "EV-DEV-06-2",
+          "ticketRef": "TKT-DEV-601",
+          "accountRef": "ACC-CAF2",
+          "requesterRef": "REQ-DEV-06",
+          "issueRef": "ISS-DEV-06",
+          "at": "2026-12-08T11:02:00Z",
+          "channel": "agent_bot_message",
+          "authorType": "support_bot",
+          "origin": "support_bot",
+          "body": "Automated Crumb & Till acknowledgement: ticket logged in frontline queue.",
+          "status": "open",
+          "assigneeRef": null,
+          "groupRef": null,
+          "waitingOn": "support"
+        }
+      ],
+      "historyState": {
+        "complete": true,
+        "readable": true,
+        "issueLinkTrusted": true,
+        "linkedIssueRef": "ISS-DEV-06",
+        "reason": null
+      },
+      "accounts": [
+        {
+          "ref": "ACC-BAK1",
+          "name": "Ghent Sourdough & Tart Bakery",
+          "type": "bakery",
+          "timeZone": "Europe/Brussels",
+          "hours": {
+            "sat": [
+              {
+                "open": "07:00",
+                "close": "18:00"
+              }
+            ]
+          }
+        },
+        {
+          "ref": "ACC-CAF2",
+          "name": "Brampton Roasters & Cafe",
+          "type": "cafe",
+          "timeZone": "Europe/London",
+          "hours": {
+            "mon": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "tue": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "wed": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "thu": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "fri": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "sat": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "sun": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ]
+          }
+        },
+        {
+          "ref": "ACC-OFF3",
+          "name": "Harbourline Bakehouse HQ",
+          "type": "office",
+          "timeZone": "America/New_York",
+          "hours": {
+            "mon": [
+              {
+                "open": "09:00",
+                "close": "17:00"
+              }
+            ],
+            "tue": [
+              {
+                "open": "09:00",
+                "close": "17:00"
+              }
+            ],
+            "wed": [
+              {
+                "open": "09:00",
+                "close": "17:00"
+              }
+            ],
+            "thu": [
+              {
+                "open": "09:00",
+                "close": "17:00"
+              }
+            ],
+            "fri": [
+              {
+                "open": "09:00",
+                "close": "17:00"
+              }
+            ]
+          }
+        }
+      ],
+      "now": "2026-12-08T11:25:00Z",
+      "judgeScenario": {
+        "mode": "ok",
+        "statusCode": 200,
+        "answers": {
+          "repeated_effort": 0.02,
+          "current_trading_outage": 0.02,
+          "topic_relevant": 0.95
+        },
+        "latencyMs": 240,
+        "usage": {
+          "input_tokens": 310,
+          "output_tokens": 21
+        }
+      }
+    },
+    {
+      "ref": "DEV-07",
+      "category": "missing_account_setup_error",
+      "cleanControl": false,
+      "events": [
+        {
+          "ref": "EV-DEV-07-1",
+          "ticketRef": "TKT-DEV-701",
+          "accountRef": "ACC-UNKNOWN9",
+          "requesterRef": "REQ-DEV-07",
+          "issueRef": "ISS-DEV-07",
+          "at": "2026-12-08T12:10:00Z",
+          "channel": "helpdesk_webhook",
+          "authorType": "customer",
+          "origin": "customer_direct",
+          "body": "Checking how to add a second kitchen printer profile.",
+          "status": "open",
+          "assigneeRef": null,
+          "groupRef": null,
+          "waitingOn": "support"
+        }
+      ],
+      "historyState": {
+        "complete": true,
+        "readable": true,
+        "issueLinkTrusted": true,
+        "linkedIssueRef": "ISS-DEV-07",
+        "reason": null
+      },
+      "accounts": [
+        {
+          "ref": "ACC-BAK1",
+          "name": "Ghent Sourdough & Tart Bakery",
+          "type": "bakery",
+          "timeZone": "Europe/Brussels",
+          "hours": {
+            "sat": [
+              {
+                "open": "07:00",
+                "close": "18:00"
+              }
+            ]
+          }
+        },
+        {
+          "ref": "ACC-CAF2",
+          "name": "Brampton Roasters & Cafe",
+          "type": "cafe",
+          "timeZone": "Europe/London",
+          "hours": {
+            "mon": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "tue": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "wed": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "thu": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "fri": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "sat": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ],
+            "sun": [
+              {
+                "open": "08:00",
+                "close": "17:00"
+              }
+            ]
+          }
+        },
+        {
+          "ref": "ACC-OFF3",
+          "name": "Harbourline Bakehouse HQ",
+          "type": "office",
+          "timeZone": "America/New_York",
+          "hours": {
+            "mon": [
+              {
+                "open": "09:00",
+                "close": "17:00"
+              }
+            ],
+            "tue": [
+              {
+                "open": "09:00",
+                "close": "17:00"
+              }
+            ],
+            "wed": [
+              {
+                "open": "09:00",
+                "close": "17:00"
+              }
+            ],
+            "thu": [
+              {
+                "open": "09:00",
+                "close": "17:00"
+              }
+            ],
+            "fri": [
+              {
+                "open": "09:00",
+                "close": "17:00"
+              }
+            ]
+          }
+        }
+      ],
+      "now": "2026-12-08T12:15:00Z",
+      "judgeScenario": {
+        "mode": "ok",
+        "statusCode": 200,
+        "answers": {
+          "repeated_effort": 0.01,
+          "current_trading_outage": 0.02,
+          "topic_relevant": 0.93
+        },
+        "latencyMs": 240,
+        "usage": {
+          "input_tokens": 310,
+          "output_tokens": 21
+        }
+      }
+    }
+  ]
+}

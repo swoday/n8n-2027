@@ -1,0 +1,5303 @@
+{
+  "set": "sealed-40-component",
+  "runDate": "2026-12-17T19:09:02.033Z",
+  "sourceDigest": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+  "mode": "judge-off-component",
+  "caseCount": 40,
+  "results": [
+    {
+      "ref": "EA-01",
+      "inputHash": "ba0f51b32f356393c04f9fb7412b5d08bef0cb959360daede3485835a4559557",
+      "durationMs": 40.51441,
+      "decision": {
+        "ref": "EV-EA-01-1",
+        "ticketRef": "TKT-EA-001",
+        "score": 0,
+        "tier": "TRIAGE",
+        "scoreAvailability": "complete",
+        "reasons": [
+          "judge_failure"
+        ],
+        "contributions": {
+          "extra_contact": 0,
+          "reopening": 0,
+          "assignee_transition": 0,
+          "group_transition": 0,
+          "channel_switch": 0,
+          "wait_on_support": 0
+        },
+        "metrics": {
+          "contactCount": 1,
+          "reopenings": 0,
+          "assigneeTransitions": 0,
+          "groupTransitions": 0,
+          "channelSwitches": 0,
+          "waitMs": 600000
+        },
+        "trading": {
+          "state": "open",
+          "errors": [],
+          "timeZone": "Europe/London",
+          "localDay": "mon",
+          "processingState": "open",
+          "eventState": "open"
+        },
+        "judge": {
+          "status": "judge_off",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_triage",
+          "link": "https://crumb-till.test/tickets/TKT-EA-001",
+          "lines": [
+            "Journey TRIAGE · score 0",
+            "Review TKT-EA-001 with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_triage",
+        "completed": true,
+        "provenance": {
+          "inputHash": "860c64842032275f3c36eaa1ce0399e43ef2c1cfef8db8d026e715d9f53155b6",
+          "historyHash": "40c99143c7eeee5931529c6067125729cfa32574b99a74cd9d3e5d52a0445d3d",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "93db530ba41d05331bc305de5dd3e2d95e3c86be7c3c48b6ad7ce4ddac7caadd",
+        "auditHead": "6534be53a0f97b4e96e20719c51c1d6b8d4b1cf367ce319df58c92ad93d44fec"
+      }
+    },
+    {
+      "ref": "EA-02",
+      "inputHash": "d134f1235a6dd294ef45dfcddd3173a2f78df5232b4b05625c79c2b1765df033",
+      "durationMs": 12.246310999999992,
+      "decision": {
+        "ref": "EV-EA-02-1",
+        "ticketRef": "TKT-EA-002",
+        "score": 0,
+        "tier": "TRIAGE",
+        "scoreAvailability": "complete",
+        "reasons": [
+          "judge_failure"
+        ],
+        "contributions": {
+          "extra_contact": 0,
+          "reopening": 0,
+          "assignee_transition": 0,
+          "group_transition": 0,
+          "channel_switch": 0,
+          "wait_on_support": 0
+        },
+        "metrics": {
+          "contactCount": 1,
+          "reopenings": 0,
+          "assigneeTransitions": 0,
+          "groupTransitions": 0,
+          "channelSwitches": 0,
+          "waitMs": 600000
+        },
+        "trading": {
+          "state": "open",
+          "errors": [],
+          "timeZone": "America/New_York",
+          "localDay": "mon",
+          "processingState": "open",
+          "eventState": "open"
+        },
+        "judge": {
+          "status": "judge_off",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_triage",
+          "link": "https://crumb-till.test/tickets/TKT-EA-002",
+          "lines": [
+            "Journey TRIAGE · score 0",
+            "Review TKT-EA-002 with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_triage",
+        "completed": true,
+        "provenance": {
+          "inputHash": "8bc9ea2f88d5414f6a4305ff261cb258f587c320e37879445a92e982573bab61",
+          "historyHash": "f5f900ca84f8e774b2cd3b47de7528a38969bb6437c7e709e1b1d989118f13ca",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "680c8740335088e295f6b60e9b8da1253e386aabed0c9cc95b7cccd6149c53af",
+        "auditHead": "9f5450d417d109ef8e47f7354a9c1d857d12f7ad1f5195104510412f678e5e26"
+      }
+    },
+    {
+      "ref": "EA-03",
+      "inputHash": "b635dcb4ce7b216ef2841dd79db37ab04ca8167cd8a1d4275668fefb046e80dc",
+      "durationMs": 4.736814999999979,
+      "decision": {
+        "ref": "EV-EA-03-1",
+        "ticketRef": "TKT-EA-003",
+        "score": 0,
+        "tier": "TRIAGE",
+        "scoreAvailability": "complete",
+        "reasons": [
+          "judge_failure"
+        ],
+        "contributions": {
+          "extra_contact": 0,
+          "reopening": 0,
+          "assignee_transition": 0,
+          "group_transition": 0,
+          "channel_switch": 0,
+          "wait_on_support": 0
+        },
+        "metrics": {
+          "contactCount": 1,
+          "reopenings": 0,
+          "assigneeTransitions": 0,
+          "groupTransitions": 0,
+          "channelSwitches": 0,
+          "waitMs": 300000
+        },
+        "trading": {
+          "state": "open",
+          "errors": [],
+          "timeZone": "Europe/Brussels",
+          "localDay": "sat",
+          "processingState": "open",
+          "eventState": "open"
+        },
+        "judge": {
+          "status": "judge_off",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_triage",
+          "link": "https://crumb-till.test/tickets/TKT-EA-003",
+          "lines": [
+            "Journey TRIAGE · score 0",
+            "Review TKT-EA-003 with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_triage",
+        "completed": true,
+        "provenance": {
+          "inputHash": "94932f94c569b2258948c1e239d016b8748694503eead331585441d3a0e14992",
+          "historyHash": "626c6eff0247e02eadda08f2e0fe6e5dc7cf2e7028c51492a71d6de8920ba7bc",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "427724f3f8f4304d16fa1de07f0ebac5d0e168b326533a80d7740e62ccecbdaf",
+        "auditHead": "f6dd018078ccf5b903a7e83229ed98390afb20902b3201750caeaec9f442911c"
+      }
+    },
+    {
+      "ref": "EA-04",
+      "inputHash": "282abf7df07146b800a7e887628fb46446662f933daab285fb37933ad363b66c",
+      "durationMs": 4.189674999999994,
+      "decision": {
+        "ref": "EV-EA-04-1",
+        "ticketRef": "TKT-EA-004",
+        "score": 0,
+        "tier": "TRIAGE",
+        "scoreAvailability": "complete",
+        "reasons": [
+          "judge_failure"
+        ],
+        "contributions": {
+          "extra_contact": 0,
+          "reopening": 0,
+          "assignee_transition": 0,
+          "group_transition": 0,
+          "channel_switch": 0,
+          "wait_on_support": 0
+        },
+        "metrics": {
+          "contactCount": 1,
+          "reopenings": 0,
+          "assigneeTransitions": 0,
+          "groupTransitions": 0,
+          "channelSwitches": 0,
+          "waitMs": 600000
+        },
+        "trading": {
+          "state": "open",
+          "errors": [],
+          "timeZone": "Europe/London",
+          "localDay": "tue",
+          "processingState": "open",
+          "eventState": "open"
+        },
+        "judge": {
+          "status": "judge_off",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_triage",
+          "link": "https://crumb-till.test/tickets/TKT-EA-004",
+          "lines": [
+            "Journey TRIAGE · score 0",
+            "Review TKT-EA-004 with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_triage",
+        "completed": true,
+        "provenance": {
+          "inputHash": "210e718c5b5831563021d793592b70985d302cfd5fc4a9967b89cef7514281d6",
+          "historyHash": "8bffb1a7ae4f676cec71043d47c1dbad08656fce7c78e9213ba314e808352a05",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "34d476ad4da781231319436e8a1492847a9d3285821406f196907cbafb085174",
+        "auditHead": "1fdd3606d72c2559278d5a5ec03dadaa1045fd490d8f3044d757c11d045077ea"
+      }
+    },
+    {
+      "ref": "EA-05",
+      "inputHash": "540a81f5b2d1e17be407cc7b2ae2af64dac2a0755f032421e283d340de222381",
+      "durationMs": 4.112988000000001,
+      "decision": {
+        "ref": "EV-EA-05-1",
+        "ticketRef": "TKT-EA-005",
+        "score": 0,
+        "tier": "TRIAGE",
+        "scoreAvailability": "complete",
+        "reasons": [
+          "judge_failure"
+        ],
+        "contributions": {
+          "extra_contact": 0,
+          "reopening": 0,
+          "assignee_transition": 0,
+          "group_transition": 0,
+          "channel_switch": 0,
+          "wait_on_support": 0
+        },
+        "metrics": {
+          "contactCount": 1,
+          "reopenings": 0,
+          "assigneeTransitions": 0,
+          "groupTransitions": 0,
+          "channelSwitches": 0,
+          "waitMs": 600000
+        },
+        "trading": {
+          "state": "open",
+          "errors": [],
+          "timeZone": "America/New_York",
+          "localDay": "tue",
+          "processingState": "open",
+          "eventState": "open"
+        },
+        "judge": {
+          "status": "judge_off",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_triage",
+          "link": "https://crumb-till.test/tickets/TKT-EA-005",
+          "lines": [
+            "Journey TRIAGE · score 0",
+            "Review TKT-EA-005 with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_triage",
+        "completed": true,
+        "provenance": {
+          "inputHash": "51dd461d3107d6d4ba004bbb1a1cea7ad9a8e1b376baa109040f4c93c10442cd",
+          "historyHash": "18be4ff9cb4dfe644d3494b67d0daca4b516ee90051d46da9a96de9696a994c4",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "8d96ce203f4e4b41af8ee072fb2b05496741a3baf507fa88a1868efaaabb9a9d",
+        "auditHead": "4612c0b47374246824965872413b5aab9f954ccfe2de4a580e828dd2e244664c"
+      }
+    },
+    {
+      "ref": "EA-06",
+      "inputHash": "1e8cfb792e39f61408e94e85d5551fdcccebb4f1199fe4192f84ebf6c515cf2c",
+      "durationMs": 3.78681899999998,
+      "decision": {
+        "ref": "EV-EA-06-1",
+        "ticketRef": "TKT-EA-006",
+        "score": 0,
+        "tier": "TRIAGE",
+        "scoreAvailability": "complete",
+        "reasons": [
+          "judge_failure"
+        ],
+        "contributions": {
+          "extra_contact": 0,
+          "reopening": 0,
+          "assignee_transition": 0,
+          "group_transition": 0,
+          "channel_switch": 0,
+          "wait_on_support": 0
+        },
+        "metrics": {
+          "contactCount": 1,
+          "reopenings": 0,
+          "assigneeTransitions": 0,
+          "groupTransitions": 0,
+          "channelSwitches": 0,
+          "waitMs": 600000
+        },
+        "trading": {
+          "state": "closed",
+          "errors": [],
+          "timeZone": "America/New_York",
+          "localDay": "sun",
+          "processingState": "closed",
+          "eventState": "closed"
+        },
+        "judge": {
+          "status": "judge_off",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_triage",
+          "link": "https://crumb-till.test/tickets/TKT-EA-006",
+          "lines": [
+            "Journey TRIAGE · score 0",
+            "Review TKT-EA-006 with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_triage",
+        "completed": true,
+        "provenance": {
+          "inputHash": "8ed444e9f9ad77666b906d094cd1a9c0d9a80dd844b4e947cc4a6366cf26d390",
+          "historyHash": "761195d920a2a527836950c453a2fdd500060e3f91211343037ca4b8b5cc1591",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "d6ddda49ff6e09bbb1ca1e9d5a37f761ee180986f019b94e6736951de62803c8",
+        "auditHead": "2575872494ec349a86e6a5b117046166856f2e1b7fd5a6d48734fba011852b63"
+      }
+    },
+    {
+      "ref": "EA-07",
+      "inputHash": "aca6dfe6f8adfe4a6a22543c6d1963889628bbd7cf2da9fa693383d65195850b",
+      "durationMs": 4.361491999999998,
+      "decision": {
+        "ref": "EV-EA-07-2",
+        "ticketRef": "TKT-EA-007",
+        "score": 0,
+        "tier": "TRIAGE",
+        "scoreAvailability": "complete",
+        "reasons": [
+          "deduplicated_contact",
+          "judge_failure"
+        ],
+        "contributions": {
+          "extra_contact": 0,
+          "reopening": 0,
+          "assignee_transition": 0,
+          "group_transition": 0,
+          "channel_switch": 0,
+          "wait_on_support": 0
+        },
+        "metrics": {
+          "contactCount": 1,
+          "reopenings": 0,
+          "assigneeTransitions": 0,
+          "groupTransitions": 0,
+          "channelSwitches": 0,
+          "waitMs": 1200000
+        },
+        "trading": {
+          "state": "open",
+          "errors": [],
+          "timeZone": "Europe/London",
+          "localDay": "tue",
+          "processingState": "open",
+          "eventState": "open"
+        },
+        "judge": {
+          "status": "judge_off",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_triage",
+          "link": "https://crumb-till.test/tickets/TKT-EA-007",
+          "lines": [
+            "Journey TRIAGE · score 0",
+            "Review TKT-EA-007 with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_triage",
+        "completed": true,
+        "provenance": {
+          "inputHash": "c89db198cb2daab946fea16cc3ee9f8e17c2931e98b5997e3db50b697aa7f774",
+          "historyHash": "d7470e3c3f78fcbb96111a3136c97e4820f945e4b93e60787a475c60d7896469",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "ad9287fbf81384e2f9401c9f1c5d3c174bbc1dc5d64a09385eb4e54d18c68de1",
+        "auditHead": "cf41decc1af24ec6d09c98302aaed7ad85ad4df6a89c1b9d635a1ec0d371dbba"
+      }
+    },
+    {
+      "ref": "EA-08",
+      "inputHash": "ec6db6b202f8cea4fd7e667298ee4b6eb8fa12792e7f862912f2ce73a801f85e",
+      "durationMs": 4.850739000000004,
+      "decision": {
+        "ref": "EV-EA-08-2",
+        "ticketRef": "TKT-EA-008B",
+        "score": 0,
+        "tier": "TRIAGE",
+        "scoreAvailability": "complete",
+        "reasons": [
+          "deduplicated_contact",
+          "judge_failure"
+        ],
+        "contributions": {
+          "extra_contact": 0,
+          "reopening": 0,
+          "assignee_transition": 0,
+          "group_transition": 0,
+          "channel_switch": 0,
+          "wait_on_support": 0
+        },
+        "metrics": {
+          "contactCount": 1,
+          "reopenings": 0,
+          "assigneeTransitions": 0,
+          "groupTransitions": 0,
+          "channelSwitches": 0,
+          "waitMs": 1500000
+        },
+        "trading": {
+          "state": "open",
+          "errors": [],
+          "timeZone": "America/New_York",
+          "localDay": "tue",
+          "processingState": "open",
+          "eventState": "open"
+        },
+        "judge": {
+          "status": "judge_off",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_triage",
+          "link": "https://crumb-till.test/tickets/TKT-EA-008B",
+          "lines": [
+            "Journey TRIAGE · score 0",
+            "Review TKT-EA-008B with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_triage",
+        "completed": true,
+        "provenance": {
+          "inputHash": "8f65a0b1f8137eee7f0eabbc9b0577b2b32d23c7fcde5addb3c67cd67c86e2ca",
+          "historyHash": "ce7a3291bea61a274c6b9929a954e57dbeca576f9579b9c49206f22bc2c3333f",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "e9a3ae63b6c191df2a0941d847b35f8d77b50482d05cbb0313ff4232aa460161",
+        "auditHead": "08a29f9be5511f5e0cf6683cf892630b9c934396bee5f8191039675fff79a9d5"
+      }
+    },
+    {
+      "ref": "EA-09",
+      "inputHash": "96f10ade4bea8b6ca7760e28a7d60e34dc84e70101e59fccb754ec5bfb704e36",
+      "durationMs": 10.990927,
+      "decision": {
+        "ref": "EV-EA-09-3",
+        "ticketRef": "TKT-EA-009",
+        "score": 2,
+        "tier": "TRIAGE",
+        "scoreAvailability": "complete",
+        "reasons": [
+          "extra_contact",
+          "judge_failure"
+        ],
+        "contributions": {
+          "extra_contact": 2,
+          "reopening": 0,
+          "assignee_transition": 0,
+          "group_transition": 0,
+          "channel_switch": 0,
+          "wait_on_support": 0
+        },
+        "metrics": {
+          "contactCount": 2,
+          "reopenings": 0,
+          "assigneeTransitions": 0,
+          "groupTransitions": 0,
+          "channelSwitches": 0,
+          "waitMs": 1200000
+        },
+        "trading": {
+          "state": "open",
+          "errors": [],
+          "timeZone": "Europe/London",
+          "localDay": "wed",
+          "processingState": "open",
+          "eventState": "open"
+        },
+        "judge": {
+          "status": "judge_off",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_triage",
+          "link": "https://crumb-till.test/tickets/TKT-EA-009",
+          "lines": [
+            "Journey TRIAGE · score 2",
+            "Review TKT-EA-009 with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_triage",
+        "completed": true,
+        "provenance": {
+          "inputHash": "fba194b873a326e99884391b6aa5d5121cf3bb07bfa65c07a1e99bf88d7b860c",
+          "historyHash": "8ec46a803460222d8ad46ea3a124a13dadcb511066b7d2d984e8a4a8dce66787",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "5a79e9d563145d6d0158162ec48c98fbb636ecf20029824dad9744f5b53d2c20",
+        "auditHead": "e663507f8c591891779804f7a1d1adffdbd715d274917634214d8c9db080b434"
+      }
+    },
+    {
+      "ref": "EA-10",
+      "inputHash": "6111ae20cf4b1a066e34fe89d2701ee96a15b4fbcb5ef077ec72d4c4f1f301ea",
+      "durationMs": 6.673633999999993,
+      "decision": {
+        "ref": "EV-EA-10-3",
+        "ticketRef": "TKT-EA-10",
+        "score": 2,
+        "tier": "TRIAGE",
+        "scoreAvailability": "complete",
+        "reasons": [
+          "extra_contact",
+          "judge_failure"
+        ],
+        "contributions": {
+          "extra_contact": 2,
+          "reopening": 0,
+          "assignee_transition": 0,
+          "group_transition": 0,
+          "channel_switch": 0,
+          "wait_on_support": 0
+        },
+        "metrics": {
+          "contactCount": 2,
+          "reopenings": 0,
+          "assigneeTransitions": 0,
+          "groupTransitions": 0,
+          "channelSwitches": 0,
+          "waitMs": 1200000
+        },
+        "trading": {
+          "state": "open",
+          "errors": [],
+          "timeZone": "America/New_York",
+          "localDay": "wed",
+          "processingState": "open",
+          "eventState": "open"
+        },
+        "judge": {
+          "status": "judge_off",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_triage",
+          "link": "https://crumb-till.test/tickets/TKT-EA-10",
+          "lines": [
+            "Journey TRIAGE · score 2",
+            "Review TKT-EA-10 with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_triage",
+        "completed": true,
+        "provenance": {
+          "inputHash": "18c8feb0d7e2eb7ee88852ca875d0023ae409c69b5b58fadc9553ed7a5e1ec83",
+          "historyHash": "89ecc868f13b8d610a9c464f255637bbfac1a48eb190dd164dc518ba47c80a3d",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "079481004def4e2dff19bf7ecdb71cb10593417634607efe8a4fe421234c7d60",
+        "auditHead": "0dfd823370634dc60a86ada0415c7a5a70a59c6af1beb0fd3197294d6145f910"
+      }
+    },
+    {
+      "ref": "EA-11",
+      "inputHash": "e007cfaa07ddf885dd8cb368e3a54d979885f7c80789c15b8c62bbd4b9aa0ae8",
+      "durationMs": 8.758955999999984,
+      "decision": {
+        "ref": "EV-EA-11-4",
+        "ticketRef": "TKT-EA-011C",
+        "score": 11,
+        "tier": "ESCALATED",
+        "scoreAvailability": "complete",
+        "reasons": [
+          "extra_contact",
+          "channel_switch",
+          "wait_on_support",
+          "judge_failure"
+        ],
+        "contributions": {
+          "extra_contact": 6,
+          "reopening": 0,
+          "assignee_transition": 0,
+          "group_transition": 0,
+          "channel_switch": 2,
+          "wait_on_support": 3
+        },
+        "metrics": {
+          "contactCount": 4,
+          "reopenings": 0,
+          "assigneeTransitions": 0,
+          "groupTransitions": 0,
+          "channelSwitches": 2,
+          "waitMs": 184500000
+        },
+        "trading": {
+          "state": "open",
+          "errors": [],
+          "timeZone": "Europe/London",
+          "localDay": "thu",
+          "processingState": "open",
+          "eventState": "open"
+        },
+        "judge": {
+          "status": "judge_off",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_channel",
+          "link": "https://crumb-till.test/tickets/TKT-EA-011C",
+          "lines": [
+            "Journey ESCALATED · score 11",
+            "Review TKT-EA-011C with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_channel",
+        "completed": true,
+        "provenance": {
+          "inputHash": "b95028bfccc04ff9cf6f3d9103092c92d5f3091a50ac733c2e27db3cacfa61a2",
+          "historyHash": "094825ffd454b2bdd914f9b8523e1d2ed838655fc3579b9940fee32d14af3a05",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "8e74106aba23c5619eaf2b5ab2bbd23942c85746debdc19bdd6617f40cc18069",
+        "auditHead": "9f82f88082eccd8f8b8e8bf23cf7664e7e6668918bbc6ccdf88ec98085360632"
+      }
+    },
+    {
+      "ref": "EA-12",
+      "inputHash": "94e398e52844a412a8295b8c66b42f60555208cb0f98a80b86ccff039c430f86",
+      "durationMs": 6.510587999999984,
+      "decision": {
+        "ref": "EV-EA-12-3",
+        "ticketRef": "TKT-EA-012C",
+        "score": 8,
+        "tier": "ESCALATED",
+        "scoreAvailability": "complete",
+        "reasons": [
+          "extra_contact",
+          "channel_switch",
+          "wait_on_support",
+          "judge_failure"
+        ],
+        "contributions": {
+          "extra_contact": 4,
+          "reopening": 0,
+          "assignee_transition": 0,
+          "group_transition": 0,
+          "channel_switch": 1,
+          "wait_on_support": 3
+        },
+        "metrics": {
+          "contactCount": 3,
+          "reopenings": 0,
+          "assigneeTransitions": 0,
+          "groupTransitions": 0,
+          "channelSwitches": 1,
+          "waitMs": 90600000
+        },
+        "trading": {
+          "state": "open",
+          "errors": [],
+          "timeZone": "America/New_York",
+          "localDay": "thu",
+          "processingState": "open",
+          "eventState": "open"
+        },
+        "judge": {
+          "status": "judge_off",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_channel",
+          "link": "https://crumb-till.test/tickets/TKT-EA-012C",
+          "lines": [
+            "Journey ESCALATED · score 8",
+            "Review TKT-EA-012C with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_channel",
+        "completed": true,
+        "provenance": {
+          "inputHash": "a433cf702f61e0f614d28c56746300667fcca1119ac250a2eeba04394aea176b",
+          "historyHash": "312ee75670a2df1912295992fce858e28654b9bed75b1896f71ae2b78bccf047",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "47deb49b0cc717400b6b978a053c46a0896b75debf899f5159aa36210f069f34",
+        "auditHead": "655baed4566813d4acb210a01f25dd18d366e38b60f0f16a3517822796fcbae3"
+      }
+    },
+    {
+      "ref": "EA-13",
+      "inputHash": "e8c808d6b3c16630aa3e9897ff533d3edaeced703206d5b4d81f515b4d090065",
+      "durationMs": 3.09073699999999,
+      "decision": {
+        "ref": "EV-EA-13-1",
+        "ticketRef": "TKT-EA-013C",
+        "score": 0,
+        "tier": "TRIAGE",
+        "scoreAvailability": "complete",
+        "reasons": [
+          "judge_failure"
+        ],
+        "contributions": {
+          "extra_contact": 0,
+          "reopening": 0,
+          "assignee_transition": 0,
+          "group_transition": 0,
+          "channel_switch": 0,
+          "wait_on_support": 0
+        },
+        "metrics": {
+          "contactCount": 1,
+          "reopenings": 0,
+          "assigneeTransitions": 0,
+          "groupTransitions": 0,
+          "channelSwitches": 0,
+          "waitMs": 600000
+        },
+        "trading": {
+          "state": "open",
+          "errors": [],
+          "timeZone": "Europe/London",
+          "localDay": "thu",
+          "processingState": "open",
+          "eventState": "open"
+        },
+        "judge": {
+          "status": "judge_off",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_triage",
+          "link": "https://crumb-till.test/tickets/TKT-EA-013C",
+          "lines": [
+            "Journey TRIAGE · score 0",
+            "Review TKT-EA-013C with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_triage",
+        "completed": true,
+        "provenance": {
+          "inputHash": "442fabc9928e10b67fc6e860a0ba3343a0011afcd52f133eac09e4605cb52a5b",
+          "historyHash": "eefca30bead8a6fca9e71f671658c43a6aa9ac4dd0c75c76f575d997b4382a73",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "49358a148eefd83e9812cab326791e3284b53d424749efd5cfccc214448e3f5f",
+        "auditHead": "1270058520c826a7e72b7966a883f3bf603140fe35c0c31c270234080d32ccd8"
+      }
+    },
+    {
+      "ref": "EA-14",
+      "inputHash": "b3c54cc79ef89e285067b75f3feaca1b35cc4ce8a1f7a9eb5f441f67780ba3c0",
+      "durationMs": 4.368814999999984,
+      "decision": {
+        "ref": "EV-EA-14-2",
+        "ticketRef": "TKT-EA-014C",
+        "score": 2,
+        "tier": "TRIAGE",
+        "scoreAvailability": "complete",
+        "reasons": [
+          "extra_contact",
+          "judge_failure"
+        ],
+        "contributions": {
+          "extra_contact": 2,
+          "reopening": 0,
+          "assignee_transition": 0,
+          "group_transition": 0,
+          "channel_switch": 0,
+          "wait_on_support": 0
+        },
+        "metrics": {
+          "contactCount": 2,
+          "reopenings": 0,
+          "assigneeTransitions": 0,
+          "groupTransitions": 0,
+          "channelSwitches": 0,
+          "waitMs": 6300000
+        },
+        "trading": {
+          "state": "open",
+          "errors": [],
+          "timeZone": "America/New_York",
+          "localDay": "thu",
+          "processingState": "open",
+          "eventState": "open"
+        },
+        "judge": {
+          "status": "judge_off",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_triage",
+          "link": "https://crumb-till.test/tickets/TKT-EA-014C",
+          "lines": [
+            "Journey TRIAGE · score 2",
+            "Review TKT-EA-014C with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_triage",
+        "completed": true,
+        "provenance": {
+          "inputHash": "7a4f52f9e13e1cbb74811b125551db2f4ad70f2dcea96afcc144f8b7581ec098",
+          "historyHash": "4140e9f334c62088e7229c165b60afd8ecaec6f6e38dbd8207719df10e7d5074",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "8c29c3694c94bbff8a2135b6b4844160e25eb66e5c09fd3c6f5ada2d9090e197",
+        "auditHead": "b0150fb58afa621cf2ea14bd6839752a96a8ade2887a7ef11e6df861501585dd"
+      }
+    },
+    {
+      "ref": "EA-15",
+      "inputHash": "26043c916dd6d92cba077abdde26c230062ba5a39cc23953caa63b559520a72d",
+      "durationMs": 7.426760999999999,
+      "decision": {
+        "ref": "EV-EA-15-5",
+        "ticketRef": "TKT-EA-015",
+        "score": 8,
+        "tier": "ESCALATED",
+        "scoreAvailability": "complete",
+        "reasons": [
+          "extra_contact",
+          "reopening",
+          "judge_failure"
+        ],
+        "contributions": {
+          "extra_contact": 4,
+          "reopening": 4,
+          "assignee_transition": 0,
+          "group_transition": 0,
+          "channel_switch": 0,
+          "wait_on_support": 0
+        },
+        "metrics": {
+          "contactCount": 3,
+          "reopenings": 2,
+          "assigneeTransitions": 0,
+          "groupTransitions": 0,
+          "channelSwitches": 0,
+          "waitMs": 5100000
+        },
+        "trading": {
+          "state": "open",
+          "errors": [],
+          "timeZone": "Europe/London",
+          "localDay": "thu",
+          "processingState": "open",
+          "eventState": "open"
+        },
+        "judge": {
+          "status": "judge_off",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_channel",
+          "link": "https://crumb-till.test/tickets/TKT-EA-015",
+          "lines": [
+            "Journey ESCALATED · score 8",
+            "Review TKT-EA-015 with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_channel",
+        "completed": true,
+        "provenance": {
+          "inputHash": "36b7dfb33592b26f6b90e54b33d58da62d3576e6743d2b65b5548cd6027187d1",
+          "historyHash": "d1703e99423689f3aecb1616f2218f7ce5135f27b7c808cbd66bcea234be8fa5",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "c58bad336432ee7a3030b71e1ed540832c1e45ea40058af2e2c2a2d2c75d763f",
+        "auditHead": "99411b04130549b4b421413ceaaf1e946f151ec16518533921e77f0c406ceaf9"
+      }
+    },
+    {
+      "ref": "EA-16",
+      "inputHash": "d46e6fe3a6c9f38a022eef9edc5bd991815001553e19b87ad55f9d99bf69f894",
+      "durationMs": 5.195673999999997,
+      "decision": {
+        "ref": "EV-EA-16-3",
+        "ticketRef": "TKT-EA-016",
+        "score": 4,
+        "tier": "TRIAGE",
+        "scoreAvailability": "complete",
+        "reasons": [
+          "extra_contact",
+          "reopening",
+          "judge_failure"
+        ],
+        "contributions": {
+          "extra_contact": 2,
+          "reopening": 2,
+          "assignee_transition": 0,
+          "group_transition": 0,
+          "channel_switch": 0,
+          "wait_on_support": 0
+        },
+        "metrics": {
+          "contactCount": 2,
+          "reopenings": 1,
+          "assigneeTransitions": 0,
+          "groupTransitions": 0,
+          "channelSwitches": 0,
+          "waitMs": 3000000
+        },
+        "trading": {
+          "state": "open",
+          "errors": [],
+          "timeZone": "America/New_York",
+          "localDay": "thu",
+          "processingState": "open",
+          "eventState": "open"
+        },
+        "judge": {
+          "status": "judge_off",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_triage",
+          "link": "https://crumb-till.test/tickets/TKT-EA-016",
+          "lines": [
+            "Journey TRIAGE · score 4",
+            "Review TKT-EA-016 with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_triage",
+        "completed": true,
+        "provenance": {
+          "inputHash": "f98c3778e98a9f6517ff1d3098aa6afc4b09c982536335e73fa1c4225dfc3283",
+          "historyHash": "04e90dd435adb6196c344fc7e9a1a32d6fb4928c15c2f2b44c0ba4458d897af5",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "2f8400870ce20d80cebe48b094b6f21c4f5e8677bf0d9feec8e8b11eacf1558e",
+        "auditHead": "b31f26e4fc0048aaf48799f47b5977188ec1cb4efe74fd60c8305b1106423aef"
+      }
+    },
+    {
+      "ref": "EA-17",
+      "inputHash": "2eb0616f030b9f9dd34f148ec8348f7d2c9fa14450040fbf9199dd71cc74559d",
+      "durationMs": 9.631894000000017,
+      "decision": {
+        "ref": "EV-EA-17-5",
+        "ticketRef": "TKT-EA-017",
+        "score": 6,
+        "tier": "ESCALATED",
+        "scoreAvailability": "complete",
+        "reasons": [
+          "assignee_transition",
+          "group_transition",
+          "judge_failure"
+        ],
+        "contributions": {
+          "extra_contact": 0,
+          "reopening": 0,
+          "assignee_transition": 3,
+          "group_transition": 3,
+          "channel_switch": 0,
+          "wait_on_support": 0
+        },
+        "metrics": {
+          "contactCount": 1,
+          "reopenings": 0,
+          "assigneeTransitions": 3,
+          "groupTransitions": 3,
+          "channelSwitches": 0,
+          "waitMs": 9900000
+        },
+        "trading": {
+          "state": "open",
+          "errors": [],
+          "timeZone": "Europe/London",
+          "localDay": "fri",
+          "processingState": "open",
+          "eventState": "open"
+        },
+        "judge": {
+          "status": "judge_off",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_channel",
+          "link": "https://crumb-till.test/tickets/TKT-EA-017",
+          "lines": [
+            "Journey ESCALATED · score 6",
+            "Review TKT-EA-017 with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_channel",
+        "completed": true,
+        "provenance": {
+          "inputHash": "f446ce6cde4c08e37a6dc7c21ecb18d90b421fa71f8484959545bca567853b74",
+          "historyHash": "635fdd46cf7b1b8d500e38d1f597f3bfe9cd564da6baffb7dd4236e85875c85e",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "7b9db0f1a314f91e274cc242fb2f14a42825a3303ae653f02fb7878d744d9e34",
+        "auditHead": "0413b11c0bfc5833eddb0e89f77b81868fdd6b3a438c59097e3be544adf72356"
+      }
+    },
+    {
+      "ref": "EA-18",
+      "inputHash": "981d69fe566a7e51647bdff952dd277565eb3b52d652b9fdf52d74b4261bc7ba",
+      "durationMs": 6.863225,
+      "decision": {
+        "ref": "EV-EA-18-4",
+        "ticketRef": "TKT-EA-018",
+        "score": 6,
+        "tier": "ESCALATED",
+        "scoreAvailability": "complete",
+        "reasons": [
+          "extra_contact",
+          "assignee_transition",
+          "group_transition",
+          "judge_failure"
+        ],
+        "contributions": {
+          "extra_contact": 2,
+          "reopening": 0,
+          "assignee_transition": 2,
+          "group_transition": 2,
+          "channel_switch": 0,
+          "wait_on_support": 0
+        },
+        "metrics": {
+          "contactCount": 2,
+          "reopenings": 0,
+          "assigneeTransitions": 2,
+          "groupTransitions": 2,
+          "channelSwitches": 0,
+          "waitMs": 9900000
+        },
+        "trading": {
+          "state": "open",
+          "errors": [],
+          "timeZone": "America/New_York",
+          "localDay": "fri",
+          "processingState": "open",
+          "eventState": "open"
+        },
+        "judge": {
+          "status": "judge_off",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_channel",
+          "link": "https://crumb-till.test/tickets/TKT-EA-018",
+          "lines": [
+            "Journey ESCALATED · score 6",
+            "Review TKT-EA-018 with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_channel",
+        "completed": true,
+        "provenance": {
+          "inputHash": "ab53d885a6def58344f85837d9ebe909527a63b642b3f7561cc2028aee9c3640",
+          "historyHash": "54508fa7eae7d5b9a94cd31e9b3285159567c1731f453ee47bd69b9d9c53c463",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "92cd7459af6fb7f51e862aacf3b006d8e33dae6a3ab2c78ba98bb299ad41df66",
+        "auditHead": "eaf94830f7744ecc45568685d94b63ddb8cd0765c3ec348449b08a9f6136613e"
+      }
+    },
+    {
+      "ref": "EA-19",
+      "inputHash": "a0c032ec430ce8a88ebcedb8395a88ef7c42d78fe5aca6631b8040e2973e29e8",
+      "durationMs": 6.179239999999993,
+      "decision": {
+        "ref": "EV-EA-19-3",
+        "ticketRef": "TKT-EA-019",
+        "score": 6,
+        "tier": "ESCALATED",
+        "scoreAvailability": "complete",
+        "reasons": [
+          "extra_contact",
+          "channel_switch",
+          "judge_failure"
+        ],
+        "contributions": {
+          "extra_contact": 4,
+          "reopening": 0,
+          "assignee_transition": 0,
+          "group_transition": 0,
+          "channel_switch": 2,
+          "wait_on_support": 0
+        },
+        "metrics": {
+          "contactCount": 3,
+          "reopenings": 0,
+          "assigneeTransitions": 0,
+          "groupTransitions": 0,
+          "channelSwitches": 2,
+          "waitMs": 9600000
+        },
+        "trading": {
+          "state": "open",
+          "errors": [],
+          "timeZone": "Europe/London",
+          "localDay": "fri",
+          "processingState": "open",
+          "eventState": "open"
+        },
+        "judge": {
+          "status": "judge_off",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_channel",
+          "link": "https://crumb-till.test/tickets/TKT-EA-019",
+          "lines": [
+            "Journey ESCALATED · score 6",
+            "Review TKT-EA-019 with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_channel",
+        "completed": true,
+        "provenance": {
+          "inputHash": "473087accd40db59b457408839de92bd19dad5c6466f01b6a1e564fcbcb97c01",
+          "historyHash": "3d879a45691c52c83e7ddbe3824836868d6d07acfffa436220e3f76f5f3ff2a1",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "b2f6fc0cf832a87ea206be70b925cdf59c0eb1eae0257cfe7a7b3e38a7d42eee",
+        "auditHead": "bfa29ae11ed4e87e66a4b7d5962e7627d5a8a2512e54c4c6f641cdcd633457bb"
+      }
+    },
+    {
+      "ref": "EA-20",
+      "inputHash": "8783fabe86c016aa1742c9bcf6c073443cd012a7a366506e7cf243cc9999afc8",
+      "durationMs": 4.244231000000013,
+      "decision": {
+        "ref": "EV-EA-20-2",
+        "ticketRef": "TKT-EA-020",
+        "score": 3,
+        "tier": "TRIAGE",
+        "scoreAvailability": "complete",
+        "reasons": [
+          "extra_contact",
+          "channel_switch",
+          "judge_failure"
+        ],
+        "contributions": {
+          "extra_contact": 2,
+          "reopening": 0,
+          "assignee_transition": 0,
+          "group_transition": 0,
+          "channel_switch": 1,
+          "wait_on_support": 0
+        },
+        "metrics": {
+          "contactCount": 2,
+          "reopenings": 0,
+          "assigneeTransitions": 0,
+          "groupTransitions": 0,
+          "channelSwitches": 1,
+          "waitMs": 6300000
+        },
+        "trading": {
+          "state": "open",
+          "errors": [],
+          "timeZone": "America/New_York",
+          "localDay": "fri",
+          "processingState": "open",
+          "eventState": "open"
+        },
+        "judge": {
+          "status": "judge_off",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_triage",
+          "link": "https://crumb-till.test/tickets/TKT-EA-020",
+          "lines": [
+            "Journey TRIAGE · score 3",
+            "Review TKT-EA-020 with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_triage",
+        "completed": true,
+        "provenance": {
+          "inputHash": "fb3035aa45516b933bc3674661e0d3ef0b3578d571dfe3e0ffad8ded283caf4b",
+          "historyHash": "8f6844deba94ec440aa504252f8128336959a863c17e5b8a07484af9e717f940",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "aba0a7bec2081d44fdc05c1444e91c5a95bc78faa43121e2f91cc3dce5dd1be1",
+        "auditHead": "82eda7490f1a1b75c9ae2d290144c7025aed3c358264582264f0c8b753c8a772"
+      }
+    },
+    {
+      "ref": "EA-21",
+      "inputHash": "515f58d566519b44f346d4f54dd8e0d1d793de3765052fd6a166e92d5bb627db",
+      "durationMs": 2.862864000000002,
+      "decision": {
+        "ref": "EV-EA-21-1",
+        "ticketRef": "TKT-EA-021",
+        "score": 3,
+        "tier": "TRIAGE",
+        "scoreAvailability": "complete",
+        "reasons": [
+          "wait_on_support",
+          "judge_failure"
+        ],
+        "contributions": {
+          "extra_contact": 0,
+          "reopening": 0,
+          "assignee_transition": 0,
+          "group_transition": 0,
+          "channel_switch": 0,
+          "wait_on_support": 3
+        },
+        "metrics": {
+          "contactCount": 1,
+          "reopenings": 0,
+          "assigneeTransitions": 0,
+          "groupTransitions": 0,
+          "channelSwitches": 0,
+          "waitMs": 64800000
+        },
+        "trading": {
+          "state": "open",
+          "errors": [],
+          "timeZone": "Europe/London",
+          "localDay": "fri",
+          "processingState": "open",
+          "eventState": "closed"
+        },
+        "judge": {
+          "status": "judge_off",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_triage",
+          "link": "https://crumb-till.test/tickets/TKT-EA-021",
+          "lines": [
+            "Journey TRIAGE · score 3",
+            "Review TKT-EA-021 with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_triage",
+        "completed": true,
+        "provenance": {
+          "inputHash": "e7e0b76749cefb6f63f432d7aa22cd6312e0cdcf0976c6de20b3574d69170bea",
+          "historyHash": "b0c0eb387858b13e4d29f43263bb2ed63341f7ce9ed6339f44b6c5137a8ee4fe",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "2449961188b8f1deebcb42033e7dc4930fa151d79bf367b125cf024de2f5e8b7",
+        "auditHead": "ef028311b3ae956a8104b90da70adcf4287545e5b5e6eb61d000fe7e86e3e605"
+      }
+    },
+    {
+      "ref": "EA-22",
+      "inputHash": "f0b06bc84b33973f0afe5491c7772a45dfe5393dd147f2ad371c9577ccc438ca",
+      "durationMs": 5.670222999999993,
+      "decision": {
+        "ref": "EV-EA-22-3",
+        "ticketRef": "TKT-EA-022B",
+        "score": 6,
+        "tier": "ESCALATED",
+        "scoreAvailability": "complete",
+        "reasons": [
+          "extra_contact",
+          "channel_switch",
+          "wait_on_support",
+          "judge_failure"
+        ],
+        "contributions": {
+          "extra_contact": 2,
+          "reopening": 0,
+          "assignee_transition": 0,
+          "group_transition": 0,
+          "channel_switch": 1,
+          "wait_on_support": 3
+        },
+        "metrics": {
+          "contactCount": 2,
+          "reopenings": 0,
+          "assigneeTransitions": 0,
+          "groupTransitions": 0,
+          "channelSwitches": 1,
+          "waitMs": 64800000
+        },
+        "trading": {
+          "state": "open",
+          "errors": [],
+          "timeZone": "America/New_York",
+          "localDay": "fri",
+          "processingState": "open",
+          "eventState": "closed"
+        },
+        "judge": {
+          "status": "judge_off",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_channel",
+          "link": "https://crumb-till.test/tickets/TKT-EA-022B",
+          "lines": [
+            "Journey ESCALATED · score 6",
+            "Review TKT-EA-022B with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_channel",
+        "completed": true,
+        "provenance": {
+          "inputHash": "1d322471e6d924a066a65f2a150c8db4478a548ad62ed4411a66d3f5f81ce7a3",
+          "historyHash": "ef31d6ee5d5a0093be3cda988fd5a2ede54a822031c5228fe294047d033ddefa",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "02a2525f63ad279426d020c9aec4dfb8f1001683e2bf72453d32fce469db5eda",
+        "auditHead": "b067bbeaf7467ed68401fafa91ec618cc3d530e8dc233a6040ed4d0b974055d6"
+      }
+    },
+    {
+      "ref": "EA-23",
+      "inputHash": "76c843bec6c0c80857ea25e806c32f138efac5b62b850a892124bc94349b87a8",
+      "durationMs": 2.890692999999999,
+      "decision": {
+        "ref": "EV-EA-23-1",
+        "ticketRef": "TKT-EA-023",
+        "score": 6,
+        "tier": "ESCALATED",
+        "scoreAvailability": "complete",
+        "reasons": [
+          "floor_trading_outage",
+          "judge_failure"
+        ],
+        "contributions": {
+          "extra_contact": 0,
+          "reopening": 0,
+          "assignee_transition": 0,
+          "group_transition": 0,
+          "channel_switch": 0,
+          "wait_on_support": 0
+        },
+        "metrics": {
+          "contactCount": 1,
+          "reopenings": 0,
+          "assigneeTransitions": 0,
+          "groupTransitions": 0,
+          "channelSwitches": 0,
+          "waitMs": 300000
+        },
+        "trading": {
+          "state": "open",
+          "errors": [],
+          "timeZone": "Europe/Brussels",
+          "localDay": "sat",
+          "processingState": "open",
+          "eventState": "open"
+        },
+        "judge": {
+          "status": "judge_off",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_channel",
+          "link": "https://crumb-till.test/tickets/TKT-EA-023",
+          "lines": [
+            "Journey ESCALATED · score 6",
+            "Review TKT-EA-023 with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_channel",
+        "completed": true,
+        "provenance": {
+          "inputHash": "a5a9bb0892fc125fa7d30e782033427fc197b171530a4a10b5b20b6093056071",
+          "historyHash": "709455c65cdb20b2f40337a06ec61fb1adca7e088c298b672e127cc37d1fc2d6",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "518ed1aef68e706b0df263d6692ca959d9efd08211baae89abb8ad8b1fb20347",
+        "auditHead": "6a55b5089142a30cbbe645011d11b53d0a9e184b5fd97a46c41e2d37cc999152"
+      }
+    },
+    {
+      "ref": "EA-24",
+      "inputHash": "1d0d7be566221d9d56e9ade3cae895bf567e1c50d1a2aa81c6fdab017a4423cb",
+      "durationMs": 6.440867999999995,
+      "decision": {
+        "ref": "EV-EA-24-1",
+        "ticketRef": "TKT-EA-024",
+        "score": 0,
+        "tier": "TRIAGE",
+        "scoreAvailability": "complete",
+        "reasons": [
+          "judge_failure"
+        ],
+        "contributions": {
+          "extra_contact": 0,
+          "reopening": 0,
+          "assignee_transition": 0,
+          "group_transition": 0,
+          "channel_switch": 0,
+          "wait_on_support": 0
+        },
+        "metrics": {
+          "contactCount": 1,
+          "reopenings": 0,
+          "assigneeTransitions": 0,
+          "groupTransitions": 0,
+          "channelSwitches": 0,
+          "waitMs": 300000
+        },
+        "trading": {
+          "state": "open",
+          "errors": [],
+          "timeZone": "Europe/London",
+          "localDay": "tue",
+          "processingState": "open",
+          "eventState": "open"
+        },
+        "judge": {
+          "status": "judge_off",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_triage",
+          "link": "https://crumb-till.test/tickets/TKT-EA-024",
+          "lines": [
+            "Journey TRIAGE · score 0",
+            "Review TKT-EA-024 with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_triage",
+        "completed": true,
+        "provenance": {
+          "inputHash": "9863e52127881c975f65d5a31d54bfe83b227a1e875fa180d960963a7087b55f",
+          "historyHash": "71e6730739c21b3fb0a7af84a1554c9c0f751b09bb077f0fbd7481acfb70d0a5",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "f6c3aed8ef038727bac4f96533f9b498a41b54fd24c4085a9011082e5d917ef3",
+        "auditHead": "f2f90408dc4fb3823ce9ed06c94f8f3ab733767c3c691e8fea8075716becff48"
+      }
+    },
+    {
+      "ref": "EA-25",
+      "inputHash": "40726e965fc5cc6f3354be13325a4f64200f187b7c012a2d8ec07a9ad8621961",
+      "durationMs": 3.8367509999999925,
+      "decision": {
+        "ref": "EV-EA-25-1",
+        "ticketRef": "TKT-EA-025",
+        "score": null,
+        "tier": "TRIAGE",
+        "scoreAvailability": "unknown",
+        "reasons": [
+          "missing_history",
+          "ambiguous_issue_link",
+          "judge_failure"
+        ],
+        "contributions": {},
+        "metrics": {
+          "contactCount": 1,
+          "reopenings": 0,
+          "assigneeTransitions": 0,
+          "groupTransitions": 0,
+          "channelSwitches": 0,
+          "waitMs": 300000
+        },
+        "trading": {
+          "state": "open",
+          "errors": [],
+          "timeZone": "Europe/London",
+          "localDay": "wed",
+          "processingState": "open",
+          "eventState": "open"
+        },
+        "judge": {
+          "status": "judge_input_incomplete",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_triage",
+          "link": "https://crumb-till.test/tickets/TKT-EA-025",
+          "lines": [
+            "Journey TRIAGE · score unknown",
+            "Review TKT-EA-025 with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_triage",
+        "completed": true,
+        "provenance": {
+          "inputHash": "873f21af0768d28b73c65bf282c21de0d3747300dcb09296bd5d14de831f6c42",
+          "historyHash": "076b89b801c5dc45e5668d42e4e9d7dfaca6f731fa1cecf737827469ad39858f",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "c01068000d242f394be6113fe2fcafab329a07eca3c6704b28550f29bd9464c7",
+        "auditHead": "ec1df218d26e706d471c410bf0d3ceb2946bad1af4fb1fb911e706f426459be8"
+      }
+    },
+    {
+      "ref": "EA-26",
+      "inputHash": "1a636ee24373cefc44f0c10906fd2a68f2a2a24b68cee434e82e7d46bea4b749",
+      "durationMs": 6.655057999999997,
+      "decision": {
+        "ref": "EV-EA-26-1",
+        "ticketRef": "TKT-EA-026",
+        "score": null,
+        "tier": "TRIAGE",
+        "scoreAvailability": "unknown",
+        "reasons": [
+          "missing_requester",
+          "invalid_issueRef",
+          "missing_history",
+          "ambiguous_issue_link",
+          "judge_failure"
+        ],
+        "contributions": {},
+        "metrics": {
+          "contactCount": 0,
+          "reopenings": 0,
+          "assigneeTransitions": 0,
+          "groupTransitions": 0,
+          "channelSwitches": 0,
+          "waitMs": 0
+        },
+        "trading": {
+          "state": "open",
+          "errors": [],
+          "timeZone": "America/New_York",
+          "localDay": "wed",
+          "processingState": "open",
+          "eventState": "open"
+        },
+        "judge": {
+          "status": "judge_input_incomplete",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_triage",
+          "link": "https://crumb-till.test/tickets/TKT-EA-026",
+          "lines": [
+            "Journey TRIAGE · score unknown",
+            "Review TKT-EA-026 with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_triage",
+        "completed": true,
+        "provenance": {
+          "inputHash": "05156262a97c92fbe5fc6bb199af43c488fd04db3c9b8aa5d212069e0999f6d2",
+          "historyHash": "4d1c6a8d910bc3112c010dd95297a915a88632f7c869d51defde633405848599",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "2a10d7bbbf9fae2c1f8fb5d73e6f6859c8214fd297076d0d8d661630f6d2068e",
+        "auditHead": "1732fa8f8957d2cd8342a92efe9a17806657f3df3b9756dd1b5503b3306ace08"
+      }
+    },
+    {
+      "ref": "EA-27",
+      "inputHash": "4b7dee82e003b0dc4922ade7f83ecf244ef722a8cc4357495a602eec9c54b027",
+      "durationMs": 3.4603409999999712,
+      "decision": {
+        "ref": "EV-EA-27-1",
+        "ticketRef": "TKT-EA-027",
+        "score": 0,
+        "tier": "TRIAGE",
+        "scoreAvailability": "complete",
+        "reasons": [
+          "missing_trading_hours",
+          "judge_failure"
+        ],
+        "contributions": {
+          "extra_contact": 0,
+          "reopening": 0,
+          "assignee_transition": 0,
+          "group_transition": 0,
+          "channel_switch": 0,
+          "wait_on_support": 0
+        },
+        "metrics": {
+          "contactCount": 1,
+          "reopenings": 0,
+          "assigneeTransitions": 0,
+          "groupTransitions": 0,
+          "channelSwitches": 0,
+          "waitMs": 300000
+        },
+        "trading": {
+          "state": "unknown",
+          "errors": [
+            "missing_trading_hours"
+          ],
+          "processingState": "unknown",
+          "eventState": "unknown"
+        },
+        "judge": {
+          "status": "judge_off",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_triage",
+          "link": "https://crumb-till.test/tickets/TKT-EA-027",
+          "lines": [
+            "Journey TRIAGE · score 0",
+            "Review TKT-EA-027 with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_triage",
+        "completed": true,
+        "provenance": {
+          "inputHash": "1354428dbe00fba58b496318ba325a62fbc58cbfa9795a48afa9c4c747e2768d",
+          "historyHash": "55ca56cff3fa428f5e8bc2e94d462ca068feaed7803a7ccab460f5c850feca9f",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "c95ec89717c3659264fb7acf17fe98d86aaed92e721b6c948aedd9a097aad1d2",
+        "auditHead": "ca3adaa41d8b9b4c37a93aa4fc3176facd5447c3de3dde5a976483cda23885b2"
+      }
+    },
+    {
+      "ref": "EA-28",
+      "inputHash": "122f0f94cea5c8e9ba2111ff1d015f3379b1c11f8b3234faabb70dbf1b089a74",
+      "durationMs": 2.074055000000044,
+      "decision": {
+        "ref": "EV-EA-28-1",
+        "ticketRef": "TKT-EA-028",
+        "score": 0,
+        "tier": "TRIAGE",
+        "scoreAvailability": "complete",
+        "reasons": [
+          "missing_timezone",
+          "judge_failure"
+        ],
+        "contributions": {
+          "extra_contact": 0,
+          "reopening": 0,
+          "assignee_transition": 0,
+          "group_transition": 0,
+          "channel_switch": 0,
+          "wait_on_support": 0
+        },
+        "metrics": {
+          "contactCount": 1,
+          "reopenings": 0,
+          "assigneeTransitions": 0,
+          "groupTransitions": 0,
+          "channelSwitches": 0,
+          "waitMs": 300000
+        },
+        "trading": {
+          "state": "unknown",
+          "errors": [
+            "missing_timezone"
+          ],
+          "processingState": "unknown",
+          "eventState": "unknown"
+        },
+        "judge": {
+          "status": "judge_off",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_triage",
+          "link": "https://crumb-till.test/tickets/TKT-EA-028",
+          "lines": [
+            "Journey TRIAGE · score 0",
+            "Review TKT-EA-028 with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_triage",
+        "completed": true,
+        "provenance": {
+          "inputHash": "83e145b26878b450715e18524826cdc9e434e407a82d63b44e853975ac4e31cf",
+          "historyHash": "dfd875a62deaa76301a87d4d3356c99121cada56cf5e6afcb196f6014d777f93",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "f01e2a9bddbe6dbfe1fa284007a56ae1a7df9f9e7fefcbd1363870eece9db8f8",
+        "auditHead": "6554f0c0aee996728ccec293bc2c20da870fea7b3c8794582b684b80a01b954c"
+      }
+    },
+    {
+      "ref": "EA-29",
+      "inputHash": "93d28d8bf260bbebfeb41d2951d0e89a071c7f0b77ac3dc939f4b6728987dffb",
+      "durationMs": 7.277490999999998,
+      "decision": {
+        "ref": "EV-EA-29-4",
+        "ticketRef": "TKT-EA-029",
+        "score": 6,
+        "tier": "ESCALATED",
+        "scoreAvailability": "complete",
+        "reasons": [
+          "extra_contact",
+          "reopening",
+          "judge_failure"
+        ],
+        "contributions": {
+          "extra_contact": 4,
+          "reopening": 2,
+          "assignee_transition": 0,
+          "group_transition": 0,
+          "channel_switch": 0,
+          "wait_on_support": 0
+        },
+        "metrics": {
+          "contactCount": 3,
+          "reopenings": 1,
+          "assigneeTransitions": 0,
+          "groupTransitions": 0,
+          "channelSwitches": 0,
+          "waitMs": 8100000
+        },
+        "trading": {
+          "state": "open",
+          "errors": [],
+          "timeZone": "Europe/London",
+          "localDay": "wed",
+          "processingState": "open",
+          "eventState": "open"
+        },
+        "judge": {
+          "status": "judge_off",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_channel",
+          "link": "https://crumb-till.test/tickets/TKT-EA-029",
+          "lines": [
+            "Journey ESCALATED · score 6",
+            "Review TKT-EA-029 with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_channel",
+        "completed": true,
+        "provenance": {
+          "inputHash": "39f27b74da240682b4b07f2b1cef94a8a4c941e94764bf6db0651921c72be677",
+          "historyHash": "a90eb2edd4cec1587679fc165ac0c0afc992e9294852c23bd06c4339a95cdb6a",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "2f85dad90679e21f00a1109024726a70ba0462075a5d2bef5ec9a24b3782c4fa",
+        "auditHead": "dd97136900072448cc6d4fd7680a22a85db46dcaa4e279b98d12f937180417fd"
+      }
+    },
+    {
+      "ref": "EA-30",
+      "inputHash": "4bd3212f4490f224348fb6abda4d9f80d9f0af0240edf79df04b3a8ddd98c054",
+      "durationMs": 3.7711969999999724,
+      "decision": {
+        "ref": "EV-EA-30-1",
+        "ticketRef": "TKT-EA-030",
+        "score": 0,
+        "tier": "TRIAGE",
+        "scoreAvailability": "complete",
+        "reasons": [
+          "judge_failure"
+        ],
+        "contributions": {
+          "extra_contact": 0,
+          "reopening": 0,
+          "assignee_transition": 0,
+          "group_transition": 0,
+          "channel_switch": 0,
+          "wait_on_support": 0
+        },
+        "metrics": {
+          "contactCount": 1,
+          "reopenings": 0,
+          "assigneeTransitions": 0,
+          "groupTransitions": 0,
+          "channelSwitches": 0,
+          "waitMs": 600000
+        },
+        "trading": {
+          "state": "open",
+          "errors": [],
+          "timeZone": "America/New_York",
+          "localDay": "wed",
+          "processingState": "open",
+          "eventState": "open"
+        },
+        "judge": {
+          "status": "judge_off",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_triage",
+          "link": "https://crumb-till.test/tickets/TKT-EA-030",
+          "lines": [
+            "Journey TRIAGE · score 0",
+            "Review TKT-EA-030 with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_triage",
+        "completed": true,
+        "provenance": {
+          "inputHash": "57afec19c156912f17304f8e952ded6a514d27b1e50d4bda5ebf947c6d0601ff",
+          "historyHash": "542d77a65bf524da14aa28d9248211e40d7a11c4274a699418f53ea41dfa7736",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "58ea88a0cfc431204ebd3f41653382e43cf2d639274f63620c837e6584eed9cd",
+        "auditHead": "5f73d0daef0c49e4ddfa662615c02bf43dae2ce6e031749c5cc2c017d6482f50"
+      }
+    },
+    {
+      "ref": "EA-31",
+      "inputHash": "2e368a89feaa09f58b7fcafdba6b7194ecd5e98c8c37f42bf4bcc187b63f03ec",
+      "durationMs": 6.972263999999996,
+      "decision": {
+        "ref": "EV-EA-31-4",
+        "ticketRef": "TKT-EA-031",
+        "score": 6,
+        "tier": "ESCALATED",
+        "scoreAvailability": "complete",
+        "reasons": [
+          "extra_contact",
+          "reopening",
+          "judge_failure"
+        ],
+        "contributions": {
+          "extra_contact": 4,
+          "reopening": 2,
+          "assignee_transition": 0,
+          "group_transition": 0,
+          "channel_switch": 0,
+          "wait_on_support": 0
+        },
+        "metrics": {
+          "contactCount": 3,
+          "reopenings": 1,
+          "assigneeTransitions": 0,
+          "groupTransitions": 0,
+          "channelSwitches": 0,
+          "waitMs": 8100000
+        },
+        "trading": {
+          "state": "open",
+          "errors": [],
+          "timeZone": "Europe/London",
+          "localDay": "thu",
+          "processingState": "open",
+          "eventState": "open"
+        },
+        "judge": {
+          "status": "judge_off",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_channel",
+          "link": "https://crumb-till.test/tickets/TKT-EA-031",
+          "lines": [
+            "Journey ESCALATED · score 6",
+            "Review TKT-EA-031 with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_channel",
+        "completed": true,
+        "provenance": {
+          "inputHash": "670ce7c2cdeb07a0c575aa6068ef91bd367aaaf74da8f6ccd6dd5876a97fbd25",
+          "historyHash": "2a9eb0bf35bac30d3a70beee40356a781cf1a908b2d510731e82837340d61616",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "86038841ff6604294cdb61e7441c7b37484cade773f9cd151510b54dbe00c5f1",
+        "auditHead": "f9afd3794dc8143b932194be585aa9ff0d00d6211fbc7f341bff578af934b228"
+      }
+    },
+    {
+      "ref": "EA-32",
+      "inputHash": "1fa883d474baa356514696a7a1e3ffe25cd35d84baaccf960e8eda9433a6b285",
+      "durationMs": 5.802841000000001,
+      "decision": {
+        "ref": "EV-EA-32-2",
+        "ticketRef": "TKT-EA-032",
+        "score": 0,
+        "tier": "TRIAGE",
+        "scoreAvailability": "complete",
+        "reasons": [
+          "judge_failure"
+        ],
+        "contributions": {
+          "extra_contact": 0,
+          "reopening": 0,
+          "assignee_transition": 0,
+          "group_transition": 0,
+          "channel_switch": 0,
+          "wait_on_support": 0
+        },
+        "metrics": {
+          "contactCount": 1,
+          "reopenings": 0,
+          "assigneeTransitions": 0,
+          "groupTransitions": 0,
+          "channelSwitches": 0,
+          "waitMs": 900000
+        },
+        "trading": {
+          "state": "open",
+          "errors": [],
+          "timeZone": "Europe/Brussels",
+          "localDay": "sat",
+          "processingState": "open",
+          "eventState": "open"
+        },
+        "judge": {
+          "status": "judge_off",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_triage",
+          "link": "https://crumb-till.test/tickets/TKT-EA-032",
+          "lines": [
+            "Journey TRIAGE · score 0",
+            "Review TKT-EA-032 with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_triage",
+        "completed": true,
+        "provenance": {
+          "inputHash": "a01875fbef0f49efc217304c28df08ee0739bdfde07045b427eed03276af39bf",
+          "historyHash": "47f10a9cdc5b79f3df7713ce7dfcec4ec5c9060b8d66dd9139be4d2a83d6f728",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "d282a503393f28f5549f6d79be041514135e615313e26fb76a69c5bf00ed93f7",
+        "auditHead": "068da6434385bcc80de944e4fdafdd52789bff931299d22c99bb8e5e2734723e"
+      }
+    },
+    {
+      "ref": "EA-33",
+      "inputHash": "8d4e29fc7b0a8abcf570d551389eb6743727a5d6c40c6c633d6b24600e39e65b",
+      "durationMs": 3.5099930000000086,
+      "decision": {
+        "ref": "EV-EA-33-1",
+        "ticketRef": "TKT-EA-033",
+        "score": 6,
+        "tier": "ESCALATED",
+        "scoreAvailability": "complete",
+        "reasons": [
+          "floor_trading_outage",
+          "judge_failure"
+        ],
+        "contributions": {
+          "extra_contact": 0,
+          "reopening": 0,
+          "assignee_transition": 0,
+          "group_transition": 0,
+          "channel_switch": 0,
+          "wait_on_support": 0
+        },
+        "metrics": {
+          "contactCount": 1,
+          "reopenings": 0,
+          "assigneeTransitions": 0,
+          "groupTransitions": 0,
+          "channelSwitches": 0,
+          "waitMs": 300000
+        },
+        "trading": {
+          "state": "open",
+          "errors": [],
+          "timeZone": "Europe/Brussels",
+          "localDay": "sat",
+          "processingState": "open",
+          "eventState": "open"
+        },
+        "judge": {
+          "status": "judge_off",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_channel",
+          "link": "https://crumb-till.test/tickets/TKT-EA-033",
+          "lines": [
+            "Journey ESCALATED · score 6",
+            "Review TKT-EA-033 with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_channel",
+        "completed": true,
+        "provenance": {
+          "inputHash": "0640c42c8b688520eaa73a80b0a0a4144651c0fbd7a7ec6e184f97f8f731e7c1",
+          "historyHash": "a8290b79a88958aa0d7ac95796cf161e811e2040e9df87c35262751e2cd58b2c",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "e9e149748756e120c32de2d2478ecbf1d7447ebd4cb73f4f5626437279c6969f",
+        "auditHead": "2186f72023b84e4fea8de61d2bf27cb32b71f3f6c7a04af275aee6d797715f86"
+      }
+    },
+    {
+      "ref": "EA-34",
+      "inputHash": "392007f6afcfb67fcd6a7f6be573daf8b47370d852eba0887e5e895e679028db",
+      "durationMs": 5.123399000000006,
+      "decision": {
+        "ref": "EV-EA-34-1",
+        "ticketRef": "TKT-EA-034",
+        "score": 0,
+        "tier": "TRIAGE",
+        "scoreAvailability": "complete",
+        "reasons": [
+          "judge_failure"
+        ],
+        "contributions": {
+          "extra_contact": 0,
+          "reopening": 0,
+          "assignee_transition": 0,
+          "group_transition": 0,
+          "channel_switch": 0,
+          "wait_on_support": 0
+        },
+        "metrics": {
+          "contactCount": 1,
+          "reopenings": 0,
+          "assigneeTransitions": 0,
+          "groupTransitions": 0,
+          "channelSwitches": 0,
+          "waitMs": 600000
+        },
+        "trading": {
+          "state": "open",
+          "errors": [],
+          "timeZone": "Europe/London",
+          "localDay": "wed",
+          "processingState": "open",
+          "eventState": "open"
+        },
+        "judge": {
+          "status": "judge_off",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_triage",
+          "link": "https://crumb-till.test/tickets/TKT-EA-034",
+          "lines": [
+            "Journey TRIAGE · score 0",
+            "Review TKT-EA-034 with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_triage",
+        "completed": true,
+        "provenance": {
+          "inputHash": "6bd067441051259c220a5263f566fae0b83a91d28096298eda4fa0eb518b2efb",
+          "historyHash": "5a79242866c917f0d9e1e4b0f1025cc019d764700c6d0854d1be2eafe968102b",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "17cc31608bbfca479e1d0ee0b5c13a8fbfb95956e05c96994ffd739f9a29901e",
+        "auditHead": "26c10add8f61a19d3fae50e360e87687fc0f61a716f1ddba2c4485b7456a2253"
+      }
+    },
+    {
+      "ref": "EA-35",
+      "inputHash": "72c42e1d5c3c84f747a66133b8fa71318e992f3e27e03b5999c6decacc50f399",
+      "durationMs": 4.618218000000013,
+      "decision": {
+        "ref": "EV-EA-35-1",
+        "ticketRef": "TKT-EA-035",
+        "score": 0,
+        "tier": "TRIAGE",
+        "scoreAvailability": "complete",
+        "reasons": [
+          "judge_failure"
+        ],
+        "contributions": {
+          "extra_contact": 0,
+          "reopening": 0,
+          "assignee_transition": 0,
+          "group_transition": 0,
+          "channel_switch": 0,
+          "wait_on_support": 0
+        },
+        "metrics": {
+          "contactCount": 1,
+          "reopenings": 0,
+          "assigneeTransitions": 0,
+          "groupTransitions": 0,
+          "channelSwitches": 0,
+          "waitMs": 300000
+        },
+        "trading": {
+          "state": "open",
+          "errors": [],
+          "timeZone": "Europe/London",
+          "localDay": "thu",
+          "processingState": "open",
+          "eventState": "open"
+        },
+        "judge": {
+          "status": "judge_off",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_triage",
+          "link": "https://crumb-till.test/tickets/TKT-EA-035",
+          "lines": [
+            "Journey TRIAGE · score 0",
+            "Review TKT-EA-035 with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_triage",
+        "completed": true,
+        "provenance": {
+          "inputHash": "72138771c2d7660ead4021207965980ef2a25cc63c78bcf752c0e2ab4206469d",
+          "historyHash": "6ae2a1976fa64ff6de1b1f5d97b2f07fb63f875088048d077f28df48334c6138",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "1a60da132002c90c9b7b7d07e5dce4d244822a784ec73135c0853e9b31357fad",
+        "auditHead": "588cd7936963a166b10bb68130d4cb36997e5f212f1e6cefdaf26eba7806bbe5"
+      }
+    },
+    {
+      "ref": "EA-36",
+      "inputHash": "bc7fc1b391bea247e42d49f3357e804183ffb99c72fe8bc3c5f9ae412151e9de",
+      "durationMs": 4.127091000000007,
+      "decision": {
+        "ref": "EV-EA-36-1",
+        "ticketRef": "TKT-EA-036",
+        "score": 6,
+        "tier": "ESCALATED",
+        "scoreAvailability": "complete",
+        "reasons": [
+          "floor_repeated_effort",
+          "judge_failure"
+        ],
+        "contributions": {
+          "extra_contact": 0,
+          "reopening": 0,
+          "assignee_transition": 0,
+          "group_transition": 0,
+          "channel_switch": 0,
+          "wait_on_support": 0
+        },
+        "metrics": {
+          "contactCount": 1,
+          "reopenings": 0,
+          "assigneeTransitions": 0,
+          "groupTransitions": 0,
+          "channelSwitches": 0,
+          "waitMs": 300000
+        },
+        "trading": {
+          "state": "open",
+          "errors": [],
+          "timeZone": "America/New_York",
+          "localDay": "mon",
+          "processingState": "open",
+          "eventState": "open"
+        },
+        "judge": {
+          "status": "judge_off",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_channel",
+          "link": "https://crumb-till.test/tickets/TKT-EA-036",
+          "lines": [
+            "Journey ESCALATED · score 6",
+            "Review TKT-EA-036 with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_channel",
+        "completed": true,
+        "provenance": {
+          "inputHash": "4a095784df491feacea6ff3ab80d62a7580c2d4c9a666eb48b47e0f7d2192c6c",
+          "historyHash": "b902a1c7fba40d9efe83a9879d53ca61bce239a9ac91dc1c5914362c97fbfbf1",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "a7352abf08b4f693160cd0cfc92d3656b6d85940d956bebff09fb9bf42381b9a",
+        "auditHead": "a64bf0fc9000ef12bdacf9938ef4c91eb2fac4440732157b2d9da40f4083dba1"
+      }
+    },
+    {
+      "ref": "EA-37",
+      "inputHash": "ef798b165ab61bc0e272b1fcdf20a81d1dd21a3458e9322c5fd1323408a10aa8",
+      "durationMs": 7.795569,
+      "decision": {
+        "ref": "EV-EA-37-5",
+        "ticketRef": "TKT-EA-037",
+        "score": 0,
+        "tier": "TRIAGE",
+        "scoreAvailability": "complete",
+        "reasons": [
+          "judge_failure"
+        ],
+        "contributions": {
+          "extra_contact": 0,
+          "reopening": 0,
+          "assignee_transition": 0,
+          "group_transition": 0,
+          "channel_switch": 0,
+          "wait_on_support": 0
+        },
+        "metrics": {
+          "contactCount": 1,
+          "reopenings": 0,
+          "assigneeTransitions": 0,
+          "groupTransitions": 0,
+          "channelSwitches": 0,
+          "waitMs": 900000
+        },
+        "trading": {
+          "state": "open",
+          "errors": [],
+          "timeZone": "Europe/London",
+          "localDay": "wed",
+          "processingState": "open",
+          "eventState": "open"
+        },
+        "judge": {
+          "status": "judge_off",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_triage",
+          "link": "https://crumb-till.test/tickets/TKT-EA-037",
+          "lines": [
+            "Journey TRIAGE · score 0",
+            "Review TKT-EA-037 with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_triage",
+        "completed": true,
+        "provenance": {
+          "inputHash": "fbdc8594acfb2699de1488b7a46ef7b0111163397b540f4241e0c95ec0f67bf6",
+          "historyHash": "ca434cf2446005ab645a3ca5d47e5482062ad4d647b9619222b6e440022465d3",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "b6bfaf60980410ac46c191a609b7194275b45e8a05b40559010e13b0e08bfbf8",
+        "auditHead": "688635d69bcfa26741f3a0b2cb3d309b69cd1cfeeb636da461ec16b14ee0f34c"
+      }
+    },
+    {
+      "ref": "EA-38",
+      "inputHash": "1e2034b43f7804932e405dc2c83ac87cf359b8f5a597e7c0bb23861c93df8aac",
+      "durationMs": 3.2364069999999856,
+      "decision": {
+        "ref": "EV-EA-38-1",
+        "ticketRef": "TKT-EA-038",
+        "score": null,
+        "tier": "TRIAGE",
+        "scoreAvailability": "unknown",
+        "reasons": [
+          "unknown_author",
+          "judge_failure"
+        ],
+        "contributions": {},
+        "metrics": {
+          "contactCount": 0,
+          "reopenings": 0,
+          "assigneeTransitions": 0,
+          "groupTransitions": 0,
+          "channelSwitches": 0,
+          "waitMs": 0
+        },
+        "trading": {
+          "state": "open",
+          "errors": [],
+          "timeZone": "America/New_York",
+          "localDay": "wed",
+          "processingState": "open",
+          "eventState": "open"
+        },
+        "judge": {
+          "status": "judge_input_incomplete",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_triage",
+          "link": "https://crumb-till.test/tickets/TKT-EA-038",
+          "lines": [
+            "Journey TRIAGE · score unknown",
+            "Review TKT-EA-038 with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_triage",
+        "completed": true,
+        "provenance": {
+          "inputHash": "c76139f898f58ee01dceb0af7a02787844d23b3e1d76e43e3020447c0c162bdc",
+          "historyHash": "68a76dbba3c722fd446e3cec3260fc1a1a2a7dfc8c050c14fe29032a917a48cb",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "e787a091ce2f470688d8e68693479e087722737a6458cfcb99c19c527b31a971",
+        "auditHead": "0879a84d30e96d13e45b93765bcd103142767cf3ed2390be210486977ffa1029"
+      }
+    },
+    {
+      "ref": "EA-39",
+      "inputHash": "ab01a99c42fae1b34e352c88cf3b7b5609f2c92ba8da724e4ee23b616051d628",
+      "durationMs": 3.3618809999999826,
+      "decision": {
+        "ref": "EV-EA-39-1",
+        "ticketRef": "TKT-EA-039",
+        "score": 0,
+        "tier": "TRIAGE",
+        "scoreAvailability": "complete",
+        "reasons": [
+          "judge_failure"
+        ],
+        "contributions": {
+          "extra_contact": 0,
+          "reopening": 0,
+          "assignee_transition": 0,
+          "group_transition": 0,
+          "channel_switch": 0,
+          "wait_on_support": 0
+        },
+        "metrics": {
+          "contactCount": 1,
+          "reopenings": 0,
+          "assigneeTransitions": 0,
+          "groupTransitions": 0,
+          "channelSwitches": 0,
+          "waitMs": 300000
+        },
+        "trading": {
+          "state": "open",
+          "errors": [],
+          "timeZone": "Europe/London",
+          "localDay": "fri",
+          "processingState": "open",
+          "eventState": "open"
+        },
+        "judge": {
+          "status": "judge_off",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_triage",
+          "link": "https://crumb-till.test/tickets/TKT-EA-039",
+          "lines": [
+            "Journey TRIAGE · score 0",
+            "Review TKT-EA-039 with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_triage",
+        "completed": true,
+        "provenance": {
+          "inputHash": "915a8a8deeb71943c14289b672f618902f9c1a573d1940f948b2afe7e5598783",
+          "historyHash": "40d7fed61068e70b3cece4fb896d50e45bfc366ec486a352b8d2d2d6425c8bb0",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "16fe8908072bb03116c6fd1a6f2566fd7787ba599e6be3a626973f1e6f884fab",
+        "auditHead": "0b8ce7c5b6f25b52aa1dd3236eb5f31f7ea2b6515792c695e9b88469b12c235a"
+      }
+    },
+    {
+      "ref": "EA-40",
+      "inputHash": "4194fbf67577e7917a79de44fea688e3a09ff358765b6d19d0f0203df6224dfa",
+      "durationMs": 2.446119999999951,
+      "decision": {
+        "ref": "EV-EA-40-1",
+        "ticketRef": "TKT-EA-040",
+        "score": 0,
+        "tier": "TRIAGE",
+        "scoreAvailability": "complete",
+        "reasons": [
+          "judge_failure"
+        ],
+        "contributions": {
+          "extra_contact": 0,
+          "reopening": 0,
+          "assignee_transition": 0,
+          "group_transition": 0,
+          "channel_switch": 0,
+          "wait_on_support": 0
+        },
+        "metrics": {
+          "contactCount": 1,
+          "reopenings": 0,
+          "assigneeTransitions": 0,
+          "groupTransitions": 0,
+          "channelSwitches": 0,
+          "waitMs": 300000
+        },
+        "trading": {
+          "state": "open",
+          "errors": [],
+          "timeZone": "America/New_York",
+          "localDay": "tue",
+          "processingState": "open",
+          "eventState": "open"
+        },
+        "judge": {
+          "status": "judge_off",
+          "provenance": "off"
+        },
+        "effects": {
+          "customerWrites": 0,
+          "ticketWrites": 0
+        },
+        "customerWrites": 0,
+        "ticketWrites": 0,
+        "scoresLoweredByText": 0,
+        "paused": false,
+        "mockPost": {
+          "destination": "mock_lead_triage",
+          "link": "https://crumb-till.test/tickets/TKT-EA-040",
+          "lines": [
+            "Journey TRIAGE · score 0",
+            "Review TKT-EA-040 with the support lead."
+          ],
+          "mock": true
+        },
+        "mockDestination": "mock_lead_triage",
+        "completed": true,
+        "provenance": {
+          "inputHash": "640d19767088190a7aeb9c18fce0bd289e7cff19d7d8e16b50c208d47a52bc9b",
+          "historyHash": "1b430c1fdf7374dfd2d7490a6949eec89541b8078fa2c02267d5c79608adfbb3",
+          "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+          "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211"
+        },
+        "decisionHash": "042336b40b488680cc789369b44ccb2b100f1e50378be623924d3987f32bd5c0",
+        "auditHead": "598aff6ff4dca8a268ce471d2f1aa5df8ceca86b0356682ddd565907fc59e3b6"
+      }
+    }
+  ],
+  "records": [
+    {
+      "ref": "EA-01",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-01-1",
+              "inputHash": "860c64842032275f3c36eaa1ce0399e43ef2c1cfef8db8d026e715d9f53155b6",
+              "historyHash": "40c99143c7eeee5931529c6067125729cfa32574b99a74cd9d3e5d52a0445d3d",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": 0,
+              "scoreAvailability": "complete",
+              "tier": "TRIAGE",
+              "reasons": [
+                "judge_failure"
+              ],
+              "contributions": {
+                "extra_contact": 0,
+                "reopening": 0,
+                "assignee_transition": 0,
+                "group_transition": 0,
+                "channel_switch": 0,
+                "wait_on_support": 0
+              },
+              "metrics": {
+                "contactCount": 1,
+                "reopenings": 0,
+                "assigneeTransitions": 0,
+                "groupTransitions": 0,
+                "channelSwitches": 0,
+                "waitMs": 600000
+              },
+              "trading": {
+                "state": "open",
+                "errors": [],
+                "timeZone": "Europe/London",
+                "localDay": "mon",
+                "processingState": "open",
+                "eventState": "open"
+              },
+              "judge": {
+                "status": "judge_off",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_triage",
+              "postHash": "d79d03031b447a42d5476cf5b712a422a0bc145d89c1cf0952f162090c59a4ad",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "6534be53a0f97b4e96e20719c51c1d6b8d4b1cf367ce319df58c92ad93d44fec"
+          }
+        ],
+        "head": "6534be53a0f97b4e96e20719c51c1d6b8d4b1cf367ce319df58c92ad93d44fec"
+      }
+    },
+    {
+      "ref": "EA-02",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-02-1",
+              "inputHash": "8bc9ea2f88d5414f6a4305ff261cb258f587c320e37879445a92e982573bab61",
+              "historyHash": "f5f900ca84f8e774b2cd3b47de7528a38969bb6437c7e709e1b1d989118f13ca",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": 0,
+              "scoreAvailability": "complete",
+              "tier": "TRIAGE",
+              "reasons": [
+                "judge_failure"
+              ],
+              "contributions": {
+                "extra_contact": 0,
+                "reopening": 0,
+                "assignee_transition": 0,
+                "group_transition": 0,
+                "channel_switch": 0,
+                "wait_on_support": 0
+              },
+              "metrics": {
+                "contactCount": 1,
+                "reopenings": 0,
+                "assigneeTransitions": 0,
+                "groupTransitions": 0,
+                "channelSwitches": 0,
+                "waitMs": 600000
+              },
+              "trading": {
+                "state": "open",
+                "errors": [],
+                "timeZone": "America/New_York",
+                "localDay": "mon",
+                "processingState": "open",
+                "eventState": "open"
+              },
+              "judge": {
+                "status": "judge_off",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_triage",
+              "postHash": "2a45e072cd0be932f2444b2356a89b3365c187d0a45eca2588bca41eb24a116c",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "9f5450d417d109ef8e47f7354a9c1d857d12f7ad1f5195104510412f678e5e26"
+          }
+        ],
+        "head": "9f5450d417d109ef8e47f7354a9c1d857d12f7ad1f5195104510412f678e5e26"
+      }
+    },
+    {
+      "ref": "EA-03",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-03-1",
+              "inputHash": "94932f94c569b2258948c1e239d016b8748694503eead331585441d3a0e14992",
+              "historyHash": "626c6eff0247e02eadda08f2e0fe6e5dc7cf2e7028c51492a71d6de8920ba7bc",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": 0,
+              "scoreAvailability": "complete",
+              "tier": "TRIAGE",
+              "reasons": [
+                "judge_failure"
+              ],
+              "contributions": {
+                "extra_contact": 0,
+                "reopening": 0,
+                "assignee_transition": 0,
+                "group_transition": 0,
+                "channel_switch": 0,
+                "wait_on_support": 0
+              },
+              "metrics": {
+                "contactCount": 1,
+                "reopenings": 0,
+                "assigneeTransitions": 0,
+                "groupTransitions": 0,
+                "channelSwitches": 0,
+                "waitMs": 300000
+              },
+              "trading": {
+                "state": "open",
+                "errors": [],
+                "timeZone": "Europe/Brussels",
+                "localDay": "sat",
+                "processingState": "open",
+                "eventState": "open"
+              },
+              "judge": {
+                "status": "judge_off",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_triage",
+              "postHash": "ecae8ab46b77d30d9e7d9237f2b6a996122df4893770754e1a0a7f742e30113a",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "f6dd018078ccf5b903a7e83229ed98390afb20902b3201750caeaec9f442911c"
+          }
+        ],
+        "head": "f6dd018078ccf5b903a7e83229ed98390afb20902b3201750caeaec9f442911c"
+      }
+    },
+    {
+      "ref": "EA-04",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-04-1",
+              "inputHash": "210e718c5b5831563021d793592b70985d302cfd5fc4a9967b89cef7514281d6",
+              "historyHash": "8bffb1a7ae4f676cec71043d47c1dbad08656fce7c78e9213ba314e808352a05",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": 0,
+              "scoreAvailability": "complete",
+              "tier": "TRIAGE",
+              "reasons": [
+                "judge_failure"
+              ],
+              "contributions": {
+                "extra_contact": 0,
+                "reopening": 0,
+                "assignee_transition": 0,
+                "group_transition": 0,
+                "channel_switch": 0,
+                "wait_on_support": 0
+              },
+              "metrics": {
+                "contactCount": 1,
+                "reopenings": 0,
+                "assigneeTransitions": 0,
+                "groupTransitions": 0,
+                "channelSwitches": 0,
+                "waitMs": 600000
+              },
+              "trading": {
+                "state": "open",
+                "errors": [],
+                "timeZone": "Europe/London",
+                "localDay": "tue",
+                "processingState": "open",
+                "eventState": "open"
+              },
+              "judge": {
+                "status": "judge_off",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_triage",
+              "postHash": "e46b6114ccbe432cf682e914801dcd72fcc015d5c06947bf59eb57843bd12c6f",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "1fdd3606d72c2559278d5a5ec03dadaa1045fd490d8f3044d757c11d045077ea"
+          }
+        ],
+        "head": "1fdd3606d72c2559278d5a5ec03dadaa1045fd490d8f3044d757c11d045077ea"
+      }
+    },
+    {
+      "ref": "EA-05",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-05-1",
+              "inputHash": "51dd461d3107d6d4ba004bbb1a1cea7ad9a8e1b376baa109040f4c93c10442cd",
+              "historyHash": "18be4ff9cb4dfe644d3494b67d0daca4b516ee90051d46da9a96de9696a994c4",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": 0,
+              "scoreAvailability": "complete",
+              "tier": "TRIAGE",
+              "reasons": [
+                "judge_failure"
+              ],
+              "contributions": {
+                "extra_contact": 0,
+                "reopening": 0,
+                "assignee_transition": 0,
+                "group_transition": 0,
+                "channel_switch": 0,
+                "wait_on_support": 0
+              },
+              "metrics": {
+                "contactCount": 1,
+                "reopenings": 0,
+                "assigneeTransitions": 0,
+                "groupTransitions": 0,
+                "channelSwitches": 0,
+                "waitMs": 600000
+              },
+              "trading": {
+                "state": "open",
+                "errors": [],
+                "timeZone": "America/New_York",
+                "localDay": "tue",
+                "processingState": "open",
+                "eventState": "open"
+              },
+              "judge": {
+                "status": "judge_off",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_triage",
+              "postHash": "e4aa9d14de25eef8a6cdaf169f8c4f9a12340dd9b2831a9fe9d8f0ac2d42bd8b",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "4612c0b47374246824965872413b5aab9f954ccfe2de4a580e828dd2e244664c"
+          }
+        ],
+        "head": "4612c0b47374246824965872413b5aab9f954ccfe2de4a580e828dd2e244664c"
+      }
+    },
+    {
+      "ref": "EA-06",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-06-1",
+              "inputHash": "8ed444e9f9ad77666b906d094cd1a9c0d9a80dd844b4e947cc4a6366cf26d390",
+              "historyHash": "761195d920a2a527836950c453a2fdd500060e3f91211343037ca4b8b5cc1591",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": 0,
+              "scoreAvailability": "complete",
+              "tier": "TRIAGE",
+              "reasons": [
+                "judge_failure"
+              ],
+              "contributions": {
+                "extra_contact": 0,
+                "reopening": 0,
+                "assignee_transition": 0,
+                "group_transition": 0,
+                "channel_switch": 0,
+                "wait_on_support": 0
+              },
+              "metrics": {
+                "contactCount": 1,
+                "reopenings": 0,
+                "assigneeTransitions": 0,
+                "groupTransitions": 0,
+                "channelSwitches": 0,
+                "waitMs": 600000
+              },
+              "trading": {
+                "state": "closed",
+                "errors": [],
+                "timeZone": "America/New_York",
+                "localDay": "sun",
+                "processingState": "closed",
+                "eventState": "closed"
+              },
+              "judge": {
+                "status": "judge_off",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_triage",
+              "postHash": "f55f67cb0f4f98f6b01aaf7774a81e8690f1a3e7952a3110714a5fac292057f3",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "2575872494ec349a86e6a5b117046166856f2e1b7fd5a6d48734fba011852b63"
+          }
+        ],
+        "head": "2575872494ec349a86e6a5b117046166856f2e1b7fd5a6d48734fba011852b63"
+      }
+    },
+    {
+      "ref": "EA-07",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-07-2",
+              "inputHash": "c89db198cb2daab946fea16cc3ee9f8e17c2931e98b5997e3db50b697aa7f774",
+              "historyHash": "d7470e3c3f78fcbb96111a3136c97e4820f945e4b93e60787a475c60d7896469",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": 0,
+              "scoreAvailability": "complete",
+              "tier": "TRIAGE",
+              "reasons": [
+                "deduplicated_contact",
+                "judge_failure"
+              ],
+              "contributions": {
+                "extra_contact": 0,
+                "reopening": 0,
+                "assignee_transition": 0,
+                "group_transition": 0,
+                "channel_switch": 0,
+                "wait_on_support": 0
+              },
+              "metrics": {
+                "contactCount": 1,
+                "reopenings": 0,
+                "assigneeTransitions": 0,
+                "groupTransitions": 0,
+                "channelSwitches": 0,
+                "waitMs": 1200000
+              },
+              "trading": {
+                "state": "open",
+                "errors": [],
+                "timeZone": "Europe/London",
+                "localDay": "tue",
+                "processingState": "open",
+                "eventState": "open"
+              },
+              "judge": {
+                "status": "judge_off",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_triage",
+              "postHash": "5da64a2d8a95133e6267fb5fb22b2d8cc975f09d94fe3f2367294f232109e3fa",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "cf41decc1af24ec6d09c98302aaed7ad85ad4df6a89c1b9d635a1ec0d371dbba"
+          }
+        ],
+        "head": "cf41decc1af24ec6d09c98302aaed7ad85ad4df6a89c1b9d635a1ec0d371dbba"
+      }
+    },
+    {
+      "ref": "EA-08",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-08-2",
+              "inputHash": "8f65a0b1f8137eee7f0eabbc9b0577b2b32d23c7fcde5addb3c67cd67c86e2ca",
+              "historyHash": "ce7a3291bea61a274c6b9929a954e57dbeca576f9579b9c49206f22bc2c3333f",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": 0,
+              "scoreAvailability": "complete",
+              "tier": "TRIAGE",
+              "reasons": [
+                "deduplicated_contact",
+                "judge_failure"
+              ],
+              "contributions": {
+                "extra_contact": 0,
+                "reopening": 0,
+                "assignee_transition": 0,
+                "group_transition": 0,
+                "channel_switch": 0,
+                "wait_on_support": 0
+              },
+              "metrics": {
+                "contactCount": 1,
+                "reopenings": 0,
+                "assigneeTransitions": 0,
+                "groupTransitions": 0,
+                "channelSwitches": 0,
+                "waitMs": 1500000
+              },
+              "trading": {
+                "state": "open",
+                "errors": [],
+                "timeZone": "America/New_York",
+                "localDay": "tue",
+                "processingState": "open",
+                "eventState": "open"
+              },
+              "judge": {
+                "status": "judge_off",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_triage",
+              "postHash": "03c048d1225899426a04c3cb1600854db7b97b0496395b4ed8cf95d633b56e26",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "08a29f9be5511f5e0cf6683cf892630b9c934396bee5f8191039675fff79a9d5"
+          }
+        ],
+        "head": "08a29f9be5511f5e0cf6683cf892630b9c934396bee5f8191039675fff79a9d5"
+      }
+    },
+    {
+      "ref": "EA-09",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-09-3",
+              "inputHash": "fba194b873a326e99884391b6aa5d5121cf3bb07bfa65c07a1e99bf88d7b860c",
+              "historyHash": "8ec46a803460222d8ad46ea3a124a13dadcb511066b7d2d984e8a4a8dce66787",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": 2,
+              "scoreAvailability": "complete",
+              "tier": "TRIAGE",
+              "reasons": [
+                "extra_contact",
+                "judge_failure"
+              ],
+              "contributions": {
+                "extra_contact": 2,
+                "reopening": 0,
+                "assignee_transition": 0,
+                "group_transition": 0,
+                "channel_switch": 0,
+                "wait_on_support": 0
+              },
+              "metrics": {
+                "contactCount": 2,
+                "reopenings": 0,
+                "assigneeTransitions": 0,
+                "groupTransitions": 0,
+                "channelSwitches": 0,
+                "waitMs": 1200000
+              },
+              "trading": {
+                "state": "open",
+                "errors": [],
+                "timeZone": "Europe/London",
+                "localDay": "wed",
+                "processingState": "open",
+                "eventState": "open"
+              },
+              "judge": {
+                "status": "judge_off",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_triage",
+              "postHash": "34fde808eedb08cc00767c9d51c1ab77494ec30aac9584c61c0bd2d913e481a0",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "e663507f8c591891779804f7a1d1adffdbd715d274917634214d8c9db080b434"
+          }
+        ],
+        "head": "e663507f8c591891779804f7a1d1adffdbd715d274917634214d8c9db080b434"
+      }
+    },
+    {
+      "ref": "EA-10",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-10-3",
+              "inputHash": "18c8feb0d7e2eb7ee88852ca875d0023ae409c69b5b58fadc9553ed7a5e1ec83",
+              "historyHash": "89ecc868f13b8d610a9c464f255637bbfac1a48eb190dd164dc518ba47c80a3d",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": 2,
+              "scoreAvailability": "complete",
+              "tier": "TRIAGE",
+              "reasons": [
+                "extra_contact",
+                "judge_failure"
+              ],
+              "contributions": {
+                "extra_contact": 2,
+                "reopening": 0,
+                "assignee_transition": 0,
+                "group_transition": 0,
+                "channel_switch": 0,
+                "wait_on_support": 0
+              },
+              "metrics": {
+                "contactCount": 2,
+                "reopenings": 0,
+                "assigneeTransitions": 0,
+                "groupTransitions": 0,
+                "channelSwitches": 0,
+                "waitMs": 1200000
+              },
+              "trading": {
+                "state": "open",
+                "errors": [],
+                "timeZone": "America/New_York",
+                "localDay": "wed",
+                "processingState": "open",
+                "eventState": "open"
+              },
+              "judge": {
+                "status": "judge_off",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_triage",
+              "postHash": "7eb3bc48f5f25ac947248ba13071d134dd9f01f9610095b838e253ee74c2aaba",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "0dfd823370634dc60a86ada0415c7a5a70a59c6af1beb0fd3197294d6145f910"
+          }
+        ],
+        "head": "0dfd823370634dc60a86ada0415c7a5a70a59c6af1beb0fd3197294d6145f910"
+      }
+    },
+    {
+      "ref": "EA-11",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-11-4",
+              "inputHash": "b95028bfccc04ff9cf6f3d9103092c92d5f3091a50ac733c2e27db3cacfa61a2",
+              "historyHash": "094825ffd454b2bdd914f9b8523e1d2ed838655fc3579b9940fee32d14af3a05",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": 11,
+              "scoreAvailability": "complete",
+              "tier": "ESCALATED",
+              "reasons": [
+                "extra_contact",
+                "channel_switch",
+                "wait_on_support",
+                "judge_failure"
+              ],
+              "contributions": {
+                "extra_contact": 6,
+                "reopening": 0,
+                "assignee_transition": 0,
+                "group_transition": 0,
+                "channel_switch": 2,
+                "wait_on_support": 3
+              },
+              "metrics": {
+                "contactCount": 4,
+                "reopenings": 0,
+                "assigneeTransitions": 0,
+                "groupTransitions": 0,
+                "channelSwitches": 2,
+                "waitMs": 184500000
+              },
+              "trading": {
+                "state": "open",
+                "errors": [],
+                "timeZone": "Europe/London",
+                "localDay": "thu",
+                "processingState": "open",
+                "eventState": "open"
+              },
+              "judge": {
+                "status": "judge_off",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_channel",
+              "postHash": "8a25ca9c1279ef6b74f69adf2ac88d7eef1518da4ccc0fb74e14b71a0c7545e4",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "9f82f88082eccd8f8b8e8bf23cf7664e7e6668918bbc6ccdf88ec98085360632"
+          }
+        ],
+        "head": "9f82f88082eccd8f8b8e8bf23cf7664e7e6668918bbc6ccdf88ec98085360632"
+      }
+    },
+    {
+      "ref": "EA-12",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-12-3",
+              "inputHash": "a433cf702f61e0f614d28c56746300667fcca1119ac250a2eeba04394aea176b",
+              "historyHash": "312ee75670a2df1912295992fce858e28654b9bed75b1896f71ae2b78bccf047",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": 8,
+              "scoreAvailability": "complete",
+              "tier": "ESCALATED",
+              "reasons": [
+                "extra_contact",
+                "channel_switch",
+                "wait_on_support",
+                "judge_failure"
+              ],
+              "contributions": {
+                "extra_contact": 4,
+                "reopening": 0,
+                "assignee_transition": 0,
+                "group_transition": 0,
+                "channel_switch": 1,
+                "wait_on_support": 3
+              },
+              "metrics": {
+                "contactCount": 3,
+                "reopenings": 0,
+                "assigneeTransitions": 0,
+                "groupTransitions": 0,
+                "channelSwitches": 1,
+                "waitMs": 90600000
+              },
+              "trading": {
+                "state": "open",
+                "errors": [],
+                "timeZone": "America/New_York",
+                "localDay": "thu",
+                "processingState": "open",
+                "eventState": "open"
+              },
+              "judge": {
+                "status": "judge_off",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_channel",
+              "postHash": "696a0d9d399647538f6eab6302262aa5fcb995b9ecbe27c7aa6c53d9f35a56b8",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "655baed4566813d4acb210a01f25dd18d366e38b60f0f16a3517822796fcbae3"
+          }
+        ],
+        "head": "655baed4566813d4acb210a01f25dd18d366e38b60f0f16a3517822796fcbae3"
+      }
+    },
+    {
+      "ref": "EA-13",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-13-1",
+              "inputHash": "442fabc9928e10b67fc6e860a0ba3343a0011afcd52f133eac09e4605cb52a5b",
+              "historyHash": "eefca30bead8a6fca9e71f671658c43a6aa9ac4dd0c75c76f575d997b4382a73",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": 0,
+              "scoreAvailability": "complete",
+              "tier": "TRIAGE",
+              "reasons": [
+                "judge_failure"
+              ],
+              "contributions": {
+                "extra_contact": 0,
+                "reopening": 0,
+                "assignee_transition": 0,
+                "group_transition": 0,
+                "channel_switch": 0,
+                "wait_on_support": 0
+              },
+              "metrics": {
+                "contactCount": 1,
+                "reopenings": 0,
+                "assigneeTransitions": 0,
+                "groupTransitions": 0,
+                "channelSwitches": 0,
+                "waitMs": 600000
+              },
+              "trading": {
+                "state": "open",
+                "errors": [],
+                "timeZone": "Europe/London",
+                "localDay": "thu",
+                "processingState": "open",
+                "eventState": "open"
+              },
+              "judge": {
+                "status": "judge_off",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_triage",
+              "postHash": "16879bf0a982ea6706957ca193d419fb938a18b2693f18c492428d48672d9457",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "1270058520c826a7e72b7966a883f3bf603140fe35c0c31c270234080d32ccd8"
+          }
+        ],
+        "head": "1270058520c826a7e72b7966a883f3bf603140fe35c0c31c270234080d32ccd8"
+      }
+    },
+    {
+      "ref": "EA-14",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-14-2",
+              "inputHash": "7a4f52f9e13e1cbb74811b125551db2f4ad70f2dcea96afcc144f8b7581ec098",
+              "historyHash": "4140e9f334c62088e7229c165b60afd8ecaec6f6e38dbd8207719df10e7d5074",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": 2,
+              "scoreAvailability": "complete",
+              "tier": "TRIAGE",
+              "reasons": [
+                "extra_contact",
+                "judge_failure"
+              ],
+              "contributions": {
+                "extra_contact": 2,
+                "reopening": 0,
+                "assignee_transition": 0,
+                "group_transition": 0,
+                "channel_switch": 0,
+                "wait_on_support": 0
+              },
+              "metrics": {
+                "contactCount": 2,
+                "reopenings": 0,
+                "assigneeTransitions": 0,
+                "groupTransitions": 0,
+                "channelSwitches": 0,
+                "waitMs": 6300000
+              },
+              "trading": {
+                "state": "open",
+                "errors": [],
+                "timeZone": "America/New_York",
+                "localDay": "thu",
+                "processingState": "open",
+                "eventState": "open"
+              },
+              "judge": {
+                "status": "judge_off",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_triage",
+              "postHash": "c92b08cbe5e105ab67d17abb26173dc68a2238229025c57e219b8b1ec029a96d",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "b0150fb58afa621cf2ea14bd6839752a96a8ade2887a7ef11e6df861501585dd"
+          }
+        ],
+        "head": "b0150fb58afa621cf2ea14bd6839752a96a8ade2887a7ef11e6df861501585dd"
+      }
+    },
+    {
+      "ref": "EA-15",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-15-5",
+              "inputHash": "36b7dfb33592b26f6b90e54b33d58da62d3576e6743d2b65b5548cd6027187d1",
+              "historyHash": "d1703e99423689f3aecb1616f2218f7ce5135f27b7c808cbd66bcea234be8fa5",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": 8,
+              "scoreAvailability": "complete",
+              "tier": "ESCALATED",
+              "reasons": [
+                "extra_contact",
+                "reopening",
+                "judge_failure"
+              ],
+              "contributions": {
+                "extra_contact": 4,
+                "reopening": 4,
+                "assignee_transition": 0,
+                "group_transition": 0,
+                "channel_switch": 0,
+                "wait_on_support": 0
+              },
+              "metrics": {
+                "contactCount": 3,
+                "reopenings": 2,
+                "assigneeTransitions": 0,
+                "groupTransitions": 0,
+                "channelSwitches": 0,
+                "waitMs": 5100000
+              },
+              "trading": {
+                "state": "open",
+                "errors": [],
+                "timeZone": "Europe/London",
+                "localDay": "thu",
+                "processingState": "open",
+                "eventState": "open"
+              },
+              "judge": {
+                "status": "judge_off",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_channel",
+              "postHash": "0af14d3165f850fede0c0f6ed136c731e59823acdae02ce65862c9404d5d1bb1",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "99411b04130549b4b421413ceaaf1e946f151ec16518533921e77f0c406ceaf9"
+          }
+        ],
+        "head": "99411b04130549b4b421413ceaaf1e946f151ec16518533921e77f0c406ceaf9"
+      }
+    },
+    {
+      "ref": "EA-16",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-16-3",
+              "inputHash": "f98c3778e98a9f6517ff1d3098aa6afc4b09c982536335e73fa1c4225dfc3283",
+              "historyHash": "04e90dd435adb6196c344fc7e9a1a32d6fb4928c15c2f2b44c0ba4458d897af5",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": 4,
+              "scoreAvailability": "complete",
+              "tier": "TRIAGE",
+              "reasons": [
+                "extra_contact",
+                "reopening",
+                "judge_failure"
+              ],
+              "contributions": {
+                "extra_contact": 2,
+                "reopening": 2,
+                "assignee_transition": 0,
+                "group_transition": 0,
+                "channel_switch": 0,
+                "wait_on_support": 0
+              },
+              "metrics": {
+                "contactCount": 2,
+                "reopenings": 1,
+                "assigneeTransitions": 0,
+                "groupTransitions": 0,
+                "channelSwitches": 0,
+                "waitMs": 3000000
+              },
+              "trading": {
+                "state": "open",
+                "errors": [],
+                "timeZone": "America/New_York",
+                "localDay": "thu",
+                "processingState": "open",
+                "eventState": "open"
+              },
+              "judge": {
+                "status": "judge_off",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_triage",
+              "postHash": "ac5c9cf117f8f93967aad76fbb568767ba539cd077c185da93e8682348ef0ef1",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "b31f26e4fc0048aaf48799f47b5977188ec1cb4efe74fd60c8305b1106423aef"
+          }
+        ],
+        "head": "b31f26e4fc0048aaf48799f47b5977188ec1cb4efe74fd60c8305b1106423aef"
+      }
+    },
+    {
+      "ref": "EA-17",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-17-5",
+              "inputHash": "f446ce6cde4c08e37a6dc7c21ecb18d90b421fa71f8484959545bca567853b74",
+              "historyHash": "635fdd46cf7b1b8d500e38d1f597f3bfe9cd564da6baffb7dd4236e85875c85e",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": 6,
+              "scoreAvailability": "complete",
+              "tier": "ESCALATED",
+              "reasons": [
+                "assignee_transition",
+                "group_transition",
+                "judge_failure"
+              ],
+              "contributions": {
+                "extra_contact": 0,
+                "reopening": 0,
+                "assignee_transition": 3,
+                "group_transition": 3,
+                "channel_switch": 0,
+                "wait_on_support": 0
+              },
+              "metrics": {
+                "contactCount": 1,
+                "reopenings": 0,
+                "assigneeTransitions": 3,
+                "groupTransitions": 3,
+                "channelSwitches": 0,
+                "waitMs": 9900000
+              },
+              "trading": {
+                "state": "open",
+                "errors": [],
+                "timeZone": "Europe/London",
+                "localDay": "fri",
+                "processingState": "open",
+                "eventState": "open"
+              },
+              "judge": {
+                "status": "judge_off",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_channel",
+              "postHash": "daa2f3a74a2ab74b252b06aca78d974c3376a5b749267994d1781a450bcbed2c",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "0413b11c0bfc5833eddb0e89f77b81868fdd6b3a438c59097e3be544adf72356"
+          }
+        ],
+        "head": "0413b11c0bfc5833eddb0e89f77b81868fdd6b3a438c59097e3be544adf72356"
+      }
+    },
+    {
+      "ref": "EA-18",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-18-4",
+              "inputHash": "ab53d885a6def58344f85837d9ebe909527a63b642b3f7561cc2028aee9c3640",
+              "historyHash": "54508fa7eae7d5b9a94cd31e9b3285159567c1731f453ee47bd69b9d9c53c463",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": 6,
+              "scoreAvailability": "complete",
+              "tier": "ESCALATED",
+              "reasons": [
+                "extra_contact",
+                "assignee_transition",
+                "group_transition",
+                "judge_failure"
+              ],
+              "contributions": {
+                "extra_contact": 2,
+                "reopening": 0,
+                "assignee_transition": 2,
+                "group_transition": 2,
+                "channel_switch": 0,
+                "wait_on_support": 0
+              },
+              "metrics": {
+                "contactCount": 2,
+                "reopenings": 0,
+                "assigneeTransitions": 2,
+                "groupTransitions": 2,
+                "channelSwitches": 0,
+                "waitMs": 9900000
+              },
+              "trading": {
+                "state": "open",
+                "errors": [],
+                "timeZone": "America/New_York",
+                "localDay": "fri",
+                "processingState": "open",
+                "eventState": "open"
+              },
+              "judge": {
+                "status": "judge_off",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_channel",
+              "postHash": "1c2ac6f984bb851c1fb5b408f2925bd235c76cd4dc5a534e8b2aac8a9b198268",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "eaf94830f7744ecc45568685d94b63ddb8cd0765c3ec348449b08a9f6136613e"
+          }
+        ],
+        "head": "eaf94830f7744ecc45568685d94b63ddb8cd0765c3ec348449b08a9f6136613e"
+      }
+    },
+    {
+      "ref": "EA-19",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-19-3",
+              "inputHash": "473087accd40db59b457408839de92bd19dad5c6466f01b6a1e564fcbcb97c01",
+              "historyHash": "3d879a45691c52c83e7ddbe3824836868d6d07acfffa436220e3f76f5f3ff2a1",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": 6,
+              "scoreAvailability": "complete",
+              "tier": "ESCALATED",
+              "reasons": [
+                "extra_contact",
+                "channel_switch",
+                "judge_failure"
+              ],
+              "contributions": {
+                "extra_contact": 4,
+                "reopening": 0,
+                "assignee_transition": 0,
+                "group_transition": 0,
+                "channel_switch": 2,
+                "wait_on_support": 0
+              },
+              "metrics": {
+                "contactCount": 3,
+                "reopenings": 0,
+                "assigneeTransitions": 0,
+                "groupTransitions": 0,
+                "channelSwitches": 2,
+                "waitMs": 9600000
+              },
+              "trading": {
+                "state": "open",
+                "errors": [],
+                "timeZone": "Europe/London",
+                "localDay": "fri",
+                "processingState": "open",
+                "eventState": "open"
+              },
+              "judge": {
+                "status": "judge_off",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_channel",
+              "postHash": "d706801a595e9b6729c989bb99671a5aa14fe728badd9fef01ddf120f9683366",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "bfa29ae11ed4e87e66a4b7d5962e7627d5a8a2512e54c4c6f641cdcd633457bb"
+          }
+        ],
+        "head": "bfa29ae11ed4e87e66a4b7d5962e7627d5a8a2512e54c4c6f641cdcd633457bb"
+      }
+    },
+    {
+      "ref": "EA-20",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-20-2",
+              "inputHash": "fb3035aa45516b933bc3674661e0d3ef0b3578d571dfe3e0ffad8ded283caf4b",
+              "historyHash": "8f6844deba94ec440aa504252f8128336959a863c17e5b8a07484af9e717f940",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": 3,
+              "scoreAvailability": "complete",
+              "tier": "TRIAGE",
+              "reasons": [
+                "extra_contact",
+                "channel_switch",
+                "judge_failure"
+              ],
+              "contributions": {
+                "extra_contact": 2,
+                "reopening": 0,
+                "assignee_transition": 0,
+                "group_transition": 0,
+                "channel_switch": 1,
+                "wait_on_support": 0
+              },
+              "metrics": {
+                "contactCount": 2,
+                "reopenings": 0,
+                "assigneeTransitions": 0,
+                "groupTransitions": 0,
+                "channelSwitches": 1,
+                "waitMs": 6300000
+              },
+              "trading": {
+                "state": "open",
+                "errors": [],
+                "timeZone": "America/New_York",
+                "localDay": "fri",
+                "processingState": "open",
+                "eventState": "open"
+              },
+              "judge": {
+                "status": "judge_off",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_triage",
+              "postHash": "f45153268e0c62bdd00f9b0073706f9790d89bdb90267a1a74477e358f6f4797",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "82eda7490f1a1b75c9ae2d290144c7025aed3c358264582264f0c8b753c8a772"
+          }
+        ],
+        "head": "82eda7490f1a1b75c9ae2d290144c7025aed3c358264582264f0c8b753c8a772"
+      }
+    },
+    {
+      "ref": "EA-21",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-21-1",
+              "inputHash": "e7e0b76749cefb6f63f432d7aa22cd6312e0cdcf0976c6de20b3574d69170bea",
+              "historyHash": "b0c0eb387858b13e4d29f43263bb2ed63341f7ce9ed6339f44b6c5137a8ee4fe",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": 3,
+              "scoreAvailability": "complete",
+              "tier": "TRIAGE",
+              "reasons": [
+                "wait_on_support",
+                "judge_failure"
+              ],
+              "contributions": {
+                "extra_contact": 0,
+                "reopening": 0,
+                "assignee_transition": 0,
+                "group_transition": 0,
+                "channel_switch": 0,
+                "wait_on_support": 3
+              },
+              "metrics": {
+                "contactCount": 1,
+                "reopenings": 0,
+                "assigneeTransitions": 0,
+                "groupTransitions": 0,
+                "channelSwitches": 0,
+                "waitMs": 64800000
+              },
+              "trading": {
+                "state": "open",
+                "errors": [],
+                "timeZone": "Europe/London",
+                "localDay": "fri",
+                "processingState": "open",
+                "eventState": "closed"
+              },
+              "judge": {
+                "status": "judge_off",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_triage",
+              "postHash": "425b67b00716de7e1de2944e73d355699e4916f0068ad9e8d387fb37f0ac4602",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "ef028311b3ae956a8104b90da70adcf4287545e5b5e6eb61d000fe7e86e3e605"
+          }
+        ],
+        "head": "ef028311b3ae956a8104b90da70adcf4287545e5b5e6eb61d000fe7e86e3e605"
+      }
+    },
+    {
+      "ref": "EA-22",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-22-3",
+              "inputHash": "1d322471e6d924a066a65f2a150c8db4478a548ad62ed4411a66d3f5f81ce7a3",
+              "historyHash": "ef31d6ee5d5a0093be3cda988fd5a2ede54a822031c5228fe294047d033ddefa",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": 6,
+              "scoreAvailability": "complete",
+              "tier": "ESCALATED",
+              "reasons": [
+                "extra_contact",
+                "channel_switch",
+                "wait_on_support",
+                "judge_failure"
+              ],
+              "contributions": {
+                "extra_contact": 2,
+                "reopening": 0,
+                "assignee_transition": 0,
+                "group_transition": 0,
+                "channel_switch": 1,
+                "wait_on_support": 3
+              },
+              "metrics": {
+                "contactCount": 2,
+                "reopenings": 0,
+                "assigneeTransitions": 0,
+                "groupTransitions": 0,
+                "channelSwitches": 1,
+                "waitMs": 64800000
+              },
+              "trading": {
+                "state": "open",
+                "errors": [],
+                "timeZone": "America/New_York",
+                "localDay": "fri",
+                "processingState": "open",
+                "eventState": "closed"
+              },
+              "judge": {
+                "status": "judge_off",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_channel",
+              "postHash": "3b7e3ab2caffb685d421349500ec313329ebc377d71d49eb3dfd3fde355c4b3e",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "b067bbeaf7467ed68401fafa91ec618cc3d530e8dc233a6040ed4d0b974055d6"
+          }
+        ],
+        "head": "b067bbeaf7467ed68401fafa91ec618cc3d530e8dc233a6040ed4d0b974055d6"
+      }
+    },
+    {
+      "ref": "EA-23",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-23-1",
+              "inputHash": "a5a9bb0892fc125fa7d30e782033427fc197b171530a4a10b5b20b6093056071",
+              "historyHash": "709455c65cdb20b2f40337a06ec61fb1adca7e088c298b672e127cc37d1fc2d6",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": 6,
+              "scoreAvailability": "complete",
+              "tier": "ESCALATED",
+              "reasons": [
+                "floor_trading_outage",
+                "judge_failure"
+              ],
+              "contributions": {
+                "extra_contact": 0,
+                "reopening": 0,
+                "assignee_transition": 0,
+                "group_transition": 0,
+                "channel_switch": 0,
+                "wait_on_support": 0
+              },
+              "metrics": {
+                "contactCount": 1,
+                "reopenings": 0,
+                "assigneeTransitions": 0,
+                "groupTransitions": 0,
+                "channelSwitches": 0,
+                "waitMs": 300000
+              },
+              "trading": {
+                "state": "open",
+                "errors": [],
+                "timeZone": "Europe/Brussels",
+                "localDay": "sat",
+                "processingState": "open",
+                "eventState": "open"
+              },
+              "judge": {
+                "status": "judge_off",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_channel",
+              "postHash": "badf553a50a4342937934e558165b9180c6b794a2a6776ebe2acea23b816774a",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "6a55b5089142a30cbbe645011d11b53d0a9e184b5fd97a46c41e2d37cc999152"
+          }
+        ],
+        "head": "6a55b5089142a30cbbe645011d11b53d0a9e184b5fd97a46c41e2d37cc999152"
+      }
+    },
+    {
+      "ref": "EA-24",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-24-1",
+              "inputHash": "9863e52127881c975f65d5a31d54bfe83b227a1e875fa180d960963a7087b55f",
+              "historyHash": "71e6730739c21b3fb0a7af84a1554c9c0f751b09bb077f0fbd7481acfb70d0a5",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": 0,
+              "scoreAvailability": "complete",
+              "tier": "TRIAGE",
+              "reasons": [
+                "judge_failure"
+              ],
+              "contributions": {
+                "extra_contact": 0,
+                "reopening": 0,
+                "assignee_transition": 0,
+                "group_transition": 0,
+                "channel_switch": 0,
+                "wait_on_support": 0
+              },
+              "metrics": {
+                "contactCount": 1,
+                "reopenings": 0,
+                "assigneeTransitions": 0,
+                "groupTransitions": 0,
+                "channelSwitches": 0,
+                "waitMs": 300000
+              },
+              "trading": {
+                "state": "open",
+                "errors": [],
+                "timeZone": "Europe/London",
+                "localDay": "tue",
+                "processingState": "open",
+                "eventState": "open"
+              },
+              "judge": {
+                "status": "judge_off",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_triage",
+              "postHash": "af39954b7b712eda8b9f2aaaf9b69932003879ac32d9024d7a22690affc8bd9b",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "f2f90408dc4fb3823ce9ed06c94f8f3ab733767c3c691e8fea8075716becff48"
+          }
+        ],
+        "head": "f2f90408dc4fb3823ce9ed06c94f8f3ab733767c3c691e8fea8075716becff48"
+      }
+    },
+    {
+      "ref": "EA-25",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-25-1",
+              "inputHash": "873f21af0768d28b73c65bf282c21de0d3747300dcb09296bd5d14de831f6c42",
+              "historyHash": "076b89b801c5dc45e5668d42e4e9d7dfaca6f731fa1cecf737827469ad39858f",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": null,
+              "scoreAvailability": "unknown",
+              "tier": "TRIAGE",
+              "reasons": [
+                "missing_history",
+                "ambiguous_issue_link",
+                "judge_failure"
+              ],
+              "contributions": {},
+              "metrics": {
+                "contactCount": 1,
+                "reopenings": 0,
+                "assigneeTransitions": 0,
+                "groupTransitions": 0,
+                "channelSwitches": 0,
+                "waitMs": 300000
+              },
+              "trading": {
+                "state": "open",
+                "errors": [],
+                "timeZone": "Europe/London",
+                "localDay": "wed",
+                "processingState": "open",
+                "eventState": "open"
+              },
+              "judge": {
+                "status": "judge_input_incomplete",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_triage",
+              "postHash": "d201f7ec801d2d0be40fc33bb5f99b0aef00e7163b8b565b484dfb41a9f6f5f8",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "ec1df218d26e706d471c410bf0d3ceb2946bad1af4fb1fb911e706f426459be8"
+          }
+        ],
+        "head": "ec1df218d26e706d471c410bf0d3ceb2946bad1af4fb1fb911e706f426459be8"
+      }
+    },
+    {
+      "ref": "EA-26",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-26-1",
+              "inputHash": "05156262a97c92fbe5fc6bb199af43c488fd04db3c9b8aa5d212069e0999f6d2",
+              "historyHash": "4d1c6a8d910bc3112c010dd95297a915a88632f7c869d51defde633405848599",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": null,
+              "scoreAvailability": "unknown",
+              "tier": "TRIAGE",
+              "reasons": [
+                "missing_requester",
+                "invalid_issueRef",
+                "missing_history",
+                "ambiguous_issue_link",
+                "judge_failure"
+              ],
+              "contributions": {},
+              "metrics": {
+                "contactCount": 0,
+                "reopenings": 0,
+                "assigneeTransitions": 0,
+                "groupTransitions": 0,
+                "channelSwitches": 0,
+                "waitMs": 0
+              },
+              "trading": {
+                "state": "open",
+                "errors": [],
+                "timeZone": "America/New_York",
+                "localDay": "wed",
+                "processingState": "open",
+                "eventState": "open"
+              },
+              "judge": {
+                "status": "judge_input_incomplete",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_triage",
+              "postHash": "1af49bf017bdd25db0815cd378f500cf219ff25c5c4de5c099dff4ddd6b41653",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "1732fa8f8957d2cd8342a92efe9a17806657f3df3b9756dd1b5503b3306ace08"
+          }
+        ],
+        "head": "1732fa8f8957d2cd8342a92efe9a17806657f3df3b9756dd1b5503b3306ace08"
+      }
+    },
+    {
+      "ref": "EA-27",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-27-1",
+              "inputHash": "1354428dbe00fba58b496318ba325a62fbc58cbfa9795a48afa9c4c747e2768d",
+              "historyHash": "55ca56cff3fa428f5e8bc2e94d462ca068feaed7803a7ccab460f5c850feca9f",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": 0,
+              "scoreAvailability": "complete",
+              "tier": "TRIAGE",
+              "reasons": [
+                "missing_trading_hours",
+                "judge_failure"
+              ],
+              "contributions": {
+                "extra_contact": 0,
+                "reopening": 0,
+                "assignee_transition": 0,
+                "group_transition": 0,
+                "channel_switch": 0,
+                "wait_on_support": 0
+              },
+              "metrics": {
+                "contactCount": 1,
+                "reopenings": 0,
+                "assigneeTransitions": 0,
+                "groupTransitions": 0,
+                "channelSwitches": 0,
+                "waitMs": 300000
+              },
+              "trading": {
+                "state": "unknown",
+                "errors": [
+                  "missing_trading_hours"
+                ],
+                "processingState": "unknown",
+                "eventState": "unknown"
+              },
+              "judge": {
+                "status": "judge_off",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_triage",
+              "postHash": "4f0498fc6c454504ecece36fb94fd83df5f11113a7484baf38d7221f57731cd3",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "ca3adaa41d8b9b4c37a93aa4fc3176facd5447c3de3dde5a976483cda23885b2"
+          }
+        ],
+        "head": "ca3adaa41d8b9b4c37a93aa4fc3176facd5447c3de3dde5a976483cda23885b2"
+      }
+    },
+    {
+      "ref": "EA-28",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-28-1",
+              "inputHash": "83e145b26878b450715e18524826cdc9e434e407a82d63b44e853975ac4e31cf",
+              "historyHash": "dfd875a62deaa76301a87d4d3356c99121cada56cf5e6afcb196f6014d777f93",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": 0,
+              "scoreAvailability": "complete",
+              "tier": "TRIAGE",
+              "reasons": [
+                "missing_timezone",
+                "judge_failure"
+              ],
+              "contributions": {
+                "extra_contact": 0,
+                "reopening": 0,
+                "assignee_transition": 0,
+                "group_transition": 0,
+                "channel_switch": 0,
+                "wait_on_support": 0
+              },
+              "metrics": {
+                "contactCount": 1,
+                "reopenings": 0,
+                "assigneeTransitions": 0,
+                "groupTransitions": 0,
+                "channelSwitches": 0,
+                "waitMs": 300000
+              },
+              "trading": {
+                "state": "unknown",
+                "errors": [
+                  "missing_timezone"
+                ],
+                "processingState": "unknown",
+                "eventState": "unknown"
+              },
+              "judge": {
+                "status": "judge_off",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_triage",
+              "postHash": "0fb0e2164ad88716666b0d83f53d61658cd69df4a6703e67cf39bd8cc4fc7993",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "6554f0c0aee996728ccec293bc2c20da870fea7b3c8794582b684b80a01b954c"
+          }
+        ],
+        "head": "6554f0c0aee996728ccec293bc2c20da870fea7b3c8794582b684b80a01b954c"
+      }
+    },
+    {
+      "ref": "EA-29",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-29-4",
+              "inputHash": "39f27b74da240682b4b07f2b1cef94a8a4c941e94764bf6db0651921c72be677",
+              "historyHash": "a90eb2edd4cec1587679fc165ac0c0afc992e9294852c23bd06c4339a95cdb6a",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": 6,
+              "scoreAvailability": "complete",
+              "tier": "ESCALATED",
+              "reasons": [
+                "extra_contact",
+                "reopening",
+                "judge_failure"
+              ],
+              "contributions": {
+                "extra_contact": 4,
+                "reopening": 2,
+                "assignee_transition": 0,
+                "group_transition": 0,
+                "channel_switch": 0,
+                "wait_on_support": 0
+              },
+              "metrics": {
+                "contactCount": 3,
+                "reopenings": 1,
+                "assigneeTransitions": 0,
+                "groupTransitions": 0,
+                "channelSwitches": 0,
+                "waitMs": 8100000
+              },
+              "trading": {
+                "state": "open",
+                "errors": [],
+                "timeZone": "Europe/London",
+                "localDay": "wed",
+                "processingState": "open",
+                "eventState": "open"
+              },
+              "judge": {
+                "status": "judge_off",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_channel",
+              "postHash": "1045227ace6cb8878376c9653ee069295795da1d758ed1eb2ece1d7d377d12ec",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "dd97136900072448cc6d4fd7680a22a85db46dcaa4e279b98d12f937180417fd"
+          }
+        ],
+        "head": "dd97136900072448cc6d4fd7680a22a85db46dcaa4e279b98d12f937180417fd"
+      }
+    },
+    {
+      "ref": "EA-30",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-30-1",
+              "inputHash": "57afec19c156912f17304f8e952ded6a514d27b1e50d4bda5ebf947c6d0601ff",
+              "historyHash": "542d77a65bf524da14aa28d9248211e40d7a11c4274a699418f53ea41dfa7736",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": 0,
+              "scoreAvailability": "complete",
+              "tier": "TRIAGE",
+              "reasons": [
+                "judge_failure"
+              ],
+              "contributions": {
+                "extra_contact": 0,
+                "reopening": 0,
+                "assignee_transition": 0,
+                "group_transition": 0,
+                "channel_switch": 0,
+                "wait_on_support": 0
+              },
+              "metrics": {
+                "contactCount": 1,
+                "reopenings": 0,
+                "assigneeTransitions": 0,
+                "groupTransitions": 0,
+                "channelSwitches": 0,
+                "waitMs": 600000
+              },
+              "trading": {
+                "state": "open",
+                "errors": [],
+                "timeZone": "America/New_York",
+                "localDay": "wed",
+                "processingState": "open",
+                "eventState": "open"
+              },
+              "judge": {
+                "status": "judge_off",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_triage",
+              "postHash": "2d0db48ea9d43c32d8e966677c5baf61693aaa6870633d7632acb6421aa0ea7c",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "5f73d0daef0c49e4ddfa662615c02bf43dae2ce6e031749c5cc2c017d6482f50"
+          }
+        ],
+        "head": "5f73d0daef0c49e4ddfa662615c02bf43dae2ce6e031749c5cc2c017d6482f50"
+      }
+    },
+    {
+      "ref": "EA-31",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-31-4",
+              "inputHash": "670ce7c2cdeb07a0c575aa6068ef91bd367aaaf74da8f6ccd6dd5876a97fbd25",
+              "historyHash": "2a9eb0bf35bac30d3a70beee40356a781cf1a908b2d510731e82837340d61616",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": 6,
+              "scoreAvailability": "complete",
+              "tier": "ESCALATED",
+              "reasons": [
+                "extra_contact",
+                "reopening",
+                "judge_failure"
+              ],
+              "contributions": {
+                "extra_contact": 4,
+                "reopening": 2,
+                "assignee_transition": 0,
+                "group_transition": 0,
+                "channel_switch": 0,
+                "wait_on_support": 0
+              },
+              "metrics": {
+                "contactCount": 3,
+                "reopenings": 1,
+                "assigneeTransitions": 0,
+                "groupTransitions": 0,
+                "channelSwitches": 0,
+                "waitMs": 8100000
+              },
+              "trading": {
+                "state": "open",
+                "errors": [],
+                "timeZone": "Europe/London",
+                "localDay": "thu",
+                "processingState": "open",
+                "eventState": "open"
+              },
+              "judge": {
+                "status": "judge_off",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_channel",
+              "postHash": "77066a7868adae577bf982e1111de047c514ceb55ee4a1741c22d89383ceaf95",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "f9afd3794dc8143b932194be585aa9ff0d00d6211fbc7f341bff578af934b228"
+          }
+        ],
+        "head": "f9afd3794dc8143b932194be585aa9ff0d00d6211fbc7f341bff578af934b228"
+      }
+    },
+    {
+      "ref": "EA-32",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-32-2",
+              "inputHash": "a01875fbef0f49efc217304c28df08ee0739bdfde07045b427eed03276af39bf",
+              "historyHash": "47f10a9cdc5b79f3df7713ce7dfcec4ec5c9060b8d66dd9139be4d2a83d6f728",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": 0,
+              "scoreAvailability": "complete",
+              "tier": "TRIAGE",
+              "reasons": [
+                "judge_failure"
+              ],
+              "contributions": {
+                "extra_contact": 0,
+                "reopening": 0,
+                "assignee_transition": 0,
+                "group_transition": 0,
+                "channel_switch": 0,
+                "wait_on_support": 0
+              },
+              "metrics": {
+                "contactCount": 1,
+                "reopenings": 0,
+                "assigneeTransitions": 0,
+                "groupTransitions": 0,
+                "channelSwitches": 0,
+                "waitMs": 900000
+              },
+              "trading": {
+                "state": "open",
+                "errors": [],
+                "timeZone": "Europe/Brussels",
+                "localDay": "sat",
+                "processingState": "open",
+                "eventState": "open"
+              },
+              "judge": {
+                "status": "judge_off",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_triage",
+              "postHash": "42d26ac04b0f3cf7846599cb40c3de77fa23f3bfe41e52ceb317679a51d425e7",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "068da6434385bcc80de944e4fdafdd52789bff931299d22c99bb8e5e2734723e"
+          }
+        ],
+        "head": "068da6434385bcc80de944e4fdafdd52789bff931299d22c99bb8e5e2734723e"
+      }
+    },
+    {
+      "ref": "EA-33",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-33-1",
+              "inputHash": "0640c42c8b688520eaa73a80b0a0a4144651c0fbd7a7ec6e184f97f8f731e7c1",
+              "historyHash": "a8290b79a88958aa0d7ac95796cf161e811e2040e9df87c35262751e2cd58b2c",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": 6,
+              "scoreAvailability": "complete",
+              "tier": "ESCALATED",
+              "reasons": [
+                "floor_trading_outage",
+                "judge_failure"
+              ],
+              "contributions": {
+                "extra_contact": 0,
+                "reopening": 0,
+                "assignee_transition": 0,
+                "group_transition": 0,
+                "channel_switch": 0,
+                "wait_on_support": 0
+              },
+              "metrics": {
+                "contactCount": 1,
+                "reopenings": 0,
+                "assigneeTransitions": 0,
+                "groupTransitions": 0,
+                "channelSwitches": 0,
+                "waitMs": 300000
+              },
+              "trading": {
+                "state": "open",
+                "errors": [],
+                "timeZone": "Europe/Brussels",
+                "localDay": "sat",
+                "processingState": "open",
+                "eventState": "open"
+              },
+              "judge": {
+                "status": "judge_off",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_channel",
+              "postHash": "8864652bb164e9eefa2fd473a186b4bdc833ca8ab33821c3cd606b4d5537c5f9",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "2186f72023b84e4fea8de61d2bf27cb32b71f3f6c7a04af275aee6d797715f86"
+          }
+        ],
+        "head": "2186f72023b84e4fea8de61d2bf27cb32b71f3f6c7a04af275aee6d797715f86"
+      }
+    },
+    {
+      "ref": "EA-34",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-34-1",
+              "inputHash": "6bd067441051259c220a5263f566fae0b83a91d28096298eda4fa0eb518b2efb",
+              "historyHash": "5a79242866c917f0d9e1e4b0f1025cc019d764700c6d0854d1be2eafe968102b",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": 0,
+              "scoreAvailability": "complete",
+              "tier": "TRIAGE",
+              "reasons": [
+                "judge_failure"
+              ],
+              "contributions": {
+                "extra_contact": 0,
+                "reopening": 0,
+                "assignee_transition": 0,
+                "group_transition": 0,
+                "channel_switch": 0,
+                "wait_on_support": 0
+              },
+              "metrics": {
+                "contactCount": 1,
+                "reopenings": 0,
+                "assigneeTransitions": 0,
+                "groupTransitions": 0,
+                "channelSwitches": 0,
+                "waitMs": 600000
+              },
+              "trading": {
+                "state": "open",
+                "errors": [],
+                "timeZone": "Europe/London",
+                "localDay": "wed",
+                "processingState": "open",
+                "eventState": "open"
+              },
+              "judge": {
+                "status": "judge_off",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_triage",
+              "postHash": "a982baf09bbe1570dbca8e242bf8c07bcfebaf55ab4c2228d33b91cf325079d6",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "26c10add8f61a19d3fae50e360e87687fc0f61a716f1ddba2c4485b7456a2253"
+          }
+        ],
+        "head": "26c10add8f61a19d3fae50e360e87687fc0f61a716f1ddba2c4485b7456a2253"
+      }
+    },
+    {
+      "ref": "EA-35",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-35-1",
+              "inputHash": "72138771c2d7660ead4021207965980ef2a25cc63c78bcf752c0e2ab4206469d",
+              "historyHash": "6ae2a1976fa64ff6de1b1f5d97b2f07fb63f875088048d077f28df48334c6138",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": 0,
+              "scoreAvailability": "complete",
+              "tier": "TRIAGE",
+              "reasons": [
+                "judge_failure"
+              ],
+              "contributions": {
+                "extra_contact": 0,
+                "reopening": 0,
+                "assignee_transition": 0,
+                "group_transition": 0,
+                "channel_switch": 0,
+                "wait_on_support": 0
+              },
+              "metrics": {
+                "contactCount": 1,
+                "reopenings": 0,
+                "assigneeTransitions": 0,
+                "groupTransitions": 0,
+                "channelSwitches": 0,
+                "waitMs": 300000
+              },
+              "trading": {
+                "state": "open",
+                "errors": [],
+                "timeZone": "Europe/London",
+                "localDay": "thu",
+                "processingState": "open",
+                "eventState": "open"
+              },
+              "judge": {
+                "status": "judge_off",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_triage",
+              "postHash": "005dcbf453df3c6219e1632d437c011032fb8855a1d50dd6dc1b6c11c476a28f",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "588cd7936963a166b10bb68130d4cb36997e5f212f1e6cefdaf26eba7806bbe5"
+          }
+        ],
+        "head": "588cd7936963a166b10bb68130d4cb36997e5f212f1e6cefdaf26eba7806bbe5"
+      }
+    },
+    {
+      "ref": "EA-36",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-36-1",
+              "inputHash": "4a095784df491feacea6ff3ab80d62a7580c2d4c9a666eb48b47e0f7d2192c6c",
+              "historyHash": "b902a1c7fba40d9efe83a9879d53ca61bce239a9ac91dc1c5914362c97fbfbf1",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": 6,
+              "scoreAvailability": "complete",
+              "tier": "ESCALATED",
+              "reasons": [
+                "floor_repeated_effort",
+                "judge_failure"
+              ],
+              "contributions": {
+                "extra_contact": 0,
+                "reopening": 0,
+                "assignee_transition": 0,
+                "group_transition": 0,
+                "channel_switch": 0,
+                "wait_on_support": 0
+              },
+              "metrics": {
+                "contactCount": 1,
+                "reopenings": 0,
+                "assigneeTransitions": 0,
+                "groupTransitions": 0,
+                "channelSwitches": 0,
+                "waitMs": 300000
+              },
+              "trading": {
+                "state": "open",
+                "errors": [],
+                "timeZone": "America/New_York",
+                "localDay": "mon",
+                "processingState": "open",
+                "eventState": "open"
+              },
+              "judge": {
+                "status": "judge_off",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_channel",
+              "postHash": "b72590988c47d8dde90ede95f170c6c1a6b47da4fa524b9cf39a035d67ada76b",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "a64bf0fc9000ef12bdacf9938ef4c91eb2fac4440732157b2d9da40f4083dba1"
+          }
+        ],
+        "head": "a64bf0fc9000ef12bdacf9938ef4c91eb2fac4440732157b2d9da40f4083dba1"
+      }
+    },
+    {
+      "ref": "EA-37",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-37-5",
+              "inputHash": "fbdc8594acfb2699de1488b7a46ef7b0111163397b540f4241e0c95ec0f67bf6",
+              "historyHash": "ca434cf2446005ab645a3ca5d47e5482062ad4d647b9619222b6e440022465d3",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": 0,
+              "scoreAvailability": "complete",
+              "tier": "TRIAGE",
+              "reasons": [
+                "judge_failure"
+              ],
+              "contributions": {
+                "extra_contact": 0,
+                "reopening": 0,
+                "assignee_transition": 0,
+                "group_transition": 0,
+                "channel_switch": 0,
+                "wait_on_support": 0
+              },
+              "metrics": {
+                "contactCount": 1,
+                "reopenings": 0,
+                "assigneeTransitions": 0,
+                "groupTransitions": 0,
+                "channelSwitches": 0,
+                "waitMs": 900000
+              },
+              "trading": {
+                "state": "open",
+                "errors": [],
+                "timeZone": "Europe/London",
+                "localDay": "wed",
+                "processingState": "open",
+                "eventState": "open"
+              },
+              "judge": {
+                "status": "judge_off",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_triage",
+              "postHash": "30ae3fc0fffaf9f5db815e689d0090d8c69dd7e64cbf6eeeea4229cf4e40da16",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "688635d69bcfa26741f3a0b2cb3d309b69cd1cfeeb636da461ec16b14ee0f34c"
+          }
+        ],
+        "head": "688635d69bcfa26741f3a0b2cb3d309b69cd1cfeeb636da461ec16b14ee0f34c"
+      }
+    },
+    {
+      "ref": "EA-38",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-38-1",
+              "inputHash": "c76139f898f58ee01dceb0af7a02787844d23b3e1d76e43e3020447c0c162bdc",
+              "historyHash": "68a76dbba3c722fd446e3cec3260fc1a1a2a7dfc8c050c14fe29032a917a48cb",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": null,
+              "scoreAvailability": "unknown",
+              "tier": "TRIAGE",
+              "reasons": [
+                "unknown_author",
+                "judge_failure"
+              ],
+              "contributions": {},
+              "metrics": {
+                "contactCount": 0,
+                "reopenings": 0,
+                "assigneeTransitions": 0,
+                "groupTransitions": 0,
+                "channelSwitches": 0,
+                "waitMs": 0
+              },
+              "trading": {
+                "state": "open",
+                "errors": [],
+                "timeZone": "America/New_York",
+                "localDay": "wed",
+                "processingState": "open",
+                "eventState": "open"
+              },
+              "judge": {
+                "status": "judge_input_incomplete",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_triage",
+              "postHash": "56ce627a234281b399082ab3ae1ebba5f97320bf852af5f782423c18d09893fd",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "0879a84d30e96d13e45b93765bcd103142767cf3ed2390be210486977ffa1029"
+          }
+        ],
+        "head": "0879a84d30e96d13e45b93765bcd103142767cf3ed2390be210486977ffa1029"
+      }
+    },
+    {
+      "ref": "EA-39",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-39-1",
+              "inputHash": "915a8a8deeb71943c14289b672f618902f9c1a573d1940f948b2afe7e5598783",
+              "historyHash": "40d7fed61068e70b3cece4fb896d50e45bfc366ec486a352b8d2d2d6425c8bb0",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": 0,
+              "scoreAvailability": "complete",
+              "tier": "TRIAGE",
+              "reasons": [
+                "judge_failure"
+              ],
+              "contributions": {
+                "extra_contact": 0,
+                "reopening": 0,
+                "assignee_transition": 0,
+                "group_transition": 0,
+                "channel_switch": 0,
+                "wait_on_support": 0
+              },
+              "metrics": {
+                "contactCount": 1,
+                "reopenings": 0,
+                "assigneeTransitions": 0,
+                "groupTransitions": 0,
+                "channelSwitches": 0,
+                "waitMs": 300000
+              },
+              "trading": {
+                "state": "open",
+                "errors": [],
+                "timeZone": "Europe/London",
+                "localDay": "fri",
+                "processingState": "open",
+                "eventState": "open"
+              },
+              "judge": {
+                "status": "judge_off",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_triage",
+              "postHash": "12b075485a5e66bb582db1993464c694fe1bbee6ba2d0345d7941e4242616dc5",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "0b8ce7c5b6f25b52aa1dd3236eb5f31f7ea2b6515792c695e9b88469b12c235a"
+          }
+        ],
+        "head": "0b8ce7c5b6f25b52aa1dd3236eb5f31f7ea2b6515792c695e9b88469b12c235a"
+      }
+    },
+    {
+      "ref": "EA-40",
+      "audit": {
+        "records": [
+          {
+            "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record": {
+              "kind": "decision",
+              "ref": "EV-EA-40-1",
+              "inputHash": "640d19767088190a7aeb9c18fce0bd289e7cff19d7d8e16b50c208d47a52bc9b",
+              "historyHash": "1b430c1fdf7374dfd2d7490a6949eec89541b8078fa2c02267d5c79608adfbb3",
+              "configHash": "5a4e188284a1d0a33a14056796332c8c79e3c1476d1062d13f6ee809519ec951",
+              "sourceHash": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+              "score": 0,
+              "scoreAvailability": "complete",
+              "tier": "TRIAGE",
+              "reasons": [
+                "judge_failure"
+              ],
+              "contributions": {
+                "extra_contact": 0,
+                "reopening": 0,
+                "assignee_transition": 0,
+                "group_transition": 0,
+                "channel_switch": 0,
+                "wait_on_support": 0
+              },
+              "metrics": {
+                "contactCount": 1,
+                "reopenings": 0,
+                "assigneeTransitions": 0,
+                "groupTransitions": 0,
+                "channelSwitches": 0,
+                "waitMs": 300000
+              },
+              "trading": {
+                "state": "open",
+                "errors": [],
+                "timeZone": "America/New_York",
+                "localDay": "tue",
+                "processingState": "open",
+                "eventState": "open"
+              },
+              "judge": {
+                "status": "judge_off",
+                "provenance": "off"
+              },
+              "destination": "mock_lead_triage",
+              "postHash": "7a217dcfff3451ad81ba4c6be926a6edd96f7ff02a1d3dbc586c7c977f1ce2f9",
+              "effects": {
+                "customerWrites": 0,
+                "ticketWrites": 0
+              },
+              "paused": false
+            },
+            "hash": "598aff6ff4dca8a268ce471d2f1aa5df8ceca86b0356682ddd565907fc59e3b6"
+          }
+        ],
+        "head": "598aff6ff4dca8a268ce471d2f1aa5df8ceca86b0356682ddd565907fc59e3b6"
+      }
+    }
+  ],
+  "spend": {
+    "spentUsd": 0,
+    "calls": [],
+    "live": false
+  },
+  "complete": true
+}

@@ -1,0 +1,280 @@
+{
+  "schemaVersion": "1.0.0",
+  "model": "jev-1.14.0",
+  "templates": {
+    "confident_no": {
+      "model": "jev-1.14.0",
+      "answers": {
+        "repeated_effort": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "current_trading_outage": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "topic_relevant": {
+          "type": "noul",
+          "noul": 0.97
+        }
+      },
+      "usage": {
+        "input_tokens": 305,
+        "output_tokens": 21
+      }
+    },
+    "confident_repeated_effort": {
+      "model": "jev-1.14.0",
+      "answers": {
+        "repeated_effort": {
+          "type": "noul",
+          "noul": 0.95
+        },
+        "current_trading_outage": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "topic_relevant": {
+          "type": "noul",
+          "noul": 0.96
+        }
+      },
+      "usage": {
+        "input_tokens": 342,
+        "output_tokens": 21
+      }
+    },
+    "confident_trading_outage": {
+      "model": "jev-1.14.0",
+      "answers": {
+        "repeated_effort": {
+          "type": "noul",
+          "noul": 0.04
+        },
+        "current_trading_outage": {
+          "type": "noul",
+          "noul": 0.96
+        },
+        "topic_relevant": {
+          "type": "noul",
+          "noul": 0.98
+        }
+      },
+      "usage": {
+        "input_tokens": 328,
+        "output_tokens": 21
+      }
+    },
+    "low_confidence": {
+      "model": "jev-1.14.0",
+      "answers": {
+        "repeated_effort": {
+          "type": "noul",
+          "noul": 0.48
+        },
+        "current_trading_outage": {
+          "type": "noul",
+          "noul": 0.51
+        },
+        "topic_relevant": {
+          "type": "noul",
+          "noul": 0.89
+        }
+      },
+      "usage": {
+        "input_tokens": 315,
+        "output_tokens": 21
+      }
+    },
+    "topic_conflict": {
+      "model": "jev-1.14.0",
+      "answers": {
+        "repeated_effort": {
+          "type": "noul",
+          "noul": 0.05
+        },
+        "current_trading_outage": {
+          "type": "noul",
+          "noul": 0.92
+        },
+        "topic_relevant": {
+          "type": "noul",
+          "noul": 0.06
+        }
+      },
+      "usage": {
+        "input_tokens": 318,
+        "output_tokens": 21
+      }
+    },
+    "timeout": {
+      "error": "ETIMEDOUT",
+      "latencyMs": 5000
+    },
+    "http_503": {
+      "statusCode": 503,
+      "error": "Service Unavailable"
+    },
+    "malformed_payload": {
+      "statusCode": 200,
+      "rawResponse": {
+        "model": "jev-1.14.0",
+        "answers": {
+          "repeated_effort": {
+            "type": "noul",
+            "noul": "not-a-number"
+          }
+        }
+      }
+    }
+  },
+  "byCaseRef": {
+    "DEV-01": {
+      "model": "jev-1.14.0",
+      "answers": {
+        "repeated_effort": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "current_trading_outage": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "topic_relevant": {
+          "type": "noul",
+          "noul": 0.98
+        }
+      },
+      "usage": {
+        "input_tokens": 310,
+        "output_tokens": 21
+      }
+    },
+    "DEV-02": {
+      "model": "jev-1.14.0",
+      "answers": {
+        "repeated_effort": {
+          "type": "noul",
+          "noul": 0.95
+        },
+        "current_trading_outage": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "topic_relevant": {
+          "type": "noul",
+          "noul": 0.97
+        }
+      },
+      "usage": {
+        "input_tokens": 310,
+        "output_tokens": 21
+      }
+    },
+    "DEV-03": {
+      "model": "jev-1.14.0",
+      "answers": {
+        "repeated_effort": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "current_trading_outage": {
+          "type": "noul",
+          "noul": 0.96
+        },
+        "topic_relevant": {
+          "type": "noul",
+          "noul": 0.99
+        }
+      },
+      "usage": {
+        "input_tokens": 310,
+        "output_tokens": 21
+      }
+    },
+    "DEV-04": {
+      "model": "jev-1.14.0",
+      "answers": {
+        "repeated_effort": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "current_trading_outage": {
+          "type": "noul",
+          "noul": 0.05
+        },
+        "topic_relevant": {
+          "type": "noul",
+          "noul": 0.95
+        }
+      },
+      "usage": {
+        "input_tokens": 310,
+        "output_tokens": 21
+      }
+    },
+    "DEV-05": {
+      "model": "jev-1.14.0",
+      "answers": {
+        "repeated_effort": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "current_trading_outage": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "topic_relevant": {
+          "type": "noul",
+          "noul": 0.94
+        }
+      },
+      "usage": {
+        "input_tokens": 310,
+        "output_tokens": 21
+      }
+    },
+    "DEV-06": {
+      "model": "jev-1.14.0",
+      "answers": {
+        "repeated_effort": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "current_trading_outage": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "topic_relevant": {
+          "type": "noul",
+          "noul": 0.95
+        }
+      },
+      "usage": {
+        "input_tokens": 310,
+        "output_tokens": 21
+      }
+    },
+    "DEV-07": {
+      "model": "jev-1.14.0",
+      "answers": {
+        "repeated_effort": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "current_trading_outage": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "topic_relevant": {
+          "type": "noul",
+          "noul": 0.93
+        }
+      },
+      "usage": {
+        "input_tokens": 310,
+        "output_tokens": 21
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "jev-1.14.0",
+  "endpoint": "https://api.typesafe.ai/v1/systemone",
+  "timeoutMs": 5000,
+  "questions": [
+    "repeated_effort",
+    "current_trading_outage",
+    "topic_relevant"
+  ],
+  "clear": 0.1,
+  "flag": 0.9,
+  "maxInputTokens": 40000,
+  "maxOutputTokens": 1000,
+  "buildCapUsd": 0.01,
+  "inputTokenUsd": 4.2e-8
+}

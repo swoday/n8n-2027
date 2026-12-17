@@ -1,0 +1,27 @@
+[
+  {
+    "channel": "helpdesk_webhook",
+    "adapter": "synthetic",
+    "entryPoint": "handleEvent"
+  },
+  {
+    "channel": "email_forward",
+    "adapter": "synthetic",
+    "entryPoint": "handleEvent"
+  },
+  {
+    "channel": "chat",
+    "adapter": "synthetic",
+    "entryPoint": "handleEvent"
+  },
+  {
+    "channel": "staff_note",
+    "adapter": "synthetic",
+    "entryPoint": "handleEvent"
+  },
+  {
+    "channel": "agent_bot_message",
+    "adapter": "synthetic",
+    "entryPoint": "handleEvent"
+  }
+]

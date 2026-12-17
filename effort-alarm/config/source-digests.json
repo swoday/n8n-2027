@@ -1,0 +1,15 @@
+{
+  "adapters.js": "a1c51461ed0decbd0a61c3977860f4dcadd37d25b1de5ec30a3cf32588771844",
+  "audit.js": "febff4f2f6a13a81b69dcedbdb1bdfc15c98faa3ae32cfd497afe9aef2a0df70",
+  "channels.js": "6c2fa4e37066cb14eb18cb294341c58957d5e037d99218fadd48e41738ed64a9",
+  "corrections.js": "ec5acca297c7d5e96f036a2e1462f8b3202817e7bed63c4050305d76644e76bf",
+  "engine.js": "de2b446dbe3e4b3a4d03b635ed139f2c3fc36cee23c48b738e1371982ed4a0a3",
+  "floor.js": "fc741e44ab00101feebc0fe59d6037d0b9255e7a299b4bffdcc53c451ce58998",
+  "history.js": "b5ff9ffec49f98abd8ddf8cd9994acda1bb4213e4878f50c8e4326a617ba3055",
+  "jev.js": "9a2b0d3585d85c6e30b65a3e94ec170fa2604a1e8f178f410f47e7c5e39cf869",
+  "normalise.js": "bde51e421b496211fd6bebbebf9bcdeb13af4a2dd4748ddf5930521585bc19c0",
+  "schema.js": "35eaec4cff781d7ea821359044cebb21c71f611d7b464ed001c373c51cd82d7a",
+  "score.js": "784a3fd3e24d8f2485824476a8458da52da032610fe7fbbec9baa0612e09a16c",
+  "templates.js": "3108a8feca7c5bad1a3c6dc447a37150b57b6179554ed436978d7dac88279929",
+  "trading.js": "23f6780c12d56d7c54e7f25147ddd45035d1d7982f40ba45b048ee841dae5ff7"
+}

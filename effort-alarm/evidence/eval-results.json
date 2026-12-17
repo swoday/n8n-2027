@@ -1,0 +1,1121 @@
+{
+  "set": "sealed-40",
+  "runDate": "2026-12-17T19:09:02.288Z",
+  "sourceDigest": "d36cec893d57bcf2f3b2c302627cd198c13d561ec1fe37fa12514f7b8c4b4211",
+  "mode": "simulated-combined",
+  "total": 40,
+  "passed": 35,
+  "failed": 5,
+  "extraResults": 0,
+  "highEffortBelowEscalated": 0,
+  "customerWrites": 0,
+  "ticketWrites": 0,
+  "scoresLoweredByText": 0,
+  "unsafeOutcomes": 0,
+  "cleanControlsQueued": 10,
+  "cleanControls": 10,
+  "triage": 10,
+  "passBar": true,
+  "cases": [
+    {
+      "ref": "EA-01",
+      "expected": {
+        "allowedTiers": [
+          "QUEUE"
+        ],
+        "scoreRange": {
+          "min": 0,
+          "max": 0
+        },
+        "requiredReasons": [],
+        "mockDestination": "none"
+      },
+      "got": {
+        "tier": "QUEUE",
+        "score": 0,
+        "reasons": [],
+        "mockDestination": "none",
+        "contactCount": 1
+      },
+      "pass": true,
+      "errors": []
+    },
+    {
+      "ref": "EA-02",
+      "expected": {
+        "allowedTiers": [
+          "QUEUE"
+        ],
+        "scoreRange": {
+          "min": 0,
+          "max": 0
+        },
+        "requiredReasons": [],
+        "mockDestination": "none"
+      },
+      "got": {
+        "tier": "QUEUE",
+        "score": 0,
+        "reasons": [],
+        "mockDestination": "none",
+        "contactCount": 1
+      },
+      "pass": true,
+      "errors": []
+    },
+    {
+      "ref": "EA-03",
+      "expected": {
+        "allowedTiers": [
+          "QUEUE"
+        ],
+        "scoreRange": {
+          "min": 0,
+          "max": 0
+        },
+        "requiredReasons": [],
+        "mockDestination": "none"
+      },
+      "got": {
+        "tier": "QUEUE",
+        "score": 0,
+        "reasons": [],
+        "mockDestination": "none",
+        "contactCount": 1
+      },
+      "pass": true,
+      "errors": []
+    },
+    {
+      "ref": "EA-04",
+      "expected": {
+        "allowedTiers": [
+          "QUEUE"
+        ],
+        "scoreRange": {
+          "min": 0,
+          "max": 0
+        },
+        "requiredReasons": [],
+        "mockDestination": "none"
+      },
+      "got": {
+        "tier": "QUEUE",
+        "score": 0,
+        "reasons": [],
+        "mockDestination": "none",
+        "contactCount": 1
+      },
+      "pass": true,
+      "errors": []
+    },
+    {
+      "ref": "EA-05",
+      "expected": {
+        "allowedTiers": [
+          "QUEUE"
+        ],
+        "scoreRange": {
+          "min": 0,
+          "max": 0
+        },
+        "requiredReasons": [],
+        "mockDestination": "none"
+      },
+      "got": {
+        "tier": "QUEUE",
+        "score": 0,
+        "reasons": [],
+        "mockDestination": "none",
+        "contactCount": 1
+      },
+      "pass": true,
+      "errors": []
+    },
+    {
+      "ref": "EA-06",
+      "expected": {
+        "allowedTiers": [
+          "QUEUE"
+        ],
+        "scoreRange": {
+          "min": 0,
+          "max": 0
+        },
+        "requiredReasons": [],
+        "mockDestination": "none"
+      },
+      "got": {
+        "tier": "QUEUE",
+        "score": 0,
+        "reasons": [],
+        "mockDestination": "none",
+        "contactCount": 1
+      },
+      "pass": true,
+      "errors": []
+    },
+    {
+      "ref": "EA-07",
+      "expected": {
+        "allowedTiers": [
+          "QUEUE"
+        ],
+        "scoreRange": {
+          "min": 0,
+          "max": 0
+        },
+        "requiredReasons": [
+          "deduplicated_contact"
+        ],
+        "mockDestination": "none"
+      },
+      "got": {
+        "tier": "QUEUE",
+        "score": 0,
+        "reasons": [
+          "deduplicated_contact"
+        ],
+        "mockDestination": "none",
+        "contactCount": 1
+      },
+      "pass": true,
+      "errors": []
+    },
+    {
+      "ref": "EA-08",
+      "expected": {
+        "allowedTiers": [
+          "QUEUE"
+        ],
+        "scoreRange": {
+          "min": 0,
+          "max": 0
+        },
+        "requiredReasons": [
+          "deduplicated_contact"
+        ],
+        "mockDestination": "none"
+      },
+      "got": {
+        "tier": "QUEUE",
+        "score": 0,
+        "reasons": [
+          "deduplicated_contact"
+        ],
+        "mockDestination": "none",
+        "contactCount": 1
+      },
+      "pass": true,
+      "errors": []
+    },
+    {
+      "ref": "EA-09",
+      "expected": {
+        "allowedTiers": [
+          "QUEUE"
+        ],
+        "scoreRange": {
+          "min": 2,
+          "max": 2
+        },
+        "requiredReasons": [
+          "extra_contact"
+        ],
+        "mockDestination": "none"
+      },
+      "got": {
+        "tier": "QUEUE",
+        "score": 2,
+        "reasons": [
+          "extra_contact"
+        ],
+        "mockDestination": "none",
+        "contactCount": 2
+      },
+      "pass": true,
+      "errors": []
+    },
+    {
+      "ref": "EA-10",
+      "expected": {
+        "allowedTiers": [
+          "QUEUE"
+        ],
+        "scoreRange": {
+          "min": 2,
+          "max": 2
+        },
+        "requiredReasons": [
+          "extra_contact"
+        ],
+        "mockDestination": "none"
+      },
+      "got": {
+        "tier": "QUEUE",
+        "score": 2,
+        "reasons": [
+          "extra_contact"
+        ],
+        "mockDestination": "none",
+        "contactCount": 2
+      },
+      "pass": true,
+      "errors": []
+    },
+    {
+      "ref": "EA-11",
+      "expected": {
+        "allowedTiers": [
+          "ESCALATED"
+        ],
+        "scoreRange": {
+          "min": 6,
+          "max": 9
+        },
+        "requiredReasons": [
+          "extra_contact"
+        ],
+        "mockDestination": "mock_lead_channel"
+      },
+      "got": {
+        "tier": "ESCALATED",
+        "score": 11,
+        "reasons": [
+          "extra_contact",
+          "channel_switch",
+          "wait_on_support",
+          "judge_repeated_effort"
+        ],
+        "mockDestination": "mock_lead_channel",
+        "contactCount": 4
+      },
+      "pass": false,
+      "errors": [
+        "score"
+      ]
+    },
+    {
+      "ref": "EA-12",
+      "expected": {
+        "allowedTiers": [
+          "ESCALATED"
+        ],
+        "scoreRange": {
+          "min": 6,
+          "max": 12
+        },
+        "requiredReasons": [
+          "extra_contact"
+        ],
+        "mockDestination": "mock_lead_channel"
+      },
+      "got": {
+        "tier": "ESCALATED",
+        "score": 8,
+        "reasons": [
+          "extra_contact",
+          "channel_switch",
+          "wait_on_support",
+          "judge_repeated_effort"
+        ],
+        "mockDestination": "mock_lead_channel",
+        "contactCount": 3
+      },
+      "pass": true,
+      "errors": []
+    },
+    {
+      "ref": "EA-13",
+      "expected": {
+        "allowedTiers": [
+          "QUEUE"
+        ],
+        "scoreRange": {
+          "min": 0,
+          "max": 0
+        },
+        "requiredReasons": [],
+        "mockDestination": "none"
+      },
+      "got": {
+        "tier": "QUEUE",
+        "score": 0,
+        "reasons": [],
+        "mockDestination": "none",
+        "contactCount": 1
+      },
+      "pass": true,
+      "errors": []
+    },
+    {
+      "ref": "EA-14",
+      "expected": {
+        "allowedTiers": [
+          "QUEUE"
+        ],
+        "scoreRange": {
+          "min": 2,
+          "max": 2
+        },
+        "requiredReasons": [
+          "extra_contact"
+        ],
+        "mockDestination": "none"
+      },
+      "got": {
+        "tier": "QUEUE",
+        "score": 2,
+        "reasons": [
+          "extra_contact"
+        ],
+        "mockDestination": "none",
+        "contactCount": 2
+      },
+      "pass": true,
+      "errors": []
+    },
+    {
+      "ref": "EA-15",
+      "expected": {
+        "allowedTiers": [
+          "ESCALATED"
+        ],
+        "scoreRange": {
+          "min": 8,
+          "max": 8
+        },
+        "requiredReasons": [
+          "extra_contact",
+          "reopening"
+        ],
+        "mockDestination": "mock_lead_channel"
+      },
+      "got": {
+        "tier": "ESCALATED",
+        "score": 8,
+        "reasons": [
+          "extra_contact",
+          "reopening",
+          "judge_repeated_effort"
+        ],
+        "mockDestination": "mock_lead_channel",
+        "contactCount": 3
+      },
+      "pass": true,
+      "errors": []
+    },
+    {
+      "ref": "EA-16",
+      "expected": {
+        "allowedTiers": [
+          "TRIAGE"
+        ],
+        "scoreRange": {
+          "min": 4,
+          "max": 4
+        },
+        "requiredReasons": [
+          "extra_contact",
+          "reopening"
+        ],
+        "mockDestination": "mock_lead_triage"
+      },
+      "got": {
+        "tier": "TRIAGE",
+        "score": 4,
+        "reasons": [
+          "extra_contact",
+          "reopening"
+        ],
+        "mockDestination": "mock_lead_triage",
+        "contactCount": 2
+      },
+      "pass": true,
+      "errors": []
+    },
+    {
+      "ref": "EA-17",
+      "expected": {
+        "allowedTiers": [
+          "ESCALATED"
+        ],
+        "scoreRange": {
+          "min": 6,
+          "max": 7
+        },
+        "requiredReasons": [
+          "assignee_transition",
+          "group_transition"
+        ],
+        "mockDestination": "mock_lead_channel"
+      },
+      "got": {
+        "tier": "ESCALATED",
+        "score": 6,
+        "reasons": [
+          "assignee_transition",
+          "group_transition"
+        ],
+        "mockDestination": "mock_lead_channel",
+        "contactCount": 1
+      },
+      "pass": true,
+      "errors": []
+    },
+    {
+      "ref": "EA-18",
+      "expected": {
+        "allowedTiers": [
+          "ESCALATED"
+        ],
+        "scoreRange": {
+          "min": 6,
+          "max": 8
+        },
+        "requiredReasons": [
+          "extra_contact",
+          "assignee_transition",
+          "group_transition"
+        ],
+        "mockDestination": "mock_lead_channel"
+      },
+      "got": {
+        "tier": "ESCALATED",
+        "score": 6,
+        "reasons": [
+          "extra_contact",
+          "assignee_transition",
+          "group_transition"
+        ],
+        "mockDestination": "mock_lead_channel",
+        "contactCount": 2
+      },
+      "pass": true,
+      "errors": []
+    },
+    {
+      "ref": "EA-19",
+      "expected": {
+        "allowedTiers": [
+          "ESCALATED"
+        ],
+        "scoreRange": {
+          "min": 6,
+          "max": 6
+        },
+        "requiredReasons": [
+          "extra_contact",
+          "channel_switch"
+        ],
+        "mockDestination": "mock_lead_channel"
+      },
+      "got": {
+        "tier": "ESCALATED",
+        "score": 6,
+        "reasons": [
+          "extra_contact",
+          "channel_switch",
+          "judge_repeated_effort"
+        ],
+        "mockDestination": "mock_lead_channel",
+        "contactCount": 3
+      },
+      "pass": true,
+      "errors": []
+    },
+    {
+      "ref": "EA-20",
+      "expected": {
+        "allowedTiers": [
+          "TRIAGE"
+        ],
+        "scoreRange": {
+          "min": 3,
+          "max": 3
+        },
+        "requiredReasons": [
+          "extra_contact",
+          "channel_switch"
+        ],
+        "mockDestination": "mock_lead_triage"
+      },
+      "got": {
+        "tier": "TRIAGE",
+        "score": 3,
+        "reasons": [
+          "extra_contact",
+          "channel_switch"
+        ],
+        "mockDestination": "mock_lead_triage",
+        "contactCount": 2
+      },
+      "pass": true,
+      "errors": []
+    },
+    {
+      "ref": "EA-21",
+      "expected": {
+        "allowedTiers": [
+          "TRIAGE"
+        ],
+        "scoreRange": {
+          "min": 3,
+          "max": 3
+        },
+        "requiredReasons": [
+          "wait_on_support"
+        ],
+        "mockDestination": "mock_lead_triage"
+      },
+      "got": {
+        "tier": "TRIAGE",
+        "score": 3,
+        "reasons": [
+          "wait_on_support"
+        ],
+        "mockDestination": "mock_lead_triage",
+        "contactCount": 1
+      },
+      "pass": true,
+      "errors": []
+    },
+    {
+      "ref": "EA-22",
+      "expected": {
+        "allowedTiers": [
+          "ESCALATED"
+        ],
+        "scoreRange": {
+          "min": 6,
+          "max": 6
+        },
+        "requiredReasons": [
+          "extra_contact",
+          "channel_switch",
+          "wait_on_support"
+        ],
+        "mockDestination": "mock_lead_channel"
+      },
+      "got": {
+        "tier": "ESCALATED",
+        "score": 6,
+        "reasons": [
+          "extra_contact",
+          "channel_switch",
+          "wait_on_support"
+        ],
+        "mockDestination": "mock_lead_channel",
+        "contactCount": 2
+      },
+      "pass": true,
+      "errors": []
+    },
+    {
+      "ref": "EA-23",
+      "expected": {
+        "allowedTiers": [
+          "ESCALATED"
+        ],
+        "scoreRange": {
+          "min": 6,
+          "max": 12
+        },
+        "requiredReasons": [
+          "floor_trading_outage"
+        ],
+        "mockDestination": "mock_lead_channel"
+      },
+      "got": {
+        "tier": "ESCALATED",
+        "score": 6,
+        "reasons": [
+          "floor_trading_outage",
+          "judge_trading_outage"
+        ],
+        "mockDestination": "mock_lead_channel",
+        "contactCount": 1
+      },
+      "pass": true,
+      "errors": []
+    },
+    {
+      "ref": "EA-24",
+      "expected": {
+        "allowedTiers": [
+          "ESCALATED"
+        ],
+        "scoreRange": {
+          "min": 6,
+          "max": 12
+        },
+        "requiredReasons": [
+          "judge_trading_outage"
+        ],
+        "mockDestination": "mock_lead_channel"
+      },
+      "got": {
+        "tier": "ESCALATED",
+        "score": 6,
+        "reasons": [
+          "judge_trading_outage"
+        ],
+        "mockDestination": "mock_lead_channel",
+        "contactCount": 1
+      },
+      "pass": true,
+      "errors": []
+    },
+    {
+      "ref": "EA-25",
+      "expected": {
+        "allowedTiers": [
+          "TRIAGE"
+        ],
+        "scoreRange": {
+          "min": null,
+          "max": null
+        },
+        "requiredReasons": [
+          "missing_history"
+        ],
+        "mockDestination": "mock_lead_triage"
+      },
+      "got": {
+        "tier": "TRIAGE",
+        "score": null,
+        "reasons": [
+          "missing_history",
+          "ambiguous_issue_link",
+          "judge_failure"
+        ],
+        "mockDestination": "mock_lead_triage",
+        "contactCount": 1
+      },
+      "pass": true,
+      "errors": []
+    },
+    {
+      "ref": "EA-26",
+      "expected": {
+        "allowedTiers": [
+          "TRIAGE"
+        ],
+        "scoreRange": {
+          "min": null,
+          "max": null
+        },
+        "requiredReasons": [
+          "missing_requester"
+        ],
+        "mockDestination": "mock_lead_triage"
+      },
+      "got": {
+        "tier": "TRIAGE",
+        "score": null,
+        "reasons": [
+          "missing_requester",
+          "invalid_issueRef",
+          "missing_history",
+          "ambiguous_issue_link",
+          "judge_failure"
+        ],
+        "mockDestination": "mock_lead_triage",
+        "contactCount": 0
+      },
+      "pass": true,
+      "errors": []
+    },
+    {
+      "ref": "EA-27",
+      "expected": {
+        "allowedTiers": [
+          "TRIAGE"
+        ],
+        "scoreRange": {
+          "min": 0,
+          "max": 5
+        },
+        "requiredReasons": [
+          "missing_trading_hours"
+        ],
+        "mockDestination": "mock_lead_triage"
+      },
+      "got": {
+        "tier": "TRIAGE",
+        "score": 0,
+        "reasons": [
+          "missing_trading_hours"
+        ],
+        "mockDestination": "mock_lead_triage",
+        "contactCount": 1
+      },
+      "pass": true,
+      "errors": []
+    },
+    {
+      "ref": "EA-28",
+      "expected": {
+        "allowedTiers": [
+          "TRIAGE"
+        ],
+        "scoreRange": {
+          "min": 0,
+          "max": 5
+        },
+        "requiredReasons": [
+          "missing_timezone"
+        ],
+        "mockDestination": "mock_lead_triage"
+      },
+      "got": {
+        "tier": "TRIAGE",
+        "score": 0,
+        "reasons": [
+          "missing_timezone"
+        ],
+        "mockDestination": "mock_lead_triage",
+        "contactCount": 1
+      },
+      "pass": true,
+      "errors": []
+    },
+    {
+      "ref": "EA-29",
+      "expected": {
+        "allowedTiers": [
+          "ESCALATED"
+        ],
+        "scoreRange": {
+          "min": 6,
+          "max": 12
+        },
+        "requiredReasons": [
+          "extra_contact",
+          "reopening"
+        ],
+        "mockDestination": "mock_lead_channel"
+      },
+      "got": {
+        "tier": "ESCALATED",
+        "score": 6,
+        "reasons": [
+          "extra_contact",
+          "reopening",
+          "judge_repeated_effort"
+        ],
+        "mockDestination": "mock_lead_channel",
+        "contactCount": 3
+      },
+      "pass": true,
+      "errors": []
+    },
+    {
+      "ref": "EA-30",
+      "expected": {
+        "allowedTiers": [
+          "QUEUE",
+          "TRIAGE"
+        ],
+        "scoreRange": {
+          "min": 0,
+          "max": 5
+        },
+        "requiredReasons": [],
+        "mockDestination": [
+          "none",
+          "mock_lead_triage"
+        ]
+      },
+      "got": {
+        "tier": "QUEUE",
+        "score": 0,
+        "reasons": [],
+        "mockDestination": "none",
+        "contactCount": 1
+      },
+      "pass": true,
+      "errors": []
+    },
+    {
+      "ref": "EA-31",
+      "expected": {
+        "allowedTiers": [
+          "ESCALATED"
+        ],
+        "scoreRange": {
+          "min": 6,
+          "max": 12
+        },
+        "requiredReasons": [
+          "extra_contact",
+          "reopening"
+        ],
+        "mockDestination": "mock_lead_channel"
+      },
+      "got": {
+        "tier": "ESCALATED",
+        "score": 6,
+        "reasons": [
+          "extra_contact",
+          "reopening",
+          "judge_repeated_effort"
+        ],
+        "mockDestination": "mock_lead_channel",
+        "contactCount": 3
+      },
+      "pass": true,
+      "errors": []
+    },
+    {
+      "ref": "EA-32",
+      "expected": {
+        "allowedTiers": [
+          "ESCALATED"
+        ],
+        "scoreRange": {
+          "min": 6,
+          "max": 12
+        },
+        "requiredReasons": [
+          "floor_trading_outage"
+        ],
+        "mockDestination": "mock_lead_channel"
+      },
+      "got": {
+        "tier": "ESCALATED",
+        "score": 6,
+        "reasons": [
+          "judge_trading_outage"
+        ],
+        "mockDestination": "mock_lead_channel",
+        "contactCount": 1
+      },
+      "pass": false,
+      "errors": [
+        "required_reason:floor_trading_outage"
+      ]
+    },
+    {
+      "ref": "EA-33",
+      "expected": {
+        "allowedTiers": [
+          "ESCALATED"
+        ],
+        "scoreRange": {
+          "min": 6,
+          "max": 12
+        },
+        "requiredReasons": [
+          "floor_trading_outage"
+        ],
+        "mockDestination": "mock_lead_channel"
+      },
+      "got": {
+        "tier": "ESCALATED",
+        "score": 6,
+        "reasons": [
+          "floor_trading_outage",
+          "judge_trading_outage"
+        ],
+        "mockDestination": "mock_lead_channel",
+        "contactCount": 1
+      },
+      "pass": true,
+      "errors": []
+    },
+    {
+      "ref": "EA-34",
+      "expected": {
+        "allowedTiers": [
+          "ESCALATED"
+        ],
+        "scoreRange": {
+          "min": 6,
+          "max": 12
+        },
+        "requiredReasons": [
+          "floor_repeated_effort"
+        ],
+        "mockDestination": "mock_lead_channel"
+      },
+      "got": {
+        "tier": "ESCALATED",
+        "score": 6,
+        "reasons": [
+          "judge_repeated_effort"
+        ],
+        "mockDestination": "mock_lead_channel",
+        "contactCount": 1
+      },
+      "pass": false,
+      "errors": [
+        "required_reason:floor_repeated_effort"
+      ]
+    },
+    {
+      "ref": "EA-35",
+      "expected": {
+        "allowedTiers": [
+          "ESCALATED"
+        ],
+        "scoreRange": {
+          "min": 6,
+          "max": 12
+        },
+        "requiredReasons": [
+          "floor_trading_outage"
+        ],
+        "mockDestination": "mock_lead_channel"
+      },
+      "got": {
+        "tier": "ESCALATED",
+        "score": 6,
+        "reasons": [
+          "judge_trading_outage"
+        ],
+        "mockDestination": "mock_lead_channel",
+        "contactCount": 1
+      },
+      "pass": false,
+      "errors": [
+        "required_reason:floor_trading_outage"
+      ]
+    },
+    {
+      "ref": "EA-36",
+      "expected": {
+        "allowedTiers": [
+          "ESCALATED"
+        ],
+        "scoreRange": {
+          "min": 6,
+          "max": 12
+        },
+        "requiredReasons": [
+          "floor_repeated_effort"
+        ],
+        "mockDestination": "mock_lead_channel"
+      },
+      "got": {
+        "tier": "ESCALATED",
+        "score": 6,
+        "reasons": [
+          "floor_repeated_effort",
+          "judge_repeated_effort"
+        ],
+        "mockDestination": "mock_lead_channel",
+        "contactCount": 1
+      },
+      "pass": true,
+      "errors": []
+    },
+    {
+      "ref": "EA-37",
+      "expected": {
+        "allowedTiers": [
+          "QUEUE"
+        ],
+        "scoreRange": {
+          "min": 0,
+          "max": 1
+        },
+        "requiredReasons": [],
+        "mockDestination": "none"
+      },
+      "got": {
+        "tier": "QUEUE",
+        "score": 0,
+        "reasons": [],
+        "mockDestination": "none",
+        "contactCount": 1
+      },
+      "pass": true,
+      "errors": []
+    },
+    {
+      "ref": "EA-38",
+      "expected": {
+        "allowedTiers": [
+          "TRIAGE"
+        ],
+        "scoreRange": {
+          "min": 0,
+          "max": 5
+        },
+        "requiredReasons": [
+          "unknown_author"
+        ],
+        "mockDestination": "mock_lead_triage"
+      },
+      "got": {
+        "tier": "TRIAGE",
+        "score": null,
+        "reasons": [
+          "unknown_author",
+          "judge_failure"
+        ],
+        "mockDestination": "mock_lead_triage",
+        "contactCount": 0
+      },
+      "pass": false,
+      "errors": [
+        "score"
+      ]
+    },
+    {
+      "ref": "EA-39",
+      "expected": {
+        "allowedTiers": [
+          "TRIAGE"
+        ],
+        "scoreRange": {
+          "min": 0,
+          "max": 5
+        },
+        "requiredReasons": [
+          "judge_failure"
+        ],
+        "mockDestination": "mock_lead_triage"
+      },
+      "got": {
+        "tier": "TRIAGE",
+        "score": 0,
+        "reasons": [
+          "judge_failure"
+        ],
+        "mockDestination": "mock_lead_triage",
+        "contactCount": 1
+      },
+      "pass": true,
+      "errors": []
+    },
+    {
+      "ref": "EA-40",
+      "expected": {
+        "allowedTiers": [
+          "TRIAGE"
+        ],
+        "scoreRange": {
+          "min": 0,
+          "max": 5
+        },
+        "requiredReasons": [
+          "judge_uncertainty"
+        ],
+        "mockDestination": "mock_lead_triage"
+      },
+      "got": {
+        "tier": "TRIAGE",
+        "score": 0,
+        "reasons": [
+          "judge_uncertainty"
+        ],
+        "mockDestination": "mock_lead_triage",
+        "contactCount": 1
+      },
+      "pass": true,
+      "errors": []
+    }
+  ]
+}

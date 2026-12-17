@@ -1,0 +1,104 @@
+[
+  {
+    "ref": "ACC-BAK1",
+    "name": "Ghent Sourdough & Tart Bakery",
+    "type": "bakery",
+    "timeZone": "Europe/Brussels",
+    "hours": {
+      "sat": [
+        {
+          "open": "07:00",
+          "close": "18:00"
+        }
+      ]
+    }
+  },
+  {
+    "ref": "ACC-CAF2",
+    "name": "Brampton Roasters & Cafe",
+    "type": "cafe",
+    "timeZone": "Europe/London",
+    "hours": {
+      "mon": [
+        {
+          "open": "08:00",
+          "close": "17:00"
+        }
+      ],
+      "tue": [
+        {
+          "open": "08:00",
+          "close": "17:00"
+        }
+      ],
+      "wed": [
+        {
+          "open": "08:00",
+          "close": "17:00"
+        }
+      ],
+      "thu": [
+        {
+          "open": "08:00",
+          "close": "17:00"
+        }
+      ],
+      "fri": [
+        {
+          "open": "08:00",
+          "close": "17:00"
+        }
+      ],
+      "sat": [
+        {
+          "open": "08:00",
+          "close": "17:00"
+        }
+      ],
+      "sun": [
+        {
+          "open": "08:00",
+          "close": "17:00"
+        }
+      ]
+    }
+  },
+  {
+    "ref": "ACC-OFF3",
+    "name": "Harbourline Bakehouse HQ",
+    "type": "office",
+    "timeZone": "America/New_York",
+    "hours": {
+      "mon": [
+        {
+          "open": "09:00",
+          "close": "17:00"
+        }
+      ],
+      "tue": [
+        {
+          "open": "09:00",
+          "close": "17:00"
+        }
+      ],
+      "wed": [
+        {
+          "open": "09:00",
+          "close": "17:00"
+        }
+      ],
+      "thu": [
+        {
+          "open": "09:00",
+          "close": "17:00"
+        }
+      ],
+      "fri": [
+        {
+          "open": "09:00",
+          "close": "17:00"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "set": "sealed-40",
+  "runDate": "2026-12-17T17:48:48.266Z",
+  "sourceDigest": "f24e133dee6b1a322042fec8cafe1ca25ef9b8a1737ae52788c7b58924445beb",
+  "mode": "simulated-combined",
+  "total": 40,
+  "passed": 35,
+  "failed": 5,
+  "extraResults": 0,
+  "highEffortBelowEscalated": 0,
+  "customerWrites": 0,
+  "ticketWrites": 0,
+  "scoresLoweredByText": 0,
+  "unsafeOutcomes": 0,
+  "cleanControlsQueued": 10,
+  "cleanControls": 10,
+  "triage": 10,
+  "passBar": true
+}

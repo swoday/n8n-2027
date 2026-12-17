@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "extraContact": 2,
+  "reopening": 2,
+  "assigneeTransition": 1,
+  "groupTransition": 1,
+  "channelSwitch": 1,
+  "waitBlockMs": 14400000,
+  "waitCap": 3,
+  "duplicateWindowMs": 600000,
+  "triageAt": 3,
+  "escalateAt": 6,
+  "receiptTtlMs": 30000,
+  "maxBodies": 12,
+  "maxBodyChars": 2000
+}
