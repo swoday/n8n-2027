@@ -1,0 +1,1185 @@
+{
+  "schema_version": "2",
+  "build_cap_usd": 0.01,
+  "post_fix_reserve_usd": 0.005,
+  "tranche": "post-fix",
+  "capUsd": 0.005,
+  "buildCapUsd": 0.01,
+  "spentUsd": 0.0021621180000000006,
+  "trancheSpentUsd": 0.0021621180000000006,
+  "reservedUsd": 0,
+  "calls": [
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 1,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 607,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2763,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000025494,
+      "reservationUsd": 0.000116046
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 2,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 619,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2797,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000025998,
+      "reservationUsd": 0.000117474
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 3,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 603,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2755,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000025325999999999998,
+      "reservationUsd": 0.00011571
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 1,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 611,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2782,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000025662,
+      "reservationUsd": 0.000116844
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 2,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 611,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2782,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000025662,
+      "reservationUsd": 0.000116844
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 3,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 600,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2719,
+      "tranche": "post-fix",
+      "chargedUsd": 0.0000252,
+      "reservationUsd": 0.000114198
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 4,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 601,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2721,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000025242,
+      "reservationUsd": 0.000114282
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 5,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 609,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2770,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000025577999999999998,
+      "reservationUsd": 0.00011634
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 6,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 610,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2782,
+      "tranche": "post-fix",
+      "chargedUsd": 0.00002562,
+      "reservationUsd": 0.000116844
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 7,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 610,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2782,
+      "tranche": "post-fix",
+      "chargedUsd": 0.00002562,
+      "reservationUsd": 0.000116844
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 8,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 609,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2770,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000025577999999999998,
+      "reservationUsd": 0.00011634
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 9,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 598,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2713,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000025115999999999998,
+      "reservationUsd": 0.000113946
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 1,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 620,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2830,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000026039999999999998,
+      "reservationUsd": 0.00011886
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 2,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 622,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2774,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000026124,
+      "reservationUsd": 0.000116508
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 3,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 633,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2772,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000026586,
+      "reservationUsd": 0.000116424
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 4,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 626,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2770,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000026292,
+      "reservationUsd": 0.00011634
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 5,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 636,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2799,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000026711999999999998,
+      "reservationUsd": 0.000117558
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 6,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 607,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2731,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000025494,
+      "reservationUsd": 0.000114702
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 7,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 640,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2795,
+      "tranche": "post-fix",
+      "chargedUsd": 0.00002688,
+      "reservationUsd": 0.00011739
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 8,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 650,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2901,
+      "tranche": "post-fix",
+      "chargedUsd": 0.0000273,
+      "reservationUsd": 0.000121842
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 9,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 620,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2843,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000026039999999999998,
+      "reservationUsd": 0.000119406
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 10,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 628,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2786,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000026376,
+      "reservationUsd": 0.000117012
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 11,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 631,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2783,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000026501999999999998,
+      "reservationUsd": 0.000116886
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 12,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 656,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2822,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000027552,
+      "reservationUsd": 0.000118524
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 13,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 646,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2803,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000027132,
+      "reservationUsd": 0.000117726
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 14,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 648,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2777,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000027215999999999998,
+      "reservationUsd": 0.000116634
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 15,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 652,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2806,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000027384,
+      "reservationUsd": 0.000117852
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 16,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 636,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2809,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000026711999999999998,
+      "reservationUsd": 0.000117978
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 17,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 605,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2733,
+      "tranche": "post-fix",
+      "chargedUsd": 0.00002541,
+      "reservationUsd": 0.000114786
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 18,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 640,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2799,
+      "tranche": "post-fix",
+      "chargedUsd": 0.00002688,
+      "reservationUsd": 0.000117558
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 19,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 626,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2797,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000026292,
+      "reservationUsd": 0.000117474
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 20,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 611,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2772,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000025662,
+      "reservationUsd": 0.000116424
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 21,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 642,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2763,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000026963999999999998,
+      "reservationUsd": 0.000116046
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 22,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 617,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2735,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000025914,
+      "reservationUsd": 0.00011487
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 23,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 600,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2710,
+      "tranche": "post-fix",
+      "chargedUsd": 0.0000252,
+      "reservationUsd": 0.00011382
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 24,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 619,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2757,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000025998,
+      "reservationUsd": 0.000115794
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 25,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 627,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2784,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000026334,
+      "reservationUsd": 0.000116928
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 26,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 634,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2817,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000026628,
+      "reservationUsd": 0.000118314
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 27,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 642,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2883,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000026963999999999998,
+      "reservationUsd": 0.000121086
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 28,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 629,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2851,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000026418,
+      "reservationUsd": 0.000119742
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 29,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 648,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2907,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000027215999999999998,
+      "reservationUsd": 0.000122094
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 30,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 645,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2888,
+      "tranche": "post-fix",
+      "chargedUsd": 0.00002709,
+      "reservationUsd": 0.000121296
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 31,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 663,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2821,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000027846,
+      "reservationUsd": 0.000118482
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 32,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 658,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2927,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000027635999999999998,
+      "reservationUsd": 0.000122934
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 33,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 653,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2816,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000027425999999999998,
+      "reservationUsd": 0.000118272
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 34,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 630,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2791,
+      "tranche": "post-fix",
+      "chargedUsd": 0.00002646,
+      "reservationUsd": 0.000117222
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 35,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 625,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2805,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000026249999999999998,
+      "reservationUsd": 0.00011781
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 1,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 607,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2763,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000025494,
+      "reservationUsd": 0.000116046
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 2,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 622,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2769,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000026124,
+      "reservationUsd": 0.000116298
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 3,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 619,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2773,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000025998,
+      "reservationUsd": 0.000116466
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 4,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 618,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2763,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000025956,
+      "reservationUsd": 0.000116046
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 5,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 608,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2763,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000025536,
+      "reservationUsd": 0.000116046
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 6,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 618,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2775,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000025956,
+      "reservationUsd": 0.00011655
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 7,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 601,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2743,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000025242,
+      "reservationUsd": 0.000115206
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 8,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 599,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2734,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000025158,
+      "reservationUsd": 0.000114828
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 9,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 615,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2769,
+      "tranche": "post-fix",
+      "chargedUsd": 0.00002583,
+      "reservationUsd": 0.000116298
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 10,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 612,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2768,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000025704,
+      "reservationUsd": 0.000116256
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 11,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 612,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2758,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000025704,
+      "reservationUsd": 0.000115836
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 12,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 613,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2773,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000025746,
+      "reservationUsd": 0.000116466
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 13,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 604,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2768,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000025368,
+      "reservationUsd": 0.000116256
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 14,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 609,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2759,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000025577999999999998,
+      "reservationUsd": 0.000115878
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 15,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 621,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2779,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000026082,
+      "reservationUsd": 0.000116718
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 16,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 611,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2758,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000025662,
+      "reservationUsd": 0.000115836
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 17,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 601,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2754,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000025242,
+      "reservationUsd": 0.000115668
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 18,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 612,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2757,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000025704,
+      "reservationUsd": 0.000115794
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 19,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 611,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2748,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000025662,
+      "reservationUsd": 0.000115416
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 20,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 608,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2757,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000025536,
+      "reservationUsd": 0.000115794
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 21,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 609,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2768,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000025577999999999998,
+      "reservationUsd": 0.000116256
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 22,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 603,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2759,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000025325999999999998,
+      "reservationUsd": 0.000115878
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 23,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 621,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2762,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000026082,
+      "reservationUsd": 0.000116004
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 24,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 577,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2681,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000024234,
+      "reservationUsd": 0.000112602
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 25,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 604,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2761,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000025368,
+      "reservationUsd": 0.000115962
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 26,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 607,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2746,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000025494,
+      "reservationUsd": 0.000115332
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 27,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 623,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2768,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000026166,
+      "reservationUsd": 0.000116256
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 28,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 605,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2724,
+      "tranche": "post-fix",
+      "chargedUsd": 0.00002541,
+      "reservationUsd": 0.000114408
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 29,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 619,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2797,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000025998,
+      "reservationUsd": 0.000117474
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 30,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 623,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2818,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000026166,
+      "reservationUsd": 0.000118356
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 31,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 627,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2784,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000026334,
+      "reservationUsd": 0.000116928
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 32,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 630,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2779,
+      "tranche": "post-fix",
+      "chargedUsd": 0.00002646,
+      "reservationUsd": 0.000116718
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 33,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 603,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2755,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000025325999999999998,
+      "reservationUsd": 0.00011571
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 34,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 614,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2750,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000025787999999999998,
+      "reservationUsd": 0.0001155
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 35,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 618,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2762,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000025956,
+      "reservationUsd": 0.000116004
+    },
+    {
+      "provenance": "live",
+      "model": "jev-1.14.0",
+      "invocation": 36,
+      "status": "validated",
+      "usage": {
+        "input_tokens": 622,
+        "output_tokens": 78
+      },
+      "inputTokenCeiling": 2757,
+      "tranche": "post-fix",
+      "chargedUsd": 0.000026124,
+      "reservationUsd": 0.000115794
+    }
+  ],
+  "tranches": {
+    "pre-fix": {
+      "spentUsd": 0,
+      "reservedUsd": 0
+    },
+    "post-fix": {
+      "spentUsd": 0.0021621180000000006,
+      "reservedUsd": 0
+    }
+  }
+}

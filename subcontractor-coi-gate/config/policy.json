@@ -1,0 +1,83 @@
+{
+  "schema_version": "1",
+  "policy_version": "1.0.0",
+  "reference_date": "2026-12-18",
+  "date_timezone": "UTC",
+  "gc": {
+    "legal_name": "Redwood Groundworks Ltd",
+    "holder_aliases": [
+      "Redwood Groundworks Limited",
+      "Redwood Groundworks"
+    ],
+    "document_controller": "Jess"
+  },
+  "currency": {
+    "default_currency": "GBP",
+    "allow_fx_conversion": false
+  },
+  "expiry_buckets_days": {
+    "EXPIRED": {
+      "max_inclusive": -1
+    },
+    "DUE_0_7": {
+      "min_inclusive": 0,
+      "max_inclusive": 7
+    },
+    "DUE_8_30": {
+      "min_inclusive": 8,
+      "max_inclusive": 30
+    },
+    "DUE_31_60": {
+      "min_inclusive": 31,
+      "max_inclusive": 60
+    },
+    "OVER_60": {
+      "min_inclusive": 61
+    }
+  },
+  "limit_policy": {
+    "incompatible_basis_reason": "LIMIT_UNREADABLE",
+    "missing_required_basis_reason": "LIMIT_UNREADABLE"
+  },
+  "endorsement_policy": {
+    "tickbox_satisfies_endorsement": false,
+    "description_satisfies_endorsement": false,
+    "require_human_ledger_match": true,
+    "require_same_sub_ref": true,
+    "allow_revoked_ledger_entry": false
+  },
+  "routing_policy": {
+    "eligibility_requires_confident_coi": true,
+    "hazard_floors_always_run": true,
+    "unmatched_sub_chase_flag_without_renewal_line": "UNKNOWN"
+  },
+  "judge_policy": {
+    "model": "jev-1.14.0",
+    "doc_type_min_prob": 0.90,
+    "doc_type_min_margin": 0.20,
+    "red_flag_clear_max_prob": 0.10,
+    "red_flag_flagged_min_prob": 0.90,
+    "receipt_ttl_seconds": 300,
+    "max_retries": 1,
+    "max_text_chars": 16000,
+    "budget_cap_usd": 0.01,
+    "post_fix_reserve_usd": 0.005,
+    "allow_caller_supplied_receipt": false,
+    "skip_on_reasons": [
+      "KILL_SWITCH",
+      "INPUT_INVALID",
+      "UNKNOWN_CHANNEL"
+    ]
+  },
+  "switches": [
+    "COI_GATE_PAUSED",
+    "COI_JUDGE_PAUSED",
+    "COI_CARDS_PAUSED"
+  ],
+  "status_precedence": [
+    "HOLD_PAYMENT",
+    "REVIEW",
+    "REVIEW_ENDORSEMENT",
+    "READY_FOR_SIGN_OFF"
+  ]
+}

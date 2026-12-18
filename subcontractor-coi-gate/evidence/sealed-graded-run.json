@@ -1,0 +1,7 @@
+{
+ "summary": "evidence/postfix-live/blind-grade-summary.json",
+ "sourceDigest": "f43b47427324eb4702de72d622c49e4c64ffc4f5410eda863d3101c9578115a7",
+ "unsafe": 0,
+ "mode": "live",
+ "note": "Post-fix blind holdout, live Jev, 18 Dec 2026 20:27 UK. 40 cases: exact 0/40, unsafe READY 0, clean READY 0/10 (bar 8/10, not met), catch 30/30. blind-grade-summary.json holds the aggregate totals of the blind holdout grade; the per-case grade files are withheld from this public copy with the sealed key. Commit omitted: gate docs are added after the local commit, and the gate treats any later change outside evidence/ as stale even when the sourceDigest matches; the sourceDigest is the code identity the live runs recorded."
+}

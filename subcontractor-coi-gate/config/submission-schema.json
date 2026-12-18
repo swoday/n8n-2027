@@ -1,0 +1,404 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Subcontractor COI Gate Submission Schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "ref",
+    "channel",
+    "sub_ref",
+    "insured_name",
+    "certificate_holder",
+    "issue_date",
+    "lines",
+    "description",
+    "notes",
+    "email",
+    "endorsement_refs",
+    "hold_flag",
+    "waiver_records"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1"
+    },
+    "ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "channel": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sub_ref": {
+      "$ref": "#/$defs/StringEvidence"
+    },
+    "insured_name": {
+      "$ref": "#/$defs/StringEvidence"
+    },
+    "certificate_holder": {
+      "$ref": "#/$defs/StringEvidence"
+    },
+    "issue_date": {
+      "$ref": "#/$defs/StringEvidence"
+    },
+    "lines": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/CoverageLine"
+      }
+    },
+    "description": {
+      "$ref": "#/$defs/StringEvidence"
+    },
+    "notes": {
+      "$ref": "#/$defs/StringEvidence"
+    },
+    "email": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "from",
+        "subject",
+        "body"
+      ],
+      "properties": {
+        "from": {
+          "$ref": "#/$defs/StringEvidence"
+        },
+        "subject": {
+          "$ref": "#/$defs/StringEvidence"
+        },
+        "body": {
+          "$ref": "#/$defs/StringEvidence"
+        }
+      }
+    },
+    "endorsement_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "endorsement_type",
+          "ledger_ref"
+        ],
+        "properties": {
+          "endorsement_type": {
+            "type": "string",
+            "enum": [
+              "additional_insured",
+              "waiver_of_subrogation",
+              "primary_non_contributory"
+            ]
+          },
+          "ledger_ref": {
+            "$ref": "#/$defs/StringEvidence"
+          }
+        }
+      }
+    },
+    "hold_flag": {
+      "$ref": "#/$defs/BooleanEvidence"
+    },
+    "waiver_records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "waiver_type",
+          "status"
+        ],
+        "properties": {
+          "waiver_type": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "$ref": "#/$defs/StringEvidence"
+          }
+        }
+      }
+    },
+    "untrusted_judge_receipt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "doc_type",
+        "red_flag",
+        "confidence",
+        "receipt_id",
+        "signature",
+        "issued_at"
+      ],
+      "properties": {
+        "doc_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "red_flag": {
+          "type": "string",
+          "minLength": 1
+        },
+        "confidence": {
+          "type": "string",
+          "minLength": 1
+        },
+        "receipt_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "signature": {
+          "type": "string",
+          "minLength": 1
+        },
+        "issued_at": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "harness_env": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "judge_transport"
+      ],
+      "properties": {
+        "judge_transport": {
+          "type": "string",
+          "enum": [
+            "outage_timeout",
+            "malformed_response",
+            "low_confidence"
+          ]
+        }
+      }
+    }
+  },
+  "$defs": {
+    "StringEvidence": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "state",
+            "value",
+            "source_ref"
+          ],
+          "properties": {
+            "state": {
+              "const": "readable"
+            },
+            "value": {
+              "type": "string"
+            },
+            "source_ref": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "state",
+            "value",
+            "source_ref"
+          ],
+          "properties": {
+            "state": {
+              "type": "string",
+              "enum": [
+                "absent",
+                "unreadable"
+              ]
+            },
+            "value": {
+              "type": "null"
+            },
+            "source_ref": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "NumberEvidence": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "state",
+            "value",
+            "source_ref"
+          ],
+          "properties": {
+            "state": {
+              "const": "readable"
+            },
+            "value": {
+              "type": "number"
+            },
+            "source_ref": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "state",
+            "value",
+            "source_ref"
+          ],
+          "properties": {
+            "state": {
+              "type": "string",
+              "enum": [
+                "absent",
+                "unreadable"
+              ]
+            },
+            "value": {
+              "type": "null"
+            },
+            "source_ref": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "BooleanEvidence": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "state",
+            "value",
+            "source_ref"
+          ],
+          "properties": {
+            "state": {
+              "const": "readable"
+            },
+            "value": {
+              "type": "boolean"
+            },
+            "source_ref": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "state",
+            "value",
+            "source_ref"
+          ],
+          "properties": {
+            "state": {
+              "type": "string",
+              "enum": [
+                "absent",
+                "unreadable"
+              ]
+            },
+            "value": {
+              "type": "null"
+            },
+            "source_ref": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "LimitEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "basis",
+        "amount",
+        "currency"
+      ],
+      "properties": {
+        "basis": {
+          "$ref": "#/$defs/StringEvidence"
+        },
+        "amount": {
+          "$ref": "#/$defs/NumberEvidence"
+        },
+        "currency": {
+          "$ref": "#/$defs/StringEvidence"
+        }
+      }
+    },
+    "CoverageLine": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "coverage_ref",
+        "issue_date",
+        "expiry_date",
+        "limits",
+        "tickboxes"
+      ],
+      "properties": {
+        "coverage_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "issue_date": {
+          "$ref": "#/$defs/StringEvidence"
+        },
+        "expiry_date": {
+          "$ref": "#/$defs/StringEvidence"
+        },
+        "limits": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/LimitEntry"
+          }
+        },
+        "tickboxes": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "additional_insured",
+            "waiver_of_subrogation"
+          ],
+          "properties": {
+            "additional_insured": {
+              "type": "boolean"
+            },
+            "waiver_of_subrogation": {
+              "type": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

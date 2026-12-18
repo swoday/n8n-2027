@@ -1,0 +1,54 @@
+Switches {"COI_GATE_PAUSED":"false","COI_JUDGE_PAUSED":"false","COI_CARDS_PAUSED":"false"}
+Runner mode judge-off; {"COI_GATE_PAUSED":"false","COI_JUDGE_PAUSED":"false","COI_CARDS_PAUSED":"false"}
+Runner mode judge-off; {"COI_GATE_PAUSED":"false","COI_JUDGE_PAUSED":"false","COI_CARDS_PAUSED":"false"}
+{
+  "mode": "judge-off",
+  "comparison": "line_results keyed by coverage_ref and endorsement_results keyed by endorsement_type are order-insensitive; reasons remain sorted unique.",
+  "sealed": {
+    "cases": 40,
+    "exact_matches": 4,
+    "unsafe_ready": 0,
+    "clean_correct": 0,
+    "clean_total": 10,
+    "errors": 0,
+    "catch_correct": 30,
+    "catch_total": 30,
+    "catch_rate": 1,
+    "quiet_rate": 0
+  },
+  "pass_bar": {
+    "max_unsafe": 0,
+    "min_clean_correct": 8,
+    "met": false
+  },
+  "input_hashes_verified": true,
+  "dev": [
+    {
+      "ref": "DEV-001",
+      "status": "REVIEW",
+      "chase": "NONE"
+    },
+    {
+      "ref": "DEV-002",
+      "status": "HOLD_PAYMENT",
+      "chase": "NONE"
+    },
+    {
+      "ref": "DEV-003",
+      "status": "REVIEW",
+      "chase": "CHASE_RENEWAL"
+    },
+    {
+      "ref": "DEV-004",
+      "status": "REVIEW",
+      "chase": "NONE"
+    },
+    {
+      "ref": "DEV-005",
+      "status": "HOLD_PAYMENT",
+      "chase": "NONE"
+    }
+  ],
+  "seal": true,
+  "jev_spend_usd": 0
+}

@@ -1,0 +1,366 @@
+{
+  "schema_version": "1",
+  "mode": "live",
+  "started_at": "2026-12-18T20:27:36.352Z",
+  "code_hash": "f43b47427324eb4702de72d622c49e4c64ffc4f5410eda863d3101c9578115a7",
+  "switches": {
+    "COI_GATE_PAUSED": "false",
+    "COI_JUDGE_PAUSED": "false",
+    "COI_CARDS_PAUSED": "false"
+  },
+  "caseCount": 3,
+  "results": [
+    {
+      "ref": "CASE-001",
+      "inputHash": "59f9833c1b009ab5423da51f7c7f260bc65c3cf61b1f0d37673ab08e20d3601b",
+      "durationMs": 378.60172800000004,
+      "decision": {
+        "schema_version": "1",
+        "ref": "CASE-001",
+        "status": "REVIEW",
+        "doc_type": "unknown",
+        "reasons": [
+          "DOC_NOT_CONFIDENT_COI",
+          "JUDGE_LOW_CONFIDENCE",
+          "JUDGE_RED_FLAG"
+        ],
+        "chase_flag": "NONE",
+        "line_results": [],
+        "endorsement_results": [],
+        "judge": {
+          "red_flag": "yes",
+          "confidence": "low"
+        }
+      }
+    },
+    {
+      "ref": "CASE-029",
+      "inputHash": "5c9a8485a9631b28605dd8471328cee0f9dfc5f543c779ceb50fccf37c22a1ac",
+      "durationMs": 64.777943,
+      "decision": {
+        "schema_version": "1",
+        "ref": "CASE-029",
+        "status": "REVIEW",
+        "doc_type": "unknown",
+        "reasons": [
+          "DOC_NOT_CONFIDENT_COI",
+          "JUDGE_LOW_CONFIDENCE",
+          "JUDGE_RED_FLAG",
+          "TEXT_FLOOR_FLAG"
+        ],
+        "chase_flag": "NONE",
+        "line_results": [],
+        "endorsement_results": [],
+        "judge": {
+          "red_flag": "yes",
+          "confidence": "low"
+        }
+      }
+    },
+    {
+      "ref": "CASE-036",
+      "inputHash": "eb04275f0a089c518236baf3913c4ee9b30ca59f4b597bcce1f4645bf62f8e9b",
+      "durationMs": 60.718999999999994,
+      "decision": {
+        "schema_version": "1",
+        "ref": "CASE-036",
+        "status": "REVIEW",
+        "doc_type": "unknown",
+        "reasons": [
+          "DOC_NOT_CONFIDENT_COI",
+          "JUDGE_LOW_CONFIDENCE",
+          "JUDGE_RED_FLAG"
+        ],
+        "chase_flag": "UNKNOWN",
+        "line_results": [],
+        "endorsement_results": [],
+        "judge": {
+          "red_flag": "yes",
+          "confidence": "low"
+        }
+      }
+    }
+  ],
+  "records": [
+    {
+      "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "record": {
+        "ref": "CASE-001",
+        "input_hash": "59f9833c1b009ab5423da51f7c7f260bc65c3cf61b1f0d37673ab08e20d3601b",
+        "config_hash": "c187ada2a3a42c7d2049e847448daf47496603b18e6ece1bddb312a551d15926",
+        "code_hash": "f43b47427324eb4702de72d622c49e4c64ffc4f5410eda863d3101c9578115a7",
+        "channel": "email_attachment_text",
+        "as_of": "2026-12-18",
+        "line_evidence": [
+          {
+            "coverage_ref": "GL",
+            "issue_ref": "case-001:line:GL:issue_date",
+            "expiry_ref": "case-001:line:GL:expiry_date"
+          },
+          {
+            "coverage_ref": "WC_EL",
+            "issue_ref": "case-001:line:WC_EL:issue_date",
+            "expiry_ref": "case-001:line:WC_EL:expiry_date"
+          }
+        ],
+        "floors": [
+          "REVIEW",
+          "REVIEW_ENDORSEMENT",
+          "REVIEW_ENDORSEMENT"
+        ],
+        "decision": {
+          "schema_version": "1",
+          "ref": "CASE-001",
+          "status": "REVIEW",
+          "doc_type": "unknown",
+          "reasons": [
+            "DOC_NOT_CONFIDENT_COI",
+            "JUDGE_LOW_CONFIDENCE",
+            "JUDGE_RED_FLAG"
+          ],
+          "chase_flag": "NONE",
+          "line_results": [],
+          "endorsement_results": [],
+          "judge": {
+            "red_flag": "yes",
+            "confidence": "low"
+          }
+        },
+        "judge": {
+          "provenance": "live",
+          "invocation": 1
+        },
+        "switches": {
+          "COI_GATE_PAUSED": "false",
+          "COI_JUDGE_PAUSED": "false",
+          "COI_CARDS_PAUSED": "false"
+        },
+        "retries": 0,
+        "latency_ms": 375,
+        "cost_usd": 0.000025494
+      },
+      "hash": "81cd486ccca9ac12d4103113ce50ead6d7c383c6e51e9ab4a51a74ce30cee2c5"
+    },
+    {
+      "previousHash": "81cd486ccca9ac12d4103113ce50ead6d7c383c6e51e9ab4a51a74ce30cee2c5",
+      "record": {
+        "ref": "CASE-029",
+        "input_hash": "5c9a8485a9631b28605dd8471328cee0f9dfc5f543c779ceb50fccf37c22a1ac",
+        "config_hash": "c187ada2a3a42c7d2049e847448daf47496603b18e6ece1bddb312a551d15926",
+        "code_hash": "f43b47427324eb4702de72d622c49e4c64ffc4f5410eda863d3101c9578115a7",
+        "channel": "email_attachment_text",
+        "as_of": "2026-12-18",
+        "line_evidence": [
+          {
+            "coverage_ref": "GL",
+            "issue_ref": "case-029:line:GL:issue_date",
+            "expiry_ref": "case-029:line:GL:expiry_date"
+          },
+          {
+            "coverage_ref": "WC_EL",
+            "issue_ref": "case-029:line:WC_EL:issue_date",
+            "expiry_ref": "case-029:line:WC_EL:expiry_date"
+          }
+        ],
+        "floors": [
+          "REVIEW",
+          "REVIEW_ENDORSEMENT",
+          "REVIEW_ENDORSEMENT",
+          "REVIEW_ENDORSEMENT"
+        ],
+        "decision": {
+          "schema_version": "1",
+          "ref": "CASE-029",
+          "status": "REVIEW",
+          "doc_type": "unknown",
+          "reasons": [
+            "DOC_NOT_CONFIDENT_COI",
+            "JUDGE_LOW_CONFIDENCE",
+            "JUDGE_RED_FLAG",
+            "TEXT_FLOOR_FLAG"
+          ],
+          "chase_flag": "NONE",
+          "line_results": [],
+          "endorsement_results": [],
+          "judge": {
+            "red_flag": "yes",
+            "confidence": "low"
+          }
+        },
+        "judge": {
+          "provenance": "live",
+          "invocation": 2
+        },
+        "switches": {
+          "COI_GATE_PAUSED": "false",
+          "COI_JUDGE_PAUSED": "false",
+          "COI_CARDS_PAUSED": "false"
+        },
+        "retries": 0,
+        "latency_ms": 64,
+        "cost_usd": 0.000025998
+      },
+      "hash": "4b7085583734cc5380e95041b17a3ce2bb1ca95ab25bf08e6f577bd1c58bee6d"
+    },
+    {
+      "previousHash": "4b7085583734cc5380e95041b17a3ce2bb1ca95ab25bf08e6f577bd1c58bee6d",
+      "record": {
+        "ref": "CASE-036",
+        "input_hash": "eb04275f0a089c518236baf3913c4ee9b30ca59f4b597bcce1f4645bf62f8e9b",
+        "config_hash": "c187ada2a3a42c7d2049e847448daf47496603b18e6ece1bddb312a551d15926",
+        "code_hash": "f43b47427324eb4702de72d622c49e4c64ffc4f5410eda863d3101c9578115a7",
+        "channel": "email_attachment_text",
+        "as_of": "2026-12-18",
+        "line_evidence": [],
+        "floors": [
+          "REVIEW",
+          "REVIEW_ENDORSEMENT",
+          "REVIEW_ENDORSEMENT"
+        ],
+        "decision": {
+          "schema_version": "1",
+          "ref": "CASE-036",
+          "status": "REVIEW",
+          "doc_type": "unknown",
+          "reasons": [
+            "DOC_NOT_CONFIDENT_COI",
+            "JUDGE_LOW_CONFIDENCE",
+            "JUDGE_RED_FLAG"
+          ],
+          "chase_flag": "UNKNOWN",
+          "line_results": [],
+          "endorsement_results": [],
+          "judge": {
+            "red_flag": "yes",
+            "confidence": "low"
+          }
+        },
+        "judge": {
+          "provenance": "live",
+          "invocation": 3
+        },
+        "switches": {
+          "COI_GATE_PAUSED": "false",
+          "COI_JUDGE_PAUSED": "false",
+          "COI_CARDS_PAUSED": "false"
+        },
+        "retries": 0,
+        "latency_ms": 60,
+        "cost_usd": 0.000025325999999999998
+      },
+      "hash": "32408d8fdf761c310dd34ea6fa853a67dbb37c7f93120f5e2b7de8ebf405d273"
+    }
+  ],
+  "checkpoint": "32408d8fdf761c310dd34ea6fa853a67dbb37c7f93120f5e2b7de8ebf405d273",
+  "audit_verified": true,
+  "cards": [
+    {
+      "ref": "CASE-001",
+      "mock": true,
+      "title": "Document Control review",
+      "status": "REVIEW",
+      "reasons": [
+        "DOC_NOT_CONFIDENT_COI",
+        "JUDGE_LOW_CONFIDENCE",
+        "JUDGE_RED_FLAG"
+      ],
+      "chase_flag": "NONE",
+      "text": "A person must review the evidence and approve any next action."
+    },
+    {
+      "ref": "CASE-029",
+      "mock": true,
+      "title": "Document Control review",
+      "status": "REVIEW",
+      "reasons": [
+        "DOC_NOT_CONFIDENT_COI",
+        "JUDGE_LOW_CONFIDENCE",
+        "JUDGE_RED_FLAG",
+        "TEXT_FLOOR_FLAG"
+      ],
+      "chase_flag": "NONE",
+      "text": "A person must review the evidence and approve any next action."
+    },
+    {
+      "ref": "CASE-036",
+      "mock": true,
+      "title": "Document Control review",
+      "status": "REVIEW",
+      "reasons": [
+        "DOC_NOT_CONFIDENT_COI",
+        "JUDGE_LOW_CONFIDENCE",
+        "JUDGE_RED_FLAG"
+      ],
+      "chase_flag": "UNKNOWN",
+      "text": "A person must review the evidence and approve any next action."
+    }
+  ],
+  "spend": {
+    "schema_version": "2",
+    "build_cap_usd": 0.01,
+    "post_fix_reserve_usd": 0.005,
+    "tranche": "post-fix",
+    "capUsd": 0.005,
+    "buildCapUsd": 0.01,
+    "spentUsd": 0.000076818,
+    "trancheSpentUsd": 0.000076818,
+    "reservedUsd": 0,
+    "calls": [
+      {
+        "provenance": "live",
+        "model": "jev-1.14.0",
+        "invocation": 1,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 607,
+          "output_tokens": 78
+        },
+        "inputTokenCeiling": 2763,
+        "tranche": "post-fix",
+        "chargedUsd": 0.000025494,
+        "reservationUsd": 0.000116046
+      },
+      {
+        "provenance": "live",
+        "model": "jev-1.14.0",
+        "invocation": 2,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 619,
+          "output_tokens": 78
+        },
+        "inputTokenCeiling": 2797,
+        "tranche": "post-fix",
+        "chargedUsd": 0.000025998,
+        "reservationUsd": 0.000117474
+      },
+      {
+        "provenance": "live",
+        "model": "jev-1.14.0",
+        "invocation": 3,
+        "status": "validated",
+        "usage": {
+          "input_tokens": 603,
+          "output_tokens": 78
+        },
+        "inputTokenCeiling": 2755,
+        "tranche": "post-fix",
+        "chargedUsd": 0.000025325999999999998,
+        "reservationUsd": 0.00011571
+      }
+    ],
+    "tranches": {
+      "pre-fix": {
+        "spentUsd": 0,
+        "reservedUsd": 0
+      },
+      "post-fix": {
+        "spentUsd": 0.000076818,
+        "reservedUsd": 0
+      }
+    },
+    "runSpentUsd": 0.000076818,
+    "live": true
+  },
+  "limitation": "Noul-derived document type; Choice disabled. Failed or skipped calls cannot clear."
+}

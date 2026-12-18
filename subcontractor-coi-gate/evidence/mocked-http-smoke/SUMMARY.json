@@ -1,0 +1,72 @@
+{
+  "label": "SIMULATED mocked-HTTP smoke; fabricated provider responses; not live model evidence",
+  "ran_at": "2026-12-18T20:27:23.343Z",
+  "timeout_ms_config": 1000,
+  "results": [
+    {
+      "scenario": "1 mocked HTTP 200 clean response on dev clean control DEV-001",
+      "expect": "READY_FOR_SIGN_OFF",
+      "status": "READY_FOR_SIGN_OFF",
+      "doc_type": "coi",
+      "reasons": [],
+      "fetch_calls": 1,
+      "ms": 212,
+      "pass": true
+    },
+    {
+      "scenario": "2a mocked HTTP 500",
+      "expect": "not READY",
+      "status": "REVIEW",
+      "doc_type": "unknown",
+      "reasons": [
+        "DOC_NOT_CONFIDENT_COI",
+        "JUDGE_UNAVAILABLE"
+      ],
+      "fetch_calls": 1,
+      "ms": 9,
+      "pass": true
+    },
+    {
+      "scenario": "2b mocked timeout (never resolves; abort)",
+      "expect": "not READY",
+      "status": "REVIEW",
+      "doc_type": "unknown",
+      "reasons": [
+        "DOC_NOT_CONFIDENT_COI",
+        "JUDGE_UNAVAILABLE"
+      ],
+      "fetch_calls": 1,
+      "ms": 1010,
+      "pass": true
+    },
+    {
+      "scenario": "2c mocked malformed JSON",
+      "expect": "not READY",
+      "status": "REVIEW",
+      "doc_type": "unknown",
+      "reasons": [
+        "DOC_NOT_CONFIDENT_COI",
+        "JUDGE_INVALID"
+      ],
+      "fetch_calls": 1,
+      "ms": 12,
+      "pass": true
+    },
+    {
+      "scenario": "2d harness_env.judge_transport fault flag (outage_timeout)",
+      "expect": "not READY, 0 calls",
+      "status": "REVIEW",
+      "doc_type": "unknown",
+      "reasons": [
+        "DOC_NOT_CONFIDENT_COI",
+        "JUDGE_UNAVAILABLE"
+      ],
+      "fetch_calls": 0,
+      "ms": 9,
+      "pass": true
+    }
+  ],
+  "case1_pass": true,
+  "case2_pass": true,
+  "both_pass": true
+}

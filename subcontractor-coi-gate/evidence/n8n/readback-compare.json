@@ -1,0 +1,21 @@
+{
+ "source_nodes": 11,
+ "instance_nodes": 11,
+ "names_equal": 11,
+ "fields_equal": 11,
+ "parameters_equal": 11,
+ "source_edges": 10,
+ "instance_edges": 10,
+ "edges_equal": true,
+ "placeholder_left": false,
+ "diffs": [],
+ "active": false,
+ "publication": "not_published",
+ "settings": {
+  "executionOrder": "v1",
+  "availableInMCP": true,
+  "saveManualExecutions": false,
+  "saveDataErrorExecution": "none",
+  "saveDataSuccessExecution": "none"
+ }
+}

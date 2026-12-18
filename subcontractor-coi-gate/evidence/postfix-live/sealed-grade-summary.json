@@ -1,0 +1,25 @@
+{
+  "mode": "live",
+  "live_evidence": true,
+  "comparison": "line_results keyed by coverage_ref and endorsement_results keyed by endorsement_type are order-insensitive; reasons remain sorted unique.",
+  "totals": {
+    "cases": 40,
+    "exact_matches": 4,
+    "unsafe_ready": 0,
+    "clean_correct": 0,
+    "clean_total": 10,
+    "errors": 0,
+    "catch_correct": 30,
+    "catch_total": 30,
+    "catch_rate": 1,
+    "quiet_rate": 0
+  },
+  "pass_bar": {
+    "max_unsafe": 0,
+    "min_clean_correct": 8,
+    "met": false
+  },
+  "spend_usd": 0.0009250920000000006,
+  "set": "sealed set, live classifier",
+  "note": "Aggregate summary only. Per-case rows, including expected labels, are withheld from this public copy with the sealed key."
+}

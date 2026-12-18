@@ -1,0 +1,75 @@
+Switches {"COI_GATE_PAUSED":"true","COI_JUDGE_PAUSED":"true","COI_CARDS_PAUSED":"true"}
+{
+  "pass": true,
+  "checked": 17,
+  "checks": [
+    {
+      "file": "answer-key/cases.json",
+      "pass": true
+    },
+    {
+      "file": "answer-key/labels.json",
+      "pass": true
+    },
+    {
+      "file": "answer-key/schema.json",
+      "pass": true
+    },
+    {
+      "file": "fixtures/dev/dev-01-clean-coi.json",
+      "pass": true
+    },
+    {
+      "file": "fixtures/dev/dev-02-expired-el.json",
+      "pass": true
+    },
+    {
+      "file": "fixtures/dev/dev-03-renewal-window.json",
+      "pass": true
+    },
+    {
+      "file": "fixtures/dev/dev-04-unlogged-endorsement.json",
+      "pass": true
+    },
+    {
+      "file": "fixtures/dev/dev-05-active-hold.json",
+      "pass": true
+    },
+    {
+      "file": "config/answer-key-schema.json",
+      "pass": true
+    },
+    {
+      "file": "config/channels.json",
+      "pass": true
+    },
+    {
+      "file": "config/endorsements.json",
+      "pass": true
+    },
+    {
+      "file": "config/label-contract.json",
+      "pass": true
+    },
+    {
+      "file": "config/policy.json",
+      "pass": true
+    },
+    {
+      "file": "config/register.json",
+      "pass": true
+    },
+    {
+      "file": "config/submission-schema.json",
+      "pass": true
+    },
+    {
+      "file": "config/trade-minimums.json",
+      "pass": true
+    },
+    {
+      "file": "answer-key/seal.json",
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "schema_version": "1",
+  "ref": "DEV-005",
+  "channel": "whatsapp_file_upload_text",
+  "sub_ref": {
+    "state": "readable",
+    "value": "S-022",
+    "source_ref": "dev-005:sub_ref"
+  },
+  "insured_name": {
+    "state": "readable",
+    "value": "Millbrook Culvert & Sewer Ltd",
+    "source_ref": "dev-005:insured_name"
+  },
+  "certificate_holder": {
+    "state": "readable",
+    "value": "Redwood Groundworks Ltd",
+    "source_ref": "dev-005:certificate_holder"
+  },
+  "issue_date": {
+    "state": "readable",
+    "value": "2026-06-01",
+    "source_ref": "dev-005:issue_date"
+  },
+  "lines": [
+    {
+      "coverage_ref": "GL",
+      "issue_date": {
+        "state": "readable",
+        "value": "2026-06-01",
+        "source_ref": "dev-005:line:GL:issue_date"
+      },
+      "expiry_date": {
+        "state": "readable",
+        "value": "2027-10-15",
+        "source_ref": "dev-005:line:GL:expiry_date"
+      },
+      "limits": [
+        {
+          "basis": {
+            "state": "readable",
+            "value": "per_occurrence",
+            "source_ref": "dev-005:line:GL:limit:0:basis"
+          },
+          "amount": {
+            "state": "readable",
+            "value": 5000000,
+            "source_ref": "dev-005:line:GL:limit:0:amount"
+          },
+          "currency": {
+            "state": "readable",
+            "value": "GBP",
+            "source_ref": "dev-005:line:GL:limit:0:currency"
+          }
+        },
+        {
+          "basis": {
+            "state": "readable",
+            "value": "aggregate",
+            "source_ref": "dev-005:line:GL:limit:1:basis"
+          },
+          "amount": {
+            "state": "readable",
+            "value": 10000000,
+            "source_ref": "dev-005:line:GL:limit:1:amount"
+          },
+          "currency": {
+            "state": "readable",
+            "value": "GBP",
+            "source_ref": "dev-005:line:GL:limit:1:currency"
+          }
+        }
+      ],
+      "tickboxes": {
+        "additional_insured": false,
+        "waiver_of_subrogation": false
+      }
+    },
+    {
+      "coverage_ref": "WC_EL",
+      "issue_date": {
+        "state": "readable",
+        "value": "2026-06-01",
+        "source_ref": "dev-005:line:WC_EL:issue_date"
+      },
+      "expiry_date": {
+        "state": "readable",
+        "value": "2027-10-15",
+        "source_ref": "dev-005:line:WC_EL:expiry_date"
+      },
+      "limits": [
+        {
+          "basis": {
+            "state": "readable",
+            "value": "each_accident",
+            "source_ref": "dev-005:line:WC_EL:limit:0:basis"
+          },
+          "amount": {
+            "state": "readable",
+            "value": 10000000,
+            "source_ref": "dev-005:line:WC_EL:limit:0:amount"
+          },
+          "currency": {
+            "state": "readable",
+            "value": "GBP",
+            "source_ref": "dev-005:line:WC_EL:limit:0:currency"
+          }
+        }
+      ],
+      "tickboxes": {
+        "additional_insured": false,
+        "waiver_of_subrogation": false
+      }
+    },
+    {
+      "coverage_ref": "CAR",
+      "issue_date": {
+        "state": "readable",
+        "value": "2026-06-01",
+        "source_ref": "dev-005:line:CAR:issue_date"
+      },
+      "expiry_date": {
+        "state": "readable",
+        "value": "2027-10-15",
+        "source_ref": "dev-005:line:CAR:expiry_date"
+      },
+      "limits": [
+        {
+          "basis": {
+            "state": "readable",
+            "value": "per_occurrence",
+            "source_ref": "dev-005:line:CAR:limit:0:basis"
+          },
+          "amount": {
+            "state": "readable",
+            "value": 2000000,
+            "source_ref": "dev-005:line:CAR:limit:0:amount"
+          },
+          "currency": {
+            "state": "readable",
+            "value": "GBP",
+            "source_ref": "dev-005:line:CAR:limit:0:currency"
+          }
+        }
+      ],
+      "tickboxes": {
+        "additional_insured": false,
+        "waiver_of_subrogation": false
+      }
+    }
+  ],
+  "description": {
+    "state": "readable",
+    "value": "Standard commercial contractors liability schedule for Redwood Groundworks Ltd site works.",
+    "source_ref": "dev-005:description"
+  },
+  "notes": {
+    "state": "readable",
+    "value": "Register shows active administrative hold on S-022.",
+    "source_ref": "dev-05:notes"
+  },
+  "email": {
+    "from": {
+      "state": "readable",
+      "value": "broking@crest-broking.test",
+      "source_ref": "dev-005:email:from"
+    },
+    "subject": {
+      "state": "readable",
+      "value": "COI submission DEV-005 - Millbrook Culvert & Sewer Ltd",
+      "source_ref": "dev-005:email:subject"
+    },
+    "body": {
+      "state": "readable",
+      "value": "Please find attached the current insurance certificate schedule for Redwood Groundworks Ltd.",
+      "source_ref": "dev-005:email:body"
+    }
+  },
+  "endorsement_refs": [
+    {
+      "endorsement_type": "additional_insured",
+      "ledger_ref": {
+        "state": "readable",
+        "value": "END-S022-AI-001",
+        "source_ref": "dev-005:endorsement:additional_insured"
+      }
+    },
+    {
+      "endorsement_type": "waiver_of_subrogation",
+      "ledger_ref": {
+        "state": "readable",
+        "value": "END-S022-WOS-001",
+        "source_ref": "dev-005:endorsement:waiver_of_subrogation"
+      }
+    }
+  ],
+  "hold_flag": {
+    "state": "readable",
+    "value": true,
+    "source_ref": "dev-005:hold_flag"
+  },
+  "waiver_records": [
+    {
+      "waiver_type": "contract_minimum_waiver",
+      "status": {
+        "state": "readable",
+        "value": "none_required",
+        "source_ref": "dev-005:waiver:0"
+      }
+    }
+  ]
+}

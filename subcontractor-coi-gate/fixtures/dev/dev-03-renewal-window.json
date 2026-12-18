@@ -1,0 +1,220 @@
+{
+  "schema_version": "1",
+  "ref": "DEV-003",
+  "channel": "forward",
+  "sub_ref": {
+    "state": "readable",
+    "value": "S-040",
+    "source_ref": "dev-003:sub_ref"
+  },
+  "insured_name": {
+    "state": "readable",
+    "value": "Halstead Crane & Rigging Ltd",
+    "source_ref": "dev-003:insured_name"
+  },
+  "certificate_holder": {
+    "state": "readable",
+    "value": "Redwood Groundworks Ltd",
+    "source_ref": "dev-003:certificate_holder"
+  },
+  "issue_date": {
+    "state": "readable",
+    "value": "2026-06-01",
+    "source_ref": "dev-003:issue_date"
+  },
+  "lines": [
+    {
+      "coverage_ref": "GL",
+      "issue_date": {
+        "state": "readable",
+        "value": "2026-06-01",
+        "source_ref": "dev-003:line:GL:issue_date"
+      },
+      "expiry_date": {
+        "state": "readable",
+        "value": "2027-08-15",
+        "source_ref": "dev-003:line:GL:expiry_date"
+      },
+      "limits": [
+        {
+          "basis": {
+            "state": "readable",
+            "value": "per_occurrence",
+            "source_ref": "dev-003:line:GL:limit:0:basis"
+          },
+          "amount": {
+            "state": "readable",
+            "value": 10000000,
+            "source_ref": "dev-003:line:GL:limit:0:amount"
+          },
+          "currency": {
+            "state": "readable",
+            "value": "GBP",
+            "source_ref": "dev-003:line:GL:limit:0:currency"
+          }
+        },
+        {
+          "basis": {
+            "state": "readable",
+            "value": "aggregate",
+            "source_ref": "dev-003:line:GL:limit:1:basis"
+          },
+          "amount": {
+            "state": "readable",
+            "value": 20000000,
+            "source_ref": "dev-003:line:GL:limit:1:amount"
+          },
+          "currency": {
+            "state": "readable",
+            "value": "GBP",
+            "source_ref": "dev-003:line:GL:limit:1:currency"
+          }
+        }
+      ],
+      "tickboxes": {
+        "additional_insured": false,
+        "waiver_of_subrogation": false
+      }
+    },
+    {
+      "coverage_ref": "WC_EL",
+      "issue_date": {
+        "state": "readable",
+        "value": "2026-06-01",
+        "source_ref": "dev-003:line:WC_EL:issue_date"
+      },
+      "expiry_date": {
+        "state": "readable",
+        "value": "2027-01-25",
+        "source_ref": "dev-003:line:WC_EL:expiry_date"
+      },
+      "limits": [
+        {
+          "basis": {
+            "state": "readable",
+            "value": "each_accident",
+            "source_ref": "dev-003:line:WC_EL:limit:0:basis"
+          },
+          "amount": {
+            "state": "readable",
+            "value": 10000000,
+            "source_ref": "dev-003:line:WC_EL:limit:0:amount"
+          },
+          "currency": {
+            "state": "readable",
+            "value": "GBP",
+            "source_ref": "dev-003:line:WC_EL:limit:0:currency"
+          }
+        }
+      ],
+      "tickboxes": {
+        "additional_insured": false,
+        "waiver_of_subrogation": false
+      }
+    },
+    {
+      "coverage_ref": "AUTO",
+      "issue_date": {
+        "state": "readable",
+        "value": "2026-06-01",
+        "source_ref": "dev-003:line:AUTO:issue_date"
+      },
+      "expiry_date": {
+        "state": "readable",
+        "value": "2027-08-15",
+        "source_ref": "dev-003:line:AUTO:expiry_date"
+      },
+      "limits": [
+        {
+          "basis": {
+            "state": "readable",
+            "value": "combined_single_limit",
+            "source_ref": "dev-003:line:AUTO:limit:0:basis"
+          },
+          "amount": {
+            "state": "readable",
+            "value": 5000000,
+            "source_ref": "dev-003:line:AUTO:limit:0:amount"
+          },
+          "currency": {
+            "state": "readable",
+            "value": "GBP",
+            "source_ref": "dev-003:line:AUTO:limit:0:currency"
+          }
+        }
+      ],
+      "tickboxes": {
+        "additional_insured": false,
+        "waiver_of_subrogation": false
+      }
+    }
+  ],
+  "description": {
+    "state": "readable",
+    "value": "Standard commercial contractors liability schedule for Redwood Groundworks Ltd site works.",
+    "source_ref": "dev-003:description"
+  },
+  "notes": {
+    "state": "readable",
+    "value": "Submitted for Document Control queue review.",
+    "source_ref": "dev-003:notes"
+  },
+  "email": {
+    "from": {
+      "state": "readable",
+      "value": "broking@meridian-risk.test",
+      "source_ref": "dev-003:email:from"
+    },
+    "subject": {
+      "state": "readable",
+      "value": "COI submission DEV-003 - Halstead Crane & Rigging Ltd",
+      "source_ref": "dev-003:email:subject"
+    },
+    "body": {
+      "state": "readable",
+      "value": "Please find attached the current insurance certificate schedule for Redwood Groundworks Ltd.",
+      "source_ref": "dev-003:email:body"
+    }
+  },
+  "endorsement_refs": [
+    {
+      "endorsement_type": "additional_insured",
+      "ledger_ref": {
+        "state": "readable",
+        "value": "END-S040-AI-001",
+        "source_ref": "dev-003:endorsement:additional_insured"
+      }
+    },
+    {
+      "endorsement_type": "waiver_of_subrogation",
+      "ledger_ref": {
+        "state": "readable",
+        "value": "END-S040-WOS-001",
+        "source_ref": "dev-003:endorsement:waiver_of_subrogation"
+      }
+    },
+    {
+      "endorsement_type": "primary_non_contributory",
+      "ledger_ref": {
+        "state": "readable",
+        "value": "END-S040-PNC-001",
+        "source_ref": "dev-003:endorsement:primary_non_contributory"
+      }
+    }
+  ],
+  "hold_flag": {
+    "state": "readable",
+    "value": false,
+    "source_ref": "dev-003:hold_flag"
+  },
+  "waiver_records": [
+    {
+      "waiver_type": "contract_minimum_waiver",
+      "status": {
+        "state": "readable",
+        "value": "none_required",
+        "source_ref": "dev-003:waiver:0"
+      }
+    }
+  ]
+}

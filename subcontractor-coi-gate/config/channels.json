@@ -1,0 +1,61 @@
+{
+  "schema_version": "1",
+  "channels": [
+    {
+      "channel_key": "email_attachment_text",
+      "label": "Email attachment extracted text",
+      "allow_ready_path": true,
+      "fallback_for_unrecognised": false,
+      "floor_status": null,
+      "floor_reason": null
+    },
+    {
+      "channel_key": "email_body",
+      "label": "Email body text",
+      "allow_ready_path": true,
+      "fallback_for_unrecognised": false,
+      "floor_status": null,
+      "floor_reason": null
+    },
+    {
+      "channel_key": "forward",
+      "label": "Forwarded email thread",
+      "allow_ready_path": true,
+      "fallback_for_unrecognised": false,
+      "floor_status": null,
+      "floor_reason": null
+    },
+    {
+      "channel_key": "broker_reply",
+      "label": "Broker reply correspondence",
+      "allow_ready_path": true,
+      "fallback_for_unrecognised": false,
+      "floor_status": null,
+      "floor_reason": null
+    },
+    {
+      "channel_key": "staff_note",
+      "label": "Internal Document Control note",
+      "allow_ready_path": true,
+      "fallback_for_unrecognised": false,
+      "floor_status": null,
+      "floor_reason": null
+    },
+    {
+      "channel_key": "whatsapp_file_upload_text",
+      "label": "WhatsApp document upload extracted text",
+      "allow_ready_path": true,
+      "fallback_for_unrecognised": false,
+      "floor_status": null,
+      "floor_reason": null
+    },
+    {
+      "channel_key": "unknown",
+      "label": "Unrecognised or unverified intake channel",
+      "allow_ready_path": false,
+      "fallback_for_unrecognised": true,
+      "floor_status": "REVIEW",
+      "floor_reason": "UNKNOWN_CHANNEL"
+    }
+  ]
+}

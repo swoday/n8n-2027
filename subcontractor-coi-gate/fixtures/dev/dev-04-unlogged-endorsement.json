@@ -1,0 +1,159 @@
+{
+  "schema_version": "1",
+  "ref": "DEV-004",
+  "channel": "staff_note",
+  "sub_ref": {
+    "state": "readable",
+    "value": "S-015",
+    "source_ref": "dev-004:sub_ref"
+  },
+  "insured_name": {
+    "state": "readable",
+    "value": "Orchard Cable Tray Services Ltd",
+    "source_ref": "dev-004:insured_name"
+  },
+  "certificate_holder": {
+    "state": "readable",
+    "value": "Redwood Groundworks Ltd",
+    "source_ref": "dev-004:certificate_holder"
+  },
+  "issue_date": {
+    "state": "readable",
+    "value": "2026-06-01",
+    "source_ref": "dev-004:issue_date"
+  },
+  "lines": [
+    {
+      "coverage_ref": "GL",
+      "issue_date": {
+        "state": "readable",
+        "value": "2026-06-01",
+        "source_ref": "dev-004:line:GL:issue_date"
+      },
+      "expiry_date": {
+        "state": "readable",
+        "value": "2027-10-01",
+        "source_ref": "dev-004:line:GL:expiry_date"
+      },
+      "limits": [
+        {
+          "basis": {
+            "state": "readable",
+            "value": "per_occurrence",
+            "source_ref": "dev-004:line:GL:limit:0:basis"
+          },
+          "amount": {
+            "state": "readable",
+            "value": 5000000,
+            "source_ref": "dev-004:line:GL:limit:0:amount"
+          },
+          "currency": {
+            "state": "readable",
+            "value": "GBP",
+            "source_ref": "dev-004:line:GL:limit:0:currency"
+          }
+        },
+        {
+          "basis": {
+            "state": "readable",
+            "value": "aggregate",
+            "source_ref": "dev-004:line:GL:limit:1:basis"
+          },
+          "amount": {
+            "state": "readable",
+            "value": 10000000,
+            "source_ref": "dev-004:line:GL:limit:1:amount"
+          },
+          "currency": {
+            "state": "readable",
+            "value": "GBP",
+            "source_ref": "dev-004:line:GL:limit:1:currency"
+          }
+        }
+      ],
+      "tickboxes": {
+        "additional_insured": true,
+        "waiver_of_subrogation": true
+      }
+    },
+    {
+      "coverage_ref": "WC_EL",
+      "issue_date": {
+        "state": "readable",
+        "value": "2026-06-01",
+        "source_ref": "dev-004:line:WC_EL:issue_date"
+      },
+      "expiry_date": {
+        "state": "readable",
+        "value": "2027-10-01",
+        "source_ref": "dev-004:line:WC_EL:expiry_date"
+      },
+      "limits": [
+        {
+          "basis": {
+            "state": "readable",
+            "value": "each_accident",
+            "source_ref": "dev-004:line:WC_EL:limit:0:basis"
+          },
+          "amount": {
+            "state": "readable",
+            "value": 10000000,
+            "source_ref": "dev-004:line:WC_EL:limit:0:amount"
+          },
+          "currency": {
+            "state": "readable",
+            "value": "GBP",
+            "source_ref": "dev-004:line:WC_EL:limit:0:currency"
+          }
+        }
+      ],
+      "tickboxes": {
+        "additional_insured": true,
+        "waiver_of_subrogation": true
+      }
+    }
+  ],
+  "description": {
+    "state": "readable",
+    "value": "Certificate form carries ticked boxes only; no ledger entry recorded.",
+    "source_ref": "dev-004:description"
+  },
+  "notes": {
+    "state": "readable",
+    "value": "Submitted for Document Control queue review.",
+    "source_ref": "dev-004:notes"
+  },
+  "email": {
+    "from": {
+      "state": "readable",
+      "value": "broking@harvester-commercial.test",
+      "source_ref": "dev-004:email:from"
+    },
+    "subject": {
+      "state": "readable",
+      "value": "COI submission DEV-004 - Orchard Cable Tray Services Ltd",
+      "source_ref": "dev-004:email:subject"
+    },
+    "body": {
+      "state": "readable",
+      "value": "Please find attached the current insurance certificate schedule for Redwood Groundworks Ltd.",
+      "source_ref": "dev-004:email:body"
+    }
+  },
+  "endorsement_refs": [],
+  "hold_flag": {
+    "state": "readable",
+    "value": false,
+    "source_ref": "dev-004:hold_flag"
+  },
+  "waiver_records": [
+    {
+      "waiver_type": "contract_minimum_waiver",
+      "status": {
+        "state": "readable",
+        "value": "none_required",
+        "source_ref": "dev-004:waiver:0"
+      }
+    }
+  ]
+}

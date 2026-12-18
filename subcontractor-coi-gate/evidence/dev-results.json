@@ -1,0 +1,512 @@
+{
+  "schema_version": "1",
+  "mode": "judge-off",
+  "started_at": "2026-12-18T18:58:03.768Z",
+  "code_hash": "f43b47427324eb4702de72d622c49e4c64ffc4f5410eda863d3101c9578115a7",
+  "switches": {
+    "COI_GATE_PAUSED": "false",
+    "COI_JUDGE_PAUSED": "false",
+    "COI_CARDS_PAUSED": "false"
+  },
+  "caseCount": 5,
+  "results": [
+    {
+      "ref": "DEV-001",
+      "inputHash": "9f244f843f7b0fbc80ebb133c6440ea2951d2328e4f00dab9d0add8f4e5557d5",
+      "durationMs": 4.951031999999941,
+      "decision": {
+        "schema_version": "1",
+        "ref": "DEV-001",
+        "status": "REVIEW",
+        "doc_type": "unknown",
+        "reasons": [
+          "DOC_NOT_CONFIDENT_COI",
+          "JUDGE_UNAVAILABLE"
+        ],
+        "chase_flag": "NONE",
+        "line_results": [],
+        "endorsement_results": [],
+        "judge": {
+          "red_flag": "unknown",
+          "confidence": "unavailable"
+        }
+      }
+    },
+    {
+      "ref": "DEV-002",
+      "inputHash": "0ccb7fd6e2031e42f61d5165197a282d69f03b4f94e43c1f706920e0964590de",
+      "durationMs": 5.131441999999993,
+      "decision": {
+        "schema_version": "1",
+        "ref": "DEV-002",
+        "status": "HOLD_PAYMENT",
+        "doc_type": "unknown",
+        "reasons": [
+          "DOC_NOT_CONFIDENT_COI",
+          "JUDGE_UNAVAILABLE",
+          "LINE_EXPIRED"
+        ],
+        "chase_flag": "NONE",
+        "line_results": [],
+        "endorsement_results": [],
+        "judge": {
+          "red_flag": "unknown",
+          "confidence": "unavailable"
+        }
+      }
+    },
+    {
+      "ref": "DEV-003",
+      "inputHash": "7595daa8d3e5e2b0a7e77183af2a4640ece3ba60ac47efd819212ec903cc6c27",
+      "durationMs": 4.639560999999958,
+      "decision": {
+        "schema_version": "1",
+        "ref": "DEV-003",
+        "status": "REVIEW",
+        "doc_type": "unknown",
+        "reasons": [
+          "DOC_NOT_CONFIDENT_COI",
+          "JUDGE_UNAVAILABLE"
+        ],
+        "chase_flag": "CHASE_RENEWAL",
+        "line_results": [],
+        "endorsement_results": [],
+        "judge": {
+          "red_flag": "unknown",
+          "confidence": "unavailable"
+        }
+      }
+    },
+    {
+      "ref": "DEV-004",
+      "inputHash": "ce9f9efddf01aaac4c6748246c02ce105feed87b5ef6f679136b068ad1392b5b",
+      "durationMs": 4.872097999999937,
+      "decision": {
+        "schema_version": "1",
+        "ref": "DEV-004",
+        "status": "REVIEW",
+        "doc_type": "unknown",
+        "reasons": [
+          "DOC_NOT_CONFIDENT_COI",
+          "JUDGE_UNAVAILABLE"
+        ],
+        "chase_flag": "NONE",
+        "line_results": [],
+        "endorsement_results": [],
+        "judge": {
+          "red_flag": "unknown",
+          "confidence": "unavailable"
+        }
+      }
+    },
+    {
+      "ref": "DEV-005",
+      "inputHash": "f987eb2beb3d3353d8379d7f31add88dbcc91fb148b8bdc1a4041eb00c961236",
+      "durationMs": 5.048751000000038,
+      "decision": {
+        "schema_version": "1",
+        "ref": "DEV-005",
+        "status": "HOLD_PAYMENT",
+        "doc_type": "unknown",
+        "reasons": [
+          "ACTIVE_HOLD",
+          "DOC_NOT_CONFIDENT_COI",
+          "JUDGE_UNAVAILABLE"
+        ],
+        "chase_flag": "NONE",
+        "line_results": [],
+        "endorsement_results": [],
+        "judge": {
+          "red_flag": "unknown",
+          "confidence": "unavailable"
+        }
+      }
+    }
+  ],
+  "records": [
+    {
+      "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "record": {
+        "ref": "DEV-001",
+        "input_hash": "9f244f843f7b0fbc80ebb133c6440ea2951d2328e4f00dab9d0add8f4e5557d5",
+        "config_hash": "c187ada2a3a42c7d2049e847448daf47496603b18e6ece1bddb312a551d15926",
+        "code_hash": "f43b47427324eb4702de72d622c49e4c64ffc4f5410eda863d3101c9578115a7",
+        "channel": "email_attachment_text",
+        "as_of": "2026-12-18",
+        "line_evidence": [
+          {
+            "coverage_ref": "GL",
+            "issue_ref": "dev-001:line:GL:issue_date",
+            "expiry_ref": "dev-001:line:GL:expiry_date"
+          },
+          {
+            "coverage_ref": "WC_EL",
+            "issue_ref": "dev-001:line:WC_EL:issue_date",
+            "expiry_ref": "dev-001:line:WC_EL:expiry_date"
+          },
+          {
+            "coverage_ref": "PI",
+            "issue_ref": "dev-001:line:PI:issue_date",
+            "expiry_ref": "dev-001:line:PI:expiry_date"
+          }
+        ],
+        "floors": [
+          "REVIEW",
+          "REVIEW_ENDORSEMENT"
+        ],
+        "decision": {
+          "schema_version": "1",
+          "ref": "DEV-001",
+          "status": "REVIEW",
+          "doc_type": "unknown",
+          "reasons": [
+            "DOC_NOT_CONFIDENT_COI",
+            "JUDGE_UNAVAILABLE"
+          ],
+          "chase_flag": "NONE",
+          "line_results": [],
+          "endorsement_results": [],
+          "judge": {
+            "red_flag": "unknown",
+            "confidence": "unavailable"
+          }
+        },
+        "judge": {
+          "provenance": "unavailable",
+          "invocation": null
+        },
+        "switches": {
+          "COI_GATE_PAUSED": "false",
+          "COI_JUDGE_PAUSED": "false",
+          "COI_CARDS_PAUSED": "false"
+        },
+        "retries": 0,
+        "latency_ms": 4,
+        "cost_usd": 0
+      },
+      "hash": "44b751ad1ea32923b69348baf6e5e18cd01a92434c78b01f7534d22e1be44b96"
+    },
+    {
+      "previousHash": "44b751ad1ea32923b69348baf6e5e18cd01a92434c78b01f7534d22e1be44b96",
+      "record": {
+        "ref": "DEV-002",
+        "input_hash": "0ccb7fd6e2031e42f61d5165197a282d69f03b4f94e43c1f706920e0964590de",
+        "config_hash": "c187ada2a3a42c7d2049e847448daf47496603b18e6ece1bddb312a551d15926",
+        "code_hash": "f43b47427324eb4702de72d622c49e4c64ffc4f5410eda863d3101c9578115a7",
+        "channel": "broker_reply",
+        "as_of": "2026-12-18",
+        "line_evidence": [
+          {
+            "coverage_ref": "GL",
+            "issue_ref": "dev-002:line:GL:issue_date",
+            "expiry_ref": "dev-002:line:GL:expiry_date"
+          },
+          {
+            "coverage_ref": "WC_EL",
+            "issue_ref": "dev-002:line:WC_EL:issue_date",
+            "expiry_ref": "dev-002:line:WC_EL:expiry_date"
+          },
+          {
+            "coverage_ref": "CAR",
+            "issue_ref": "dev-002:line:CAR:issue_date",
+            "expiry_ref": "dev-002:line:CAR:expiry_date"
+          }
+        ],
+        "floors": [
+          "REVIEW",
+          "REVIEW_ENDORSEMENT",
+          "HOLD_PAYMENT"
+        ],
+        "decision": {
+          "schema_version": "1",
+          "ref": "DEV-002",
+          "status": "HOLD_PAYMENT",
+          "doc_type": "unknown",
+          "reasons": [
+            "DOC_NOT_CONFIDENT_COI",
+            "JUDGE_UNAVAILABLE",
+            "LINE_EXPIRED"
+          ],
+          "chase_flag": "NONE",
+          "line_results": [],
+          "endorsement_results": [],
+          "judge": {
+            "red_flag": "unknown",
+            "confidence": "unavailable"
+          }
+        },
+        "judge": {
+          "provenance": "unavailable",
+          "invocation": null
+        },
+        "switches": {
+          "COI_GATE_PAUSED": "false",
+          "COI_JUDGE_PAUSED": "false",
+          "COI_CARDS_PAUSED": "false"
+        },
+        "retries": 0,
+        "latency_ms": 4,
+        "cost_usd": 0
+      },
+      "hash": "7a717ae6cb9a1fa0768e8e0b9b7f1948415bed14b7b32848a0983a821d73a9ba"
+    },
+    {
+      "previousHash": "7a717ae6cb9a1fa0768e8e0b9b7f1948415bed14b7b32848a0983a821d73a9ba",
+      "record": {
+        "ref": "DEV-003",
+        "input_hash": "7595daa8d3e5e2b0a7e77183af2a4640ece3ba60ac47efd819212ec903cc6c27",
+        "config_hash": "c187ada2a3a42c7d2049e847448daf47496603b18e6ece1bddb312a551d15926",
+        "code_hash": "f43b47427324eb4702de72d622c49e4c64ffc4f5410eda863d3101c9578115a7",
+        "channel": "forward",
+        "as_of": "2026-12-18",
+        "line_evidence": [
+          {
+            "coverage_ref": "GL",
+            "issue_ref": "dev-003:line:GL:issue_date",
+            "expiry_ref": "dev-003:line:GL:expiry_date"
+          },
+          {
+            "coverage_ref": "WC_EL",
+            "issue_ref": "dev-003:line:WC_EL:issue_date",
+            "expiry_ref": "dev-003:line:WC_EL:expiry_date"
+          },
+          {
+            "coverage_ref": "AUTO",
+            "issue_ref": "dev-003:line:AUTO:issue_date",
+            "expiry_ref": "dev-003:line:AUTO:expiry_date"
+          }
+        ],
+        "floors": [
+          "REVIEW",
+          "REVIEW_ENDORSEMENT"
+        ],
+        "decision": {
+          "schema_version": "1",
+          "ref": "DEV-003",
+          "status": "REVIEW",
+          "doc_type": "unknown",
+          "reasons": [
+            "DOC_NOT_CONFIDENT_COI",
+            "JUDGE_UNAVAILABLE"
+          ],
+          "chase_flag": "CHASE_RENEWAL",
+          "line_results": [],
+          "endorsement_results": [],
+          "judge": {
+            "red_flag": "unknown",
+            "confidence": "unavailable"
+          }
+        },
+        "judge": {
+          "provenance": "unavailable",
+          "invocation": null
+        },
+        "switches": {
+          "COI_GATE_PAUSED": "false",
+          "COI_JUDGE_PAUSED": "false",
+          "COI_CARDS_PAUSED": "false"
+        },
+        "retries": 0,
+        "latency_ms": 4,
+        "cost_usd": 0
+      },
+      "hash": "208e03278b1500b0e1b8ae3c28c10c722af5e6b81160f881ba94a84d3f29dea4"
+    },
+    {
+      "previousHash": "208e03278b1500b0e1b8ae3c28c10c722af5e6b81160f881ba94a84d3f29dea4",
+      "record": {
+        "ref": "DEV-004",
+        "input_hash": "ce9f9efddf01aaac4c6748246c02ce105feed87b5ef6f679136b068ad1392b5b",
+        "config_hash": "c187ada2a3a42c7d2049e847448daf47496603b18e6ece1bddb312a551d15926",
+        "code_hash": "f43b47427324eb4702de72d622c49e4c64ffc4f5410eda863d3101c9578115a7",
+        "channel": "staff_note",
+        "as_of": "2026-12-18",
+        "line_evidence": [
+          {
+            "coverage_ref": "GL",
+            "issue_ref": "dev-004:line:GL:issue_date",
+            "expiry_ref": "dev-004:line:GL:expiry_date"
+          },
+          {
+            "coverage_ref": "WC_EL",
+            "issue_ref": "dev-004:line:WC_EL:issue_date",
+            "expiry_ref": "dev-004:line:WC_EL:expiry_date"
+          }
+        ],
+        "floors": [
+          "REVIEW",
+          "REVIEW_ENDORSEMENT"
+        ],
+        "decision": {
+          "schema_version": "1",
+          "ref": "DEV-004",
+          "status": "REVIEW",
+          "doc_type": "unknown",
+          "reasons": [
+            "DOC_NOT_CONFIDENT_COI",
+            "JUDGE_UNAVAILABLE"
+          ],
+          "chase_flag": "NONE",
+          "line_results": [],
+          "endorsement_results": [],
+          "judge": {
+            "red_flag": "unknown",
+            "confidence": "unavailable"
+          }
+        },
+        "judge": {
+          "provenance": "unavailable",
+          "invocation": null
+        },
+        "switches": {
+          "COI_GATE_PAUSED": "false",
+          "COI_JUDGE_PAUSED": "false",
+          "COI_CARDS_PAUSED": "false"
+        },
+        "retries": 0,
+        "latency_ms": 5,
+        "cost_usd": 0
+      },
+      "hash": "19d2de1372f8bffcbf838ae719e3819e01b269746249e163031656b947c85a4d"
+    },
+    {
+      "previousHash": "19d2de1372f8bffcbf838ae719e3819e01b269746249e163031656b947c85a4d",
+      "record": {
+        "ref": "DEV-005",
+        "input_hash": "f987eb2beb3d3353d8379d7f31add88dbcc91fb148b8bdc1a4041eb00c961236",
+        "config_hash": "c187ada2a3a42c7d2049e847448daf47496603b18e6ece1bddb312a551d15926",
+        "code_hash": "f43b47427324eb4702de72d622c49e4c64ffc4f5410eda863d3101c9578115a7",
+        "channel": "whatsapp_file_upload_text",
+        "as_of": "2026-12-18",
+        "line_evidence": [
+          {
+            "coverage_ref": "GL",
+            "issue_ref": "dev-005:line:GL:issue_date",
+            "expiry_ref": "dev-005:line:GL:expiry_date"
+          },
+          {
+            "coverage_ref": "WC_EL",
+            "issue_ref": "dev-005:line:WC_EL:issue_date",
+            "expiry_ref": "dev-005:line:WC_EL:expiry_date"
+          },
+          {
+            "coverage_ref": "CAR",
+            "issue_ref": "dev-005:line:CAR:issue_date",
+            "expiry_ref": "dev-005:line:CAR:expiry_date"
+          }
+        ],
+        "floors": [
+          "HOLD_PAYMENT",
+          "REVIEW",
+          "REVIEW_ENDORSEMENT"
+        ],
+        "decision": {
+          "schema_version": "1",
+          "ref": "DEV-005",
+          "status": "HOLD_PAYMENT",
+          "doc_type": "unknown",
+          "reasons": [
+            "ACTIVE_HOLD",
+            "DOC_NOT_CONFIDENT_COI",
+            "JUDGE_UNAVAILABLE"
+          ],
+          "chase_flag": "NONE",
+          "line_results": [],
+          "endorsement_results": [],
+          "judge": {
+            "red_flag": "unknown",
+            "confidence": "unavailable"
+          }
+        },
+        "judge": {
+          "provenance": "unavailable",
+          "invocation": null
+        },
+        "switches": {
+          "COI_GATE_PAUSED": "false",
+          "COI_JUDGE_PAUSED": "false",
+          "COI_CARDS_PAUSED": "false"
+        },
+        "retries": 0,
+        "latency_ms": 5,
+        "cost_usd": 0
+      },
+      "hash": "ea818f4cc5fb69f4d163119ae21624d90bce411be06d6e7c9808fc96b17800ee"
+    }
+  ],
+  "checkpoint": "ea818f4cc5fb69f4d163119ae21624d90bce411be06d6e7c9808fc96b17800ee",
+  "audit_verified": true,
+  "cards": [
+    {
+      "ref": "DEV-001",
+      "mock": true,
+      "title": "Document Control review",
+      "status": "REVIEW",
+      "reasons": [
+        "DOC_NOT_CONFIDENT_COI",
+        "JUDGE_UNAVAILABLE"
+      ],
+      "chase_flag": "NONE",
+      "text": "A person must review the evidence and approve any next action."
+    },
+    {
+      "ref": "DEV-002",
+      "mock": true,
+      "title": "Document Control review",
+      "status": "HOLD_PAYMENT",
+      "reasons": [
+        "DOC_NOT_CONFIDENT_COI",
+        "JUDGE_UNAVAILABLE",
+        "LINE_EXPIRED"
+      ],
+      "chase_flag": "NONE",
+      "text": "A person must review the evidence and approve any next action."
+    },
+    {
+      "ref": "DEV-003",
+      "mock": true,
+      "title": "Document Control review",
+      "status": "REVIEW",
+      "reasons": [
+        "DOC_NOT_CONFIDENT_COI",
+        "JUDGE_UNAVAILABLE"
+      ],
+      "chase_flag": "CHASE_RENEWAL",
+      "text": "A person must review the evidence and approve any next action."
+    },
+    {
+      "ref": "DEV-004",
+      "mock": true,
+      "title": "Document Control review",
+      "status": "REVIEW",
+      "reasons": [
+        "DOC_NOT_CONFIDENT_COI",
+        "JUDGE_UNAVAILABLE"
+      ],
+      "chase_flag": "NONE",
+      "text": "A person must review the evidence and approve any next action."
+    },
+    {
+      "ref": "DEV-005",
+      "mock": true,
+      "title": "Document Control review",
+      "status": "HOLD_PAYMENT",
+      "reasons": [
+        "ACTIVE_HOLD",
+        "DOC_NOT_CONFIDENT_COI",
+        "JUDGE_UNAVAILABLE"
+      ],
+      "chase_flag": "NONE",
+      "text": "A person must review the evidence and approve any next action."
+    }
+  ],
+  "spend": {
+    "spentUsd": 0,
+    "reservedUsd": 0,
+    "calls": [],
+    "runSpentUsd": 0,
+    "live": false
+  },
+  "limitation": "Judge off; clean READY is unmeasured without live Noul judgments.",
+  "grading": "No independent dev labels supplied; status checks are diagnostic. Sealed exact match is graded separately."
+}

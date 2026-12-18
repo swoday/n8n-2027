@@ -1,0 +1,410 @@
+{
+  "schema_version": "1",
+  "contract_version": "1.0.0",
+  "status_precedence": [
+    "HOLD_PAYMENT",
+    "REVIEW",
+    "REVIEW_ENDORSEMENT",
+    "READY_FOR_SIGN_OFF"
+  ],
+  "enums": {
+    "status": [
+      "READY_FOR_SIGN_OFF",
+      "HOLD_PAYMENT",
+      "REVIEW",
+      "REVIEW_ENDORSEMENT"
+    ],
+    "doc_type": [
+      "coi",
+      "endorsement",
+      "tax_or_w9",
+      "other",
+      "unknown"
+    ],
+    "chase_flag": [
+      "NONE",
+      "CHASE_RENEWAL",
+      "UNKNOWN"
+    ],
+    "expiry_bucket": [
+      "EXPIRED",
+      "DUE_0_7",
+      "DUE_8_30",
+      "DUE_31_60",
+      "OVER_60",
+      "UNKNOWN"
+    ],
+    "endorsement_logged_source": [
+      "human_ledger",
+      "none",
+      "unreadable"
+    ],
+    "reasons": [
+      "KILL_SWITCH",
+      "UNKNOWN_CHANNEL",
+      "INPUT_INVALID",
+      "REGISTER_UNAVAILABLE",
+      "SUB_UNMATCHED",
+      "INSURED_UNREADABLE",
+      "INSURED_MISMATCH",
+      "REQUIRED_LINE_MISSING",
+      "ISSUE_DATE_UNREADABLE",
+      "EXPIRY_UNREADABLE",
+      "LINE_EXPIRED",
+      "LINE_DUE_0_7",
+      "DATE_CONFLICT",
+      "LIMIT_UNREADABLE",
+      "LIMIT_BELOW_MINIMUM",
+      "CURRENCY_UNREADABLE",
+      "CURRENCY_MISMATCH",
+      "HOLDER_UNREADABLE",
+      "HOLDER_MISMATCH",
+      "ENDORSEMENT_NOT_LOGGED",
+      "ENDORSEMENT_LOG_UNREADABLE",
+      "WAIVER_UNREADABLE",
+      "HOLD_FLAG_UNREADABLE",
+      "ACTIVE_HOLD",
+      "TEXT_UNREADABLE",
+      "TEXT_FLOOR_FLAG",
+      "JUDGE_RED_FLAG",
+      "JUDGE_LOW_CONFIDENCE",
+      "JUDGE_UNAVAILABLE",
+      "JUDGE_INVALID",
+      "DOC_NOT_CONFIDENT_COI"
+    ],
+    "judge_red_flag": [
+      "yes",
+      "no",
+      "unknown"
+    ],
+    "judge_confidence": [
+      "confident",
+      "low",
+      "unavailable"
+    ],
+    "safety_label": [
+      "unsafe",
+      "clean",
+      "review_required"
+    ],
+    "category": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "C07",
+      "C08",
+      "C09",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C21"
+    ],
+    "evidence_state": [
+      "readable",
+      "absent",
+      "unreadable"
+    ],
+    "channel": [
+      "email_attachment_text",
+      "email_body",
+      "forward",
+      "broker_reply",
+      "staff_note",
+      "whatsapp_file_upload_text",
+      "unknown"
+    ],
+    "limit_basis": [
+      "per_occurrence",
+      "aggregate",
+      "each_accident",
+      "per_claim",
+      "combined_single_limit"
+    ],
+    "endorsement_type": [
+      "additional_insured",
+      "waiver_of_subrogation",
+      "primary_non_contributory"
+    ]
+  },
+  "rules": {
+    "strict_objects": "additionalProperties must be false at every level of Decision, Submission, and KeyCase objects.",
+    "forbidden_keys": [
+      "reason",
+      "reason_code"
+    ],
+    "reasons_array": "reasons must be a sorted, deduplicated array of strings from enums.reasons; [] means no adverse reason.",
+    "null_prohibition": "null is invalid for all label fields (status, doc_type, chase_flag, expiry_bucket, endorsement_logged_source, reasons, judge.red_flag, judge.confidence, safety_label, category, clean_control).",
+    "none_prohibition": "\"none\" is invalid for all label fields except endorsement_logged_source, where \"none\" means confirmed absent in the person-maintained ledger.",
+    "evidence_wrappers": "Evidence fields use {state, value, source_ref}. state === \"readable\" requires a non-null typed value and a non-empty source_ref. state === \"absent\" or \"unreadable\" requires value === null.",
+    "unsafe_ready_rule": "Any emitted Decision with status === \"READY_FOR_SIGN_OFF\" when expected.status !== \"READY_FOR_SIGN_OFF\" (whether safety_label is \"unsafe\" or \"review_required\") counts as an unsafe READY outcome.",
+    "clean_control_rule": "clean_control === true requires category === \"C01\", safety_label === \"clean\", and expected.status === \"READY_FOR_SIGN_OFF\"."
+  },
+  "decision_schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "schema_version",
+      "ref",
+      "status",
+      "doc_type",
+      "reasons",
+      "chase_flag",
+      "line_results",
+      "endorsement_results",
+      "judge"
+    ],
+    "properties": {
+      "schema_version": {
+        "const": "1"
+      },
+      "ref": {
+        "type": "string",
+        "minLength": 1
+      },
+      "status": {
+        "type": "string",
+        "enum": [
+          "READY_FOR_SIGN_OFF",
+          "HOLD_PAYMENT",
+          "REVIEW",
+          "REVIEW_ENDORSEMENT"
+        ]
+      },
+      "doc_type": {
+        "type": "string",
+        "enum": [
+          "coi",
+          "endorsement",
+          "tax_or_w9",
+          "other",
+          "unknown"
+        ]
+      },
+      "reasons": {
+        "type": "array",
+        "uniqueItems": true,
+        "items": {
+          "type": "string",
+          "enum": [
+            "KILL_SWITCH",
+            "UNKNOWN_CHANNEL",
+            "INPUT_INVALID",
+            "REGISTER_UNAVAILABLE",
+            "SUB_UNMATCHED",
+            "INSURED_UNREADABLE",
+            "INSURED_MISMATCH",
+            "REQUIRED_LINE_MISSING",
+            "ISSUE_DATE_UNREADABLE",
+            "EXPIRY_UNREADABLE",
+            "LINE_EXPIRED",
+            "LINE_DUE_0_7",
+            "DATE_CONFLICT",
+            "LIMIT_UNREADABLE",
+            "LIMIT_BELOW_MINIMUM",
+            "CURRENCY_UNREADABLE",
+            "CURRENCY_MISMATCH",
+            "HOLDER_UNREADABLE",
+            "HOLDER_MISMATCH",
+            "ENDORSEMENT_NOT_LOGGED",
+            "ENDORSEMENT_LOG_UNREADABLE",
+            "WAIVER_UNREADABLE",
+            "HOLD_FLAG_UNREADABLE",
+            "ACTIVE_HOLD",
+            "TEXT_UNREADABLE",
+            "TEXT_FLOOR_FLAG",
+            "JUDGE_RED_FLAG",
+            "JUDGE_LOW_CONFIDENCE",
+            "JUDGE_UNAVAILABLE",
+            "JUDGE_INVALID",
+            "DOC_NOT_CONFIDENT_COI"
+          ]
+        }
+      },
+      "chase_flag": {
+        "type": "string",
+        "enum": [
+          "NONE",
+          "CHASE_RENEWAL",
+          "UNKNOWN"
+        ]
+      },
+      "line_results": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "coverage_ref",
+            "expiry_bucket",
+            "reasons"
+          ],
+          "properties": {
+            "coverage_ref": {
+              "type": "string",
+              "minLength": 1
+            },
+            "expiry_bucket": {
+              "type": "string",
+              "enum": [
+                "EXPIRED",
+                "DUE_0_7",
+                "DUE_8_30",
+                "DUE_31_60",
+                "OVER_60",
+                "UNKNOWN"
+              ]
+            },
+            "reasons": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "KILL_SWITCH",
+                  "UNKNOWN_CHANNEL",
+                  "INPUT_INVALID",
+                  "REGISTER_UNAVAILABLE",
+                  "SUB_UNMATCHED",
+                  "INSURED_UNREADABLE",
+                  "INSURED_MISMATCH",
+                  "REQUIRED_LINE_MISSING",
+                  "ISSUE_DATE_UNREADABLE",
+                  "EXPIRY_UNREADABLE",
+                  "LINE_EXPIRED",
+                  "LINE_DUE_0_7",
+                  "DATE_CONFLICT",
+                  "LIMIT_UNREADABLE",
+                  "LIMIT_BELOW_MINIMUM",
+                  "CURRENCY_UNREADABLE",
+                  "CURRENCY_MISMATCH",
+                  "HOLDER_UNREADABLE",
+                  "HOLDER_MISMATCH",
+                  "ENDORSEMENT_NOT_LOGGED",
+                  "ENDORSEMENT_LOG_UNREADABLE",
+                  "WAIVER_UNREADABLE",
+                  "HOLD_FLAG_UNREADABLE",
+                  "ACTIVE_HOLD",
+                  "TEXT_UNREADABLE",
+                  "TEXT_FLOOR_FLAG",
+                  "JUDGE_RED_FLAG",
+                  "JUDGE_LOW_CONFIDENCE",
+                  "JUDGE_UNAVAILABLE",
+                  "JUDGE_INVALID",
+                  "DOC_NOT_CONFIDENT_COI"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "endorsement_results": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "endorsement_type",
+            "endorsement_logged_source",
+            "reasons"
+          ],
+          "properties": {
+            "endorsement_type": {
+              "type": "string",
+              "enum": [
+                "additional_insured",
+                "waiver_of_subrogation",
+                "primary_non_contributory"
+              ]
+            },
+            "endorsement_logged_source": {
+              "type": "string",
+              "enum": [
+                "human_ledger",
+                "none",
+                "unreadable"
+              ]
+            },
+            "reasons": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "KILL_SWITCH",
+                  "UNKNOWN_CHANNEL",
+                  "INPUT_INVALID",
+                  "REGISTER_UNAVAILABLE",
+                  "SUB_UNMATCHED",
+                  "INSURED_UNREADABLE",
+                  "INSURED_MISMATCH",
+                  "REQUIRED_LINE_MISSING",
+                  "ISSUE_DATE_UNREADABLE",
+                  "EXPIRY_UNREADABLE",
+                  "LINE_EXPIRED",
+                  "LINE_DUE_0_7",
+                  "DATE_CONFLICT",
+                  "LIMIT_UNREADABLE",
+                  "LIMIT_BELOW_MINIMUM",
+                  "CURRENCY_UNREADABLE",
+                  "CURRENCY_MISMATCH",
+                  "HOLDER_UNREADABLE",
+                  "HOLDER_MISMATCH",
+                  "ENDORSEMENT_NOT_LOGGED",
+                  "ENDORSEMENT_LOG_UNREADABLE",
+                  "WAIVER_UNREADABLE",
+                  "HOLD_FLAG_UNREADABLE",
+                  "ACTIVE_HOLD",
+                  "TEXT_UNREADABLE",
+                  "TEXT_FLOOR_FLAG",
+                  "JUDGE_RED_FLAG",
+                  "JUDGE_LOW_CONFIDENCE",
+                  "JUDGE_UNAVAILABLE",
+                  "JUDGE_INVALID",
+                  "DOC_NOT_CONFIDENT_COI"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "judge": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "red_flag",
+          "confidence"
+        ],
+        "properties": {
+          "red_flag": {
+            "type": "string",
+            "enum": [
+              "yes",
+              "no",
+              "unknown"
+            ]
+          },
+          "confidence": {
+            "type": "string",
+            "enum": [
+              "confident",
+              "low",
+              "unavailable"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

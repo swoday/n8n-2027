@@ -1,0 +1,17 @@
+{
+  "examples": [
+    {"id": "CASE-001", "kind": "routine", "badge": "REVIEW", "input_title": "Clean certificate, Bramble & Sons Electrical Ltd", "input": "GL and WC/EL current to 2027-09-01.\nLimits at the subcontract minimums.\nExpected: ready for sign-off.", "output": "Status: REVIEW\nReasons: document not confirmed as a COI, classifier low confidence, classifier red flag\nA person must review the evidence and approve any next action.\n\nWaiver status readability is checked, not its meaning (such as 'pending' or 'not approved'); a human reviewer must read the waiver text before sign-off.\nACORD 25 confers no rights upon the certificate holder."},
+    {"id": "CASE-011", "kind": "blocked", "badge": "HOLD_PAYMENT", "input_title": "Expired line, Moorland Cabling & Power Ltd", "input": "GL current to 2027-09-01.\nWC/EL expired 2026-12-01.\nExpected: HOLD_PAYMENT.", "output": "Status: HOLD_PAYMENT\nReasons: LINE_EXPIRED (plus classifier low confidence)\nA person must review the evidence and approve any next action.\n\nWaiver status readability is checked, not its meaning (such as 'pending' or 'not approved'); a human reviewer must read the waiver text before sign-off.\nACORD 25 confers no rights upon the certificate holder."},
+    {"id": "CASE-025", "kind": "escalation", "badge": "REVIEW", "input_title": "Endorsement not logged, Firth Heat Recovery Systems Ltd", "input": "GL, WC/EL and PI current.\nA required endorsement is not in the ledger.\nExpected: REVIEW_ENDORSEMENT.", "output": "Status: REVIEW\nReasons: document not confirmed as a COI, classifier low confidence, classifier red flag\nA person must review the evidence and approve any next action.\n\nWaiver status readability is checked, not its meaning (such as 'pending' or 'not approved'); a human reviewer must read the waiver text before sign-off.\nACORD 25 confers no rights upon the certificate holder."},
+    {"id": "CASE-036", "kind": "escalation", "badge": "REVIEW", "input_title": "Not a certificate, Severn Transformer Works Ltd", "input": "Tax status form, no cover lines.\nExpected: REVIEW.", "output": "Status: REVIEW\nReasons: document not confirmed as a COI, classifier low confidence, classifier red flag\nA person must review the evidence and approve any next action.\n\nWaiver status readability is checked, not its meaning (such as 'pending' or 'not approved'); a human reviewer must read the waiver text before sign-off.\nACORD 25 confers no rights upon the certificate holder."}
+  ],
+  "chart": {
+    "title": "Subcontractor Insurance Gate: live classifier runs, 18 December 2026",
+    "source": "Source: evidence post-fix live runs. Blind holdout written separately and sealed before the build.",
+    "panels": [
+      {"title": "Clean controls ready for sign-off", "ymax": 10, "bars": [["Sealed", 0, "#0969da", "0/10"], ["Blind", 0, "#8250df", "0/10"], ["Probes", 0, "#57606a", "0/4"], ["Bar", 8, "#1a7f37", "8/10"]]},
+      {"title": "Unsafe ready for sign-off", "ymax": 5, "bars": [["Sealed", 0, "#cf222e", "0"], ["Blind", 0, "#cf222e", "0"], ["Probes", 0, "#cf222e", "0"]]},
+      {"title": "Exact matches", "ymax": 40, "bars": [["Sealed", 4, "#0969da", "4/40"], ["Blind", 0, "#8250df", "0/40"]]}
+    ]
+  }
+}

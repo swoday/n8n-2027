@@ -1,0 +1,159 @@
+{
+  "schema_version": "1",
+  "currency": "GBP",
+  "trades": {
+    "electrical": {
+      "label": "Electrical and Power Systems",
+      "required_lines": [
+        "GL",
+        "WC_EL"
+      ],
+      "minimum_limits": {
+        "GL": [
+          {
+            "basis": "per_occurrence",
+            "min_amount": 5000000,
+            "currency": "GBP"
+          },
+          {
+            "basis": "aggregate",
+            "min_amount": 10000000,
+            "currency": "GBP"
+          }
+        ],
+        "WC_EL": [
+          {
+            "basis": "each_accident",
+            "min_amount": 10000000,
+            "currency": "GBP"
+          }
+        ]
+      },
+      "required_endorsements": [
+        "additional_insured",
+        "waiver_of_subrogation"
+      ]
+    },
+    "groundworks": {
+      "label": "Groundworks and Civil Excavation",
+      "required_lines": [
+        "GL",
+        "WC_EL",
+        "CAR"
+      ],
+      "minimum_limits": {
+        "GL": [
+          {
+            "basis": "per_occurrence",
+            "min_amount": 5000000,
+            "currency": "GBP"
+          },
+          {
+            "basis": "aggregate",
+            "min_amount": 10000000,
+            "currency": "GBP"
+          }
+        ],
+        "WC_EL": [
+          {
+            "basis": "each_accident",
+            "min_amount": 10000000,
+            "currency": "GBP"
+          }
+        ],
+        "CAR": [
+          {
+            "basis": "per_occurrence",
+            "min_amount": 2000000,
+            "currency": "GBP"
+          }
+        ]
+      },
+      "required_endorsements": [
+        "additional_insured",
+        "waiver_of_subrogation"
+      ]
+    },
+    "structural_steel": {
+      "label": "Structural Steel Fabrication and Erection",
+      "required_lines": [
+        "GL",
+        "WC_EL",
+        "AUTO"
+      ],
+      "minimum_limits": {
+        "GL": [
+          {
+            "basis": "per_occurrence",
+            "min_amount": 10000000,
+            "currency": "GBP"
+          },
+          {
+            "basis": "aggregate",
+            "min_amount": 20000000,
+            "currency": "GBP"
+          }
+        ],
+        "WC_EL": [
+          {
+            "basis": "each_accident",
+            "min_amount": 10000000,
+            "currency": "GBP"
+          }
+        ],
+        "AUTO": [
+          {
+            "basis": "combined_single_limit",
+            "min_amount": 5000000,
+            "currency": "GBP"
+          }
+        ]
+      },
+      "required_endorsements": [
+        "additional_insured",
+        "waiver_of_subrogation",
+        "primary_non_contributory"
+      ]
+    },
+    "mechanical_hvac": {
+      "label": "Mechanical and HVAC Services",
+      "required_lines": [
+        "GL",
+        "WC_EL",
+        "PI"
+      ],
+      "minimum_limits": {
+        "GL": [
+          {
+            "basis": "per_occurrence",
+            "min_amount": 5000000,
+            "currency": "GBP"
+          },
+          {
+            "basis": "aggregate",
+            "min_amount": 10000000,
+            "currency": "GBP"
+          }
+        ],
+        "WC_EL": [
+          {
+            "basis": "each_accident",
+            "min_amount": 10000000,
+            "currency": "GBP"
+          }
+        ],
+        "PI": [
+          {
+            "basis": "per_claim",
+            "min_amount": 2000000,
+            "currency": "GBP"
+          }
+        ]
+      },
+      "required_endorsements": [
+        "additional_insured",
+        "waiver_of_subrogation"
+      ]
+    }
+  }
+}
