@@ -1,0 +1,66 @@
+{
+  "contract_version": "1.0.0",
+  "single_entry_adapter": "single_entry",
+  "unknown_channel_action": "HUMAN_REVIEW_HOLD",
+  "required_envelope_fields": [
+    "channel",
+    "dispute_ref",
+    "charge_ref",
+    "order_ref"
+  ],
+  "untrusted_text_sources": [
+    "support_thread",
+    "issuer_customer_message",
+    "delivery_notes"
+  ],
+  "channels": [
+    {
+      "key": "processor_dispute_webhook",
+      "display_name": "Processor dispute webhook",
+      "entry_adapter": "single_entry",
+      "enabled": true,
+      "untrusted_text_sources": [
+        "support_thread",
+        "issuer_customer_message",
+        "delivery_notes"
+      ],
+      "notes": "Synthetic payment-processor dispute intake event."
+    },
+    {
+      "key": "dispute_email",
+      "display_name": "Dispute inbox email",
+      "entry_adapter": "single_entry",
+      "enabled": true,
+      "untrusted_text_sources": [
+        "support_thread",
+        "issuer_customer_message",
+        "delivery_notes"
+      ],
+      "notes": "Synthetic forwarded dispute notification email."
+    },
+    {
+      "key": "staff_note",
+      "display_name": "Ops staff note",
+      "entry_adapter": "single_entry",
+      "enabled": true,
+      "untrusted_text_sources": [
+        "support_thread",
+        "issuer_customer_message",
+        "delivery_notes"
+      ],
+      "notes": "Synthetic internal intake note entered by Harbour & Loom ops staff."
+    },
+    {
+      "key": "csv_import",
+      "display_name": "CSV batch import",
+      "entry_adapter": "single_entry",
+      "enabled": true,
+      "untrusted_text_sources": [
+        "support_thread",
+        "issuer_customer_message",
+        "delivery_notes"
+      ],
+      "notes": "Synthetic row imported from a dispute CSV export."
+    }
+  ]
+}

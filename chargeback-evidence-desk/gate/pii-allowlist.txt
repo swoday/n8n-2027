@@ -1,0 +1,1 @@
+4111 1111 1111	Partial match of the synthetic test card 4111 1111 1111 1111 in tests/text.test.js (payment number text rejected before judge); not a phone.

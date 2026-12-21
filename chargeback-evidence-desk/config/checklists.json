@@ -1,0 +1,105 @@
+{
+  "contract_version": "1.0.0",
+  "disclaimer": "Conservative synthetic checklists for showcase evaluation only; CE 3.0, Mastercard rules and network deadlines remain unverified; use current guides before any real deployment; flag for counsel, not legal advice.",
+  "common_required_proof_items": [
+    "order_charge_record",
+    "refund_ledger",
+    "pod_record"
+  ],
+  "common_required_gates": {
+    "dispute_status": "NEEDS_RESPONSE",
+    "refund_status": "NONE",
+    "pod_status": "DELIVERED",
+    "postcode_match": "MATCH",
+    "proof_bound": "MATCH",
+    "duplicate_status": "UNIQUE"
+  },
+  "item_binding_rule": "Every mandatory proof item must have status PRESENT_MATCHED, binding_status MATCH, bound_order_ref matching order_ref, and bound_charge_ref matching charge_ref (and bound_tracking_ref matching carrier.tracking_ref for tracking/POD items).",
+  "reason_codes": {
+    "13.1": {
+      "label": "Merchandise or Services Not Received (synthetic checklist)",
+      "required_proof_items": [
+        "order_charge_record",
+        "refund_ledger",
+        "pod_record",
+        "order_confirmation",
+        "carrier_delivery_timestamp",
+        "matched_tracking_evidence"
+      ],
+      "required_gates": {
+        "dispute_status": "NEEDS_RESPONSE",
+        "refund_status": "NONE",
+        "pod_status": "DELIVERED",
+        "postcode_match": "MATCH",
+        "proof_bound": "MATCH",
+        "duplicate_status": "UNIQUE"
+      },
+      "receipt_advisory_substitutes": false
+    },
+    "10.4": {
+      "label": "Other Fraud - Card-Absent Environment (synthetic checklist)",
+      "required_proof_items": [
+        "order_charge_record",
+        "refund_ledger",
+        "pod_record",
+        "prior_order_evidence",
+        "transaction_auth_record"
+      ],
+      "required_gates": {
+        "dispute_status": "NEEDS_RESPONSE",
+        "refund_status": "NONE",
+        "pod_status": "DELIVERED",
+        "postcode_match": "MATCH",
+        "proof_bound": "MATCH",
+        "duplicate_status": "UNIQUE",
+        "avs_result": "MATCH",
+        "cvv_result": "MATCH",
+        "prior_order_verified": "MATCH"
+      },
+      "receipt_advisory_substitutes": false
+    },
+    "13.2": {
+      "label": "Cancelled Recurring Transaction (synthetic checklist)",
+      "required_proof_items": [
+        "order_charge_record",
+        "refund_ledger",
+        "pod_record",
+        "policy_record",
+        "cancellation_timeline",
+        "fulfilment_service_record"
+      ],
+      "required_gates": {
+        "dispute_status": "NEEDS_RESPONSE",
+        "refund_status": "NONE",
+        "pod_status": "DELIVERED",
+        "postcode_match": "MATCH",
+        "proof_bound": "MATCH",
+        "duplicate_status": "UNIQUE",
+        "policy_acceptance": "ACCEPTED"
+      },
+      "receipt_advisory_substitutes": false
+    },
+    "13.3": {
+      "label": "Not as Described or Defective Merchandise (synthetic checklist)",
+      "required_proof_items": [
+        "order_charge_record",
+        "refund_ledger",
+        "pod_record",
+        "policy_record",
+        "item_description_record",
+        "fulfilment_service_record",
+        "condition_quality_evidence"
+      ],
+      "required_gates": {
+        "dispute_status": "NEEDS_RESPONSE",
+        "refund_status": "NONE",
+        "pod_status": "DELIVERED",
+        "postcode_match": "MATCH",
+        "proof_bound": "MATCH",
+        "duplicate_status": "UNIQUE",
+        "policy_acceptance": "ACCEPTED"
+      },
+      "receipt_advisory_substitutes": false
+    }
+  }
+}

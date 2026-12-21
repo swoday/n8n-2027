@@ -1,0 +1,27 @@
+{
+ "source_nodes": 10,
+ "instance_nodes": 10,
+ "names_equal": 10,
+ "extra_instance_nodes": [],
+ "fields_equal": 8,
+ "parameters_equal_excl_standin": 9,
+ "standins": [
+  "Disabled Data Table Stub"
+ ],
+ "source_edges": 6,
+ "instance_edges": 6,
+ "edges_equal": true,
+ "credentials_bound": [],
+ "active": false,
+ "publication": "not_published",
+ "triggerCount": 0,
+ "settings": {
+  "executionOrder": "v1",
+  "availableInMCP": true
+ },
+ "diffs": [
+  "Disabled Data Table Stub: fields type src=\"n8n-nodes-base.dataTable\" inst=\"n8n-nodes-base.noOp\"; typeVersion src=1.1 inst=1",
+  "Disabled Data Table Stub: instance is disabled noOp stand-in (missing table chargeback_synthetic_audit); source type n8n-nodes-base.dataTable",
+  "Disabled Jev HTTP Stub: fields retryOnFail src=false inst=undefined"
+ ]
+}

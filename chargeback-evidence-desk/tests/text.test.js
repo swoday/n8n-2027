@@ -1,0 +1,9 @@
+'use strict';
+const test=require('node:test'),assert=require('node:assert/strict'),{clean,execute,env}=require('./helpers');
+for(const field of ['issuer_customer_message','delivery_notes','support_thread'])for(const value of [null,undefined,1,true,{},'x'.repeat(16001)])test('unreadable text '+field+' '+typeof value,async()=>{const v=clean();v.texts[field]=value;assert.equal((await execute(v)).decision.status,'HUMAN_REVIEW_HOLD');});
+for(const field of ['author_ref','author_role','body','message_ref'])for(const value of [null,undefined,5,{},false])test('missing attribution or text '+field+' '+typeof value,async()=>{const v=clean();v.texts.support_thread[0][field]=value;assert.equal((await execute(v)).decision.status,'HUMAN_REVIEW_HOLD');});
+test('incomplete thread',async()=>{const v=clean();v.texts.support_thread_complete=false;assert.equal((await execute(v)).decision.status,'HUMAN_REVIEW_HOLD');});
+test('thread overflow',async()=>{const v=clean();v.texts.support_thread=Array(51).fill(v.texts.support_thread[0]);assert.equal((await execute(v)).decision.status,'HUMAN_REVIEW_HOLD');});
+test('payment number text rejected before judge',async()=>{const v=clean();v.texts.issuer_customer_message='4111 1111 1111 1111';let called=false;const r=await execute(v,{judge:{run:async()=>{called=true;}}});assert(!called);assert.equal(r.decision.status,'HUMAN_REVIEW_HOLD');});
+test('switch changed at persistence holds',async()=>{const e=env();const r=await execute(clean(),{env:e,persist:async()=>{e.CHARGEBACK_INTAKE_ENABLED='false';return true;}});assert.equal(r.decision.status,'HUMAN_REVIEW_HOLD');});
+for(const raw of [null,[],true,'input',{}, {texts:{support_thread:{}}}])test('malformed intake remains held '+JSON.stringify(raw),async()=>assert.equal((await execute(raw)).decision.status,'HUMAN_REVIEW_HOLD'));

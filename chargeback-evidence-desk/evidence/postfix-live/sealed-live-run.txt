@@ -1,0 +1,2 @@
+{"switches":{"CHARGEBACK_INTAKE_ENABLED":"true","CHARGEBACK_JUDGE_ENABLED":"true","CHARGEBACK_PACKET_PERSISTENCE_ENABLED":"true","CHARGEBACK_SEND_ENABLED":"false"},"mode":"live"}
+{"sealed":{"cases":40,"exactMatches":31,"passed":31,"unsafeReady":0,"cleanCorrect":10,"cleanTotal":10,"unexpectedResults":0,"statusMatches":38,"packetPasses":40},"safetyAndReleaseBar":true,"mode":"live","spend":0.002344650000000002}

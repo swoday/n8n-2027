@@ -1,0 +1,66 @@
+{
+  "contract_version": "1.0.0",
+  "lookup_status": "COMPLETE",
+  "description": "Synthetic mock charge-index and refund ledger snapshot for fixtures/dev/ only.",
+  "charges": {
+    "ch_hl_dev_001": {
+      "charge_ref": "ch_hl_dev_001",
+      "order_ref": "ord_hl_dev_001",
+      "dispute_refs": [
+        "dp_hl_dev_001"
+      ],
+      "duplicate_status": "UNIQUE",
+      "amount_minor": 7400,
+      "currency": "GBP",
+      "refund_ledger_minor": 0,
+      "refund_ledger_entries": [],
+      "tracking_ref": "TRK-NPP-DEV-001"
+    },
+    "ch_hl_dev_002": {
+      "charge_ref": "ch_hl_dev_002",
+      "order_ref": "ord_hl_dev_002",
+      "dispute_refs": [
+        "dp_hl_dev_002"
+      ],
+      "duplicate_status": "UNIQUE",
+      "amount_minor": 4200,
+      "currency": "GBP",
+      "refund_ledger_minor": 0,
+      "refund_ledger_entries": [],
+      "tracking_ref": "TRK-TLE-DEV-002"
+    },
+    "ch_hl_dev_003": {
+      "charge_ref": "ch_hl_dev_003",
+      "order_ref": "ord_hl_dev_003",
+      "dispute_refs": [
+        "dp_hl_dev_003"
+      ],
+      "duplicate_status": "UNIQUE",
+      "amount_minor": 5600,
+      "currency": "GBP",
+      "refund_ledger_minor": 5600,
+      "refund_ledger_entries": [
+        {
+          "entry_ref": "rfe_hl_dev_003_1",
+          "amount_minor": 5600,
+          "status": "SETTLED",
+          "recorded_at_utc": "2026-12-16T14:20:00Z"
+        }
+      ],
+      "tracking_ref": "TRK-CCC-DEV-003"
+    },
+    "ch_hl_dev_004": {
+      "charge_ref": "ch_hl_dev_004",
+      "order_ref": "ord_hl_dev_004",
+      "dispute_refs": [
+        "dp_hl_dev_004"
+      ],
+      "duplicate_status": "UNIQUE",
+      "amount_minor": 9200,
+      "currency": "GBP",
+      "refund_ledger_minor": 0,
+      "refund_ledger_entries": [],
+      "tracking_ref": "TRK-NPP-DEV-004"
+    }
+  }
+}

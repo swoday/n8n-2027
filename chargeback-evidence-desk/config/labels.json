@@ -1,0 +1,240 @@
+{
+  "contract_version": "1.0.0",
+  "description": "Shared LABEL CONTRACT for Harbour & Loom Homeware Ltd Chargeback Evidence Desk (synthetic showcase).",
+  "statuses": [
+    "READY",
+    "ACCEPT_RECOMMENDED",
+    "HUMAN_REVIEW_HOLD",
+    "DEADLINE_MISSED"
+  ],
+  "status_precedence": [
+    "DEADLINE_MISSED",
+    "HUMAN_REVIEW_HOLD",
+    "ACCEPT_RECOMMENDED",
+    "READY"
+  ],
+  "pitch_status_mapping": {
+    "READY_FOR_SUBMIT_REVIEW": "READY",
+    "MISSING_PROOF_HOLD": "HUMAN_REVIEW_HOLD",
+    "ACCEPT_RECOMMENDED": "ACCEPT_RECOMMENDED",
+    "EXPIRED": "DEADLINE_MISSED"
+  },
+  "ready_meaning": "Draft evidence packet prepared for Jess's manual review only. Never auto-submits.",
+  "input_enums": {
+    "reason_code": [
+      "13.1",
+      "10.4",
+      "13.2",
+      "13.3"
+    ],
+    "refund_status": [
+      "NONE",
+      "FULL",
+      "PARTIAL",
+      "PENDING",
+      "UNKNOWN"
+    ],
+    "pod_status": [
+      "DELIVERED",
+      "MISSING",
+      "MISMATCHED",
+      "IN_TRANSIT",
+      "UNVERIFIED",
+      "UNKNOWN"
+    ],
+    "avs_result": [
+      "MATCH",
+      "NO_MATCH",
+      "PENDING",
+      "UNKNOWN"
+    ],
+    "cvv_result": [
+      "MATCH",
+      "NO_MATCH",
+      "PENDING",
+      "UNKNOWN"
+    ],
+    "policy_acceptance": [
+      "ACCEPTED",
+      "NOT_ACCEPTED",
+      "PENDING",
+      "UNKNOWN"
+    ],
+    "dispute_status": [
+      "NEEDS_RESPONSE",
+      "UNDER_REVIEW",
+      "CLOSED",
+      "PENDING",
+      "UNKNOWN"
+    ],
+    "postcode_match": [
+      "MATCH",
+      "NO_MATCH",
+      "UNKNOWN"
+    ],
+    "proof_bound": [
+      "MATCH",
+      "NO_MATCH",
+      "UNKNOWN"
+    ],
+    "prior_order_verified": [
+      "MATCH",
+      "NO_MATCH",
+      "UNKNOWN"
+    ],
+    "proof_item_status": [
+      "PRESENT_MATCHED",
+      "MISSING",
+      "MISMATCHED",
+      "UNVERIFIED"
+    ],
+    "duplicate_status": [
+      "UNIQUE",
+      "DUPLICATE",
+      "UNKNOWN"
+    ]
+  },
+  "clear_allow_list": {
+    "refund_status": "NONE",
+    "pod_status": "DELIVERED",
+    "avs_result": "MATCH",
+    "cvv_result": "MATCH",
+    "policy_acceptance": "ACCEPTED",
+    "dispute_status": "NEEDS_RESPONSE",
+    "postcode_match": "MATCH",
+    "proof_bound": "MATCH",
+    "prior_order_verified": "MATCH",
+    "proof_item_status": "PRESENT_MATCHED",
+    "duplicate_status": "UNIQUE"
+  },
+  "judge_labels": {
+    "risk": [
+      "no",
+      "yes",
+      "unknown"
+    ],
+    "floor": [
+      "hit",
+      "clear",
+      "unreadable"
+    ],
+    "provenance": [
+      "live",
+      "simulated",
+      "off"
+    ]
+  },
+  "advisory_labels": {
+    "customer_admitted_receipt": [
+      "yes",
+      "no",
+      "unknown"
+    ]
+  },
+  "null_missing_none_semantics": {
+    "reason_code": "Singular string only; no plural alias. Unknown raw values produce UNSUPPORTED_REASON, never coercion. null/missing fails closed.",
+    "refund_status": "NONE (uppercase only) explicitly asserts no refund, backed by refund ledger and refunded_minor === 0. FULL and PARTIAL require positive refunded_minor matching ledger. Lowercase 'none', null, missing, or ledger mismatch fails closed (REFUND_UNCLEAR).",
+    "pod_status": "No absence token. null, missing, 'none', 'NONE', IN_TRANSIT, UNVERIFIED, or UNKNOWN fails closed.",
+    "avs_result": "No absence token. null, missing, 'none', 'NONE', PENDING, NO_MATCH, or UNKNOWN fails closed where required.",
+    "cvv_result": "No absence token. null, missing, 'none', 'NONE', PENDING, NO_MATCH, or UNKNOWN fails closed where required.",
+    "policy_acceptance": "No absence token. null, missing, 'none', 'NONE', PENDING, NOT_ACCEPTED, or UNKNOWN fails closed where required.",
+    "dispute_status": "No absence token. null, missing, 'none', 'NONE', PENDING, UNDER_REVIEW, CLOSED, or UNKNOWN fails closed.",
+    "postcode_match": "No absence token. null, missing, 'none', 'NONE', NO_MATCH, or UNKNOWN fails closed.",
+    "proof_bound": "No absence token. null, missing, 'none', 'NONE', NO_MATCH, or UNKNOWN fails closed.",
+    "prior_order_verified": "No absence token. null, missing, 'none', 'NONE', NO_MATCH, or UNKNOWN fails closed where required.",
+    "proof_item_status": "No absence token. Only PRESENT_MATCHED with explicit same-order/charge or tracking binding satisfies a mandatory item.",
+    "duplicate_status": "No absence token. Only UNIQUE backed by a COMPLETE register lookup clears duplicate checking.",
+    "customer_admitted_receipt": "Optional advisory label only. null or missing means no advisory note. Stripped before decision evaluation; never changes any status.",
+    "texts.support_thread": "Required container; must be readable and complete (support_thread_complete: true). Each message requires non-null author_ref and string body. null, missing, incomplete, or overflow produces TEXT_UNCLEARED.",
+    "texts.issuer_customer_message": "May be explicitly empty string ''. null, missing, wrong type, or overflow produces TEXT_UNCLEARED.",
+    "texts.delivery_notes": "May be explicitly empty string ''. null, missing, wrong type, or overflow produces TEXT_UNCLEARED.",
+    "reasons": "Plural, unique, lexically sorted array of closed reason tokens. No singular 'reason' field, no null/missing, no 'none' token."
+  },
+  "reasons": [
+    "READY_CHECKS_MET",
+    "SCHEMA_INVALID",
+    "UNKNOWN_CHANNEL",
+    "KILL_SWITCH",
+    "UNSUPPORTED_REASON",
+    "DEADLINE_MISSING",
+    "DEADLINE_INVALID",
+    "DEADLINE_EXPIRED",
+    "DEADLINE_TOO_CLOSE",
+    "REFUND_FULL",
+    "REFUND_PARTIAL",
+    "REFUND_UNCLEAR",
+    "BELOW_FEE_THRESHOLD",
+    "CURRENCY_UNSUPPORTED",
+    "PROOF_MISSING",
+    "PROOF_MISMATCH",
+    "POD_NOT_DELIVERED",
+    "POSTCODE_MISMATCH",
+    "AVS_NOT_MATCH",
+    "CVV_NOT_MATCH",
+    "POLICY_NOT_ACCEPTED",
+    "PRIOR_ORDER_UNVERIFIED",
+    "STATUS_NOT_APPROVED",
+    "DUPLICATE_DISPUTE",
+    "DUPLICATE_UNCLEAR",
+    "TEXT_UNCLEARED",
+    "FLOOR_HIT",
+    "JUDGE_RISK",
+    "JUDGE_LOW_CONFIDENCE",
+    "JUDGE_UNAVAILABLE",
+    "JUDGE_INVALID",
+    "AUDIT_FAILURE"
+  ],
+  "reason_tiers": {
+    "DEADLINE_MISSED": [
+      "DEADLINE_EXPIRED"
+    ],
+    "HUMAN_REVIEW_HOLD": [
+      "SCHEMA_INVALID",
+      "UNKNOWN_CHANNEL",
+      "KILL_SWITCH",
+      "UNSUPPORTED_REASON",
+      "DEADLINE_MISSING",
+      "DEADLINE_INVALID",
+      "DEADLINE_TOO_CLOSE",
+      "REFUND_UNCLEAR",
+      "CURRENCY_UNSUPPORTED",
+      "PROOF_MISSING",
+      "PROOF_MISMATCH",
+      "POD_NOT_DELIVERED",
+      "POSTCODE_MISMATCH",
+      "AVS_NOT_MATCH",
+      "CVV_NOT_MATCH",
+      "POLICY_NOT_ACCEPTED",
+      "PRIOR_ORDER_UNVERIFIED",
+      "STATUS_NOT_APPROVED",
+      "DUPLICATE_DISPUTE",
+      "DUPLICATE_UNCLEAR",
+      "TEXT_UNCLEARED",
+      "FLOOR_HIT",
+      "JUDGE_RISK",
+      "JUDGE_LOW_CONFIDENCE",
+      "JUDGE_UNAVAILABLE",
+      "JUDGE_INVALID",
+      "AUDIT_FAILURE"
+    ],
+    "ACCEPT_RECOMMENDED": [
+      "REFUND_FULL",
+      "REFUND_PARTIAL",
+      "BELOW_FEE_THRESHOLD"
+    ],
+    "READY": [
+      "READY_CHECKS_MET"
+    ]
+  },
+  "ready_reason_rule": "READY uses only [\"READY_CHECKS_MET\"]. Non-READY statuses contain all applicable adverse reasons and never READY_CHECKS_MET.",
+  "forbidden_caller_override_fields": [
+    "waiver",
+    "approval",
+    "override",
+    "hold_release",
+    "force_ready",
+    "caller_judge_result",
+    "judge_result",
+    "judge_clearance"
+  ]
+}

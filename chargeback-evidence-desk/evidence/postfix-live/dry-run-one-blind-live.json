@@ -1,0 +1,140 @@
+{
+  "mode": "live",
+  "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+  "switches": {
+    "CHARGEBACK_INTAKE_ENABLED": "true",
+    "CHARGEBACK_JUDGE_ENABLED": "true",
+    "CHARGEBACK_PACKET_PERSISTENCE_ENABLED": "true",
+    "CHARGEBACK_SEND_ENABLED": "false"
+  },
+  "budget": {
+    "spent": 0.0017369520000000008,
+    "reserved": 0,
+    "cap": 0.005
+  },
+  "auditRecords": [
+    {
+      "record": {
+        "ref": "df59ed2557372ab936c977a52d753a3dd29ca47d82530cae7ecece9f98901fef",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "processor_dispute_webhook",
+        "inputDigest": "23abb5cee162126e0d57b6875e0386a742ad05a8b86ce750c7c3b95cb601f603",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "2356298320e70cb1d8e7d6083ef81ca6f2a0567898073468695248065245ca30",
+        "findings": [
+          "READY_CHECKS_MET"
+        ],
+        "judge": {
+          "provenance": "live",
+          "model": "jev-1.14.0",
+          "invocation": "5f827c44-692c-410e-9df3-58d0f3ca196c",
+          "digest": "635935a6657cb1e7a478b7e5b6a0f35a9ecedaebe321f95bcfb1d7a39dd526ac",
+          "usage": {
+            "input_tokens": 459,
+            "output_tokens": 22
+          },
+          "cost": 0.000019278
+        },
+        "packetDigest": "cd78083d6c272b152ec82c1bba1d630de0cc5a57022453e6085b998331da2bb6"
+      },
+      "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "hash": "e1cad036d793f0af6518fe155745f1c416530695eef4c17bb2a13cf1b33638dc"
+    }
+  ],
+  "results": [
+    {
+      "ref": "blind-01",
+      "transport_scenario": "clean_no_risk",
+      "transport_mode": "live",
+      "result": {
+        "decision": {
+          "status": "READY",
+          "reasons": [
+            "READY_CHECKS_MET"
+          ]
+        },
+        "packet": {
+          "ref": "DSP-BLD-9001",
+          "record_refs": {
+            "dispute": "DSP-BLD-9001",
+            "charge": "CHG-BLD-9001",
+            "order": "HL-ORD-7101"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-23T12:00:00Z",
+            "amount_minor": 8450,
+            "currency": "GBP",
+            "reason_code": "13.1"
+          },
+          "status": "READY",
+          "reasons": [
+            "READY_CHECKS_MET"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "PRF-9001-OCR",
+            "PRF-9001-RFL",
+            "PRF-9001-POD",
+            "PRF-9001-OCF",
+            "PRF-9001-CDT",
+            "PRF-9001-MTE"
+          ],
+          "gap_refs": [],
+          "text_refs": [
+            "MSG-4102",
+            "MSG-4103"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED"
+        },
+        "audit": {
+          "record": {
+            "ref": "df59ed2557372ab936c977a52d753a3dd29ca47d82530cae7ecece9f98901fef",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "processor_dispute_webhook",
+            "inputDigest": "23abb5cee162126e0d57b6875e0386a742ad05a8b86ce750c7c3b95cb601f603",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "2356298320e70cb1d8e7d6083ef81ca6f2a0567898073468695248065245ca30",
+            "findings": [
+              "READY_CHECKS_MET"
+            ],
+            "judge": {
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "invocation": "5f827c44-692c-410e-9df3-58d0f3ca196c",
+              "digest": "635935a6657cb1e7a478b7e5b6a0f35a9ecedaebe321f95bcfb1d7a39dd526ac",
+              "usage": {
+                "input_tokens": 459,
+                "output_tokens": 22
+              },
+              "cost": 0.000019278
+            },
+            "packetDigest": "cd78083d6c272b152ec82c1bba1d630de0cc5a57022453e6085b998331da2bb6"
+          },
+          "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+          "hash": "e1cad036d793f0af6518fe155745f1c416530695eef4c17bb2a13cf1b33638dc"
+        },
+        "judge": {
+          "provenance": "live",
+          "reason": null
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "live"
+      }
+    }
+  ]
+}

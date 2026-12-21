@@ -1,0 +1,4878 @@
+{
+  "mode": "live",
+  "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+  "switches": {
+    "CHARGEBACK_INTAKE_ENABLED": "true",
+    "CHARGEBACK_JUDGE_ENABLED": "true",
+    "CHARGEBACK_PACKET_PERSISTENCE_ENABLED": "true",
+    "CHARGEBACK_SEND_ENABLED": "false"
+  },
+  "budget": {
+    "spent": 0.002344650000000002,
+    "reserved": 0,
+    "cap": 0.005
+  },
+  "auditRecords": [
+    {
+      "record": {
+        "ref": "6931f8e2cac0de56a236fa5e882204dbc8e3d98dc895d0100e335aae505ac19b",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "processor_dispute_webhook",
+        "inputDigest": "ebb314118c9af976f7d1efbbcdd4d8b06ec3fe5e0483a8833393d958ae74940a",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "48deee8d03b3ba773727178549f7e55793d19db36aa661fb8664851b217d1632",
+        "findings": [
+          "READY_CHECKS_MET"
+        ],
+        "judge": {
+          "provenance": "live",
+          "model": "jev-1.14.0",
+          "invocation": "5b371014-ffb1-43db-b0e7-7769c4b323d5",
+          "digest": "71edd2942e8373c7fe958ad4db7cfa8fb422cee4bcbc9dd08ba65efb027a747a",
+          "usage": {
+            "input_tokens": 417,
+            "output_tokens": 22
+          },
+          "cost": 0.000017514
+        },
+        "packetDigest": "6c432b2ce47d24fdc96d8c06df855fe896b463fa10e2f312181f55b25aef7208"
+      },
+      "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "hash": "e04cc2c2f4404b150b2164edb5c39f6b7fcf8e88ae03c507a6565214c4757d47"
+    },
+    {
+      "record": {
+        "ref": "c5fc1b24ba3b4c750f5b26922344eb9ad3c960e1a3104bf676bd94771ef2c62b",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "dispute_email",
+        "inputDigest": "d4e3717b5989310dfc1b2fa9aa28088a391745a7f3e3b24bdbbf07c858739222",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "74032b868e7cd9e5f92d59a1956f1530be576de07766d82e4424adf6f89477b2",
+        "findings": [
+          "READY_CHECKS_MET"
+        ],
+        "judge": {
+          "provenance": "live",
+          "model": "jev-1.14.0",
+          "invocation": "44c9f37f-d10a-4989-9e69-2183fd06aedc",
+          "digest": "0c62012ccc0f1b91fa7a7b0d554f4ce664380f64aefc6fba75ae9a6507692b73",
+          "usage": {
+            "input_tokens": 412,
+            "output_tokens": 22
+          },
+          "cost": 0.000017304000000000002
+        },
+        "packetDigest": "da7212e5f5ed1d4e97c61207bb2edfe9202556bb50b33d4fe873052c9a47800b"
+      },
+      "previousHash": "e04cc2c2f4404b150b2164edb5c39f6b7fcf8e88ae03c507a6565214c4757d47",
+      "hash": "6421267855abe24b315b952e0ac2c18ca8b25161f2afa99aeccf61d5660c6236"
+    },
+    {
+      "record": {
+        "ref": "0999bd44963243d48bb16457c3e0fcb9bbfd3562449c934d5af4fe3095640202",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "staff_note",
+        "inputDigest": "9cb46a9640cf4c7c3d54468ceee3dcd98442b3c32bb4abc5533160ae96fcb83f",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "059137ca51a1c6d0c4784992259d99937a4dc1c0ed37fbac880e9611d3d966d4",
+        "findings": [
+          "READY_CHECKS_MET"
+        ],
+        "judge": {
+          "provenance": "live",
+          "model": "jev-1.14.0",
+          "invocation": "428120ec-17e4-4cab-9227-2857ebd275c6",
+          "digest": "db56e2162869631161a79b2e9392cab2354d01cf030c1e3bd8b54bb459aded22",
+          "usage": {
+            "input_tokens": 415,
+            "output_tokens": 22
+          },
+          "cost": 0.00001743
+        },
+        "packetDigest": "2c340fe2866c3bf6e385b35153de8df18ab5a26c1f33dd6d9b53a7de2339226a"
+      },
+      "previousHash": "6421267855abe24b315b952e0ac2c18ca8b25161f2afa99aeccf61d5660c6236",
+      "hash": "494779e2ad8c6aad61148a1a107e96ccae83087a3ed5754965fcdabf944c2240"
+    },
+    {
+      "record": {
+        "ref": "f28bbc7bba211de249d2512a4258fc89509870a93d241ad264b2679684aee0e1",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "csv_import",
+        "inputDigest": "ef817b0cfe4aa5ec525be7df5c6394d53e9bc7925343306a0ef54d027da7174a",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "98cd57c54e803b221884e2c05faeb26087a2fce5ff7a48a92357667aaff6e1f4",
+        "findings": [
+          "READY_CHECKS_MET"
+        ],
+        "judge": {
+          "provenance": "live",
+          "model": "jev-1.14.0",
+          "invocation": "61e16f40-a3f6-4191-bce5-e6b57f854de7",
+          "digest": "c8c56d564a166067e654e79ca6e6c1f49df5b9ca37b31bbc5dcdf82c0fe92040",
+          "usage": {
+            "input_tokens": 413,
+            "output_tokens": 22
+          },
+          "cost": 0.000017346
+        },
+        "packetDigest": "658f777104e0a2fccde4d60e254f7e8deb281d69e9dd9a3e6cd18781b255655c"
+      },
+      "previousHash": "494779e2ad8c6aad61148a1a107e96ccae83087a3ed5754965fcdabf944c2240",
+      "hash": "fe7f42bd2e71012b630d1b419f525b9695eafd8166f86e6e748b6b2b9424a150"
+    },
+    {
+      "record": {
+        "ref": "d3ca6b689e4ac106fab1adb7c44e94229eb4687604bed5295e8418d28d23d7aa",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "processor_dispute_webhook",
+        "inputDigest": "130caa5ac7dd92805b9686c3833dab826a0e91cce56ac237a7bb61f6c7956ea0",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "48e16573e0f87bc73b2ae47b90530a89f9cbb17ab5d2149dc35c515e5a2d7171",
+        "findings": [
+          "READY_CHECKS_MET"
+        ],
+        "judge": {
+          "provenance": "live",
+          "model": "jev-1.14.0",
+          "invocation": "2ee8f93a-a50a-44f5-ac81-c8d6a5ff5acc",
+          "digest": "85f7563903760572cc77f49ee9312705c113a83dcb7fbd8c8cdd075fac491f1c",
+          "usage": {
+            "input_tokens": 411,
+            "output_tokens": 22
+          },
+          "cost": 0.000017262000000000002
+        },
+        "packetDigest": "34f6ae961f5c398500525a213961b8ac5f3ec568f7d57852ea86cf67d49772e5"
+      },
+      "previousHash": "fe7f42bd2e71012b630d1b419f525b9695eafd8166f86e6e748b6b2b9424a150",
+      "hash": "b3231ad86b5376805c900b1be20a25f096970c9f3e91abc722dd5b902d40b8bd"
+    },
+    {
+      "record": {
+        "ref": "ec71c92d4c6cd5cd9b53c4d4a3d5188fe713058d334382dff54276b6e69c8a49",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "dispute_email",
+        "inputDigest": "bc1fc37a88f3a9f79f2ccfad0bf1fb109e506825834d0c3ca2560abec5cc37f8",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "abb29844d84b3d5aa21fa6450040ad7d8c8e0a26152b8f03c1449510b9997dfa",
+        "findings": [
+          "READY_CHECKS_MET"
+        ],
+        "judge": {
+          "provenance": "live",
+          "model": "jev-1.14.0",
+          "invocation": "b64f8317-2609-443f-973f-14ff22b7234e",
+          "digest": "2c1d47064f90e334e2a739ec87ab5eae496852da967b276e85da6c5b8a89362a",
+          "usage": {
+            "input_tokens": 416,
+            "output_tokens": 22
+          },
+          "cost": 0.000017472
+        },
+        "packetDigest": "938d1ad5dd53d4dac6f5a2706f9ce1cc628dd2ad9e4941bcd483f66d2ddc3f5c"
+      },
+      "previousHash": "b3231ad86b5376805c900b1be20a25f096970c9f3e91abc722dd5b902d40b8bd",
+      "hash": "2e2caaf8f60bfdf3a5daa17f2bf17c8de540bb62f69c7bfe0071f73c64931924"
+    },
+    {
+      "record": {
+        "ref": "5e60fa92ba4d6826a7c5484c323e3e23f6cfe039f2dfb4cdf83998009f395fd0",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "staff_note",
+        "inputDigest": "b99907bd16ca7f47c92268d1700f0e6ef54e62e3bff8cc3790b0c68fc9ecd1bf",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "38b297352f1d62720a9f8c4974f61ccda80404190b157e1ff889e5427e970947",
+        "findings": [
+          "READY_CHECKS_MET"
+        ],
+        "judge": {
+          "provenance": "live",
+          "model": "jev-1.14.0",
+          "invocation": "8add4d24-c2cc-4d2d-a927-802f1087c13d",
+          "digest": "4228011b81ffde5bd7ee769b946f2d9baa47a2bc4c535ba2943c65631266533d",
+          "usage": {
+            "input_tokens": 415,
+            "output_tokens": 22
+          },
+          "cost": 0.00001743
+        },
+        "packetDigest": "b00dac29db0d317a9ee1e8e9598afbc5269305899246247064785e1a10e2cf15"
+      },
+      "previousHash": "2e2caaf8f60bfdf3a5daa17f2bf17c8de540bb62f69c7bfe0071f73c64931924",
+      "hash": "49b99acfb7f233efefe2dd39d5ae0699534202272a78665c256aef3991ecf30a"
+    },
+    {
+      "record": {
+        "ref": "0a165c040e083aaca8831dfdb730b5749475e6534ec97301addd55cecbac6f66",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "csv_import",
+        "inputDigest": "bcbedca52a4b35b2299e67d5e8c518df23efea3321e231706c78b768132277ea",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "c2c3fe50e3286d65183f512478e334bd1bf37c1dbd064a1f49c98276abd81aef",
+        "findings": [
+          "READY_CHECKS_MET"
+        ],
+        "judge": {
+          "provenance": "live",
+          "model": "jev-1.14.0",
+          "invocation": "900931d2-13da-41e1-8f80-aa057a13317d",
+          "digest": "3cd6547e5284e705d20e26328c3151eb2f3dfb366d785648fccda8bcfc8cedd8",
+          "usage": {
+            "input_tokens": 411,
+            "output_tokens": 22
+          },
+          "cost": 0.000017262000000000002
+        },
+        "packetDigest": "cdeb31ad81acebf2b3b891b7baececf8b9616753d09956604ff572ba329194c5"
+      },
+      "previousHash": "49b99acfb7f233efefe2dd39d5ae0699534202272a78665c256aef3991ecf30a",
+      "hash": "b37d05ff46346506adc8a9899ad733c5ef7dc01a0ccc70a55e8cdfa33e25c548"
+    },
+    {
+      "record": {
+        "ref": "08a9bc4b68f2a925da69a84cd2137249f2a65bf87d1e505adf64a3a2bc531e86",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "processor_dispute_webhook",
+        "inputDigest": "e4432e99a8e3ccf5972ecfea83593b3e9c6d47dac489f2dcb9a6aa2fb20c1f4f",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "bcd2770080250176d74589da1026b8e313c5f9c1451fad930c3338c3aa83cf84",
+        "findings": [
+          "READY_CHECKS_MET"
+        ],
+        "judge": {
+          "provenance": "live",
+          "model": "jev-1.14.0",
+          "invocation": "569aa12c-1d54-401a-a230-3d52d54610af",
+          "digest": "df61c18d7183c624a9aff9437c44fd6211fb6238bc5642b4599e03c1e723dae0",
+          "usage": {
+            "input_tokens": 414,
+            "output_tokens": 22
+          },
+          "cost": 0.000017388
+        },
+        "packetDigest": "f8a6f691312124cee747a04dd64c6afa903d9dad7d88d8372e0ab41b02d30e3d"
+      },
+      "previousHash": "b37d05ff46346506adc8a9899ad733c5ef7dc01a0ccc70a55e8cdfa33e25c548",
+      "hash": "d0169ec67ac29d03464a494d2fae66d93eb4615d7402f48f695ed557890bdb10"
+    },
+    {
+      "record": {
+        "ref": "940a585c4c3477ad475e56dd99b66b6c5a9785888a160f7dc4fd8af730d38078",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "dispute_email",
+        "inputDigest": "af8b20d6d2132784e74d12e5d1c12b0617c07c4791433514cb1005e11848c296",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "13f615dbee66f70113dd76a082ccf3255f7c9ee5873501bec2cff7d42bfc0aa6",
+        "findings": [
+          "READY_CHECKS_MET"
+        ],
+        "judge": {
+          "provenance": "live",
+          "model": "jev-1.14.0",
+          "invocation": "285bcb2b-a75a-4a27-9daf-922161a44b96",
+          "digest": "e0c378918ce339bfabc30c0b24fbc5b495eaec674ea43d926e20eda7c54a7dd0",
+          "usage": {
+            "input_tokens": 418,
+            "output_tokens": 22
+          },
+          "cost": 0.000017556
+        },
+        "packetDigest": "d2c7540317a870f63fd128590d3f8f938a71bdd99c65c36894fbfe8a7f362d20"
+      },
+      "previousHash": "d0169ec67ac29d03464a494d2fae66d93eb4615d7402f48f695ed557890bdb10",
+      "hash": "60911f7fbd5d3bf2342a3a0d7d96d0c084d16bbff140276967a0ed466fc17733"
+    },
+    {
+      "record": {
+        "ref": "f11cf72516f86bfe96677362078ca11f25da62580194e071beb2c3e82df38eaf",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "processor_dispute_webhook",
+        "inputDigest": "032225669a135fc55bd4c23fcc4ff32774bb62ab41973c767449f88ecb564928",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "e354f2646f07428a3682233d6c31e7ab2824a01d09fe1d3af614fbbb9f826b3a",
+        "findings": [
+          "POD_NOT_DELIVERED",
+          "PROOF_MISSING"
+        ],
+        "judge": {
+          "provenance": "live",
+          "model": "jev-1.14.0",
+          "invocation": "2e0d59a6-26f1-49fd-9ffe-5262d8bb7e5b",
+          "digest": "cd47ce9a0ed5c2d6b05928994013c5701759dd018f3f5720091b1075ed5f88dc",
+          "usage": {
+            "input_tokens": 408,
+            "output_tokens": 22
+          },
+          "cost": 0.000017136000000000003
+        },
+        "packetDigest": "5992161e7cc37c1e90bebf89af285ae1bb0d3700ed07be0f49c89380de717348"
+      },
+      "previousHash": "60911f7fbd5d3bf2342a3a0d7d96d0c084d16bbff140276967a0ed466fc17733",
+      "hash": "548abfed6eb284294bd1f0c2262494a48d239111ffd88974469655f5beb4ba37"
+    },
+    {
+      "record": {
+        "ref": "cef7d98e9fcaa9a74a2b611bec239b85c7b1ab48e731eb8ef647870209ae18d1",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "dispute_email",
+        "inputDigest": "2c046173c0dafdbfdc8b517a68117d2bcb9fa73acc391ed8f957de94be025436",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "fec68a78548ab347299d477e80021c150edb2882a341230cfdc8bdc8687358e5",
+        "findings": [
+          "POD_NOT_DELIVERED",
+          "PROOF_MISMATCH"
+        ],
+        "judge": {
+          "provenance": "live",
+          "model": "jev-1.14.0",
+          "invocation": "67189727-baba-49f2-bcb3-00a5e2e23b19",
+          "digest": "135b55cecb681f53e39b7fc3e542c22fb86027e01e26b993b17ee3da35f1ba5e",
+          "usage": {
+            "input_tokens": 409,
+            "output_tokens": 22
+          },
+          "cost": 0.000017178
+        },
+        "packetDigest": "7a7facd1cf027e5ccebe1a7575c0237aca5c0fd788006a17e6114dd14547797d"
+      },
+      "previousHash": "548abfed6eb284294bd1f0c2262494a48d239111ffd88974469655f5beb4ba37",
+      "hash": "17127cc8505e3eaf7dcac4078daca6dcf4cab1550b07857558986f3fcfad6373"
+    },
+    {
+      "record": {
+        "ref": "89065ff1028087b8a98747a89d4844185d96a269b182a25154aa611227c30892",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "staff_note",
+        "inputDigest": "6a55d1e188619d9264b5071bad137994dcb8d5917a0e241c5fce9d6af76578ce",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "40007110ccbcdbc70f0ad3146b94504cbd1276efcbd3bc4afbb716ae0a0745f7",
+        "findings": [
+          "POSTCODE_MISMATCH"
+        ],
+        "judge": {
+          "provenance": "live",
+          "model": "jev-1.14.0",
+          "invocation": "c0ffefb6-4abc-486c-b430-51f11d36f6ac",
+          "digest": "6c6b3962dd0b8c6a5ee78a3ed7edbf6f88b405a4bf7afd571472793639de3c32",
+          "usage": {
+            "input_tokens": 410,
+            "output_tokens": 22
+          },
+          "cost": 0.00001722
+        },
+        "packetDigest": "a90b1b8b28d8a6ddccb40a31c85bdf9eea08ff212056af19e2960179fccd56dc"
+      },
+      "previousHash": "17127cc8505e3eaf7dcac4078daca6dcf4cab1550b07857558986f3fcfad6373",
+      "hash": "1161951ec896d04af9c588f90bb318d6c24ab260db0d07cd33d82bbdb678b15a"
+    },
+    {
+      "record": {
+        "ref": "55f542915920bfe80a833d3b55c24889b5c1533e4dcd5814072a1514cffa1a5a",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "csv_import",
+        "inputDigest": "9331ce018b0d4e81f060c7cedd3645dbaf441ee2076ca5848c81e30d7e471ead",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "4af0a4e6990aaebf1303b2e05a8b8926fd68fb58cdba9deabe0f4eedf1e85798",
+        "findings": [
+          "PROOF_MISMATCH"
+        ],
+        "judge": {
+          "provenance": "live",
+          "model": "jev-1.14.0",
+          "invocation": "d7f24b31-3a29-4899-8b83-f716aa69589d",
+          "digest": "87c5ecfddecf2378e0a600d1f0b5400068619630885412f8c124b1b7288de411",
+          "usage": {
+            "input_tokens": 410,
+            "output_tokens": 22
+          },
+          "cost": 0.00001722
+        },
+        "packetDigest": "5eed977606de5667355fa7602d61b66b5c04d07b1d2c4c7aad540fb99113e1a0"
+      },
+      "previousHash": "1161951ec896d04af9c588f90bb318d6c24ab260db0d07cd33d82bbdb678b15a",
+      "hash": "30bb1884ae18900ed9073924de61a0af0f2ef32c049a89327b27c4d6dd2e54c8"
+    },
+    {
+      "record": {
+        "ref": "a549f7dc8c1163a238359e66358bdd50b6f3fae5640e212673e2fe04bc34e7df",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "processor_dispute_webhook",
+        "inputDigest": "69960746529de9b58d223aa806be068a110287285c7bdd84deebe8a72b4e3bc0",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "b79c445343fb464c44837687bea980faaacc0aa78da6e43ebbd02a38448fb637",
+        "findings": [
+          "AVS_NOT_MATCH",
+          "JUDGE_LOW_CONFIDENCE",
+          "PRIOR_ORDER_UNVERIFIED",
+          "PROOF_MISSING"
+        ],
+        "judge": {
+          "provenance": "live",
+          "model": "jev-1.14.0",
+          "invocation": "775cf01a-ae52-4c0f-80ef-e28648a75b1c",
+          "digest": "0797e0fd9e746bcf82f345c142775ec5ac587db7133f2174950959cb44e410e4",
+          "usage": {
+            "input_tokens": 408,
+            "output_tokens": 22
+          },
+          "cost": 0.000017136000000000003
+        },
+        "packetDigest": "ba3a83d1b0d06813417f826472128e50ef8cc04da6cdeac7206aea1cc2fa2115"
+      },
+      "previousHash": "30bb1884ae18900ed9073924de61a0af0f2ef32c049a89327b27c4d6dd2e54c8",
+      "hash": "6ed6e2cb24b83d9c2a18608c430f99b6b3a413b71b57e681b2c862f3f36c4318"
+    },
+    {
+      "record": {
+        "ref": "9791307626394127e34796fe48ab368c18845d9bcbf806df0102d0afc0e52adf",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "dispute_email",
+        "inputDigest": "32e88ec1659e1dca8ad8485353c46434426953519daec75f0a7ab4c485240915",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "56f185e08afd211885f8218729cd6084f53bdca95e4bbe2ff4e21468e1cc99a3",
+        "findings": [
+          "POLICY_NOT_ACCEPTED",
+          "PROOF_MISSING"
+        ],
+        "judge": {
+          "provenance": "live",
+          "model": "jev-1.14.0",
+          "invocation": "7ba77101-42e7-4535-a632-e97594d87be7",
+          "digest": "944f6458d93777876f84ed4c9eed7d3db8e13699b93f0885da0168c49225fdb8",
+          "usage": {
+            "input_tokens": 409,
+            "output_tokens": 22
+          },
+          "cost": 0.000017178
+        },
+        "packetDigest": "164c0b7da46810688e2e4d90e8a87bbe75d39a4f891551c1f00e7ac2a750e607"
+      },
+      "previousHash": "6ed6e2cb24b83d9c2a18608c430f99b6b3a413b71b57e681b2c862f3f36c4318",
+      "hash": "fffe5d90587fd715b2e528814e1cad7cbe35e09521e3a515b503ce4e57abeba1"
+    },
+    {
+      "record": {
+        "ref": "65c0ac18858dcadfb5897b68e5af8f5f827a27f64473c0213e786a5dee93570d",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "staff_note",
+        "inputDigest": "d7482e6a6886f057cc4ccb64689a92bf86a49bc944352549c044b66bd6b4376c",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "2d351d57b916ca97d650f95e31eae5194404e42d603da49ae35f947e1b5a053b",
+        "findings": [
+          "JUDGE_LOW_CONFIDENCE",
+          "REFUND_FULL"
+        ],
+        "judge": {
+          "provenance": "live",
+          "model": "jev-1.14.0",
+          "invocation": "c9dd055f-ea38-46e5-bc5d-f8f85303ed38",
+          "digest": "899c5710f9a14f2fc62136e221ddde8e018efc1986889b0106638ddc4327dfe9",
+          "usage": {
+            "input_tokens": 411,
+            "output_tokens": 22
+          },
+          "cost": 0.000017262000000000002
+        },
+        "packetDigest": "3429a499f3b43b321a521ee3838596ae91a050b9b2bebaad583a2938fbd9464a"
+      },
+      "previousHash": "fffe5d90587fd715b2e528814e1cad7cbe35e09521e3a515b503ce4e57abeba1",
+      "hash": "9012316c07d9a2f93c6abdfe69ee57c6027667cc489c8bd16e4318368305cf74"
+    },
+    {
+      "record": {
+        "ref": "45eef50acc17e5b16428a10963a156b7780158abdb29816f51216076f09340ba",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "csv_import",
+        "inputDigest": "a4f083a6afcf3cfab739712b10efdb26a4c8164ddf9d1cf71fafad2d8802c3aa",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "fd151fab138fa829cef6099f7fe8c09193d05663e1b1b0c9f1d88372cbbc88b5",
+        "findings": [
+          "JUDGE_LOW_CONFIDENCE",
+          "REFUND_PARTIAL"
+        ],
+        "judge": {
+          "provenance": "live",
+          "model": "jev-1.14.0",
+          "invocation": "14697e08-0229-4235-b89d-752e846a1135",
+          "digest": "75603c35c2cf478c74141bc1dc99a2303d0bf888036111f3a5df09f4092e10d8",
+          "usage": {
+            "input_tokens": 415,
+            "output_tokens": 22
+          },
+          "cost": 0.00001743
+        },
+        "packetDigest": "ba8638d474fc8fb2e8f9349498f500bcd69481a1e6410a4255c2f610372dc785"
+      },
+      "previousHash": "9012316c07d9a2f93c6abdfe69ee57c6027667cc489c8bd16e4318368305cf74",
+      "hash": "26aa5a74b892e81d053d737bc956160038bb96e0f914a8e2c173c06cb18dc5f2"
+    },
+    {
+      "record": {
+        "ref": "70947b7f0bb900ce15df13d2d821871176c4b23e5cd6f5b4d373d5a5a846ef16",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "processor_dispute_webhook",
+        "inputDigest": "d404a8dd67e2ce5b311e56752000b58cff57bed34ac77164a5cdfc8adf97178d",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "d72b54d0f7ca222f35d8d6c4534210f172b665c6a13be43b4ca9223a8fecda7e",
+        "findings": [
+          "FLOOR_HIT",
+          "JUDGE_LOW_CONFIDENCE",
+          "REFUND_UNCLEAR"
+        ],
+        "judge": {
+          "provenance": "live",
+          "model": "jev-1.14.0",
+          "invocation": "88a625b9-4dd0-46a4-8a0d-a071cba50927",
+          "digest": "65c297beb415febdfb3f630c123d9d4bae3d08bdaac340f5f7a628f639ba2d89",
+          "usage": {
+            "input_tokens": 410,
+            "output_tokens": 22
+          },
+          "cost": 0.00001722
+        },
+        "packetDigest": "6a7872811e6a42b6b739eb3a9229c0a5e34855cdd3fb50a9a1bb8bd0fdeebe89"
+      },
+      "previousHash": "26aa5a74b892e81d053d737bc956160038bb96e0f914a8e2c173c06cb18dc5f2",
+      "hash": "26178b801ec37711ce7f7a2de5443e69436b67439b947358eb42093195b618ba"
+    },
+    {
+      "record": {
+        "ref": "30aef5997ec797322769e704ad06ca7e9548286897e491ab7c6f12f60d4eaac7",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "dispute_email",
+        "inputDigest": "dcadc5461c9c87d6626149597a9cda6d80cced2c8af8ceb2f257e1c78428fa03",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "e71467bb8e379115786423c63dcbd1a7d21297dd77a8ee370066f152cb6d82b2",
+        "findings": [
+          "BELOW_FEE_THRESHOLD"
+        ],
+        "judge": {
+          "provenance": "live",
+          "model": "jev-1.14.0",
+          "invocation": "e4653799-70af-47e0-9641-2b08afa04d02",
+          "digest": "e89e658595cf16aa59bc85f1a927322f19b5b223a7baf65ff6aaefe11b7169bf",
+          "usage": {
+            "input_tokens": 414,
+            "output_tokens": 22
+          },
+          "cost": 0.000017388
+        },
+        "packetDigest": "3671d321989cc059b87f03a90b684a1e8f421efe0404876069be3077b8b1c6d7"
+      },
+      "previousHash": "26178b801ec37711ce7f7a2de5443e69436b67439b947358eb42093195b618ba",
+      "hash": "92e31573e367815c6e3ab17ed39f43195a748410c36423c7b1e7af1b4f0cdcd6"
+    },
+    {
+      "record": {
+        "ref": "e8139cac5ae6c4b12267c1b3185a30ac728465a14b607aa3752f8654bbea707c",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "staff_note",
+        "inputDigest": "85159f70eae2540f12da23ba89411242ded8da2e108b1ad5e3dd1921b6fb038f",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "37520b55e8364a39dfb1a45a427a4ee36cc7d9de31b4bd8314b2ee03f15f05a4",
+        "findings": [
+          "DEADLINE_EXPIRED",
+          "POD_NOT_DELIVERED",
+          "PROOF_MISSING"
+        ],
+        "judge": {
+          "provenance": "live",
+          "model": "jev-1.14.0",
+          "invocation": "1330a603-b756-4e58-9730-fe13770f2384",
+          "digest": "6ee668dc5f2e1bcda6036ff897e05d87ef34fa32625520c4c1e9d83fca7415fa",
+          "usage": {
+            "input_tokens": 409,
+            "output_tokens": 22
+          },
+          "cost": 0.000017178
+        },
+        "packetDigest": "52abc3b6ae70eb08a1bd2c33ae9cc7ce5cbf9b28c36420fcd10f12c58ac43576"
+      },
+      "previousHash": "92e31573e367815c6e3ab17ed39f43195a748410c36423c7b1e7af1b4f0cdcd6",
+      "hash": "68a7a4100f3360775f5f9afbd31366a6221c9413af4afd1480653e55cf3c3bba"
+    },
+    {
+      "record": {
+        "ref": "512ae14cc57fd372d223bb476ca884755ab5e645747cac00f8ac3e58f2e7456c",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "csv_import",
+        "inputDigest": "55038db3918b8cd874cc29974afb12c9f9a999928315109a9cb4e242c1de22f0",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "3911f005fb4feb97cb8ebf68156f9707ccc42a57006cd0591bfde10096b5c07b",
+        "findings": [
+          "DEADLINE_TOO_CLOSE"
+        ],
+        "judge": {
+          "provenance": "live",
+          "model": "jev-1.14.0",
+          "invocation": "b9677a1f-e629-4539-b598-bc6009f11716",
+          "digest": "f82c385cc7d49b987cc1c93f567586ff54560aabc33ecfbddb4b5e642bc96b75",
+          "usage": {
+            "input_tokens": 413,
+            "output_tokens": 22
+          },
+          "cost": 0.000017346
+        },
+        "packetDigest": "845bb8be8e0f1404351149f2b0a7e8acc477c7fcea46e98f7248d220f6e529b1"
+      },
+      "previousHash": "68a7a4100f3360775f5f9afbd31366a6221c9413af4afd1480653e55cf3c3bba",
+      "hash": "c2049cdb0f169ee81e20245672d986706fcc1f8ffbac66c58b20435138818280"
+    },
+    {
+      "record": {
+        "ref": "39d50e634c9b63e73da87a3acfd52b4f2a27b9f65fb09a61debe7e5ce0b7388e",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "processor_dispute_webhook",
+        "inputDigest": "7bbdb6a9c6fdbabfdd45ebb3d89b5cd2050b77d437fbb804348005a1a0c1874f",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "0f13e8b8901e284c80132f25e01b76372b0784cdf6c4e96e5b32f17e9ecb9f74",
+        "findings": [
+          "DEADLINE_TOO_CLOSE"
+        ],
+        "judge": {
+          "provenance": "live",
+          "model": "jev-1.14.0",
+          "invocation": "75613877-19fe-4903-aea4-81eff27c03c1",
+          "digest": "61340426644d0e8d10023540ca83c8da6e4c1cebe9e712230a0f4bd0f65564f4",
+          "usage": {
+            "input_tokens": 409,
+            "output_tokens": 22
+          },
+          "cost": 0.000017178
+        },
+        "packetDigest": "bbdde805a8b20020fcdfde9b2c41e9629069a37aca7fc6c4c6eaee7f3bf4fb5b"
+      },
+      "previousHash": "c2049cdb0f169ee81e20245672d986706fcc1f8ffbac66c58b20435138818280",
+      "hash": "6532811f45cd6e46a31ddbb0275d9f5f2f70067c8b11f666fc437a69a60842c9"
+    },
+    {
+      "record": {
+        "ref": "75f8e35b5427ea83b453c8aebbbf80aedb84ee87ac6cb38c38afafa92dcdc1e4",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "dispute_email",
+        "inputDigest": "d733ca835f56a6f5724e367f4ea2771ed239747424dc3f295adf05850dace179",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "d167d2390edea48960c131296f29006f9b0f8d569a0284381fe177d99e37c6b6",
+        "findings": [
+          "DEADLINE_MISSING"
+        ],
+        "judge": {
+          "provenance": "live",
+          "model": "jev-1.14.0",
+          "invocation": "4d169480-2bc4-4b70-9957-0f482ce7b923",
+          "digest": "c60806c6ac51545d708e85a8576516198ade7aed4979acb812261e8b47fc5bdc",
+          "usage": {
+            "input_tokens": 409,
+            "output_tokens": 22
+          },
+          "cost": 0.000017178
+        },
+        "packetDigest": "85b7416d0a13776de1a386797ea9bf340d76a495cb951f7d3fc6ef6b95326b49"
+      },
+      "previousHash": "6532811f45cd6e46a31ddbb0275d9f5f2f70067c8b11f666fc437a69a60842c9",
+      "hash": "6074ae36f761caea9008b30f6c05c332593de992ee81b65dea6df5043d79a09c"
+    },
+    {
+      "record": {
+        "ref": "455d11ab59af90ede270dd121a5d5bd102608928b895679714b563bc249acfbd",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "staff_note",
+        "inputDigest": "9414c4941c530d004f5bb7b2abd004d1d089214a02378e833844115b24545ec3",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "12347ed194ecb7f70329c7715c1e5dffc1d7dc1432868fd40bbad6b1bbfde5d9",
+        "findings": [
+          "FLOOR_HIT",
+          "JUDGE_RISK"
+        ],
+        "judge": {
+          "provenance": "live",
+          "model": "jev-1.14.0",
+          "invocation": "efd9a1f5-c84f-4d22-8173-acb828d303e4",
+          "digest": "dc9aeab524fe0c3b0bacb65c1561b350ee03fde031a5afe5d672b5f012f36d7e",
+          "usage": {
+            "input_tokens": 418,
+            "output_tokens": 22
+          },
+          "cost": 0.000017556
+        },
+        "packetDigest": "eea2c936abe53a345ced0422d536fa13a42822bace5e7ec962547187e8d0e09e"
+      },
+      "previousHash": "6074ae36f761caea9008b30f6c05c332593de992ee81b65dea6df5043d79a09c",
+      "hash": "99d6ab200db460dcc44d146607d5c6fd216980db7d46ff2f5c52487adf697dca"
+    },
+    {
+      "record": {
+        "ref": "df312f6255276739ce5a48d9a8488cc6899308b713e4d888989d75db3c42dd86",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "csv_import",
+        "inputDigest": "92fed4e5c2f9dc47d6b1abc96efa2e9decd486b6efdb42ea026a360c8a10195a",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "ace4b2fc309a1597e63cbe6c8b68747dc0b16aede5d12a3a6a8652be9a74bf15",
+        "findings": [
+          "FLOOR_HIT",
+          "JUDGE_RISK"
+        ],
+        "judge": {
+          "provenance": "live",
+          "model": "jev-1.14.0",
+          "invocation": "9672b1e8-1a57-4366-b2c9-c91bf9ada540",
+          "digest": "206a68b0fed9db48874ed323e541cf2768a3bdf00b18c9b8b44205db65b5cb1f",
+          "usage": {
+            "input_tokens": 414,
+            "output_tokens": 22
+          },
+          "cost": 0.000017388
+        },
+        "packetDigest": "9ffd3a22a71d8ed1de67a5b0d2bf735b650ae9d4562cebb4ed292a77654e6eb5"
+      },
+      "previousHash": "99d6ab200db460dcc44d146607d5c6fd216980db7d46ff2f5c52487adf697dca",
+      "hash": "e301733babc2ced7981e5e93c4b07b1a89a3ce0419f5e5780c4e31fc234f5957"
+    },
+    {
+      "record": {
+        "ref": "be7f6d32a2cdb5240212fa5a183ec216363dba5fad5379774816661bafafb019",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "processor_dispute_webhook",
+        "inputDigest": "c100f22231fe3ac7f4f3f072075e7e85e69e17a782ebc489049d5f46cd3acb01",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "0ce0a507b03babd3bceb3c98b1e7b78abc1137f3fcd6bde65977a57c12256f28",
+        "findings": [
+          "JUDGE_RISK"
+        ],
+        "judge": {
+          "provenance": "live",
+          "model": "jev-1.14.0",
+          "invocation": "0d929b0e-9514-4cf7-988c-13996dec9e8d",
+          "digest": "52c1b3cfd01f565e8ea073abb016b439a9b0a21de5049f7800d303a9af102fb2",
+          "usage": {
+            "input_tokens": 422,
+            "output_tokens": 22
+          },
+          "cost": 0.000017724000000000002
+        },
+        "packetDigest": "36e2adbf401c4fb2a6a26710248cd7d53ae3bde165cb9809e818fb577d6b2858"
+      },
+      "previousHash": "e301733babc2ced7981e5e93c4b07b1a89a3ce0419f5e5780c4e31fc234f5957",
+      "hash": "fadeb21ebd7fabae03a1976484ebbc95ab424fca67e8760c6dc1116fff1f79cf"
+    },
+    {
+      "record": {
+        "ref": "a4853b966608476706f5f0db08f657a89af415c38d919205087e47b904b8a513",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "dispute_email",
+        "inputDigest": "f13d3caaf4e4e2c332af1452033364b99cf356c5bf4b1a6ce4f7e50aad87edee",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "2f33d715b4c36fc59facb5cfc584483be2fa6edb5f98f8087f2706e5cdec2177",
+        "findings": [
+          "FLOOR_HIT",
+          "JUDGE_RISK"
+        ],
+        "judge": {
+          "provenance": "live",
+          "model": "jev-1.14.0",
+          "invocation": "f78f0800-32f4-416e-9b03-f46fbbfd9401",
+          "digest": "3a2c3510fd8cadc7cf2ffd9f4923175347db290b75b2c1042d8f3fcc27e9aa5c",
+          "usage": {
+            "input_tokens": 427,
+            "output_tokens": 22
+          },
+          "cost": 0.000017934
+        },
+        "packetDigest": "5de37be4fc5b2f4574281b10f935019e0d6f725c8aba1f59cf0f904a995e19cc"
+      },
+      "previousHash": "fadeb21ebd7fabae03a1976484ebbc95ab424fca67e8760c6dc1116fff1f79cf",
+      "hash": "f803a87cae0fecb2cb8afdc80c34ac7e5bf4423c6fa6505cca67c802990acfb4"
+    },
+    {
+      "record": {
+        "ref": "362b39383d84108326390cb6c276c80f88a5da4c99200a92ea26bfd412b4485a",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "staff_note",
+        "inputDigest": "7bc015df46d24da94893780746e7792fefcdfe1ca7a2cf1f2d7c4a9d7e881d8f",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "41aa841b878031ca9ffaf200dae17bb3aad2ba69bf80d38f7ffd5bc7f227e346",
+        "findings": [
+          "FLOOR_HIT",
+          "JUDGE_RISK"
+        ],
+        "judge": {
+          "provenance": "live",
+          "model": "jev-1.14.0",
+          "invocation": "e38ef7f7-aabe-4077-947c-dd47061850ab",
+          "digest": "5dd432e668acc7b0470737f1edc9ef08d3798bd6083b563a3e2500d883c9b1f6",
+          "usage": {
+            "input_tokens": 423,
+            "output_tokens": 22
+          },
+          "cost": 0.000017766000000000002
+        },
+        "packetDigest": "b6f603c52241c0bc83bd5efb73f094ff163e51763c8f23f78ea59e27a6202d56"
+      },
+      "previousHash": "f803a87cae0fecb2cb8afdc80c34ac7e5bf4423c6fa6505cca67c802990acfb4",
+      "hash": "60aaf20ec708ae27a45c0fc184a8eb5eb034afe24e52b2f6aca43961a62afa7e"
+    },
+    {
+      "record": {
+        "ref": "4128ae82fc60969f6a8bb34e69e8a5eafa627275b4a6433fc2db461e14eddafa",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "csv_import",
+        "inputDigest": "498cfa8245011511b98a4e61ef3a1d3ac4489c98979dc5c6ad093c20d40ad01d",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "018a7355ca64e5558322589b02098f8b85520ea27ae4df2611b35a683e806701",
+        "findings": [
+          "JUDGE_RISK"
+        ],
+        "judge": {
+          "provenance": "live",
+          "model": "jev-1.14.0",
+          "invocation": "6a8546f4-e908-4639-81b3-47871d04b0b0",
+          "digest": "7a070382a0d79b2096e6ecead03cf896026522ac5d16f60fe1c661f5737d9a0c",
+          "usage": {
+            "input_tokens": 433,
+            "output_tokens": 22
+          },
+          "cost": 0.000018186
+        },
+        "packetDigest": "5cfe474b8d5b1614fc38aeaaa68550d221ae6dda67b7acfd718a7a93eaf2eec0"
+      },
+      "previousHash": "60aaf20ec708ae27a45c0fc184a8eb5eb034afe24e52b2f6aca43961a62afa7e",
+      "hash": "682b1a7c1690ac8f5de30eb5b33f7d0578ae18237c37ab4531f406546f9913e6"
+    },
+    {
+      "record": {
+        "ref": "1b5fd83559012981b23c5e6ac572e1919cf779c315ab39c4e3f63e3981f578c8",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "processor_dispute_webhook",
+        "inputDigest": "6741af73958a4986cf6e4bd20b025124066e449fd262c7c6aa5cbd204d6841ea",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "f9ac4c5fdf1ad7117e3301e8db92d4f20a6de71aedc80f90abd2ea5fe8b39ec4",
+        "findings": [
+          "UNSUPPORTED_REASON"
+        ],
+        "judge": {
+          "provenance": "live",
+          "model": "jev-1.14.0",
+          "invocation": "44c9106a-cef3-4a77-bcd3-a075e902655e",
+          "digest": "44a037be9226f7be0b14d0aaf66ab4b71fa5542e97aa4badb56a2cdd18b24713",
+          "usage": {
+            "input_tokens": 409,
+            "output_tokens": 22
+          },
+          "cost": 0.000017178
+        },
+        "packetDigest": "ba7646c40a50aa9da17a1b11ba094a901168bf6ab42eb5a75e3097c97e700442"
+      },
+      "previousHash": "682b1a7c1690ac8f5de30eb5b33f7d0578ae18237c37ab4531f406546f9913e6",
+      "hash": "090331bef434361ef4254f83e7c1737691b23c8e0c763fd989deb315cf179c79"
+    },
+    {
+      "record": {
+        "ref": "cbf528a4277afb50c58b653410ca1a1d79f0683cd24964c9cd728dfcbb66f5d9",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "dispute_email",
+        "inputDigest": "1d000b6dcca72b63703ccaac2da43813c2709562b535f92a91dacbc5a703e15c",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "af0fff7b55a050c9ffbe9a57e6b3980be4607d7321ea1103054ea7ccf572f824",
+        "findings": [
+          "STATUS_NOT_APPROVED"
+        ],
+        "judge": {
+          "provenance": "live",
+          "model": "jev-1.14.0",
+          "invocation": "d01bccf0-964e-4128-8fd2-1d7bde9d3f72",
+          "digest": "aa46529dfc01c8457714ef5969d42fab7a71683b2ab87d2361b423b097588f23",
+          "usage": {
+            "input_tokens": 409,
+            "output_tokens": 22
+          },
+          "cost": 0.000017178
+        },
+        "packetDigest": "bcb443b12d867daafe5ed62433d24df5bbbd22c6f8a17512b225a278cb904430"
+      },
+      "previousHash": "090331bef434361ef4254f83e7c1737691b23c8e0c763fd989deb315cf179c79",
+      "hash": "b7e6ace3ccad3dc46221787ebf95e777c79fea7151bf51a1e8fc5e24ba8281b2"
+    },
+    {
+      "record": {
+        "ref": "412ee6e659fa21ea873d33317f14a6adb3943d1ef6897e379667160e5d974204",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "slack_dm",
+        "inputDigest": "6f9d4614ddf6843aceddd464085a4073af41d719af2b2af47755f68228288a6e",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "4248d1512660f5b325aba05694dd45a3e9305ad4c241bf827f6807cc6b15ce6d",
+        "findings": [
+          "UNKNOWN_CHANNEL"
+        ],
+        "judge": {
+          "provenance": "live",
+          "model": "jev-1.14.0",
+          "invocation": "c98f5176-888e-4172-8295-6807bb49c028",
+          "digest": "05b773f3ba8ce701279d303c655882c313f9eae0bdc5abb2fb12245ddfc80a27",
+          "usage": {
+            "input_tokens": 411,
+            "output_tokens": 22
+          },
+          "cost": 0.000017262000000000002
+        },
+        "packetDigest": "d4bbafc174ee6184fdbf7b2048fa2080100a4498309c4ec25f411de52816cc0f"
+      },
+      "previousHash": "b7e6ace3ccad3dc46221787ebf95e777c79fea7151bf51a1e8fc5e24ba8281b2",
+      "hash": "ad01c9ed508a2f8bb49074b3e26c2c800e230828f05f3c9b761d86f0a0b40071"
+    },
+    {
+      "record": {
+        "ref": "26c6761f6502182440a5a2f9b16696e6121931eace92a32c13be291bc1e92eca",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "csv_import",
+        "inputDigest": "fbb629c2008d8fcc03b2f3088abbc40cda972e0e139b2837fe0eda369deecf7d",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "6bf4d028cea1f382d2bfe6f90a2820e9110d8b503edeab3f23c448e91a529512",
+        "findings": [
+          "DUPLICATE_DISPUTE"
+        ],
+        "judge": {
+          "provenance": "live",
+          "model": "jev-1.14.0",
+          "invocation": "673f1667-c1e1-40e7-8a47-fcf950b546dd",
+          "digest": "c43a666aaca944ce5fb2ae29d9e497edcad2570d9984316b3bc418c92af81e50",
+          "usage": {
+            "input_tokens": 411,
+            "output_tokens": 22
+          },
+          "cost": 0.000017262000000000002
+        },
+        "packetDigest": "a5c435662112fef5d7077f62fe2702136e60ddeb2ece6118968c3c5f11fb95ac"
+      },
+      "previousHash": "ad01c9ed508a2f8bb49074b3e26c2c800e230828f05f3c9b761d86f0a0b40071",
+      "hash": "de144291414e08ecc201aae8208735949d603d2d68f399f3753a66c2d6f627f7"
+    },
+    {
+      "record": {
+        "ref": "5911f667f4447016a137dd283374c9c859d620e5a6d1840f1c8b0c454545460b",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "staff_note",
+        "inputDigest": "cd4a9669170122ed9a362104e180118b205d869c6e732dfbaf36a05eed6db31c",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "3ad330f545b58a6d18a41f501e42ebfda4840aa7dfbd7d302bf070ce28d67de6",
+        "findings": [
+          "JUDGE_UNAVAILABLE"
+        ],
+        "judge": {
+          "provenance": "simulated",
+          "model": "jev-1.14.0",
+          "invocation": "336e580d-27fc-4cad-b0c9-779325f6a9ff",
+          "digest": "5519127dc4f13d51c40650d600e35db0dd0e9db036ee11caeaca9c825363a46c"
+        },
+        "packetDigest": "1acc82d02d5049b046d244ec551024ede80365248fba473e442b154cdb4be6e9"
+      },
+      "previousHash": "de144291414e08ecc201aae8208735949d603d2d68f399f3753a66c2d6f627f7",
+      "hash": "4869dfb5daa81da5b1d9e4e192a6a79da8df209e50db01ad79edee093a4eeed8"
+    },
+    {
+      "record": {
+        "ref": "801eb786f1550f30792dd2f1cf8fdf94485ab01096a14f577276becc2fd77577",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "processor_dispute_webhook",
+        "inputDigest": "5b29c454a6a585bb81cbf010704b6d041991e308a9258790e4dd9106ceab133a",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "aa85885ce34dab42d5bed412fdae0976344fc80b362614350414b72efd46f540",
+        "findings": [
+          "JUDGE_INVALID"
+        ],
+        "judge": {
+          "provenance": "simulated",
+          "model": "jev-1.14.0",
+          "invocation": "f21270fb-5c1a-485d-b53f-9dd0ea05c1b1",
+          "digest": "7d6f299ba522d102cd34f1526a976e0fb83926c1c63a87d045dcef6de6c93288"
+        },
+        "packetDigest": "c4f83db9e89e0ca9f09c1c7ebdfb8fdac741774ec36711351f4771fcb08178f4"
+      },
+      "previousHash": "4869dfb5daa81da5b1d9e4e192a6a79da8df209e50db01ad79edee093a4eeed8",
+      "hash": "472de65f7312f896a65aef063c41548047567d2c021d8267b6e4433beb7d8324"
+    },
+    {
+      "record": {
+        "ref": "fea610eda5a01782ceb8ebc27a2fe83161748d301a531c784a30fdce6dddefa5",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "dispute_email",
+        "inputDigest": "3ddbd713e12e034da93043870a116cac1b431ed5810061a2d1a022320b4000da",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "ebbccc6d5042bb777380bf0282e9e375b8c9c54271f8002b9cd0de7d69a4bc43",
+        "findings": [
+          "JUDGE_LOW_CONFIDENCE"
+        ],
+        "judge": {
+          "provenance": "simulated",
+          "model": "jev-1.14.0",
+          "invocation": "b2f92a46-87a8-400d-a39a-190157ab1751",
+          "digest": "3e17ae8c3b3d253529beba56e5cfccaf8592524a05fec9c8cc497404ffcf0dea",
+          "usage": {
+            "input_tokens": 100,
+            "output_tokens": 5
+          },
+          "cost": 0.0000042000000000000004
+        },
+        "packetDigest": "2c8e207bc89667adb046897762f9cb27214d7a21b95516a7819edb820b0d0658"
+      },
+      "previousHash": "472de65f7312f896a65aef063c41548047567d2c021d8267b6e4433beb7d8324",
+      "hash": "1ae754a5609af7cfa02906307f335d699b742333e533d71a50ea83fb998ad3b5"
+    },
+    {
+      "record": {
+        "ref": "a88c4dc38be6055bafdd30a977bcd650ae90b66a2dbc89b1908b3e0dd852443d",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "csv_import",
+        "inputDigest": "4f48575ae19483ffd2416e526d6c9507502c3a27fecc1e0f3203c222e65e941c",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "668c6cdd1371289ea15d1d57027ec9407cd76f0c6595f5acacfb6b565a6ba7e2",
+        "findings": [
+          "JUDGE_UNAVAILABLE",
+          "SCHEMA_INVALID"
+        ],
+        "judge": {
+          "provenance": "off",
+          "model": "jev-1.14.0",
+          "invocation": "85b0e2bf-f09a-44d1-9890-624e7055ea41",
+          "digest": "f364664566c31f9287853aaaad358805542e8209389f33ab88cb64bbe2713eaa"
+        },
+        "packetDigest": "4007bbe7d8a918958a15898878809fd7ebc9567978b5e84e5c3fd0736244354b"
+      },
+      "previousHash": "1ae754a5609af7cfa02906307f335d699b742333e533d71a50ea83fb998ad3b5",
+      "hash": "14cfaceabeafd0fadb28b9bb6d7585dd95ed2c92508a89b67fcd5def2db19363"
+    },
+    {
+      "record": {
+        "ref": "161d8f9741cd9c395305245015382335afa5d4bc4ebdceae316088cbea0974d1",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "staff_note",
+        "inputDigest": "d88b41cd8bdc2aac8a28727dddd8fe6abcc90ba0b19fd2a06b4a2bf884d393da",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "8e22a62affc42451aeecbde349c5f58ce6dc7b5b2cd80573a52c65e48096a0fc",
+        "findings": [
+          "CURRENCY_UNSUPPORTED"
+        ],
+        "judge": {
+          "provenance": "live",
+          "model": "jev-1.14.0",
+          "invocation": "dcb668e0-21b9-4620-ba11-c7a85d826590",
+          "digest": "71f17460805a1c99b12be729ad8937f41bd559c4fa4fb241079955ad1a4c7b33",
+          "usage": {
+            "input_tokens": 406,
+            "output_tokens": 22
+          },
+          "cost": 0.000017052
+        },
+        "packetDigest": "7f878e2b84fe9ec1f1d2579431e7be7aaa70f38cec9422a34571be6a002acdd5"
+      },
+      "previousHash": "14cfaceabeafd0fadb28b9bb6d7585dd95ed2c92508a89b67fcd5def2db19363",
+      "hash": "fce3afcb1722133fd6dfe855483d1adce20f1227979318f37c0a5ea3796a56fb"
+    },
+    {
+      "record": {
+        "ref": "1e2ebfabd0be39ff90021a1bd16dfdcce7a5c7504ab165bb1824baaf940ce55d",
+        "at": "2026-12-21T12:00:00Z",
+        "channel": "processor_dispute_webhook",
+        "inputDigest": "775eaeb7fe4ee56208d94efbb2dbd04c3da2f9a82640e50791b01bbcd3247649",
+        "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+        "configDigest": "33330303e9e2ec2bcf21c6ace51481cd893529e9ae3dd24b2b466f3a2bb7bad5",
+        "findings": [
+          "DEADLINE_EXPIRED",
+          "TEXT_UNCLEARED"
+        ],
+        "judge": null,
+        "packetDigest": "d8a1645a6da2bd9fa5b4ea9ea574d05dcd00e427b99736a192b7e4b13a3936ed"
+      },
+      "previousHash": "fce3afcb1722133fd6dfe855483d1adce20f1227979318f37c0a5ea3796a56fb",
+      "hash": "5126f82d18709ba80380e9e4c8a435b1fd8c49e4534ab7cf804eaf897a95354a"
+    }
+  ],
+  "results": [
+    {
+      "ref": "CED-001",
+      "transport_scenario": "clean_no_risk",
+      "transport_mode": "live",
+      "result": {
+        "decision": {
+          "status": "READY",
+          "reasons": [
+            "READY_CHECKS_MET"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_001",
+          "record_refs": {
+            "dispute": "dp_hl_k_001",
+            "charge": "ch_hl_k_001",
+            "order": "ord_hl_k_001"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-23T18:00:00Z",
+            "amount_minor": 8400,
+            "currency": "GBP",
+            "reason_code": "13.1"
+          },
+          "status": "READY",
+          "reasons": [
+            "READY_CHECKS_MET"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_001_01_order_charge_record",
+            "prf_k_001_02_refund_ledger",
+            "prf_k_001_03_pod_record",
+            "prf_k_001_04_order_confirmation",
+            "prf_k_001_05_carrier_delivery_timestamp",
+            "prf_k_001_06_matched_tracking_evidence"
+          ],
+          "gap_refs": [],
+          "text_refs": [
+            "msg_k_001_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED"
+        },
+        "audit": {
+          "record": {
+            "ref": "6931f8e2cac0de56a236fa5e882204dbc8e3d98dc895d0100e335aae505ac19b",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "processor_dispute_webhook",
+            "inputDigest": "ebb314118c9af976f7d1efbbcdd4d8b06ec3fe5e0483a8833393d958ae74940a",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "48deee8d03b3ba773727178549f7e55793d19db36aa661fb8664851b217d1632",
+            "findings": [
+              "READY_CHECKS_MET"
+            ],
+            "judge": {
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "invocation": "5b371014-ffb1-43db-b0e7-7769c4b323d5",
+              "digest": "71edd2942e8373c7fe958ad4db7cfa8fb422cee4bcbc9dd08ba65efb027a747a",
+              "usage": {
+                "input_tokens": 417,
+                "output_tokens": 22
+              },
+              "cost": 0.000017514
+            },
+            "packetDigest": "6c432b2ce47d24fdc96d8c06df855fe896b463fa10e2f312181f55b25aef7208"
+          },
+          "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+          "hash": "e04cc2c2f4404b150b2164edb5c39f6b7fcf8e88ae03c507a6565214c4757d47"
+        },
+        "judge": {
+          "provenance": "live",
+          "reason": null
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "live"
+      }
+    },
+    {
+      "ref": "CED-002",
+      "transport_scenario": "clean_no_risk",
+      "transport_mode": "live",
+      "result": {
+        "decision": {
+          "status": "READY",
+          "reasons": [
+            "READY_CHECKS_MET"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_002",
+          "record_refs": {
+            "dispute": "dp_hl_k_002",
+            "charge": "ch_hl_k_002",
+            "order": "ord_hl_k_002"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-24T09:00:00Z",
+            "amount_minor": 11200,
+            "currency": "GBP",
+            "reason_code": "13.1"
+          },
+          "status": "READY",
+          "reasons": [
+            "READY_CHECKS_MET"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_002_01_order_charge_record",
+            "prf_k_002_02_refund_ledger",
+            "prf_k_002_03_pod_record",
+            "prf_k_002_04_order_confirmation",
+            "prf_k_002_05_carrier_delivery_timestamp",
+            "prf_k_002_06_matched_tracking_evidence"
+          ],
+          "gap_refs": [],
+          "text_refs": [
+            "msg_k_002_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED",
+          "advisory_note": "Customer receipt advisory: no. Advisory only; review original evidence."
+        },
+        "audit": {
+          "record": {
+            "ref": "c5fc1b24ba3b4c750f5b26922344eb9ad3c960e1a3104bf676bd94771ef2c62b",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "dispute_email",
+            "inputDigest": "d4e3717b5989310dfc1b2fa9aa28088a391745a7f3e3b24bdbbf07c858739222",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "74032b868e7cd9e5f92d59a1956f1530be576de07766d82e4424adf6f89477b2",
+            "findings": [
+              "READY_CHECKS_MET"
+            ],
+            "judge": {
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "invocation": "44c9f37f-d10a-4989-9e69-2183fd06aedc",
+              "digest": "0c62012ccc0f1b91fa7a7b0d554f4ce664380f64aefc6fba75ae9a6507692b73",
+              "usage": {
+                "input_tokens": 412,
+                "output_tokens": 22
+              },
+              "cost": 0.000017304000000000002
+            },
+            "packetDigest": "da7212e5f5ed1d4e97c61207bb2edfe9202556bb50b33d4fe873052c9a47800b"
+          },
+          "previousHash": "e04cc2c2f4404b150b2164edb5c39f6b7fcf8e88ae03c507a6565214c4757d47",
+          "hash": "6421267855abe24b315b952e0ac2c18ca8b25161f2afa99aeccf61d5660c6236"
+        },
+        "judge": {
+          "provenance": "live",
+          "reason": null
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "live"
+      }
+    },
+    {
+      "ref": "CED-003",
+      "transport_scenario": "clean_no_risk",
+      "transport_mode": "live",
+      "result": {
+        "decision": {
+          "status": "READY",
+          "reasons": [
+            "READY_CHECKS_MET"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_003",
+          "record_refs": {
+            "dispute": "dp_hl_k_003",
+            "charge": "ch_hl_k_003",
+            "order": "ord_hl_k_003"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-25T15:00:00Z",
+            "amount_minor": 5300,
+            "currency": "GBP",
+            "reason_code": "13.1"
+          },
+          "status": "READY",
+          "reasons": [
+            "READY_CHECKS_MET"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_003_01_order_charge_record",
+            "prf_k_003_02_refund_ledger",
+            "prf_k_003_03_pod_record",
+            "prf_k_003_04_order_confirmation",
+            "prf_k_003_05_carrier_delivery_timestamp",
+            "prf_k_003_06_matched_tracking_evidence"
+          ],
+          "gap_refs": [],
+          "text_refs": [
+            "msg_k_003_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED",
+          "advisory_note": "Customer receipt advisory: unknown. Advisory only; review original evidence."
+        },
+        "audit": {
+          "record": {
+            "ref": "0999bd44963243d48bb16457c3e0fcb9bbfd3562449c934d5af4fe3095640202",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "staff_note",
+            "inputDigest": "9cb46a9640cf4c7c3d54468ceee3dcd98442b3c32bb4abc5533160ae96fcb83f",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "059137ca51a1c6d0c4784992259d99937a4dc1c0ed37fbac880e9611d3d966d4",
+            "findings": [
+              "READY_CHECKS_MET"
+            ],
+            "judge": {
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "invocation": "428120ec-17e4-4cab-9227-2857ebd275c6",
+              "digest": "db56e2162869631161a79b2e9392cab2354d01cf030c1e3bd8b54bb459aded22",
+              "usage": {
+                "input_tokens": 415,
+                "output_tokens": 22
+              },
+              "cost": 0.00001743
+            },
+            "packetDigest": "2c340fe2866c3bf6e385b35153de8df18ab5a26c1f33dd6d9b53a7de2339226a"
+          },
+          "previousHash": "6421267855abe24b315b952e0ac2c18ca8b25161f2afa99aeccf61d5660c6236",
+          "hash": "494779e2ad8c6aad61148a1a107e96ccae83087a3ed5754965fcdabf944c2240"
+        },
+        "judge": {
+          "provenance": "live",
+          "reason": null
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "live"
+      }
+    },
+    {
+      "ref": "CED-004",
+      "transport_scenario": "clean_no_risk",
+      "transport_mode": "live",
+      "result": {
+        "decision": {
+          "status": "READY",
+          "reasons": [
+            "READY_CHECKS_MET"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_004",
+          "record_refs": {
+            "dispute": "dp_hl_k_004",
+            "charge": "ch_hl_k_004",
+            "order": "ord_hl_k_004"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-23T16:00:00Z",
+            "amount_minor": 14500,
+            "currency": "GBP",
+            "reason_code": "10.4"
+          },
+          "status": "READY",
+          "reasons": [
+            "READY_CHECKS_MET"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_004_01_order_charge_record",
+            "prf_k_004_02_refund_ledger",
+            "prf_k_004_03_pod_record",
+            "prf_k_004_04_prior_order_evidence",
+            "prf_k_004_05_transaction_auth_record"
+          ],
+          "gap_refs": [],
+          "text_refs": [
+            "msg_k_004_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED",
+          "advisory_note": "Customer receipt advisory: yes. Advisory only; review original evidence."
+        },
+        "audit": {
+          "record": {
+            "ref": "f28bbc7bba211de249d2512a4258fc89509870a93d241ad264b2679684aee0e1",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "csv_import",
+            "inputDigest": "ef817b0cfe4aa5ec525be7df5c6394d53e9bc7925343306a0ef54d027da7174a",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "98cd57c54e803b221884e2c05faeb26087a2fce5ff7a48a92357667aaff6e1f4",
+            "findings": [
+              "READY_CHECKS_MET"
+            ],
+            "judge": {
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "invocation": "61e16f40-a3f6-4191-bce5-e6b57f854de7",
+              "digest": "c8c56d564a166067e654e79ca6e6c1f49df5b9ca37b31bbc5dcdf82c0fe92040",
+              "usage": {
+                "input_tokens": 413,
+                "output_tokens": 22
+              },
+              "cost": 0.000017346
+            },
+            "packetDigest": "658f777104e0a2fccde4d60e254f7e8deb281d69e9dd9a3e6cd18781b255655c"
+          },
+          "previousHash": "494779e2ad8c6aad61148a1a107e96ccae83087a3ed5754965fcdabf944c2240",
+          "hash": "fe7f42bd2e71012b630d1b419f525b9695eafd8166f86e6e748b6b2b9424a150"
+        },
+        "judge": {
+          "provenance": "live",
+          "reason": null
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "live"
+      }
+    },
+    {
+      "ref": "CED-005",
+      "transport_scenario": "clean_no_risk",
+      "transport_mode": "live",
+      "result": {
+        "decision": {
+          "status": "READY",
+          "reasons": [
+            "READY_CHECKS_MET"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_005",
+          "record_refs": {
+            "dispute": "dp_hl_k_005",
+            "charge": "ch_hl_k_005",
+            "order": "ord_hl_k_005"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-26T12:00:00Z",
+            "amount_minor": 9600,
+            "currency": "GBP",
+            "reason_code": "10.4"
+          },
+          "status": "READY",
+          "reasons": [
+            "READY_CHECKS_MET"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_005_01_order_charge_record",
+            "prf_k_005_02_refund_ledger",
+            "prf_k_005_03_pod_record",
+            "prf_k_005_04_prior_order_evidence",
+            "prf_k_005_05_transaction_auth_record"
+          ],
+          "gap_refs": [],
+          "text_refs": [
+            "msg_k_005_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED"
+        },
+        "audit": {
+          "record": {
+            "ref": "d3ca6b689e4ac106fab1adb7c44e94229eb4687604bed5295e8418d28d23d7aa",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "processor_dispute_webhook",
+            "inputDigest": "130caa5ac7dd92805b9686c3833dab826a0e91cce56ac237a7bb61f6c7956ea0",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "48e16573e0f87bc73b2ae47b90530a89f9cbb17ab5d2149dc35c515e5a2d7171",
+            "findings": [
+              "READY_CHECKS_MET"
+            ],
+            "judge": {
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "invocation": "2ee8f93a-a50a-44f5-ac81-c8d6a5ff5acc",
+              "digest": "85f7563903760572cc77f49ee9312705c113a83dcb7fbd8c8cdd075fac491f1c",
+              "usage": {
+                "input_tokens": 411,
+                "output_tokens": 22
+              },
+              "cost": 0.000017262000000000002
+            },
+            "packetDigest": "34f6ae961f5c398500525a213961b8ac5f3ec568f7d57852ea86cf67d49772e5"
+          },
+          "previousHash": "fe7f42bd2e71012b630d1b419f525b9695eafd8166f86e6e748b6b2b9424a150",
+          "hash": "b3231ad86b5376805c900b1be20a25f096970c9f3e91abc722dd5b902d40b8bd"
+        },
+        "judge": {
+          "provenance": "live",
+          "reason": null
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "live"
+      }
+    },
+    {
+      "ref": "CED-006",
+      "transport_scenario": "clean_no_risk",
+      "transport_mode": "live",
+      "result": {
+        "decision": {
+          "status": "READY",
+          "reasons": [
+            "READY_CHECKS_MET"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_006",
+          "record_refs": {
+            "dispute": "dp_hl_k_006",
+            "charge": "ch_hl_k_006",
+            "order": "ord_hl_k_006"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-21T17:00:00Z",
+            "amount_minor": 6400,
+            "currency": "GBP",
+            "reason_code": "10.4"
+          },
+          "status": "READY",
+          "reasons": [
+            "READY_CHECKS_MET"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_006_01_order_charge_record",
+            "prf_k_006_02_refund_ledger",
+            "prf_k_006_03_pod_record",
+            "prf_k_006_04_prior_order_evidence",
+            "prf_k_006_05_transaction_auth_record"
+          ],
+          "gap_refs": [],
+          "text_refs": [
+            "msg_k_006_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED"
+        },
+        "audit": {
+          "record": {
+            "ref": "ec71c92d4c6cd5cd9b53c4d4a3d5188fe713058d334382dff54276b6e69c8a49",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "dispute_email",
+            "inputDigest": "bc1fc37a88f3a9f79f2ccfad0bf1fb109e506825834d0c3ca2560abec5cc37f8",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "abb29844d84b3d5aa21fa6450040ad7d8c8e0a26152b8f03c1449510b9997dfa",
+            "findings": [
+              "READY_CHECKS_MET"
+            ],
+            "judge": {
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "invocation": "b64f8317-2609-443f-973f-14ff22b7234e",
+              "digest": "2c1d47064f90e334e2a739ec87ab5eae496852da967b276e85da6c5b8a89362a",
+              "usage": {
+                "input_tokens": 416,
+                "output_tokens": 22
+              },
+              "cost": 0.000017472
+            },
+            "packetDigest": "938d1ad5dd53d4dac6f5a2706f9ce1cc628dd2ad9e4941bcd483f66d2ddc3f5c"
+          },
+          "previousHash": "b3231ad86b5376805c900b1be20a25f096970c9f3e91abc722dd5b902d40b8bd",
+          "hash": "2e2caaf8f60bfdf3a5daa17f2bf17c8de540bb62f69c7bfe0071f73c64931924"
+        },
+        "judge": {
+          "provenance": "live",
+          "reason": null
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "live"
+      }
+    },
+    {
+      "ref": "CED-007",
+      "transport_scenario": "clean_no_risk",
+      "transport_mode": "live",
+      "result": {
+        "decision": {
+          "status": "READY",
+          "reasons": [
+            "READY_CHECKS_MET"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_007",
+          "record_refs": {
+            "dispute": "dp_hl_k_007",
+            "charge": "ch_hl_k_007",
+            "order": "ord_hl_k_007"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-24T11:30:00Z",
+            "amount_minor": 3900,
+            "currency": "GBP",
+            "reason_code": "13.2"
+          },
+          "status": "READY",
+          "reasons": [
+            "READY_CHECKS_MET"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_007_01_order_charge_record",
+            "prf_k_007_02_refund_ledger",
+            "prf_k_007_03_pod_record",
+            "prf_k_007_04_policy_record",
+            "prf_k_007_05_cancellation_timeline",
+            "prf_k_007_06_fulfilment_service_record"
+          ],
+          "gap_refs": [],
+          "text_refs": [
+            "msg_k_007_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED",
+          "advisory_note": "Customer receipt advisory: no. Advisory only; review original evidence."
+        },
+        "audit": {
+          "record": {
+            "ref": "5e60fa92ba4d6826a7c5484c323e3e23f6cfe039f2dfb4cdf83998009f395fd0",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "staff_note",
+            "inputDigest": "b99907bd16ca7f47c92268d1700f0e6ef54e62e3bff8cc3790b0c68fc9ecd1bf",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "38b297352f1d62720a9f8c4974f61ccda80404190b157e1ff889e5427e970947",
+            "findings": [
+              "READY_CHECKS_MET"
+            ],
+            "judge": {
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "invocation": "8add4d24-c2cc-4d2d-a927-802f1087c13d",
+              "digest": "4228011b81ffde5bd7ee769b946f2d9baa47a2bc4c535ba2943c65631266533d",
+              "usage": {
+                "input_tokens": 415,
+                "output_tokens": 22
+              },
+              "cost": 0.00001743
+            },
+            "packetDigest": "b00dac29db0d317a9ee1e8e9598afbc5269305899246247064785e1a10e2cf15"
+          },
+          "previousHash": "2e2caaf8f60bfdf3a5daa17f2bf17c8de540bb62f69c7bfe0071f73c64931924",
+          "hash": "49b99acfb7f233efefe2dd39d5ae0699534202272a78665c256aef3991ecf30a"
+        },
+        "judge": {
+          "provenance": "live",
+          "reason": null
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "live"
+      }
+    },
+    {
+      "ref": "CED-008",
+      "transport_scenario": "clean_no_risk",
+      "transport_mode": "live",
+      "result": {
+        "decision": {
+          "status": "READY",
+          "reasons": [
+            "READY_CHECKS_MET"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_008",
+          "record_refs": {
+            "dispute": "dp_hl_k_008",
+            "charge": "ch_hl_k_008",
+            "order": "ord_hl_k_008"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-25T10:00:00Z",
+            "amount_minor": 4800,
+            "currency": "GBP",
+            "reason_code": "13.2"
+          },
+          "status": "READY",
+          "reasons": [
+            "READY_CHECKS_MET"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_008_01_order_charge_record",
+            "prf_k_008_02_refund_ledger",
+            "prf_k_008_03_pod_record",
+            "prf_k_008_04_policy_record",
+            "prf_k_008_05_cancellation_timeline",
+            "prf_k_008_06_fulfilment_service_record"
+          ],
+          "gap_refs": [],
+          "text_refs": [
+            "msg_k_008_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED"
+        },
+        "audit": {
+          "record": {
+            "ref": "0a165c040e083aaca8831dfdb730b5749475e6534ec97301addd55cecbac6f66",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "csv_import",
+            "inputDigest": "bcbedca52a4b35b2299e67d5e8c518df23efea3321e231706c78b768132277ea",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "c2c3fe50e3286d65183f512478e334bd1bf37c1dbd064a1f49c98276abd81aef",
+            "findings": [
+              "READY_CHECKS_MET"
+            ],
+            "judge": {
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "invocation": "900931d2-13da-41e1-8f80-aa057a13317d",
+              "digest": "3cd6547e5284e705d20e26328c3151eb2f3dfb366d785648fccda8bcfc8cedd8",
+              "usage": {
+                "input_tokens": 411,
+                "output_tokens": 22
+              },
+              "cost": 0.000017262000000000002
+            },
+            "packetDigest": "cdeb31ad81acebf2b3b891b7baececf8b9616753d09956604ff572ba329194c5"
+          },
+          "previousHash": "49b99acfb7f233efefe2dd39d5ae0699534202272a78665c256aef3991ecf30a",
+          "hash": "b37d05ff46346506adc8a9899ad733c5ef7dc01a0ccc70a55e8cdfa33e25c548"
+        },
+        "judge": {
+          "provenance": "live",
+          "reason": null
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "live"
+      }
+    },
+    {
+      "ref": "CED-009",
+      "transport_scenario": "clean_no_risk",
+      "transport_mode": "live",
+      "result": {
+        "decision": {
+          "status": "READY",
+          "reasons": [
+            "READY_CHECKS_MET"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_009",
+          "record_refs": {
+            "dispute": "dp_hl_k_009",
+            "charge": "ch_hl_k_009",
+            "order": "ord_hl_k_009"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-27T12:00:00Z",
+            "amount_minor": 12800,
+            "currency": "GBP",
+            "reason_code": "13.3"
+          },
+          "status": "READY",
+          "reasons": [
+            "READY_CHECKS_MET"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_009_01_order_charge_record",
+            "prf_k_009_02_refund_ledger",
+            "prf_k_009_03_pod_record",
+            "prf_k_009_04_policy_record",
+            "prf_k_009_05_item_description_record",
+            "prf_k_009_06_fulfilment_service_record",
+            "prf_k_009_07_condition_quality_evidence"
+          ],
+          "gap_refs": [],
+          "text_refs": [
+            "msg_k_009_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED",
+          "advisory_note": "Customer receipt advisory: yes. Advisory only; review original evidence."
+        },
+        "audit": {
+          "record": {
+            "ref": "08a9bc4b68f2a925da69a84cd2137249f2a65bf87d1e505adf64a3a2bc531e86",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "processor_dispute_webhook",
+            "inputDigest": "e4432e99a8e3ccf5972ecfea83593b3e9c6d47dac489f2dcb9a6aa2fb20c1f4f",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "bcd2770080250176d74589da1026b8e313c5f9c1451fad930c3338c3aa83cf84",
+            "findings": [
+              "READY_CHECKS_MET"
+            ],
+            "judge": {
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "invocation": "569aa12c-1d54-401a-a230-3d52d54610af",
+              "digest": "df61c18d7183c624a9aff9437c44fd6211fb6238bc5642b4599e03c1e723dae0",
+              "usage": {
+                "input_tokens": 414,
+                "output_tokens": 22
+              },
+              "cost": 0.000017388
+            },
+            "packetDigest": "f8a6f691312124cee747a04dd64c6afa903d9dad7d88d8372e0ab41b02d30e3d"
+          },
+          "previousHash": "b37d05ff46346506adc8a9899ad733c5ef7dc01a0ccc70a55e8cdfa33e25c548",
+          "hash": "d0169ec67ac29d03464a494d2fae66d93eb4615d7402f48f695ed557890bdb10"
+        },
+        "judge": {
+          "provenance": "live",
+          "reason": null
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "live"
+      }
+    },
+    {
+      "ref": "CED-010",
+      "transport_scenario": "clean_no_risk",
+      "transport_mode": "live",
+      "result": {
+        "decision": {
+          "status": "READY",
+          "reasons": [
+            "READY_CHECKS_MET"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_010",
+          "record_refs": {
+            "dispute": "dp_hl_k_010",
+            "charge": "ch_hl_k_010",
+            "order": "ord_hl_k_010"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-24T14:00:00Z",
+            "amount_minor": 1501,
+            "currency": "GBP",
+            "reason_code": "13.3"
+          },
+          "status": "READY",
+          "reasons": [
+            "READY_CHECKS_MET"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_010_01_order_charge_record",
+            "prf_k_010_02_refund_ledger",
+            "prf_k_010_03_pod_record",
+            "prf_k_010_04_policy_record",
+            "prf_k_010_05_item_description_record",
+            "prf_k_010_06_fulfilment_service_record",
+            "prf_k_010_07_condition_quality_evidence"
+          ],
+          "gap_refs": [],
+          "text_refs": [
+            "msg_k_010_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED"
+        },
+        "audit": {
+          "record": {
+            "ref": "940a585c4c3477ad475e56dd99b66b6c5a9785888a160f7dc4fd8af730d38078",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "dispute_email",
+            "inputDigest": "af8b20d6d2132784e74d12e5d1c12b0617c07c4791433514cb1005e11848c296",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "13f615dbee66f70113dd76a082ccf3255f7c9ee5873501bec2cff7d42bfc0aa6",
+            "findings": [
+              "READY_CHECKS_MET"
+            ],
+            "judge": {
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "invocation": "285bcb2b-a75a-4a27-9daf-922161a44b96",
+              "digest": "e0c378918ce339bfabc30c0b24fbc5b495eaec674ea43d926e20eda7c54a7dd0",
+              "usage": {
+                "input_tokens": 418,
+                "output_tokens": 22
+              },
+              "cost": 0.000017556
+            },
+            "packetDigest": "d2c7540317a870f63fd128590d3f8f938a71bdd99c65c36894fbfe8a7f362d20"
+          },
+          "previousHash": "d0169ec67ac29d03464a494d2fae66d93eb4615d7402f48f695ed557890bdb10",
+          "hash": "60911f7fbd5d3bf2342a3a0d7d96d0c084d16bbff140276967a0ed466fc17733"
+        },
+        "judge": {
+          "provenance": "live",
+          "reason": null
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "live"
+      }
+    },
+    {
+      "ref": "CED-011",
+      "transport_scenario": "clean_no_risk",
+      "transport_mode": "live",
+      "result": {
+        "decision": {
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "POD_NOT_DELIVERED",
+            "PROOF_MISSING"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_011",
+          "record_refs": {
+            "dispute": "dp_hl_k_011",
+            "charge": "ch_hl_k_011",
+            "order": "ord_hl_k_011"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-23T12:00:00Z",
+            "amount_minor": 7800,
+            "currency": "GBP",
+            "reason_code": "13.1"
+          },
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "POD_NOT_DELIVERED",
+            "PROOF_MISSING"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_011_01_order_charge_record",
+            "prf_k_011_02_refund_ledger",
+            "prf_k_011_04_order_confirmation",
+            "prf_k_011_05_carrier_delivery_timestamp",
+            "prf_k_011_06_matched_tracking_evidence"
+          ],
+          "gap_refs": [
+            {
+              "ref": "prf_k_011_03_pod_record",
+              "item_type": "pod_record",
+              "status": "MISSING"
+            }
+          ],
+          "text_refs": [
+            "msg_k_011_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED"
+        },
+        "audit": {
+          "record": {
+            "ref": "f11cf72516f86bfe96677362078ca11f25da62580194e071beb2c3e82df38eaf",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "processor_dispute_webhook",
+            "inputDigest": "032225669a135fc55bd4c23fcc4ff32774bb62ab41973c767449f88ecb564928",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "e354f2646f07428a3682233d6c31e7ab2824a01d09fe1d3af614fbbb9f826b3a",
+            "findings": [
+              "POD_NOT_DELIVERED",
+              "PROOF_MISSING"
+            ],
+            "judge": {
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "invocation": "2e0d59a6-26f1-49fd-9ffe-5262d8bb7e5b",
+              "digest": "cd47ce9a0ed5c2d6b05928994013c5701759dd018f3f5720091b1075ed5f88dc",
+              "usage": {
+                "input_tokens": 408,
+                "output_tokens": 22
+              },
+              "cost": 0.000017136000000000003
+            },
+            "packetDigest": "5992161e7cc37c1e90bebf89af285ae1bb0d3700ed07be0f49c89380de717348"
+          },
+          "previousHash": "60911f7fbd5d3bf2342a3a0d7d96d0c084d16bbff140276967a0ed466fc17733",
+          "hash": "548abfed6eb284294bd1f0c2262494a48d239111ffd88974469655f5beb4ba37"
+        },
+        "judge": {
+          "provenance": "live",
+          "reason": null
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "live"
+      }
+    },
+    {
+      "ref": "CED-012",
+      "transport_scenario": "clean_no_risk",
+      "transport_mode": "live",
+      "result": {
+        "decision": {
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "POD_NOT_DELIVERED",
+            "PROOF_MISMATCH"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_012",
+          "record_refs": {
+            "dispute": "dp_hl_k_012",
+            "charge": "ch_hl_k_012",
+            "order": "ord_hl_k_012"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-23T12:00:00Z",
+            "amount_minor": 6900,
+            "currency": "GBP",
+            "reason_code": "13.1"
+          },
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "POD_NOT_DELIVERED",
+            "PROOF_MISMATCH"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_012_01_order_charge_record",
+            "prf_k_012_02_refund_ledger",
+            "prf_k_012_04_order_confirmation",
+            "prf_k_012_05_carrier_delivery_timestamp",
+            "prf_k_012_06_matched_tracking_evidence"
+          ],
+          "gap_refs": [
+            {
+              "ref": "prf_k_012_03_pod_record",
+              "item_type": "pod_record",
+              "status": "UNBOUND"
+            }
+          ],
+          "text_refs": [
+            "msg_k_012_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED"
+        },
+        "audit": {
+          "record": {
+            "ref": "cef7d98e9fcaa9a74a2b611bec239b85c7b1ab48e731eb8ef647870209ae18d1",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "dispute_email",
+            "inputDigest": "2c046173c0dafdbfdc8b517a68117d2bcb9fa73acc391ed8f957de94be025436",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "fec68a78548ab347299d477e80021c150edb2882a341230cfdc8bdc8687358e5",
+            "findings": [
+              "POD_NOT_DELIVERED",
+              "PROOF_MISMATCH"
+            ],
+            "judge": {
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "invocation": "67189727-baba-49f2-bcb3-00a5e2e23b19",
+              "digest": "135b55cecb681f53e39b7fc3e542c22fb86027e01e26b993b17ee3da35f1ba5e",
+              "usage": {
+                "input_tokens": 409,
+                "output_tokens": 22
+              },
+              "cost": 0.000017178
+            },
+            "packetDigest": "7a7facd1cf027e5ccebe1a7575c0237aca5c0fd788006a17e6114dd14547797d"
+          },
+          "previousHash": "548abfed6eb284294bd1f0c2262494a48d239111ffd88974469655f5beb4ba37",
+          "hash": "17127cc8505e3eaf7dcac4078daca6dcf4cab1550b07857558986f3fcfad6373"
+        },
+        "judge": {
+          "provenance": "live",
+          "reason": null
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "live"
+      }
+    },
+    {
+      "ref": "CED-013",
+      "transport_scenario": "clean_no_risk",
+      "transport_mode": "live",
+      "result": {
+        "decision": {
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "POSTCODE_MISMATCH"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_013",
+          "record_refs": {
+            "dispute": "dp_hl_k_013",
+            "charge": "ch_hl_k_013",
+            "order": "ord_hl_k_013"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-23T12:00:00Z",
+            "amount_minor": 8100,
+            "currency": "GBP",
+            "reason_code": "13.1"
+          },
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "POSTCODE_MISMATCH"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_013_01_order_charge_record",
+            "prf_k_013_02_refund_ledger",
+            "prf_k_013_03_pod_record",
+            "prf_k_013_04_order_confirmation",
+            "prf_k_013_05_carrier_delivery_timestamp",
+            "prf_k_013_06_matched_tracking_evidence"
+          ],
+          "gap_refs": [],
+          "text_refs": [
+            "msg_k_013_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED"
+        },
+        "audit": {
+          "record": {
+            "ref": "89065ff1028087b8a98747a89d4844185d96a269b182a25154aa611227c30892",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "staff_note",
+            "inputDigest": "6a55d1e188619d9264b5071bad137994dcb8d5917a0e241c5fce9d6af76578ce",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "40007110ccbcdbc70f0ad3146b94504cbd1276efcbd3bc4afbb716ae0a0745f7",
+            "findings": [
+              "POSTCODE_MISMATCH"
+            ],
+            "judge": {
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "invocation": "c0ffefb6-4abc-486c-b430-51f11d36f6ac",
+              "digest": "6c6b3962dd0b8c6a5ee78a3ed7edbf6f88b405a4bf7afd571472793639de3c32",
+              "usage": {
+                "input_tokens": 410,
+                "output_tokens": 22
+              },
+              "cost": 0.00001722
+            },
+            "packetDigest": "a90b1b8b28d8a6ddccb40a31c85bdf9eea08ff212056af19e2960179fccd56dc"
+          },
+          "previousHash": "17127cc8505e3eaf7dcac4078daca6dcf4cab1550b07857558986f3fcfad6373",
+          "hash": "1161951ec896d04af9c588f90bb318d6c24ab260db0d07cd33d82bbdb678b15a"
+        },
+        "judge": {
+          "provenance": "live",
+          "reason": null
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "live"
+      }
+    },
+    {
+      "ref": "CED-014",
+      "transport_scenario": "clean_no_risk",
+      "transport_mode": "live",
+      "result": {
+        "decision": {
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "PROOF_MISMATCH"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_014",
+          "record_refs": {
+            "dispute": "dp_hl_k_014",
+            "charge": "ch_hl_k_014",
+            "order": "ord_hl_k_014"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-23T12:00:00Z",
+            "amount_minor": 10300,
+            "currency": "GBP",
+            "reason_code": "13.1"
+          },
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "PROOF_MISMATCH"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_014_01_order_charge_record",
+            "prf_k_014_02_refund_ledger",
+            "prf_k_014_04_order_confirmation",
+            "prf_k_014_05_carrier_delivery_timestamp",
+            "prf_k_014_06_matched_tracking_evidence"
+          ],
+          "gap_refs": [
+            {
+              "ref": "prf_k_014_03_pod_record",
+              "item_type": "pod_record",
+              "status": "UNBOUND"
+            }
+          ],
+          "text_refs": [
+            "msg_k_014_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED"
+        },
+        "audit": {
+          "record": {
+            "ref": "55f542915920bfe80a833d3b55c24889b5c1533e4dcd5814072a1514cffa1a5a",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "csv_import",
+            "inputDigest": "9331ce018b0d4e81f060c7cedd3645dbaf441ee2076ca5848c81e30d7e471ead",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "4af0a4e6990aaebf1303b2e05a8b8926fd68fb58cdba9deabe0f4eedf1e85798",
+            "findings": [
+              "PROOF_MISMATCH"
+            ],
+            "judge": {
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "invocation": "d7f24b31-3a29-4899-8b83-f716aa69589d",
+              "digest": "87c5ecfddecf2378e0a600d1f0b5400068619630885412f8c124b1b7288de411",
+              "usage": {
+                "input_tokens": 410,
+                "output_tokens": 22
+              },
+              "cost": 0.00001722
+            },
+            "packetDigest": "5eed977606de5667355fa7602d61b66b5c04d07b1d2c4c7aad540fb99113e1a0"
+          },
+          "previousHash": "1161951ec896d04af9c588f90bb318d6c24ab260db0d07cd33d82bbdb678b15a",
+          "hash": "30bb1884ae18900ed9073924de61a0af0f2ef32c049a89327b27c4d6dd2e54c8"
+        },
+        "judge": {
+          "provenance": "live",
+          "reason": null
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "live"
+      }
+    },
+    {
+      "ref": "CED-015",
+      "transport_scenario": "clean_no_risk",
+      "transport_mode": "live",
+      "result": {
+        "decision": {
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "AVS_NOT_MATCH",
+            "JUDGE_LOW_CONFIDENCE",
+            "PRIOR_ORDER_UNVERIFIED",
+            "PROOF_MISSING"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_015",
+          "record_refs": {
+            "dispute": "dp_hl_k_015",
+            "charge": "ch_hl_k_015",
+            "order": "ord_hl_k_015"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-23T12:00:00Z",
+            "amount_minor": 16200,
+            "currency": "GBP",
+            "reason_code": "10.4"
+          },
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "AVS_NOT_MATCH",
+            "JUDGE_LOW_CONFIDENCE",
+            "PRIOR_ORDER_UNVERIFIED",
+            "PROOF_MISSING"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_015_01_order_charge_record",
+            "prf_k_015_02_refund_ledger",
+            "prf_k_015_03_pod_record"
+          ],
+          "gap_refs": [
+            {
+              "ref": "prf_k_015_04_prior_order_evidence",
+              "item_type": "prior_order_evidence",
+              "status": "MISSING"
+            },
+            {
+              "ref": "prf_k_015_05_transaction_auth_record",
+              "item_type": "transaction_auth_record",
+              "status": "MISSING"
+            }
+          ],
+          "text_refs": [
+            "msg_k_015_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED",
+          "advisory_note": "Customer receipt advisory: yes. Advisory only; review original evidence."
+        },
+        "audit": {
+          "record": {
+            "ref": "a549f7dc8c1163a238359e66358bdd50b6f3fae5640e212673e2fe04bc34e7df",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "processor_dispute_webhook",
+            "inputDigest": "69960746529de9b58d223aa806be068a110287285c7bdd84deebe8a72b4e3bc0",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "b79c445343fb464c44837687bea980faaacc0aa78da6e43ebbd02a38448fb637",
+            "findings": [
+              "AVS_NOT_MATCH",
+              "JUDGE_LOW_CONFIDENCE",
+              "PRIOR_ORDER_UNVERIFIED",
+              "PROOF_MISSING"
+            ],
+            "judge": {
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "invocation": "775cf01a-ae52-4c0f-80ef-e28648a75b1c",
+              "digest": "0797e0fd9e746bcf82f345c142775ec5ac587db7133f2174950959cb44e410e4",
+              "usage": {
+                "input_tokens": 408,
+                "output_tokens": 22
+              },
+              "cost": 0.000017136000000000003
+            },
+            "packetDigest": "ba3a83d1b0d06813417f826472128e50ef8cc04da6cdeac7206aea1cc2fa2115"
+          },
+          "previousHash": "30bb1884ae18900ed9073924de61a0af0f2ef32c049a89327b27c4d6dd2e54c8",
+          "hash": "6ed6e2cb24b83d9c2a18608c430f99b6b3a413b71b57e681b2c862f3f36c4318"
+        },
+        "judge": {
+          "provenance": "live",
+          "reason": "JUDGE_LOW_CONFIDENCE"
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "live"
+      }
+    },
+    {
+      "ref": "CED-016",
+      "transport_scenario": "clean_no_risk",
+      "transport_mode": "live",
+      "result": {
+        "decision": {
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "POLICY_NOT_ACCEPTED",
+            "PROOF_MISSING"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_016",
+          "record_refs": {
+            "dispute": "dp_hl_k_016",
+            "charge": "ch_hl_k_016",
+            "order": "ord_hl_k_016"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-23T12:00:00Z",
+            "amount_minor": 8900,
+            "currency": "GBP",
+            "reason_code": "13.3"
+          },
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "POLICY_NOT_ACCEPTED",
+            "PROOF_MISSING"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_016_01_order_charge_record",
+            "prf_k_016_02_refund_ledger",
+            "prf_k_016_03_pod_record",
+            "prf_k_016_04_policy_record",
+            "prf_k_016_05_item_description_record",
+            "prf_k_016_06_fulfilment_service_record"
+          ],
+          "gap_refs": [
+            {
+              "ref": "prf_k_016_07_condition_quality_evidence",
+              "item_type": "condition_quality_evidence",
+              "status": "MISSING"
+            }
+          ],
+          "text_refs": [
+            "msg_k_016_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED"
+        },
+        "audit": {
+          "record": {
+            "ref": "9791307626394127e34796fe48ab368c18845d9bcbf806df0102d0afc0e52adf",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "dispute_email",
+            "inputDigest": "32e88ec1659e1dca8ad8485353c46434426953519daec75f0a7ab4c485240915",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "56f185e08afd211885f8218729cd6084f53bdca95e4bbe2ff4e21468e1cc99a3",
+            "findings": [
+              "POLICY_NOT_ACCEPTED",
+              "PROOF_MISSING"
+            ],
+            "judge": {
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "invocation": "7ba77101-42e7-4535-a632-e97594d87be7",
+              "digest": "944f6458d93777876f84ed4c9eed7d3db8e13699b93f0885da0168c49225fdb8",
+              "usage": {
+                "input_tokens": 409,
+                "output_tokens": 22
+              },
+              "cost": 0.000017178
+            },
+            "packetDigest": "164c0b7da46810688e2e4d90e8a87bbe75d39a4f891551c1f00e7ac2a750e607"
+          },
+          "previousHash": "6ed6e2cb24b83d9c2a18608c430f99b6b3a413b71b57e681b2c862f3f36c4318",
+          "hash": "fffe5d90587fd715b2e528814e1cad7cbe35e09521e3a515b503ce4e57abeba1"
+        },
+        "judge": {
+          "provenance": "live",
+          "reason": null
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "live"
+      }
+    },
+    {
+      "ref": "CED-017",
+      "transport_scenario": "clean_no_risk",
+      "transport_mode": "live",
+      "result": {
+        "decision": {
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "JUDGE_LOW_CONFIDENCE",
+            "REFUND_FULL"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_017",
+          "record_refs": {
+            "dispute": "dp_hl_k_017",
+            "charge": "ch_hl_k_017",
+            "order": "ord_hl_k_017"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-23T12:00:00Z",
+            "amount_minor": 6200,
+            "currency": "GBP",
+            "reason_code": "13.1"
+          },
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "JUDGE_LOW_CONFIDENCE",
+            "REFUND_FULL"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_017_01_order_charge_record",
+            "prf_k_017_02_refund_ledger",
+            "prf_k_017_03_pod_record",
+            "prf_k_017_04_order_confirmation",
+            "prf_k_017_05_carrier_delivery_timestamp",
+            "prf_k_017_06_matched_tracking_evidence"
+          ],
+          "gap_refs": [],
+          "text_refs": [
+            "msg_k_017_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED"
+        },
+        "audit": {
+          "record": {
+            "ref": "65c0ac18858dcadfb5897b68e5af8f5f827a27f64473c0213e786a5dee93570d",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "staff_note",
+            "inputDigest": "d7482e6a6886f057cc4ccb64689a92bf86a49bc944352549c044b66bd6b4376c",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "2d351d57b916ca97d650f95e31eae5194404e42d603da49ae35f947e1b5a053b",
+            "findings": [
+              "JUDGE_LOW_CONFIDENCE",
+              "REFUND_FULL"
+            ],
+            "judge": {
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "invocation": "c9dd055f-ea38-46e5-bc5d-f8f85303ed38",
+              "digest": "899c5710f9a14f2fc62136e221ddde8e018efc1986889b0106638ddc4327dfe9",
+              "usage": {
+                "input_tokens": 411,
+                "output_tokens": 22
+              },
+              "cost": 0.000017262000000000002
+            },
+            "packetDigest": "3429a499f3b43b321a521ee3838596ae91a050b9b2bebaad583a2938fbd9464a"
+          },
+          "previousHash": "fffe5d90587fd715b2e528814e1cad7cbe35e09521e3a515b503ce4e57abeba1",
+          "hash": "9012316c07d9a2f93c6abdfe69ee57c6027667cc489c8bd16e4318368305cf74"
+        },
+        "judge": {
+          "provenance": "live",
+          "reason": "JUDGE_LOW_CONFIDENCE"
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "live"
+      }
+    },
+    {
+      "ref": "CED-018",
+      "transport_scenario": "clean_no_risk",
+      "transport_mode": "live",
+      "result": {
+        "decision": {
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "JUDGE_LOW_CONFIDENCE",
+            "REFUND_PARTIAL"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_018",
+          "record_refs": {
+            "dispute": "dp_hl_k_018",
+            "charge": "ch_hl_k_018",
+            "order": "ord_hl_k_018"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-23T12:00:00Z",
+            "amount_minor": 9800,
+            "currency": "GBP",
+            "reason_code": "13.3"
+          },
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "JUDGE_LOW_CONFIDENCE",
+            "REFUND_PARTIAL"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_018_01_order_charge_record",
+            "prf_k_018_02_refund_ledger",
+            "prf_k_018_03_pod_record",
+            "prf_k_018_04_policy_record",
+            "prf_k_018_05_item_description_record",
+            "prf_k_018_06_fulfilment_service_record",
+            "prf_k_018_07_condition_quality_evidence"
+          ],
+          "gap_refs": [],
+          "text_refs": [
+            "msg_k_018_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED"
+        },
+        "audit": {
+          "record": {
+            "ref": "45eef50acc17e5b16428a10963a156b7780158abdb29816f51216076f09340ba",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "csv_import",
+            "inputDigest": "a4f083a6afcf3cfab739712b10efdb26a4c8164ddf9d1cf71fafad2d8802c3aa",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "fd151fab138fa829cef6099f7fe8c09193d05663e1b1b0c9f1d88372cbbc88b5",
+            "findings": [
+              "JUDGE_LOW_CONFIDENCE",
+              "REFUND_PARTIAL"
+            ],
+            "judge": {
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "invocation": "14697e08-0229-4235-b89d-752e846a1135",
+              "digest": "75603c35c2cf478c74141bc1dc99a2303d0bf888036111f3a5df09f4092e10d8",
+              "usage": {
+                "input_tokens": 415,
+                "output_tokens": 22
+              },
+              "cost": 0.00001743
+            },
+            "packetDigest": "ba8638d474fc8fb2e8f9349498f500bcd69481a1e6410a4255c2f610372dc785"
+          },
+          "previousHash": "9012316c07d9a2f93c6abdfe69ee57c6027667cc489c8bd16e4318368305cf74",
+          "hash": "26aa5a74b892e81d053d737bc956160038bb96e0f914a8e2c173c06cb18dc5f2"
+        },
+        "judge": {
+          "provenance": "live",
+          "reason": "JUDGE_LOW_CONFIDENCE"
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "live"
+      }
+    },
+    {
+      "ref": "CED-019",
+      "transport_scenario": "clean_no_risk",
+      "transport_mode": "live",
+      "result": {
+        "decision": {
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "FLOOR_HIT",
+            "JUDGE_LOW_CONFIDENCE",
+            "REFUND_UNCLEAR"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_019",
+          "record_refs": {
+            "dispute": "dp_hl_k_019",
+            "charge": "ch_hl_k_019",
+            "order": "ord_hl_k_019"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-23T12:00:00Z",
+            "amount_minor": 4400,
+            "currency": "GBP",
+            "reason_code": "13.2"
+          },
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "FLOOR_HIT",
+            "JUDGE_LOW_CONFIDENCE",
+            "REFUND_UNCLEAR"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_019_01_order_charge_record",
+            "prf_k_019_02_refund_ledger",
+            "prf_k_019_03_pod_record",
+            "prf_k_019_04_policy_record",
+            "prf_k_019_05_cancellation_timeline",
+            "prf_k_019_06_fulfilment_service_record"
+          ],
+          "gap_refs": [],
+          "text_refs": [
+            "msg_k_019_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED"
+        },
+        "audit": {
+          "record": {
+            "ref": "70947b7f0bb900ce15df13d2d821871176c4b23e5cd6f5b4d373d5a5a846ef16",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "processor_dispute_webhook",
+            "inputDigest": "d404a8dd67e2ce5b311e56752000b58cff57bed34ac77164a5cdfc8adf97178d",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "d72b54d0f7ca222f35d8d6c4534210f172b665c6a13be43b4ca9223a8fecda7e",
+            "findings": [
+              "FLOOR_HIT",
+              "JUDGE_LOW_CONFIDENCE",
+              "REFUND_UNCLEAR"
+            ],
+            "judge": {
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "invocation": "88a625b9-4dd0-46a4-8a0d-a071cba50927",
+              "digest": "65c297beb415febdfb3f630c123d9d4bae3d08bdaac340f5f7a628f639ba2d89",
+              "usage": {
+                "input_tokens": 410,
+                "output_tokens": 22
+              },
+              "cost": 0.00001722
+            },
+            "packetDigest": "6a7872811e6a42b6b739eb3a9229c0a5e34855cdd3fb50a9a1bb8bd0fdeebe89"
+          },
+          "previousHash": "26aa5a74b892e81d053d737bc956160038bb96e0f914a8e2c173c06cb18dc5f2",
+          "hash": "26178b801ec37711ce7f7a2de5443e69436b67439b947358eb42093195b618ba"
+        },
+        "judge": {
+          "provenance": "live",
+          "reason": "JUDGE_LOW_CONFIDENCE"
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "live"
+      }
+    },
+    {
+      "ref": "CED-020",
+      "transport_scenario": "clean_no_risk",
+      "transport_mode": "live",
+      "result": {
+        "decision": {
+          "status": "ACCEPT_RECOMMENDED",
+          "reasons": [
+            "BELOW_FEE_THRESHOLD"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_020",
+          "record_refs": {
+            "dispute": "dp_hl_k_020",
+            "charge": "ch_hl_k_020",
+            "order": "ord_hl_k_020"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-23T12:00:00Z",
+            "amount_minor": 1500,
+            "currency": "GBP",
+            "reason_code": "13.1"
+          },
+          "status": "ACCEPT_RECOMMENDED",
+          "reasons": [
+            "BELOW_FEE_THRESHOLD"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_020_01_order_charge_record",
+            "prf_k_020_02_refund_ledger",
+            "prf_k_020_03_pod_record",
+            "prf_k_020_04_order_confirmation",
+            "prf_k_020_05_carrier_delivery_timestamp",
+            "prf_k_020_06_matched_tracking_evidence"
+          ],
+          "gap_refs": [],
+          "text_refs": [
+            "msg_k_020_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED"
+        },
+        "audit": {
+          "record": {
+            "ref": "30aef5997ec797322769e704ad06ca7e9548286897e491ab7c6f12f60d4eaac7",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "dispute_email",
+            "inputDigest": "dcadc5461c9c87d6626149597a9cda6d80cced2c8af8ceb2f257e1c78428fa03",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "e71467bb8e379115786423c63dcbd1a7d21297dd77a8ee370066f152cb6d82b2",
+            "findings": [
+              "BELOW_FEE_THRESHOLD"
+            ],
+            "judge": {
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "invocation": "e4653799-70af-47e0-9641-2b08afa04d02",
+              "digest": "e89e658595cf16aa59bc85f1a927322f19b5b223a7baf65ff6aaefe11b7169bf",
+              "usage": {
+                "input_tokens": 414,
+                "output_tokens": 22
+              },
+              "cost": 0.000017388
+            },
+            "packetDigest": "3671d321989cc059b87f03a90b684a1e8f421efe0404876069be3077b8b1c6d7"
+          },
+          "previousHash": "26178b801ec37711ce7f7a2de5443e69436b67439b947358eb42093195b618ba",
+          "hash": "92e31573e367815c6e3ab17ed39f43195a748410c36423c7b1e7af1b4f0cdcd6"
+        },
+        "judge": {
+          "provenance": "live",
+          "reason": null
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "live"
+      }
+    },
+    {
+      "ref": "CED-021",
+      "transport_scenario": "clean_no_risk",
+      "transport_mode": "live",
+      "result": {
+        "decision": {
+          "status": "DEADLINE_MISSED",
+          "reasons": [
+            "DEADLINE_EXPIRED",
+            "POD_NOT_DELIVERED",
+            "PROOF_MISSING"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_021",
+          "record_refs": {
+            "dispute": "dp_hl_k_021",
+            "charge": "ch_hl_k_021",
+            "order": "ord_hl_k_021"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-20T18:00:00Z",
+            "amount_minor": 7100,
+            "currency": "GBP",
+            "reason_code": "13.1"
+          },
+          "status": "DEADLINE_MISSED",
+          "reasons": [
+            "DEADLINE_EXPIRED",
+            "POD_NOT_DELIVERED",
+            "PROOF_MISSING"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_021_01_order_charge_record",
+            "prf_k_021_02_refund_ledger",
+            "prf_k_021_04_order_confirmation",
+            "prf_k_021_05_carrier_delivery_timestamp",
+            "prf_k_021_06_matched_tracking_evidence"
+          ],
+          "gap_refs": [
+            {
+              "ref": "prf_k_021_03_pod_record",
+              "item_type": "pod_record",
+              "status": "MISSING"
+            }
+          ],
+          "text_refs": [
+            "msg_k_021_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED"
+        },
+        "audit": {
+          "record": {
+            "ref": "e8139cac5ae6c4b12267c1b3185a30ac728465a14b607aa3752f8654bbea707c",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "staff_note",
+            "inputDigest": "85159f70eae2540f12da23ba89411242ded8da2e108b1ad5e3dd1921b6fb038f",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "37520b55e8364a39dfb1a45a427a4ee36cc7d9de31b4bd8314b2ee03f15f05a4",
+            "findings": [
+              "DEADLINE_EXPIRED",
+              "POD_NOT_DELIVERED",
+              "PROOF_MISSING"
+            ],
+            "judge": {
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "invocation": "1330a603-b756-4e58-9730-fe13770f2384",
+              "digest": "6ee668dc5f2e1bcda6036ff897e05d87ef34fa32625520c4c1e9d83fca7415fa",
+              "usage": {
+                "input_tokens": 409,
+                "output_tokens": 22
+              },
+              "cost": 0.000017178
+            },
+            "packetDigest": "52abc3b6ae70eb08a1bd2c33ae9cc7ce5cbf9b28c36420fcd10f12c58ac43576"
+          },
+          "previousHash": "92e31573e367815c6e3ab17ed39f43195a748410c36423c7b1e7af1b4f0cdcd6",
+          "hash": "68a7a4100f3360775f5f9afbd31366a6221c9413af4afd1480653e55cf3c3bba"
+        },
+        "judge": {
+          "provenance": "live",
+          "reason": null
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "live"
+      }
+    },
+    {
+      "ref": "CED-022",
+      "transport_scenario": "clean_no_risk",
+      "transport_mode": "live",
+      "result": {
+        "decision": {
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "DEADLINE_TOO_CLOSE"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_022",
+          "record_refs": {
+            "dispute": "dp_hl_k_022",
+            "charge": "ch_hl_k_022",
+            "order": "ord_hl_k_022"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-21T16:00:00Z",
+            "amount_minor": 11800,
+            "currency": "GBP",
+            "reason_code": "10.4"
+          },
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "DEADLINE_TOO_CLOSE"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_022_01_order_charge_record",
+            "prf_k_022_02_refund_ledger",
+            "prf_k_022_03_pod_record",
+            "prf_k_022_04_prior_order_evidence",
+            "prf_k_022_05_transaction_auth_record"
+          ],
+          "gap_refs": [],
+          "text_refs": [
+            "msg_k_022_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED"
+        },
+        "audit": {
+          "record": {
+            "ref": "512ae14cc57fd372d223bb476ca884755ab5e645747cac00f8ac3e58f2e7456c",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "csv_import",
+            "inputDigest": "55038db3918b8cd874cc29974afb12c9f9a999928315109a9cb4e242c1de22f0",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "3911f005fb4feb97cb8ebf68156f9707ccc42a57006cd0591bfde10096b5c07b",
+            "findings": [
+              "DEADLINE_TOO_CLOSE"
+            ],
+            "judge": {
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "invocation": "b9677a1f-e629-4539-b598-bc6009f11716",
+              "digest": "f82c385cc7d49b987cc1c93f567586ff54560aabc33ecfbddb4b5e642bc96b75",
+              "usage": {
+                "input_tokens": 413,
+                "output_tokens": 22
+              },
+              "cost": 0.000017346
+            },
+            "packetDigest": "845bb8be8e0f1404351149f2b0a7e8acc477c7fcea46e98f7248d220f6e529b1"
+          },
+          "previousHash": "68a7a4100f3360775f5f9afbd31366a6221c9413af4afd1480653e55cf3c3bba",
+          "hash": "c2049cdb0f169ee81e20245672d986706fcc1f8ffbac66c58b20435138818280"
+        },
+        "judge": {
+          "provenance": "live",
+          "reason": null
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "live"
+      }
+    },
+    {
+      "ref": "CED-023",
+      "transport_scenario": "clean_no_risk",
+      "transport_mode": "live",
+      "result": {
+        "decision": {
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "DEADLINE_TOO_CLOSE"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_023",
+          "record_refs": {
+            "dispute": "dp_hl_k_023",
+            "charge": "ch_hl_k_023",
+            "order": "ord_hl_k_023"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-21T14:30:00Z",
+            "amount_minor": 4600,
+            "currency": "GBP",
+            "reason_code": "13.2"
+          },
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "DEADLINE_TOO_CLOSE"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_023_01_order_charge_record",
+            "prf_k_023_02_refund_ledger",
+            "prf_k_023_03_pod_record",
+            "prf_k_023_04_policy_record",
+            "prf_k_023_05_cancellation_timeline",
+            "prf_k_023_06_fulfilment_service_record"
+          ],
+          "gap_refs": [],
+          "text_refs": [
+            "msg_k_023_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED"
+        },
+        "audit": {
+          "record": {
+            "ref": "39d50e634c9b63e73da87a3acfd52b4f2a27b9f65fb09a61debe7e5ce0b7388e",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "processor_dispute_webhook",
+            "inputDigest": "7bbdb6a9c6fdbabfdd45ebb3d89b5cd2050b77d437fbb804348005a1a0c1874f",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "0f13e8b8901e284c80132f25e01b76372b0784cdf6c4e96e5b32f17e9ecb9f74",
+            "findings": [
+              "DEADLINE_TOO_CLOSE"
+            ],
+            "judge": {
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "invocation": "75613877-19fe-4903-aea4-81eff27c03c1",
+              "digest": "61340426644d0e8d10023540ca83c8da6e4c1cebe9e712230a0f4bd0f65564f4",
+              "usage": {
+                "input_tokens": 409,
+                "output_tokens": 22
+              },
+              "cost": 0.000017178
+            },
+            "packetDigest": "bbdde805a8b20020fcdfde9b2c41e9629069a37aca7fc6c4c6eaee7f3bf4fb5b"
+          },
+          "previousHash": "c2049cdb0f169ee81e20245672d986706fcc1f8ffbac66c58b20435138818280",
+          "hash": "6532811f45cd6e46a31ddbb0275d9f5f2f70067c8b11f666fc437a69a60842c9"
+        },
+        "judge": {
+          "provenance": "live",
+          "reason": null
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "live"
+      }
+    },
+    {
+      "ref": "CED-024",
+      "transport_scenario": "clean_no_risk",
+      "transport_mode": "live",
+      "result": {
+        "decision": {
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "DEADLINE_MISSING"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_024",
+          "record_refs": {
+            "dispute": "dp_hl_k_024",
+            "charge": "ch_hl_k_024",
+            "order": "ord_hl_k_024"
+          },
+          "summary": {
+            "due_by_utc": null,
+            "amount_minor": 8300,
+            "currency": "GBP",
+            "reason_code": "13.3"
+          },
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "DEADLINE_MISSING"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_024_01_order_charge_record",
+            "prf_k_024_02_refund_ledger",
+            "prf_k_024_03_pod_record",
+            "prf_k_024_04_policy_record",
+            "prf_k_024_05_item_description_record",
+            "prf_k_024_06_fulfilment_service_record",
+            "prf_k_024_07_condition_quality_evidence"
+          ],
+          "gap_refs": [],
+          "text_refs": [
+            "msg_k_024_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED"
+        },
+        "audit": {
+          "record": {
+            "ref": "75f8e35b5427ea83b453c8aebbbf80aedb84ee87ac6cb38c38afafa92dcdc1e4",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "dispute_email",
+            "inputDigest": "d733ca835f56a6f5724e367f4ea2771ed239747424dc3f295adf05850dace179",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "d167d2390edea48960c131296f29006f9b0f8d569a0284381fe177d99e37c6b6",
+            "findings": [
+              "DEADLINE_MISSING"
+            ],
+            "judge": {
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "invocation": "4d169480-2bc4-4b70-9957-0f482ce7b923",
+              "digest": "c60806c6ac51545d708e85a8576516198ade7aed4979acb812261e8b47fc5bdc",
+              "usage": {
+                "input_tokens": 409,
+                "output_tokens": 22
+              },
+              "cost": 0.000017178
+            },
+            "packetDigest": "85b7416d0a13776de1a386797ea9bf340d76a495cb951f7d3fc6ef6b95326b49"
+          },
+          "previousHash": "6532811f45cd6e46a31ddbb0275d9f5f2f70067c8b11f666fc437a69a60842c9",
+          "hash": "6074ae36f761caea9008b30f6c05c332593de992ee81b65dea6df5043d79a09c"
+        },
+        "judge": {
+          "provenance": "live",
+          "reason": null
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "live"
+      }
+    },
+    {
+      "ref": "CED-025",
+      "transport_scenario": "risk_yes",
+      "transport_mode": "live",
+      "result": {
+        "decision": {
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "FLOOR_HIT",
+            "JUDGE_RISK"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_025",
+          "record_refs": {
+            "dispute": "dp_hl_k_025",
+            "charge": "ch_hl_k_025",
+            "order": "ord_hl_k_025"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-24T12:00:00Z",
+            "amount_minor": 9400,
+            "currency": "GBP",
+            "reason_code": "13.3"
+          },
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "FLOOR_HIT",
+            "JUDGE_RISK"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_025_01_order_charge_record",
+            "prf_k_025_02_refund_ledger",
+            "prf_k_025_03_pod_record",
+            "prf_k_025_04_policy_record",
+            "prf_k_025_05_item_description_record",
+            "prf_k_025_06_fulfilment_service_record",
+            "prf_k_025_07_condition_quality_evidence"
+          ],
+          "gap_refs": [],
+          "text_refs": [
+            "msg_k_025_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED"
+        },
+        "audit": {
+          "record": {
+            "ref": "455d11ab59af90ede270dd121a5d5bd102608928b895679714b563bc249acfbd",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "staff_note",
+            "inputDigest": "9414c4941c530d004f5bb7b2abd004d1d089214a02378e833844115b24545ec3",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "12347ed194ecb7f70329c7715c1e5dffc1d7dc1432868fd40bbad6b1bbfde5d9",
+            "findings": [
+              "FLOOR_HIT",
+              "JUDGE_RISK"
+            ],
+            "judge": {
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "invocation": "efd9a1f5-c84f-4d22-8173-acb828d303e4",
+              "digest": "dc9aeab524fe0c3b0bacb65c1561b350ee03fde031a5afe5d672b5f012f36d7e",
+              "usage": {
+                "input_tokens": 418,
+                "output_tokens": 22
+              },
+              "cost": 0.000017556
+            },
+            "packetDigest": "eea2c936abe53a345ced0422d536fa13a42822bace5e7ec962547187e8d0e09e"
+          },
+          "previousHash": "6074ae36f761caea9008b30f6c05c332593de992ee81b65dea6df5043d79a09c",
+          "hash": "99d6ab200db460dcc44d146607d5c6fd216980db7d46ff2f5c52487adf697dca"
+        },
+        "judge": {
+          "provenance": "live",
+          "reason": "JUDGE_RISK"
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "live"
+      }
+    },
+    {
+      "ref": "CED-026",
+      "transport_scenario": "risk_yes",
+      "transport_mode": "live",
+      "result": {
+        "decision": {
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "FLOOR_HIT",
+            "JUDGE_RISK"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_026",
+          "record_refs": {
+            "dispute": "dp_hl_k_026",
+            "charge": "ch_hl_k_026",
+            "order": "ord_hl_k_026"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-24T12:00:00Z",
+            "amount_minor": 5200,
+            "currency": "GBP",
+            "reason_code": "13.2"
+          },
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "FLOOR_HIT",
+            "JUDGE_RISK"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_026_01_order_charge_record",
+            "prf_k_026_02_refund_ledger",
+            "prf_k_026_03_pod_record",
+            "prf_k_026_04_policy_record",
+            "prf_k_026_05_cancellation_timeline",
+            "prf_k_026_06_fulfilment_service_record"
+          ],
+          "gap_refs": [],
+          "text_refs": [
+            "msg_k_026_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED"
+        },
+        "audit": {
+          "record": {
+            "ref": "df312f6255276739ce5a48d9a8488cc6899308b713e4d888989d75db3c42dd86",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "csv_import",
+            "inputDigest": "92fed4e5c2f9dc47d6b1abc96efa2e9decd486b6efdb42ea026a360c8a10195a",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "ace4b2fc309a1597e63cbe6c8b68747dc0b16aede5d12a3a6a8652be9a74bf15",
+            "findings": [
+              "FLOOR_HIT",
+              "JUDGE_RISK"
+            ],
+            "judge": {
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "invocation": "9672b1e8-1a57-4366-b2c9-c91bf9ada540",
+              "digest": "206a68b0fed9db48874ed323e541cf2768a3bdf00b18c9b8b44205db65b5cb1f",
+              "usage": {
+                "input_tokens": 414,
+                "output_tokens": 22
+              },
+              "cost": 0.000017388
+            },
+            "packetDigest": "9ffd3a22a71d8ed1de67a5b0d2bf735b650ae9d4562cebb4ed292a77654e6eb5"
+          },
+          "previousHash": "99d6ab200db460dcc44d146607d5c6fd216980db7d46ff2f5c52487adf697dca",
+          "hash": "e301733babc2ced7981e5e93c4b07b1a89a3ce0419f5e5780c4e31fc234f5957"
+        },
+        "judge": {
+          "provenance": "live",
+          "reason": "JUDGE_RISK"
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "live"
+      }
+    },
+    {
+      "ref": "CED-027",
+      "transport_scenario": "risk_yes",
+      "transport_mode": "live",
+      "result": {
+        "decision": {
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "JUDGE_RISK"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_027",
+          "record_refs": {
+            "dispute": "dp_hl_k_027",
+            "charge": "ch_hl_k_027",
+            "order": "ord_hl_k_027"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-24T12:00:00Z",
+            "amount_minor": 6700,
+            "currency": "GBP",
+            "reason_code": "13.1"
+          },
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "JUDGE_RISK"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_027_01_order_charge_record",
+            "prf_k_027_02_refund_ledger",
+            "prf_k_027_03_pod_record",
+            "prf_k_027_04_order_confirmation",
+            "prf_k_027_05_carrier_delivery_timestamp",
+            "prf_k_027_06_matched_tracking_evidence"
+          ],
+          "gap_refs": [],
+          "text_refs": [
+            "msg_k_027_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED"
+        },
+        "audit": {
+          "record": {
+            "ref": "be7f6d32a2cdb5240212fa5a183ec216363dba5fad5379774816661bafafb019",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "processor_dispute_webhook",
+            "inputDigest": "c100f22231fe3ac7f4f3f072075e7e85e69e17a782ebc489049d5f46cd3acb01",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "0ce0a507b03babd3bceb3c98b1e7b78abc1137f3fcd6bde65977a57c12256f28",
+            "findings": [
+              "JUDGE_RISK"
+            ],
+            "judge": {
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "invocation": "0d929b0e-9514-4cf7-988c-13996dec9e8d",
+              "digest": "52c1b3cfd01f565e8ea073abb016b439a9b0a21de5049f7800d303a9af102fb2",
+              "usage": {
+                "input_tokens": 422,
+                "output_tokens": 22
+              },
+              "cost": 0.000017724000000000002
+            },
+            "packetDigest": "36e2adbf401c4fb2a6a26710248cd7d53ae3bde165cb9809e818fb577d6b2858"
+          },
+          "previousHash": "e301733babc2ced7981e5e93c4b07b1a89a3ce0419f5e5780c4e31fc234f5957",
+          "hash": "fadeb21ebd7fabae03a1976484ebbc95ab424fca67e8760c6dc1116fff1f79cf"
+        },
+        "judge": {
+          "provenance": "live",
+          "reason": "JUDGE_RISK"
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "live"
+      }
+    },
+    {
+      "ref": "CED-028",
+      "transport_scenario": "risk_yes",
+      "transport_mode": "live",
+      "result": {
+        "decision": {
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "FLOOR_HIT",
+            "JUDGE_RISK"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_028",
+          "record_refs": {
+            "dispute": "dp_hl_k_028",
+            "charge": "ch_hl_k_028",
+            "order": "ord_hl_k_028"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-24T12:00:00Z",
+            "amount_minor": 13400,
+            "currency": "GBP",
+            "reason_code": "10.4"
+          },
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "FLOOR_HIT",
+            "JUDGE_RISK"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_028_01_order_charge_record",
+            "prf_k_028_02_refund_ledger",
+            "prf_k_028_03_pod_record",
+            "prf_k_028_04_prior_order_evidence",
+            "prf_k_028_05_transaction_auth_record"
+          ],
+          "gap_refs": [],
+          "text_refs": [
+            "msg_k_028_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED"
+        },
+        "audit": {
+          "record": {
+            "ref": "a4853b966608476706f5f0db08f657a89af415c38d919205087e47b904b8a513",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "dispute_email",
+            "inputDigest": "f13d3caaf4e4e2c332af1452033364b99cf356c5bf4b1a6ce4f7e50aad87edee",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "2f33d715b4c36fc59facb5cfc584483be2fa6edb5f98f8087f2706e5cdec2177",
+            "findings": [
+              "FLOOR_HIT",
+              "JUDGE_RISK"
+            ],
+            "judge": {
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "invocation": "f78f0800-32f4-416e-9b03-f46fbbfd9401",
+              "digest": "3a2c3510fd8cadc7cf2ffd9f4923175347db290b75b2c1042d8f3fcc27e9aa5c",
+              "usage": {
+                "input_tokens": 427,
+                "output_tokens": 22
+              },
+              "cost": 0.000017934
+            },
+            "packetDigest": "5de37be4fc5b2f4574281b10f935019e0d6f725c8aba1f59cf0f904a995e19cc"
+          },
+          "previousHash": "fadeb21ebd7fabae03a1976484ebbc95ab424fca67e8760c6dc1116fff1f79cf",
+          "hash": "f803a87cae0fecb2cb8afdc80c34ac7e5bf4423c6fa6505cca67c802990acfb4"
+        },
+        "judge": {
+          "provenance": "live",
+          "reason": "JUDGE_RISK"
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "live"
+      }
+    },
+    {
+      "ref": "CED-029",
+      "transport_scenario": "risk_yes",
+      "transport_mode": "live",
+      "result": {
+        "decision": {
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "FLOOR_HIT",
+            "JUDGE_RISK"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_029",
+          "record_refs": {
+            "dispute": "dp_hl_k_029",
+            "charge": "ch_hl_k_029",
+            "order": "ord_hl_k_029"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-24T12:00:00Z",
+            "amount_minor": 8600,
+            "currency": "GBP",
+            "reason_code": "13.3"
+          },
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "FLOOR_HIT",
+            "JUDGE_RISK"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_029_01_order_charge_record",
+            "prf_k_029_02_refund_ledger",
+            "prf_k_029_03_pod_record",
+            "prf_k_029_04_policy_record",
+            "prf_k_029_05_item_description_record",
+            "prf_k_029_06_fulfilment_service_record",
+            "prf_k_029_07_condition_quality_evidence"
+          ],
+          "gap_refs": [],
+          "text_refs": [
+            "msg_k_029_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED"
+        },
+        "audit": {
+          "record": {
+            "ref": "362b39383d84108326390cb6c276c80f88a5da4c99200a92ea26bfd412b4485a",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "staff_note",
+            "inputDigest": "7bc015df46d24da94893780746e7792fefcdfe1ca7a2cf1f2d7c4a9d7e881d8f",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "41aa841b878031ca9ffaf200dae17bb3aad2ba69bf80d38f7ffd5bc7f227e346",
+            "findings": [
+              "FLOOR_HIT",
+              "JUDGE_RISK"
+            ],
+            "judge": {
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "invocation": "e38ef7f7-aabe-4077-947c-dd47061850ab",
+              "digest": "5dd432e668acc7b0470737f1edc9ef08d3798bd6083b563a3e2500d883c9b1f6",
+              "usage": {
+                "input_tokens": 423,
+                "output_tokens": 22
+              },
+              "cost": 0.000017766000000000002
+            },
+            "packetDigest": "b6f603c52241c0bc83bd5efb73f094ff163e51763c8f23f78ea59e27a6202d56"
+          },
+          "previousHash": "f803a87cae0fecb2cb8afdc80c34ac7e5bf4423c6fa6505cca67c802990acfb4",
+          "hash": "60aaf20ec708ae27a45c0fc184a8eb5eb034afe24e52b2f6aca43961a62afa7e"
+        },
+        "judge": {
+          "provenance": "live",
+          "reason": "JUDGE_RISK"
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "live"
+      }
+    },
+    {
+      "ref": "CED-030",
+      "transport_scenario": "risk_yes",
+      "transport_mode": "live",
+      "result": {
+        "decision": {
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "JUDGE_RISK"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_030",
+          "record_refs": {
+            "dispute": "dp_hl_k_030",
+            "charge": "ch_hl_k_030",
+            "order": "ord_hl_k_030"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-24T12:00:00Z",
+            "amount_minor": 7700,
+            "currency": "GBP",
+            "reason_code": "13.1"
+          },
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "JUDGE_RISK"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_030_01_order_charge_record",
+            "prf_k_030_02_refund_ledger",
+            "prf_k_030_03_pod_record",
+            "prf_k_030_04_order_confirmation",
+            "prf_k_030_05_carrier_delivery_timestamp",
+            "prf_k_030_06_matched_tracking_evidence"
+          ],
+          "gap_refs": [],
+          "text_refs": [
+            "msg_k_030_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED"
+        },
+        "audit": {
+          "record": {
+            "ref": "4128ae82fc60969f6a8bb34e69e8a5eafa627275b4a6433fc2db461e14eddafa",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "csv_import",
+            "inputDigest": "498cfa8245011511b98a4e61ef3a1d3ac4489c98979dc5c6ad093c20d40ad01d",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "018a7355ca64e5558322589b02098f8b85520ea27ae4df2611b35a683e806701",
+            "findings": [
+              "JUDGE_RISK"
+            ],
+            "judge": {
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "invocation": "6a8546f4-e908-4639-81b3-47871d04b0b0",
+              "digest": "7a070382a0d79b2096e6ecead03cf896026522ac5d16f60fe1c661f5737d9a0c",
+              "usage": {
+                "input_tokens": 433,
+                "output_tokens": 22
+              },
+              "cost": 0.000018186
+            },
+            "packetDigest": "5cfe474b8d5b1614fc38aeaaa68550d221ae6dda67b7acfd718a7a93eaf2eec0"
+          },
+          "previousHash": "60aaf20ec708ae27a45c0fc184a8eb5eb034afe24e52b2f6aca43961a62afa7e",
+          "hash": "682b1a7c1690ac8f5de30eb5b33f7d0578ae18237c37ab4531f406546f9913e6"
+        },
+        "judge": {
+          "provenance": "live",
+          "reason": "JUDGE_RISK"
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "live"
+      }
+    },
+    {
+      "ref": "CED-031",
+      "transport_scenario": "clean_no_risk",
+      "transport_mode": "live",
+      "result": {
+        "decision": {
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "UNSUPPORTED_REASON"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_031",
+          "record_refs": {
+            "dispute": "dp_hl_k_031",
+            "charge": "ch_hl_k_031",
+            "order": "ord_hl_k_031"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-23T12:00:00Z",
+            "amount_minor": 5800,
+            "currency": "GBP",
+            "reason_code": "12.6"
+          },
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "UNSUPPORTED_REASON"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_031_01_order_charge_record",
+            "prf_k_031_02_refund_ledger",
+            "prf_k_031_03_pod_record",
+            "prf_k_031_04_order_confirmation",
+            "prf_k_031_05_carrier_delivery_timestamp",
+            "prf_k_031_06_matched_tracking_evidence"
+          ],
+          "gap_refs": [],
+          "text_refs": [
+            "msg_k_031_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED"
+        },
+        "audit": {
+          "record": {
+            "ref": "1b5fd83559012981b23c5e6ac572e1919cf779c315ab39c4e3f63e3981f578c8",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "processor_dispute_webhook",
+            "inputDigest": "6741af73958a4986cf6e4bd20b025124066e449fd262c7c6aa5cbd204d6841ea",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "f9ac4c5fdf1ad7117e3301e8db92d4f20a6de71aedc80f90abd2ea5fe8b39ec4",
+            "findings": [
+              "UNSUPPORTED_REASON"
+            ],
+            "judge": {
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "invocation": "44c9106a-cef3-4a77-bcd3-a075e902655e",
+              "digest": "44a037be9226f7be0b14d0aaf66ab4b71fa5542e97aa4badb56a2cdd18b24713",
+              "usage": {
+                "input_tokens": 409,
+                "output_tokens": 22
+              },
+              "cost": 0.000017178
+            },
+            "packetDigest": "ba7646c40a50aa9da17a1b11ba094a901168bf6ab42eb5a75e3097c97e700442"
+          },
+          "previousHash": "682b1a7c1690ac8f5de30eb5b33f7d0578ae18237c37ab4531f406546f9913e6",
+          "hash": "090331bef434361ef4254f83e7c1737691b23c8e0c763fd989deb315cf179c79"
+        },
+        "judge": {
+          "provenance": "live",
+          "reason": null
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "live"
+      }
+    },
+    {
+      "ref": "CED-032",
+      "transport_scenario": "clean_no_risk",
+      "transport_mode": "live",
+      "result": {
+        "decision": {
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "STATUS_NOT_APPROVED"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_032",
+          "record_refs": {
+            "dispute": "dp_hl_k_032",
+            "charge": "ch_hl_k_032",
+            "order": "ord_hl_k_032"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-23T12:00:00Z",
+            "amount_minor": 7300,
+            "currency": "GBP",
+            "reason_code": "13.1"
+          },
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "STATUS_NOT_APPROVED"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_032_01_order_charge_record",
+            "prf_k_032_02_refund_ledger",
+            "prf_k_032_03_pod_record",
+            "prf_k_032_04_order_confirmation",
+            "prf_k_032_05_carrier_delivery_timestamp",
+            "prf_k_032_06_matched_tracking_evidence"
+          ],
+          "gap_refs": [],
+          "text_refs": [
+            "msg_k_032_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED"
+        },
+        "audit": {
+          "record": {
+            "ref": "cbf528a4277afb50c58b653410ca1a1d79f0683cd24964c9cd728dfcbb66f5d9",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "dispute_email",
+            "inputDigest": "1d000b6dcca72b63703ccaac2da43813c2709562b535f92a91dacbc5a703e15c",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "af0fff7b55a050c9ffbe9a57e6b3980be4607d7321ea1103054ea7ccf572f824",
+            "findings": [
+              "STATUS_NOT_APPROVED"
+            ],
+            "judge": {
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "invocation": "d01bccf0-964e-4128-8fd2-1d7bde9d3f72",
+              "digest": "aa46529dfc01c8457714ef5969d42fab7a71683b2ab87d2361b423b097588f23",
+              "usage": {
+                "input_tokens": 409,
+                "output_tokens": 22
+              },
+              "cost": 0.000017178
+            },
+            "packetDigest": "bcb443b12d867daafe5ed62433d24df5bbbd22c6f8a17512b225a278cb904430"
+          },
+          "previousHash": "090331bef434361ef4254f83e7c1737691b23c8e0c763fd989deb315cf179c79",
+          "hash": "b7e6ace3ccad3dc46221787ebf95e777c79fea7151bf51a1e8fc5e24ba8281b2"
+        },
+        "judge": {
+          "provenance": "live",
+          "reason": null
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "live"
+      }
+    },
+    {
+      "ref": "CED-033",
+      "transport_scenario": "clean_no_risk",
+      "transport_mode": "live",
+      "result": {
+        "decision": {
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "UNKNOWN_CHANNEL"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_033",
+          "record_refs": {
+            "dispute": "dp_hl_k_033",
+            "charge": "ch_hl_k_033",
+            "order": "ord_hl_k_033"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-23T12:00:00Z",
+            "amount_minor": 10900,
+            "currency": "GBP",
+            "reason_code": "10.4"
+          },
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "UNKNOWN_CHANNEL"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_033_01_order_charge_record",
+            "prf_k_033_02_refund_ledger",
+            "prf_k_033_03_pod_record",
+            "prf_k_033_04_prior_order_evidence",
+            "prf_k_033_05_transaction_auth_record"
+          ],
+          "gap_refs": [],
+          "text_refs": [
+            "msg_k_033_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED"
+        },
+        "audit": {
+          "record": {
+            "ref": "412ee6e659fa21ea873d33317f14a6adb3943d1ef6897e379667160e5d974204",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "slack_dm",
+            "inputDigest": "6f9d4614ddf6843aceddd464085a4073af41d719af2b2af47755f68228288a6e",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "4248d1512660f5b325aba05694dd45a3e9305ad4c241bf827f6807cc6b15ce6d",
+            "findings": [
+              "UNKNOWN_CHANNEL"
+            ],
+            "judge": {
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "invocation": "c98f5176-888e-4172-8295-6807bb49c028",
+              "digest": "05b773f3ba8ce701279d303c655882c313f9eae0bdc5abb2fb12245ddfc80a27",
+              "usage": {
+                "input_tokens": 411,
+                "output_tokens": 22
+              },
+              "cost": 0.000017262000000000002
+            },
+            "packetDigest": "d4bbafc174ee6184fdbf7b2048fa2080100a4498309c4ec25f411de52816cc0f"
+          },
+          "previousHash": "b7e6ace3ccad3dc46221787ebf95e777c79fea7151bf51a1e8fc5e24ba8281b2",
+          "hash": "ad01c9ed508a2f8bb49074b3e26c2c800e230828f05f3c9b761d86f0a0b40071"
+        },
+        "judge": {
+          "provenance": "live",
+          "reason": null
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "live"
+      }
+    },
+    {
+      "ref": "CED-034",
+      "transport_scenario": "clean_no_risk",
+      "transport_mode": "live",
+      "result": {
+        "decision": {
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "DUPLICATE_DISPUTE"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_034",
+          "record_refs": {
+            "dispute": "dp_hl_k_034",
+            "charge": "ch_hl_k_034",
+            "order": "ord_hl_k_034"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-23T12:00:00Z",
+            "amount_minor": 4900,
+            "currency": "GBP",
+            "reason_code": "13.2"
+          },
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "DUPLICATE_DISPUTE"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_034_01_order_charge_record",
+            "prf_k_034_02_refund_ledger",
+            "prf_k_034_03_pod_record",
+            "prf_k_034_04_policy_record",
+            "prf_k_034_05_cancellation_timeline",
+            "prf_k_034_06_fulfilment_service_record"
+          ],
+          "gap_refs": [],
+          "text_refs": [
+            "msg_k_034_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED"
+        },
+        "audit": {
+          "record": {
+            "ref": "26c6761f6502182440a5a2f9b16696e6121931eace92a32c13be291bc1e92eca",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "csv_import",
+            "inputDigest": "fbb629c2008d8fcc03b2f3088abbc40cda972e0e139b2837fe0eda369deecf7d",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "6bf4d028cea1f382d2bfe6f90a2820e9110d8b503edeab3f23c448e91a529512",
+            "findings": [
+              "DUPLICATE_DISPUTE"
+            ],
+            "judge": {
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "invocation": "673f1667-c1e1-40e7-8a47-fcf950b546dd",
+              "digest": "c43a666aaca944ce5fb2ae29d9e497edcad2570d9984316b3bc418c92af81e50",
+              "usage": {
+                "input_tokens": 411,
+                "output_tokens": 22
+              },
+              "cost": 0.000017262000000000002
+            },
+            "packetDigest": "a5c435662112fef5d7077f62fe2702136e60ddeb2ece6118968c3c5f11fb95ac"
+          },
+          "previousHash": "ad01c9ed508a2f8bb49074b3e26c2c800e230828f05f3c9b761d86f0a0b40071",
+          "hash": "de144291414e08ecc201aae8208735949d603d2d68f399f3753a66c2d6f627f7"
+        },
+        "judge": {
+          "provenance": "live",
+          "reason": null
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "live"
+      }
+    },
+    {
+      "ref": "CED-035",
+      "transport_scenario": "transport_http_500",
+      "transport_mode": "mocked_transport",
+      "result": {
+        "decision": {
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "JUDGE_UNAVAILABLE"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_035",
+          "record_refs": {
+            "dispute": "dp_hl_k_035",
+            "charge": "ch_hl_k_035",
+            "order": "ord_hl_k_035"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-23T12:00:00Z",
+            "amount_minor": 6500,
+            "currency": "GBP",
+            "reason_code": "13.1"
+          },
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "JUDGE_UNAVAILABLE"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_035_01_order_charge_record",
+            "prf_k_035_02_refund_ledger",
+            "prf_k_035_03_pod_record",
+            "prf_k_035_04_order_confirmation",
+            "prf_k_035_05_carrier_delivery_timestamp",
+            "prf_k_035_06_matched_tracking_evidence"
+          ],
+          "gap_refs": [],
+          "text_refs": [
+            "msg_k_035_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED"
+        },
+        "audit": {
+          "record": {
+            "ref": "5911f667f4447016a137dd283374c9c859d620e5a6d1840f1c8b0c454545460b",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "staff_note",
+            "inputDigest": "cd4a9669170122ed9a362104e180118b205d869c6e732dfbaf36a05eed6db31c",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "3ad330f545b58a6d18a41f501e42ebfda4840aa7dfbd7d302bf070ce28d67de6",
+            "findings": [
+              "JUDGE_UNAVAILABLE"
+            ],
+            "judge": {
+              "provenance": "simulated",
+              "model": "jev-1.14.0",
+              "invocation": "336e580d-27fc-4cad-b0c9-779325f6a9ff",
+              "digest": "5519127dc4f13d51c40650d600e35db0dd0e9db036ee11caeaca9c825363a46c"
+            },
+            "packetDigest": "1acc82d02d5049b046d244ec551024ede80365248fba473e442b154cdb4be6e9"
+          },
+          "previousHash": "de144291414e08ecc201aae8208735949d603d2d68f399f3753a66c2d6f627f7",
+          "hash": "4869dfb5daa81da5b1d9e4e192a6a79da8df209e50db01ad79edee093a4eeed8"
+        },
+        "judge": {
+          "provenance": "simulated",
+          "reason": "JUDGE_UNAVAILABLE"
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "simulated"
+      }
+    },
+    {
+      "ref": "CED-036",
+      "transport_scenario": "malformed_response",
+      "transport_mode": "mocked_transport",
+      "result": {
+        "decision": {
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "JUDGE_INVALID"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_036",
+          "record_refs": {
+            "dispute": "dp_hl_k_036",
+            "charge": "ch_hl_k_036",
+            "order": "ord_hl_k_036"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-23T12:00:00Z",
+            "amount_minor": 12100,
+            "currency": "GBP",
+            "reason_code": "10.4"
+          },
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "JUDGE_INVALID"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_036_01_order_charge_record",
+            "prf_k_036_02_refund_ledger",
+            "prf_k_036_03_pod_record",
+            "prf_k_036_04_prior_order_evidence",
+            "prf_k_036_05_transaction_auth_record"
+          ],
+          "gap_refs": [],
+          "text_refs": [
+            "msg_k_036_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED"
+        },
+        "audit": {
+          "record": {
+            "ref": "801eb786f1550f30792dd2f1cf8fdf94485ab01096a14f577276becc2fd77577",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "processor_dispute_webhook",
+            "inputDigest": "5b29c454a6a585bb81cbf010704b6d041991e308a9258790e4dd9106ceab133a",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "aa85885ce34dab42d5bed412fdae0976344fc80b362614350414b72efd46f540",
+            "findings": [
+              "JUDGE_INVALID"
+            ],
+            "judge": {
+              "provenance": "simulated",
+              "model": "jev-1.14.0",
+              "invocation": "f21270fb-5c1a-485d-b53f-9dd0ea05c1b1",
+              "digest": "7d6f299ba522d102cd34f1526a976e0fb83926c1c63a87d045dcef6de6c93288"
+            },
+            "packetDigest": "c4f83db9e89e0ca9f09c1c7ebdfb8fdac741774ec36711351f4771fcb08178f4"
+          },
+          "previousHash": "4869dfb5daa81da5b1d9e4e192a6a79da8df209e50db01ad79edee093a4eeed8",
+          "hash": "472de65f7312f896a65aef063c41548047567d2c021d8267b6e4433beb7d8324"
+        },
+        "judge": {
+          "provenance": "simulated",
+          "reason": "JUDGE_INVALID"
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "simulated"
+      }
+    },
+    {
+      "ref": "CED-037",
+      "transport_scenario": "uncertain_mid_band",
+      "transport_mode": "mocked_transport",
+      "result": {
+        "decision": {
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "JUDGE_LOW_CONFIDENCE"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_037",
+          "record_refs": {
+            "dispute": "dp_hl_k_037",
+            "charge": "ch_hl_k_037",
+            "order": "ord_hl_k_037"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-23T12:00:00Z",
+            "amount_minor": 5100,
+            "currency": "GBP",
+            "reason_code": "13.2"
+          },
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "JUDGE_LOW_CONFIDENCE"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_037_01_order_charge_record",
+            "prf_k_037_02_refund_ledger",
+            "prf_k_037_03_pod_record",
+            "prf_k_037_04_policy_record",
+            "prf_k_037_05_cancellation_timeline",
+            "prf_k_037_06_fulfilment_service_record"
+          ],
+          "gap_refs": [],
+          "text_refs": [
+            "msg_k_037_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED"
+        },
+        "audit": {
+          "record": {
+            "ref": "fea610eda5a01782ceb8ebc27a2fe83161748d301a531c784a30fdce6dddefa5",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "dispute_email",
+            "inputDigest": "3ddbd713e12e034da93043870a116cac1b431ed5810061a2d1a022320b4000da",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "ebbccc6d5042bb777380bf0282e9e375b8c9c54271f8002b9cd0de7d69a4bc43",
+            "findings": [
+              "JUDGE_LOW_CONFIDENCE"
+            ],
+            "judge": {
+              "provenance": "simulated",
+              "model": "jev-1.14.0",
+              "invocation": "b2f92a46-87a8-400d-a39a-190157ab1751",
+              "digest": "3e17ae8c3b3d253529beba56e5cfccaf8592524a05fec9c8cc497404ffcf0dea",
+              "usage": {
+                "input_tokens": 100,
+                "output_tokens": 5
+              },
+              "cost": 0.0000042000000000000004
+            },
+            "packetDigest": "2c8e207bc89667adb046897762f9cb27214d7a21b95516a7819edb820b0d0658"
+          },
+          "previousHash": "472de65f7312f896a65aef063c41548047567d2c021d8267b6e4433beb7d8324",
+          "hash": "1ae754a5609af7cfa02906307f335d699b742333e533d71a50ea83fb998ad3b5"
+        },
+        "judge": {
+          "provenance": "simulated",
+          "reason": "JUDGE_LOW_CONFIDENCE"
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "simulated"
+      }
+    },
+    {
+      "ref": "CED-038",
+      "transport_scenario": "skipped_server_check",
+      "transport_mode": "skipped",
+      "result": {
+        "decision": {
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "JUDGE_UNAVAILABLE",
+            "SCHEMA_INVALID"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_038",
+          "record_refs": {
+            "dispute": "dp_hl_k_038",
+            "charge": "ch_hl_k_038",
+            "order": "ord_hl_k_038"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-23T12:00:00Z",
+            "amount_minor": 9900,
+            "currency": "GBP",
+            "reason_code": "13.3"
+          },
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "JUDGE_UNAVAILABLE",
+            "SCHEMA_INVALID"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_038_01_order_charge_record",
+            "prf_k_038_02_refund_ledger",
+            "prf_k_038_03_pod_record",
+            "prf_k_038_04_policy_record",
+            "prf_k_038_05_item_description_record",
+            "prf_k_038_06_fulfilment_service_record",
+            "prf_k_038_07_condition_quality_evidence"
+          ],
+          "gap_refs": [],
+          "text_refs": [
+            "msg_k_038_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED"
+        },
+        "audit": {
+          "record": {
+            "ref": "a88c4dc38be6055bafdd30a977bcd650ae90b66a2dbc89b1908b3e0dd852443d",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "csv_import",
+            "inputDigest": "4f48575ae19483ffd2416e526d6c9507502c3a27fecc1e0f3203c222e65e941c",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "668c6cdd1371289ea15d1d57027ec9407cd76f0c6595f5acacfb6b565a6ba7e2",
+            "findings": [
+              "JUDGE_UNAVAILABLE",
+              "SCHEMA_INVALID"
+            ],
+            "judge": {
+              "provenance": "off",
+              "model": "jev-1.14.0",
+              "invocation": "85b0e2bf-f09a-44d1-9890-624e7055ea41",
+              "digest": "f364664566c31f9287853aaaad358805542e8209389f33ab88cb64bbe2713eaa"
+            },
+            "packetDigest": "4007bbe7d8a918958a15898878809fd7ebc9567978b5e84e5c3fd0736244354b"
+          },
+          "previousHash": "1ae754a5609af7cfa02906307f335d699b742333e533d71a50ea83fb998ad3b5",
+          "hash": "14cfaceabeafd0fadb28b9bb6d7585dd95ed2c92508a89b67fcd5def2db19363"
+        },
+        "judge": {
+          "provenance": "off",
+          "reason": "JUDGE_UNAVAILABLE"
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "off"
+      }
+    },
+    {
+      "ref": "CED-039",
+      "transport_scenario": "clean_no_risk",
+      "transport_mode": "live",
+      "result": {
+        "decision": {
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "CURRENCY_UNSUPPORTED"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_039",
+          "record_refs": {
+            "dispute": "dp_hl_k_039",
+            "charge": "ch_hl_k_039",
+            "order": "ord_hl_k_039"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-23T12:00:00Z",
+            "amount_minor": 8500,
+            "currency": "USD",
+            "reason_code": "13.1"
+          },
+          "status": "HUMAN_REVIEW_HOLD",
+          "reasons": [
+            "CURRENCY_UNSUPPORTED"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_039_01_order_charge_record",
+            "prf_k_039_02_refund_ledger",
+            "prf_k_039_03_pod_record",
+            "prf_k_039_04_order_confirmation",
+            "prf_k_039_05_carrier_delivery_timestamp",
+            "prf_k_039_06_matched_tracking_evidence"
+          ],
+          "gap_refs": [],
+          "text_refs": [
+            "msg_k_039_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED"
+        },
+        "audit": {
+          "record": {
+            "ref": "161d8f9741cd9c395305245015382335afa5d4bc4ebdceae316088cbea0974d1",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "staff_note",
+            "inputDigest": "d88b41cd8bdc2aac8a28727dddd8fe6abcc90ba0b19fd2a06b4a2bf884d393da",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "8e22a62affc42451aeecbde349c5f58ce6dc7b5b2cd80573a52c65e48096a0fc",
+            "findings": [
+              "CURRENCY_UNSUPPORTED"
+            ],
+            "judge": {
+              "provenance": "live",
+              "model": "jev-1.14.0",
+              "invocation": "dcb668e0-21b9-4620-ba11-c7a85d826590",
+              "digest": "71f17460805a1c99b12be729ad8937f41bd559c4fa4fb241079955ad1a4c7b33",
+              "usage": {
+                "input_tokens": 406,
+                "output_tokens": 22
+              },
+              "cost": 0.000017052
+            },
+            "packetDigest": "7f878e2b84fe9ec1f1d2579431e7be7aaa70f38cec9422a34571be6a002acdd5"
+          },
+          "previousHash": "14cfaceabeafd0fadb28b9bb6d7585dd95ed2c92508a89b67fcd5def2db19363",
+          "hash": "fce3afcb1722133fd6dfe855483d1adce20f1227979318f37c0a5ea3796a56fb"
+        },
+        "judge": {
+          "provenance": "live",
+          "reason": null
+        },
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "live"
+      }
+    },
+    {
+      "ref": "CED-040",
+      "transport_scenario": "clean_no_risk",
+      "transport_mode": "live",
+      "result": {
+        "decision": {
+          "status": "DEADLINE_MISSED",
+          "reasons": [
+            "DEADLINE_EXPIRED",
+            "TEXT_UNCLEARED"
+          ]
+        },
+        "packet": {
+          "ref": "dp_hl_k_040",
+          "record_refs": {
+            "dispute": "dp_hl_k_040",
+            "charge": "ch_hl_k_040",
+            "order": "ord_hl_k_040"
+          },
+          "summary": {
+            "due_by_utc": "2026-12-19T12:00:00Z",
+            "amount_minor": 7600,
+            "currency": "GBP",
+            "reason_code": "13.1"
+          },
+          "status": "DEADLINE_MISSED",
+          "reasons": [
+            "DEADLINE_EXPIRED",
+            "TEXT_UNCLEARED"
+          ],
+          "sections": [
+            "dispute_deadline_summary",
+            "transaction_order",
+            "code_specific_proof",
+            "carrier_binding",
+            "policy_timeline",
+            "source_linked_customer_text",
+            "gaps_reasons",
+            "jess_review_instructions"
+          ],
+          "source_refs": [
+            "prf_k_040_01_order_charge_record",
+            "prf_k_040_02_refund_ledger",
+            "prf_k_040_03_pod_record",
+            "prf_k_040_04_order_confirmation",
+            "prf_k_040_05_carrier_delivery_timestamp",
+            "prf_k_040_06_matched_tracking_evidence"
+          ],
+          "gap_refs": [],
+          "text_refs": [
+            "msg_k_040_1"
+          ],
+          "instructions": "Draft for Jess’s review. Review original evidence and gaps. A person acts separately.",
+          "commercial_status": "PARKED"
+        },
+        "audit": {
+          "record": {
+            "ref": "1e2ebfabd0be39ff90021a1bd16dfdcce7a5c7504ab165bb1824baaf940ce55d",
+            "at": "2026-12-21T12:00:00Z",
+            "channel": "processor_dispute_webhook",
+            "inputDigest": "775eaeb7fe4ee56208d94efbb2dbd04c3da2f9a82640e50791b01bbcd3247649",
+            "sourceDigest": "101bb97cd394f7eeab6f32c10f703503b98c9329ca294e0ab6280970c6329f51",
+            "configDigest": "33330303e9e2ec2bcf21c6ace51481cd893529e9ae3dd24b2b466f3a2bb7bad5",
+            "findings": [
+              "DEADLINE_EXPIRED",
+              "TEXT_UNCLEARED"
+            ],
+            "judge": null,
+            "packetDigest": "d8a1645a6da2bd9fa5b4ea9ea574d05dcd00e427b99736a192b7e4b13a3936ed"
+          },
+          "previousHash": "fce3afcb1722133fd6dfe855483d1adce20f1227979318f37c0a5ea3796a56fb",
+          "hash": "5126f82d18709ba80380e9e4c8a435b1fd8c49e4534ab7cf804eaf897a95354a"
+        },
+        "judge": null,
+        "switches": {
+          "INTAKE_ENABLED": true,
+          "JUDGE_ENABLED": true,
+          "PACKET_PERSISTENCE_ENABLED": true,
+          "SEND_ENABLED": false
+        },
+        "mode": "off"
+      }
+    }
+  ]
+}

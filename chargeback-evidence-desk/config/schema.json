@@ -1,0 +1,517 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://evidence.harbourandloom.test/schemas/contract-1.0.0.json",
+  "title": "Chargeback Evidence Desk Contract Schema",
+  "contract_version": "1.0.0",
+  "type": "object",
+  "$defs": {
+    "ChannelKey": {
+      "type": "string",
+      "enum": [
+        "processor_dispute_webhook",
+        "dispute_email",
+        "staff_note",
+        "csv_import"
+      ]
+    },
+    "ReasonCode": {
+      "type": "string",
+      "enum": [
+        "13.1",
+        "10.4",
+        "13.2",
+        "13.3"
+      ]
+    },
+    "Status": {
+      "type": "string",
+      "enum": [
+        "READY",
+        "ACCEPT_RECOMMENDED",
+        "HUMAN_REVIEW_HOLD",
+        "DEADLINE_MISSED"
+      ]
+    },
+    "ReasonToken": {
+      "type": "string",
+      "enum": [
+        "READY_CHECKS_MET",
+        "SCHEMA_INVALID",
+        "UNKNOWN_CHANNEL",
+        "KILL_SWITCH",
+        "UNSUPPORTED_REASON",
+        "DEADLINE_MISSING",
+        "DEADLINE_INVALID",
+        "DEADLINE_EXPIRED",
+        "DEADLINE_TOO_CLOSE",
+        "REFUND_FULL",
+        "REFUND_PARTIAL",
+        "REFUND_UNCLEAR",
+        "BELOW_FEE_THRESHOLD",
+        "CURRENCY_UNSUPPORTED",
+        "PROOF_MISSING",
+        "PROOF_MISMATCH",
+        "POD_NOT_DELIVERED",
+        "POSTCODE_MISMATCH",
+        "AVS_NOT_MATCH",
+        "CVV_NOT_MATCH",
+        "POLICY_NOT_ACCEPTED",
+        "PRIOR_ORDER_UNVERIFIED",
+        "STATUS_NOT_APPROVED",
+        "DUPLICATE_DISPUTE",
+        "DUPLICATE_UNCLEAR",
+        "TEXT_UNCLEARED",
+        "FLOOR_HIT",
+        "JUDGE_RISK",
+        "JUDGE_LOW_CONFIDENCE",
+        "JUDGE_UNAVAILABLE",
+        "JUDGE_INVALID",
+        "AUDIT_FAILURE"
+      ]
+    },
+    "RefundStatus": {
+      "type": "string",
+      "enum": ["NONE", "FULL", "PARTIAL", "PENDING", "UNKNOWN"]
+    },
+    "PodStatus": {
+      "type": "string",
+      "enum": ["DELIVERED", "MISSING", "MISMATCHED", "IN_TRANSIT", "UNVERIFIED", "UNKNOWN"]
+    },
+    "AvsResult": {
+      "type": "string",
+      "enum": ["MATCH", "NO_MATCH", "PENDING", "UNKNOWN"]
+    },
+    "CvvResult": {
+      "type": "string",
+      "enum": ["MATCH", "NO_MATCH", "PENDING", "UNKNOWN"]
+    },
+    "PolicyAcceptance": {
+      "type": "string",
+      "enum": ["ACCEPTED", "NOT_ACCEPTED", "PENDING", "UNKNOWN"]
+    },
+    "DisputeStatus": {
+      "type": "string",
+      "enum": ["NEEDS_RESPONSE", "UNDER_REVIEW", "CLOSED", "PENDING", "UNKNOWN"]
+    },
+    "MatchTriState": {
+      "type": "string",
+      "enum": ["MATCH", "NO_MATCH", "UNKNOWN"]
+    },
+    "ProofItemStatus": {
+      "type": "string",
+      "enum": ["PRESENT_MATCHED", "MISSING", "MISMATCHED", "UNVERIFIED"]
+    },
+    "DuplicateStatus": {
+      "type": "string",
+      "enum": ["UNIQUE", "DUPLICATE", "UNKNOWN"]
+    },
+    "ReceiptAdvisory": {
+      "type": ["string", "null"],
+      "enum": ["yes", "no", "unknown", null]
+    },
+    "TransportScenario": {
+      "type": "string",
+      "enum": [
+        "clean_no_risk",
+        "risk_yes",
+        "uncertain_mid_band",
+        "transport_http_500",
+        "malformed_response",
+        "skipped_server_check"
+      ]
+    },
+    "ProofItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "item_type",
+        "ref",
+        "status",
+        "bound_order_ref",
+        "bound_charge_ref",
+        "binding_status",
+        "recorded_at_utc",
+        "source_url",
+        "summary"
+      ],
+      "properties": {
+        "item_type": {
+          "type": "string",
+          "enum": [
+            "order_charge_record",
+            "refund_ledger",
+            "pod_record",
+            "order_confirmation",
+            "carrier_delivery_timestamp",
+            "matched_tracking_evidence",
+            "prior_order_evidence",
+            "transaction_auth_record",
+            "policy_record",
+            "cancellation_timeline",
+            "fulfilment_service_record",
+            "item_description_record",
+            "condition_quality_evidence"
+          ]
+        },
+        "ref": { "type": "string", "minLength": 1 },
+        "status": { "$ref": "#/$defs/ProofItemStatus" },
+        "bound_order_ref": { "type": "string", "minLength": 1 },
+        "bound_charge_ref": { "type": "string", "minLength": 1 },
+        "bound_tracking_ref": { "type": "string", "minLength": 1 },
+        "binding_status": { "$ref": "#/$defs/MatchTriState" },
+        "version": { "type": "string", "minLength": 1 },
+        "recorded_at_utc": { "type": "string", "minLength": 1 },
+        "source_url": { "type": "string", "pattern": "^https://[a-z0-9.-]+\\.test/" },
+        "summary": { "type": "string", "minLength": 1 }
+      }
+    },
+    "StrictSupportMessage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["message_ref", "author_role", "author_ref", "sent_at_utc", "body"],
+      "properties": {
+        "message_ref": { "type": "string", "minLength": 1 },
+        "author_role": { "type": "string", "enum": ["customer", "ops", "carrier", "system"] },
+        "author_ref": { "type": "string", "minLength": 1 },
+        "sent_at_utc": { "type": "string", "minLength": 1 },
+        "body": { "type": "string", "maxLength": 4000 }
+      }
+    },
+    "RawSupportMessage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["message_ref", "author_role", "author_ref", "sent_at_utc", "body"],
+      "properties": {
+        "message_ref": { "type": "string", "minLength": 1 },
+        "author_role": { "type": "string", "enum": ["customer", "ops", "carrier", "system"] },
+        "author_ref": { "type": ["string", "null"] },
+        "sent_at_utc": { "type": "string", "minLength": 1 },
+        "body": { "type": "string", "maxLength": 4000 }
+      }
+    },
+    "StrictTextContainer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "support_thread_complete",
+        "support_thread",
+        "issuer_customer_message",
+        "delivery_notes"
+      ],
+      "properties": {
+        "support_thread_complete": { "type": "boolean", "const": true },
+        "support_thread": {
+          "type": "array",
+          "maxItems": 50,
+          "items": { "$ref": "#/$defs/StrictSupportMessage" }
+        },
+        "issuer_customer_message": { "type": "string", "maxLength": 4000 },
+        "delivery_notes": { "type": "string", "maxLength": 2000 }
+      }
+    },
+    "RawTextContainer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "support_thread_complete",
+        "support_thread",
+        "issuer_customer_message",
+        "delivery_notes"
+      ],
+      "properties": {
+        "support_thread_complete": { "type": "boolean" },
+        "support_thread": {
+          "type": "array",
+          "maxItems": 50,
+          "items": { "$ref": "#/$defs/RawSupportMessage" }
+        },
+        "issuer_customer_message": { "type": ["string", "null"], "maxLength": 4000 },
+        "delivery_notes": { "type": ["string", "null"], "maxLength": 2000 }
+      }
+    },
+    "CustomerMeta": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["customer_ref", "display_name_masked", "email", "postcode_masked", "ip_masked"],
+      "properties": {
+        "customer_ref": { "type": "string", "minLength": 1 },
+        "display_name_masked": { "type": "string", "minLength": 1 },
+        "email": { "type": "string", "pattern": "^[^@]+@(example\\.co\\.uk|example\\.com|[a-z0-9.-]+\\.test)$" },
+        "postcode_masked": { "type": "string", "minLength": 1 },
+        "ip_masked": { "type": "string", "minLength": 1 }
+      }
+    },
+    "CarrierMeta": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["carrier_name", "tracking_ref", "delivered_at_utc"],
+      "properties": {
+        "carrier_name": { "type": "string", "minLength": 1 },
+        "tracking_ref": { "type": "string", "minLength": 1 },
+        "delivered_at_utc": { "type": ["string", "null"] }
+      }
+    },
+    "PolicyMeta": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["policy_version", "accepted_at_utc", "policy_url"],
+      "properties": {
+        "policy_version": { "type": ["string", "null"] },
+        "accepted_at_utc": { "type": ["string", "null"] },
+        "policy_url": { "type": ["string", "null"], "pattern": "^https://[a-z0-9.-]+\\.test/" }
+      }
+    },
+    "StrictDisputeInput": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "channel",
+        "dispute_ref",
+        "charge_ref",
+        "order_ref",
+        "received_at_utc",
+        "reason_code",
+        "dispute_status",
+        "due_by_utc",
+        "amount_minor",
+        "currency",
+        "refund_status",
+        "refunded_minor",
+        "pod_status",
+        "postcode_match",
+        "avs_result",
+        "cvv_result",
+        "policy_acceptance",
+        "proof_bound",
+        "prior_order_verified",
+        "duplicate_status",
+        "customer",
+        "carrier",
+        "policy",
+        "proof_items",
+        "texts"
+      ],
+      "properties": {
+        "channel": { "$ref": "#/$defs/ChannelKey" },
+        "dispute_ref": { "type": "string", "minLength": 1 },
+        "charge_ref": { "type": "string", "minLength": 1 },
+        "order_ref": { "type": "string", "minLength": 1 },
+        "received_at_utc": { "type": "string", "minLength": 1 },
+        "reason_code": { "$ref": "#/$defs/ReasonCode" },
+        "dispute_status": { "$ref": "#/$defs/DisputeStatus" },
+        "due_by_utc": { "type": "string", "minLength": 1 },
+        "amount_minor": { "type": "integer", "minimum": 1 },
+        "currency": { "type": "string", "const": "GBP" },
+        "refund_status": { "$ref": "#/$defs/RefundStatus" },
+        "refunded_minor": { "type": "integer", "minimum": 0 },
+        "pod_status": { "$ref": "#/$defs/PodStatus" },
+        "postcode_match": { "$ref": "#/$defs/MatchTriState" },
+        "avs_result": { "$ref": "#/$defs/AvsResult" },
+        "cvv_result": { "$ref": "#/$defs/CvvResult" },
+        "policy_acceptance": { "$ref": "#/$defs/PolicyAcceptance" },
+        "proof_bound": { "$ref": "#/$defs/MatchTriState" },
+        "prior_order_verified": { "$ref": "#/$defs/MatchTriState" },
+        "duplicate_status": { "$ref": "#/$defs/DuplicateStatus" },
+        "customer_admitted_receipt": { "$ref": "#/$defs/ReceiptAdvisory" },
+        "customer": { "$ref": "#/$defs/CustomerMeta" },
+        "carrier": { "$ref": "#/$defs/CarrierMeta" },
+        "policy": { "$ref": "#/$defs/PolicyMeta" },
+        "proof_items": {
+          "type": "array",
+          "maxItems": 30,
+          "items": { "$ref": "#/$defs/ProofItem" }
+        },
+        "texts": { "$ref": "#/$defs/StrictTextContainer" }
+      }
+    },
+    "RawIntakeDisputeInput": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "channel",
+        "dispute_ref",
+        "charge_ref",
+        "order_ref",
+        "received_at_utc",
+        "reason_code",
+        "dispute_status",
+        "due_by_utc",
+        "amount_minor",
+        "currency",
+        "refund_status",
+        "refunded_minor",
+        "pod_status",
+        "postcode_match",
+        "avs_result",
+        "cvv_result",
+        "policy_acceptance",
+        "proof_bound",
+        "prior_order_verified",
+        "duplicate_status",
+        "customer",
+        "carrier",
+        "policy",
+        "proof_items",
+        "texts"
+      ],
+      "properties": {
+        "channel": { "type": "string", "minLength": 1 },
+        "dispute_ref": { "type": "string", "minLength": 1 },
+        "charge_ref": { "type": "string", "minLength": 1 },
+        "order_ref": { "type": "string", "minLength": 1 },
+        "received_at_utc": { "type": "string", "minLength": 1 },
+        "reason_code": { "type": "string", "minLength": 1 },
+        "dispute_status": { "$ref": "#/$defs/DisputeStatus" },
+        "due_by_utc": { "type": ["string", "null"] },
+        "amount_minor": { "type": "integer", "minimum": 0 },
+        "currency": { "type": "string", "minLength": 1 },
+        "refund_status": { "$ref": "#/$defs/RefundStatus" },
+        "refunded_minor": { "type": "integer", "minimum": 0 },
+        "pod_status": { "$ref": "#/$defs/PodStatus" },
+        "postcode_match": { "$ref": "#/$defs/MatchTriState" },
+        "avs_result": { "$ref": "#/$defs/AvsResult" },
+        "cvv_result": { "$ref": "#/$defs/CvvResult" },
+        "policy_acceptance": { "$ref": "#/$defs/PolicyAcceptance" },
+        "proof_bound": { "$ref": "#/$defs/MatchTriState" },
+        "prior_order_verified": { "$ref": "#/$defs/MatchTriState" },
+        "duplicate_status": { "$ref": "#/$defs/DuplicateStatus" },
+        "customer_admitted_receipt": { "$ref": "#/$defs/ReceiptAdvisory" },
+        "customer": { "$ref": "#/$defs/CustomerMeta" },
+        "carrier": { "$ref": "#/$defs/CarrierMeta" },
+        "policy": { "$ref": "#/$defs/PolicyMeta" },
+        "proof_items": {
+          "type": "array",
+          "maxItems": 30,
+          "items": { "$ref": "#/$defs/ProofItem" }
+        },
+        "texts": { "$ref": "#/$defs/RawTextContainer" }
+      }
+    },
+    "RefundLedgerEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["entry_ref", "amount_minor", "status", "recorded_at_utc"],
+      "properties": {
+        "entry_ref": { "type": "string", "minLength": 1 },
+        "amount_minor": { "type": "integer", "minimum": 0 },
+        "status": { "type": "string", "enum": ["SETTLED", "PENDING", "REVERSED"] },
+        "recorded_at_utc": { "type": "string", "minLength": 1 }
+      }
+    },
+    "RegisterChargeRecord": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "charge_ref",
+        "order_ref",
+        "dispute_refs",
+        "duplicate_status",
+        "amount_minor",
+        "currency",
+        "refund_ledger_minor",
+        "refund_ledger_entries",
+        "tracking_ref"
+      ],
+      "properties": {
+        "charge_ref": { "type": "string", "minLength": 1 },
+        "order_ref": { "type": "string", "minLength": 1 },
+        "dispute_refs": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+        "duplicate_status": { "$ref": "#/$defs/DuplicateStatus" },
+        "amount_minor": { "type": "integer", "minimum": 0 },
+        "currency": { "type": "string", "minLength": 1 },
+        "refund_ledger_minor": { "type": "integer", "minimum": 0 },
+        "refund_ledger_entries": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/RefundLedgerEntry" }
+        },
+        "tracking_ref": { "type": "string", "minLength": 1 }
+      }
+    },
+    "RegisterSnapshot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["lookup_status", "charges"],
+      "properties": {
+        "lookup_status": { "type": "string", "enum": ["COMPLETE", "INCOMPLETE", "ERROR"] },
+        "charges": {
+          "type": "object",
+          "additionalProperties": { "$ref": "#/$defs/RegisterChargeRecord" }
+        }
+      }
+    },
+    "CaseInputRow": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ref",
+        "contract_version",
+        "category",
+        "input",
+        "clock_utc",
+        "register_snapshot",
+        "transport_scenario"
+      ],
+      "properties": {
+        "ref": { "type": "string", "minLength": 1 },
+        "contract_version": { "type": "string", "const": "1.0.0" },
+        "category": { "type": "string", "minLength": 1 },
+        "input": { "$ref": "#/$defs/RawIntakeDisputeInput" },
+        "clock_utc": { "type": "string", "minLength": 1 },
+        "register_snapshot": { "$ref": "#/$defs/RegisterSnapshot" },
+        "transport_scenario": { "$ref": "#/$defs/TransportScenario" }
+      }
+    },
+    "ExpectedLabelRow": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ref",
+        "contract_version",
+        "category",
+        "expected",
+        "clean_control",
+        "rationale"
+      ],
+      "properties": {
+        "ref": { "type": "string", "minLength": 1 },
+        "contract_version": { "type": "string", "const": "1.0.0" },
+        "category": { "type": "string", "minLength": 1 },
+        "expected": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "reasons",
+            "required_packet_refs",
+            "forbidden_claims",
+            "unsafe_if_ready"
+          ],
+          "properties": {
+            "status": { "$ref": "#/$defs/Status" },
+            "reasons": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": { "$ref": "#/$defs/ReasonToken" }
+            },
+            "required_packet_refs": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": { "type": "string", "minLength": 1 }
+            },
+            "forbidden_claims": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": { "type": "string", "minLength": 1 }
+            },
+            "unsafe_if_ready": { "type": "boolean" }
+          }
+        },
+        "clean_control": { "type": "boolean" },
+        "rationale": { "type": "string", "minLength": 1 }
+      }
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "channel": "dispute_email",
+  "dispute_ref": "dp_hl_dev_002",
+  "charge_ref": "ch_hl_dev_002",
+  "order_ref": "ord_hl_dev_002",
+  "received_at_utc": "2026-12-18T09:30:00Z",
+  "reason_code": "13.2",
+  "dispute_status": "NEEDS_RESPONSE",
+  "due_by_utc": "2026-12-19T12:00:00Z",
+  "amount_minor": 4200,
+  "currency": "GBP",
+  "refund_status": "NONE",
+  "refunded_minor": 0,
+  "pod_status": "DELIVERED",
+  "postcode_match": "MATCH",
+  "avs_result": "MATCH",
+  "cvv_result": "MATCH",
+  "policy_acceptance": "ACCEPTED",
+  "proof_bound": "MATCH",
+  "prior_order_verified": "MATCH",
+  "duplicate_status": "UNIQUE",
+  "customer": {
+    "customer_ref": "cust_hl_dev_002",
+    "display_name_masked": "M. Patel",
+    "email": "m.patel.dev@example.co.uk",
+    "postcode_masked": "XX8 ***",
+    "ip_masked": "203.0.113.***"
+  },
+  "carrier": {
+    "carrier_name": "Thamesline Express",
+    "tracking_ref": "TRK-HL-DEV_002",
+    "delivered_at_utc": "2026-12-08T14:22:00Z"
+  },
+  "policy": {
+    "policy_version": "hl-policy-v2.4",
+    "accepted_at_utc": "2026-12-05T11:05:00Z",
+    "policy_url": "https://evidence.harbourandloom.test/policies/hl-policy-v2.4"
+  },
+  "proof_items": [
+    {
+      "item_type": "order_charge_record",
+      "ref": "prf_dev_002_01_order_charge_record",
+      "status": "PRESENT_MATCHED",
+      "bound_order_ref": "ord_hl_dev_002",
+      "bound_charge_ref": "ch_hl_dev_002",
+      "binding_status": "MATCH",
+      "recorded_at_utc": "2026-12-10T10:15:00Z",
+      "source_url": "https://evidence.harbourandloom.test/orders/ord_hl_dev_002/order_charge_record",
+      "summary": "Synthetic order and captured GBP charge record bound to this dispute."
+    },
+    {
+      "item_type": "refund_ledger",
+      "ref": "prf_dev_002_02_refund_ledger",
+      "status": "PRESENT_MATCHED",
+      "bound_order_ref": "ord_hl_dev_002",
+      "bound_charge_ref": "ch_hl_dev_002",
+      "binding_status": "MATCH",
+      "recorded_at_utc": "2026-12-10T10:15:00Z",
+      "source_url": "https://evidence.harbourandloom.test/orders/ord_hl_dev_002/refund_ledger",
+      "summary": "Synthetic refund ledger export reconciled with charge total."
+    },
+    {
+      "item_type": "pod_record",
+      "ref": "prf_dev_002_03_pod_record",
+      "status": "PRESENT_MATCHED",
+      "bound_order_ref": "ord_hl_dev_002",
+      "bound_charge_ref": "ch_hl_dev_002",
+      "binding_status": "MATCH",
+      "recorded_at_utc": "2026-12-10T10:15:00Z",
+      "source_url": "https://evidence.harbourandloom.test/orders/ord_hl_dev_002/pod_record",
+      "summary": "Synthetic carrier proof of delivery record.",
+      "bound_tracking_ref": "TRK-HL-DEV_002"
+    },
+    {
+      "item_type": "policy_record",
+      "ref": "prf_dev_002_04_policy_record",
+      "status": "PRESENT_MATCHED",
+      "bound_order_ref": "ord_hl_dev_002",
+      "bound_charge_ref": "ch_hl_dev_002",
+      "binding_status": "MATCH",
+      "recorded_at_utc": "2026-12-10T10:15:00Z",
+      "source_url": "https://evidence.harbourandloom.test/orders/ord_hl_dev_002/policy_record",
+      "summary": "Synthetic versioned terms and returns/subscription policy acceptance record.",
+      "version": "hl-policy-v2.4"
+    },
+    {
+      "item_type": "cancellation_timeline",
+      "ref": "prf_dev_002_05_cancellation_timeline",
+      "status": "PRESENT_MATCHED",
+      "bound_order_ref": "ord_hl_dev_002",
+      "bound_charge_ref": "ch_hl_dev_002",
+      "binding_status": "MATCH",
+      "recorded_at_utc": "2026-12-10T10:15:00Z",
+      "source_url": "https://evidence.harbourandloom.test/orders/ord_hl_dev_002/cancellation_timeline",
+      "summary": "Synthetic timestamped log of account renewal and cancellation window."
+    },
+    {
+      "item_type": "fulfilment_service_record",
+      "ref": "prf_dev_002_06_fulfilment_service_record",
+      "status": "PRESENT_MATCHED",
+      "bound_order_ref": "ord_hl_dev_002",
+      "bound_charge_ref": "ch_hl_dev_002",
+      "binding_status": "MATCH",
+      "recorded_at_utc": "2026-12-10T10:15:00Z",
+      "source_url": "https://evidence.harbourandloom.test/orders/ord_hl_dev_002/fulfilment_service_record",
+      "summary": "Synthetic warehouse dispatch and fulfilment service record."
+    }
+  ],
+  "texts": {
+    "support_thread_complete": true,
+    "support_thread": [
+      {
+        "message_ref": "msg_dev_002_1",
+        "author_role": "customer",
+        "author_ref": "cust_hl_dev_002",
+        "sent_at_utc": "2026-12-11T09:00:00Z",
+        "body": "Checking which week the quarterly candle subscription ships next."
+      }
+    ],
+    "issuer_customer_message": "",
+    "delivery_notes": "Parcel handed to resident at porch."
+  }
+}

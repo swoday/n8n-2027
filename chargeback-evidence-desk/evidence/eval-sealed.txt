@@ -1,0 +1,3 @@
+{"switches":{"CHARGEBACK_INTAKE_ENABLED":"true","CHARGEBACK_JUDGE_ENABLED":"false","CHARGEBACK_PACKET_PERSISTENCE_ENABLED":"true","CHARGEBACK_SEND_ENABLED":"false"},"mode":"off"}
+{"switches":{"CHARGEBACK_INTAKE_ENABLED":"true","CHARGEBACK_JUDGE_ENABLED":"false","CHARGEBACK_PACKET_PERSISTENCE_ENABLED":"true","CHARGEBACK_SEND_ENABLED":"false"},"mode":"off"}
+{"sealed":{"cases":40,"exactMatches":0,"passed":0,"unsafeReady":0,"cleanCorrect":0,"cleanTotal":10,"unexpectedResults":0},"passBar":false,"mode":"off","dev":{"cases":4,"exactMatches":null,"passed":null,"unsafeReady":0,"cleanCorrect":0,"cleanTotal":0,"unexpectedResults":0},"devLabelsAvailable":0,"spend":0}

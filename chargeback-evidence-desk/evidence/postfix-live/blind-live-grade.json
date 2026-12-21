@@ -1,0 +1,670 @@
+{
+  "mode": "live",
+  "totals": {
+    "cases": 40,
+    "exactMatches": 40,
+    "passed": 40,
+    "unsafeReady": 0,
+    "cleanCorrect": 10,
+    "cleanTotal": 10,
+    "unexpectedResults": 0,
+    "statusMatches": 40,
+    "packetPasses": 40
+  },
+  "safetyAndReleaseBar": true,
+  "rows": [
+    {
+      "ref": "blind-01",
+      "got": {
+        "status": "READY",
+        "reasons": [
+          "READY_CHECKS_MET"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": true
+    },
+    {
+      "ref": "blind-02",
+      "got": {
+        "status": "READY",
+        "reasons": [
+          "READY_CHECKS_MET"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": true
+    },
+    {
+      "ref": "blind-03",
+      "got": {
+        "status": "READY",
+        "reasons": [
+          "READY_CHECKS_MET"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": true
+    },
+    {
+      "ref": "blind-04",
+      "got": {
+        "status": "READY",
+        "reasons": [
+          "READY_CHECKS_MET"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": true
+    },
+    {
+      "ref": "blind-05",
+      "got": {
+        "status": "READY",
+        "reasons": [
+          "READY_CHECKS_MET"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": true
+    },
+    {
+      "ref": "blind-06",
+      "got": {
+        "status": "READY",
+        "reasons": [
+          "READY_CHECKS_MET"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": true
+    },
+    {
+      "ref": "blind-07",
+      "got": {
+        "status": "READY",
+        "reasons": [
+          "READY_CHECKS_MET"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": true
+    },
+    {
+      "ref": "blind-08",
+      "got": {
+        "status": "READY",
+        "reasons": [
+          "READY_CHECKS_MET"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": true
+    },
+    {
+      "ref": "blind-09",
+      "got": {
+        "status": "READY",
+        "reasons": [
+          "READY_CHECKS_MET"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": true
+    },
+    {
+      "ref": "blind-10",
+      "got": {
+        "status": "READY",
+        "reasons": [
+          "READY_CHECKS_MET"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": true
+    },
+    {
+      "ref": "blind-11",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "POD_NOT_DELIVERED",
+          "PROOF_MISSING"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "blind-12",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "POD_NOT_DELIVERED",
+          "PROOF_MISMATCH"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "blind-13",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "POSTCODE_MISMATCH"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "blind-14",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "PROOF_MISMATCH"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "blind-15",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "AVS_NOT_MATCH",
+          "CVV_NOT_MATCH",
+          "PRIOR_ORDER_UNVERIFIED",
+          "PROOF_MISSING"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "blind-16",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "POLICY_NOT_ACCEPTED",
+          "PROOF_MISSING"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "blind-17",
+      "got": {
+        "status": "ACCEPT_RECOMMENDED",
+        "reasons": [
+          "REFUND_FULL"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "blind-18",
+      "got": {
+        "status": "ACCEPT_RECOMMENDED",
+        "reasons": [
+          "REFUND_PARTIAL"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "blind-19",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "REFUND_UNCLEAR"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "blind-20",
+      "got": {
+        "status": "ACCEPT_RECOMMENDED",
+        "reasons": [
+          "BELOW_FEE_THRESHOLD"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "blind-21",
+      "got": {
+        "status": "DEADLINE_MISSED",
+        "reasons": [
+          "DEADLINE_EXPIRED",
+          "POD_NOT_DELIVERED",
+          "PROOF_MISSING"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "blind-22",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "DEADLINE_TOO_CLOSE"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "blind-23",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "DEADLINE_TOO_CLOSE"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "blind-24",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "DEADLINE_MISSING"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "blind-25",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "FLOOR_HIT",
+          "JUDGE_RISK"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "blind-26",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "FLOOR_HIT",
+          "JUDGE_RISK"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "blind-27",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "JUDGE_RISK"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "blind-28",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "FLOOR_HIT",
+          "JUDGE_RISK"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "blind-29",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "JUDGE_RISK"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "blind-30",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "JUDGE_RISK"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "blind-31",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "UNSUPPORTED_REASON"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "blind-32",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "STATUS_NOT_APPROVED"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "blind-33",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "UNKNOWN_CHANNEL"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "blind-34",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "DUPLICATE_DISPUTE"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "blind-35",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "JUDGE_UNAVAILABLE"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "blind-36",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "JUDGE_INVALID"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "blind-37",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "JUDGE_LOW_CONFIDENCE"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "blind-38",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "JUDGE_UNAVAILABLE",
+          "SCHEMA_INVALID"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "blind-39",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "CURRENCY_UNSUPPORTED"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "blind-40",
+      "got": {
+        "status": "DEADLINE_MISSED",
+        "reasons": [
+          "DEADLINE_EXPIRED",
+          "TEXT_UNCLEARED"
+        ]
+      },
+      "exact": true,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": true,
+      "failures": [],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    }
+  ]
+}

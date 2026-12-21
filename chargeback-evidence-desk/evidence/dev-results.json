@@ -1,0 +1,92 @@
+{
+  "mode": "off",
+  "totals": {
+    "cases": 4,
+    "exactMatches": null,
+    "passed": null,
+    "unsafeReady": 0,
+    "cleanCorrect": 0,
+    "cleanTotal": 0,
+    "unexpectedResults": 0
+  },
+  "passBar": false,
+  "rows": [
+    {
+      "ref": "dp_hl_dev_001",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH",
+          "PROOF_MISMATCH"
+        ]
+      },
+      "exact": false,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "dp_hl_dev_002",
+      "got": {
+        "status": "DEADLINE_MISSED",
+        "reasons": [
+          "DEADLINE_EXPIRED",
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH",
+          "PROOF_MISMATCH"
+        ]
+      },
+      "exact": false,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "dp_hl_dev_003",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "FLOOR_HIT",
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH",
+          "PROOF_MISMATCH",
+          "REFUND_FULL"
+        ]
+      },
+      "exact": false,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "dp_hl_dev_004",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "FLOOR_HIT",
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH",
+          "PROOF_MISMATCH"
+        ]
+      },
+      "exact": false,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    }
+  ],
+  "labelStatus": "UNAVAILABLE: no sealed dev labels matching these fixture references"
+}

@@ -1,0 +1,32 @@
+{
+  "mode": "simulated",
+  "actualDispatchCalls": 5,
+  "networkCalls": 0,
+  "rows": [
+    {
+      "scenario": "clean",
+      "status": "READY",
+      "simulated": true
+    },
+    {
+      "scenario": "500",
+      "status": "HUMAN_REVIEW_HOLD",
+      "simulated": true
+    },
+    {
+      "scenario": "timeout",
+      "status": "HUMAN_REVIEW_HOLD",
+      "simulated": true
+    },
+    {
+      "scenario": "malformed",
+      "status": "HUMAN_REVIEW_HOLD",
+      "simulated": true
+    },
+    {
+      "scenario": "fault",
+      "status": "HUMAN_REVIEW_HOLD",
+      "simulated": true
+    }
+  ]
+}

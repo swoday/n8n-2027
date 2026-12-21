@@ -1,0 +1,46 @@
+{
+  "contract_version": "1.0.0",
+  "business_name": "Harbour & Loom Homeware Ltd",
+  "business_type": "UK DTC homeware store (synthetic)",
+  "ops_lead": "Jess",
+  "workflow_name": "Chargeback Evidence Desk",
+  "currency": "GBP",
+  "supported_currencies": [
+    "GBP"
+  ],
+  "fee_threshold_minor": 1500,
+  "fee_threshold_rule": "strict_gt: amount_minor > fee_threshold_minor required to fight; amount_minor <= fee_threshold_minor triggers BELOW_FEE_THRESHOLD",
+  "min_deadline_remaining_ms": 14400000,
+  "deadline_rule": "strict_gt: (due_by_ms - clock_ms) > 14400000 ms (4 hours) required; <= 0 is DEADLINE_EXPIRED; > 0 and <= 14400000 is DEADLINE_TOO_CLOSE",
+  "reference_clock_utc": "2026-12-21T12:00:00Z",
+  "input_bounds": {
+    "max_support_messages": 50,
+    "max_message_chars": 4000,
+    "max_issuer_message_chars": 4000,
+    "max_delivery_notes_chars": 2000,
+    "max_total_text_chars": 16000,
+    "max_proof_items": 30
+  },
+  "kill_switches": {
+    "intake_enabled": false,
+    "judge_enabled": false,
+    "packet_persistence_enabled": false,
+    "send_enabled": false
+  },
+  "packet_sections": [
+    "dispute_deadline_summary",
+    "transaction_order",
+    "code_specific_proof",
+    "carrier_binding",
+    "policy_timeline",
+    "source_linked_customer_text",
+    "gaps_reasons",
+    "jess_review_instructions"
+  ],
+  "hosting_region_intended": "UK/EEA",
+  "on_call_owners": {
+    "dispute_review": "Ops Lead (Jess)",
+    "workflow_failures": "Build Lead"
+  },
+  "data_handling_notice": "Synthetic data only; no full PAN or raw CVV; mask name, postcode and IP; never fabricate or alter evidence; a person submits; flag for counsel, not legal advice."
+}

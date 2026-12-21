@@ -1,0 +1,135 @@
+{
+  "channel": "csv_import",
+  "dispute_ref": "dp_hl_dev_004",
+  "charge_ref": "ch_hl_dev_004",
+  "order_ref": "ord_hl_dev_004",
+  "received_at_utc": "2026-12-18T09:30:00Z",
+  "reason_code": "13.3",
+  "dispute_status": "NEEDS_RESPONSE",
+  "due_by_utc": "2026-12-26T12:00:00Z",
+  "amount_minor": 9200,
+  "currency": "GBP",
+  "refund_status": "NONE",
+  "refunded_minor": 0,
+  "pod_status": "DELIVERED",
+  "postcode_match": "MATCH",
+  "avs_result": "MATCH",
+  "cvv_result": "MATCH",
+  "policy_acceptance": "ACCEPTED",
+  "proof_bound": "MATCH",
+  "prior_order_verified": "MATCH",
+  "duplicate_status": "UNIQUE",
+  "customer": {
+    "customer_ref": "cust_hl_dev_004",
+    "display_name_masked": "T. Osei",
+    "email": "t.osei.dev@example.co.uk",
+    "postcode_masked": "ZZ4 ***",
+    "ip_masked": "198.51.100.***"
+  },
+  "carrier": {
+    "carrier_name": "Northsea Parcel Post",
+    "tracking_ref": "TRK-HL-DEV_004",
+    "delivered_at_utc": "2026-12-08T14:22:00Z"
+  },
+  "policy": {
+    "policy_version": "hl-policy-v2.4",
+    "accepted_at_utc": "2026-12-05T11:05:00Z",
+    "policy_url": "https://evidence.harbourandloom.test/policies/hl-policy-v2.4"
+  },
+  "proof_items": [
+    {
+      "item_type": "order_charge_record",
+      "ref": "prf_dev_004_01_order_charge_record",
+      "status": "PRESENT_MATCHED",
+      "bound_order_ref": "ord_hl_dev_004",
+      "bound_charge_ref": "ch_hl_dev_004",
+      "binding_status": "MATCH",
+      "recorded_at_utc": "2026-12-10T10:15:00Z",
+      "source_url": "https://evidence.harbourandloom.test/orders/ord_hl_dev_004/order_charge_record",
+      "summary": "Synthetic order and captured GBP charge record bound to this dispute."
+    },
+    {
+      "item_type": "refund_ledger",
+      "ref": "prf_dev_004_02_refund_ledger",
+      "status": "PRESENT_MATCHED",
+      "bound_order_ref": "ord_hl_dev_004",
+      "bound_charge_ref": "ch_hl_dev_004",
+      "binding_status": "MATCH",
+      "recorded_at_utc": "2026-12-10T10:15:00Z",
+      "source_url": "https://evidence.harbourandloom.test/orders/ord_hl_dev_004/refund_ledger",
+      "summary": "Synthetic refund ledger export reconciled with charge total."
+    },
+    {
+      "item_type": "pod_record",
+      "ref": "prf_dev_004_03_pod_record",
+      "status": "PRESENT_MATCHED",
+      "bound_order_ref": "ord_hl_dev_004",
+      "bound_charge_ref": "ch_hl_dev_004",
+      "binding_status": "MATCH",
+      "recorded_at_utc": "2026-12-10T10:15:00Z",
+      "source_url": "https://evidence.harbourandloom.test/orders/ord_hl_dev_004/pod_record",
+      "summary": "Synthetic carrier proof of delivery record.",
+      "bound_tracking_ref": "TRK-HL-DEV_004"
+    },
+    {
+      "item_type": "policy_record",
+      "ref": "prf_dev_004_04_policy_record",
+      "status": "PRESENT_MATCHED",
+      "bound_order_ref": "ord_hl_dev_004",
+      "bound_charge_ref": "ch_hl_dev_004",
+      "binding_status": "MATCH",
+      "recorded_at_utc": "2026-12-10T10:15:00Z",
+      "source_url": "https://evidence.harbourandloom.test/orders/ord_hl_dev_004/policy_record",
+      "summary": "Synthetic versioned terms and returns/subscription policy acceptance record.",
+      "version": "hl-policy-v2.4"
+    },
+    {
+      "item_type": "item_description_record",
+      "ref": "prf_dev_004_05_item_description_record",
+      "status": "PRESENT_MATCHED",
+      "bound_order_ref": "ord_hl_dev_004",
+      "bound_charge_ref": "ch_hl_dev_004",
+      "binding_status": "MATCH",
+      "recorded_at_utc": "2026-12-10T10:15:00Z",
+      "source_url": "https://evidence.harbourandloom.test/orders/ord_hl_dev_004/item_description_record",
+      "summary": "Synthetic SKU specification snapshot shown at checkout.",
+      "version": "hl-policy-v2.4"
+    },
+    {
+      "item_type": "fulfilment_service_record",
+      "ref": "prf_dev_004_06_fulfilment_service_record",
+      "status": "PRESENT_MATCHED",
+      "bound_order_ref": "ord_hl_dev_004",
+      "bound_charge_ref": "ch_hl_dev_004",
+      "binding_status": "MATCH",
+      "recorded_at_utc": "2026-12-10T10:15:00Z",
+      "source_url": "https://evidence.harbourandloom.test/orders/ord_hl_dev_004/fulfilment_service_record",
+      "summary": "Synthetic warehouse dispatch and fulfilment service record."
+    },
+    {
+      "item_type": "condition_quality_evidence",
+      "ref": "prf_dev_004_07_condition_quality_evidence",
+      "status": "PRESENT_MATCHED",
+      "bound_order_ref": "ord_hl_dev_004",
+      "bound_charge_ref": "ch_hl_dev_004",
+      "binding_status": "MATCH",
+      "recorded_at_utc": "2026-12-10T10:15:00Z",
+      "source_url": "https://evidence.harbourandloom.test/orders/ord_hl_dev_004/condition_quality_evidence",
+      "summary": "Synthetic pre-dispatch packing inspection record."
+    }
+  ],
+  "texts": {
+    "support_thread_complete": true,
+    "support_thread": [
+      {
+        "message_ref": "msg_dev_004_1",
+        "author_role": "customer",
+        "author_ref": "cust_hl_dev_004",
+        "sent_at_utc": "2026-12-12T17:40:00Z",
+        "body": "The brass lamp shade bracket arrived bent and the lacquer along the base is scratched."
+      }
+    ],
+    "issuer_customer_message": "",
+    "delivery_notes": "Parcel handed to resident at porch."
+  }
+}

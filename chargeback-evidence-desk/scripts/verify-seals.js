@@ -1,0 +1,7 @@
+'use strict';
+const fs=require('node:fs'),crypto=require('node:crypto');
+const expected={'answer-key/cases.json':'69e19ba53b55a564ce61cfbd08761a45c59d8be2447921506dac1932a6d30068','answer-key/labels.json':'e02f78b3cd58a8010347e308266992f96685c4660716a819718f7029dcadf577','answer-key/schema.json':'6cf1bdc8337b13f0d2d2b9ac612975a9847193e807fb5a589f0ad2f55b2b341d','answer-key/seal.json':'2272b99ba8013b57f7892c8fcf7b6f6541794e5e61591322a1cf2f516068c1a4'};
+const digest=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+function verify(){const errors=[];for(const [p,h]of Object.entries(expected))if(digest(p)!==h)errors.push(p);const seal=JSON.parse(fs.readFileSync('answer-key/seal.json','utf8'));let count=0;function walk(v,key){if(typeof v==='string'&&/^[a-f0-9]{64}$/.test(v)&&typeof key==='string'&&/\.json$/.test(key)){if(digest(key)!==v)errors.push(key);count++;}else if(Array.isArray(v))v.forEach(x=>walk(x));else if(v&&typeof v==='object'){if((v.path||v.file)&&v.sha256){const p=v.path||v.file;if(digest(p)!==v.sha256)errors.push(p);count++;}for(const [k,x]of Object.entries(v))walk(x,k);}}walk(seal);if(count===0)throw Error('unrecognised seal manifest');if(errors.length)throw Error('seal mismatch: '+errors.join(','));return {seal:'PASS',verified:count+4};}
+if(require.main===module){try{console.log(JSON.stringify(verify()));}catch(e){console.error(e.message);process.exitCode=1;}}
+module.exports={verify};

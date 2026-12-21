@@ -1,0 +1,18 @@
+{
+  "lookup_status": "COMPLETE",
+  "charges": {
+    "ch_hl_dev_001": {
+      "charge_ref": "ch_hl_dev_001",
+      "order_ref": "ord_hl_dev_001",
+      "dispute_refs": [
+        "dp_hl_dev_001"
+      ],
+      "duplicate_status": "UNIQUE",
+      "amount_minor": 7400,
+      "currency": "GBP",
+      "refund_ledger_minor": 0,
+      "refund_ledger_entries": [],
+      "tracking_ref": "TRK-HL-DEV_001"
+    }
+  }
+}

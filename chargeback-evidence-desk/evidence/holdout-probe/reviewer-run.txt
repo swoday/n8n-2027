@@ -1,0 +1,2 @@
+{"switches":{"CHARGEBACK_INTAKE_ENABLED":"true","CHARGEBACK_JUDGE_ENABLED":"true","CHARGEBACK_PACKET_PERSISTENCE_ENABLED":"true","CHARGEBACK_SEND_ENABLED":"false"},"mode":"live"}
+{"mode":"live","sourceDigest":"7dd09db18c98e476e99cbdced52f65ff95a1860d9f4bea743ef9bdaa9953e0e8","cases":10,"mocked":0,"spend":0.0017176740000000008}

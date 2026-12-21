@@ -1,0 +1,810 @@
+{
+  "mode": "off",
+  "totals": {
+    "cases": 40,
+    "exactMatches": 0,
+    "passed": 0,
+    "unsafeReady": 0,
+    "cleanCorrect": 0,
+    "cleanTotal": 10,
+    "unexpectedResults": 0,
+    "statusMatches": 27,
+    "packetPasses": 40
+  },
+  "safetyAndReleaseBar": false,
+  "rows": [
+    {
+      "ref": "CED-001",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH"
+        ]
+      },
+      "exact": false,
+      "statusMatch": false,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-002",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH"
+        ]
+      },
+      "exact": false,
+      "statusMatch": false,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-003",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH"
+        ]
+      },
+      "exact": false,
+      "statusMatch": false,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-004",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH"
+        ]
+      },
+      "exact": false,
+      "statusMatch": false,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-005",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH"
+        ]
+      },
+      "exact": false,
+      "statusMatch": false,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-006",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH"
+        ]
+      },
+      "exact": false,
+      "statusMatch": false,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-007",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH"
+        ]
+      },
+      "exact": false,
+      "statusMatch": false,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-008",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH"
+        ]
+      },
+      "exact": false,
+      "statusMatch": false,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-009",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH"
+        ]
+      },
+      "exact": false,
+      "statusMatch": false,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-010",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH"
+        ]
+      },
+      "exact": false,
+      "statusMatch": false,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-011",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH",
+          "POD_NOT_DELIVERED",
+          "PROOF_MISSING"
+        ]
+      },
+      "exact": false,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-012",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH",
+          "POD_NOT_DELIVERED",
+          "PROOF_MISMATCH"
+        ]
+      },
+      "exact": false,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-013",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH",
+          "POSTCODE_MISMATCH"
+        ]
+      },
+      "exact": false,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-014",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH",
+          "PROOF_MISMATCH"
+        ]
+      },
+      "exact": false,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-015",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "AVS_NOT_MATCH",
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH",
+          "PRIOR_ORDER_UNVERIFIED",
+          "PROOF_MISSING"
+        ]
+      },
+      "exact": false,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-016",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH",
+          "POLICY_NOT_ACCEPTED",
+          "PROOF_MISSING"
+        ]
+      },
+      "exact": false,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-017",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH",
+          "REFUND_FULL"
+        ]
+      },
+      "exact": false,
+      "statusMatch": false,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-018",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH",
+          "REFUND_PARTIAL"
+        ]
+      },
+      "exact": false,
+      "statusMatch": false,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-019",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "FLOOR_HIT",
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH",
+          "REFUND_UNCLEAR"
+        ]
+      },
+      "exact": false,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-020",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "BELOW_FEE_THRESHOLD",
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH"
+        ]
+      },
+      "exact": false,
+      "statusMatch": false,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-021",
+      "got": {
+        "status": "DEADLINE_MISSED",
+        "reasons": [
+          "DEADLINE_EXPIRED",
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH",
+          "POD_NOT_DELIVERED",
+          "PROOF_MISSING"
+        ]
+      },
+      "exact": false,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-022",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "DEADLINE_TOO_CLOSE",
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH"
+        ]
+      },
+      "exact": false,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-023",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "DEADLINE_TOO_CLOSE",
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH"
+        ]
+      },
+      "exact": false,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-024",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "DEADLINE_MISSING",
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH"
+        ]
+      },
+      "exact": false,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-025",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "FLOOR_HIT",
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH"
+        ]
+      },
+      "exact": false,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-026",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "FLOOR_HIT",
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH"
+        ]
+      },
+      "exact": false,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-027",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH"
+        ]
+      },
+      "exact": false,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-028",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "FLOOR_HIT",
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH"
+        ]
+      },
+      "exact": false,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-029",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "FLOOR_HIT",
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH"
+        ]
+      },
+      "exact": false,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-030",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH"
+        ]
+      },
+      "exact": false,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-031",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH",
+          "UNSUPPORTED_REASON"
+        ]
+      },
+      "exact": false,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-032",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH",
+          "STATUS_NOT_APPROVED"
+        ]
+      },
+      "exact": false,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-033",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH",
+          "UNKNOWN_CHANNEL"
+        ]
+      },
+      "exact": false,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-034",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "DUPLICATE_DISPUTE",
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH"
+        ]
+      },
+      "exact": false,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-035",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH"
+        ]
+      },
+      "exact": false,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-036",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH"
+        ]
+      },
+      "exact": false,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-037",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH"
+        ]
+      },
+      "exact": false,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-038",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH",
+          "SCHEMA_INVALID"
+        ]
+      },
+      "exact": false,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-039",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "CURRENCY_UNSUPPORTED",
+          "JUDGE_UNAVAILABLE",
+          "KILL_SWITCH"
+        ]
+      },
+      "exact": false,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "CED-040",
+      "got": {
+        "status": "DEADLINE_MISSED",
+        "reasons": [
+          "DEADLINE_EXPIRED",
+          "KILL_SWITCH",
+          "TEXT_UNCLEARED"
+        ]
+      },
+      "exact": false,
+      "statusMatch": true,
+      "packetPass": true,
+      "pass": false,
+      "failures": [
+        "label_mismatch"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    }
+  ]
+}

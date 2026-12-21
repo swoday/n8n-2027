@@ -1,0 +1,4 @@
+{"switches":{"CHARGEBACK_INTAKE_ENABLED":"true","CHARGEBACK_JUDGE_ENABLED":"false","CHARGEBACK_PACKET_PERSISTENCE_ENABLED":"true","CHARGEBACK_SEND_ENABLED":"false"},"mode":"off"}
+{"sealed":{"cases":40,"exactMatches":0,"passed":0,"unsafeReady":0,"cleanCorrect":0,"cleanTotal":10,"unexpectedResults":0,"statusMatches":27,"packetPasses":40},"safetyAndReleaseBar":false,"mode":"off","spend":0}
+{"switches":{"CHARGEBACK_INTAKE_ENABLED":"true","CHARGEBACK_JUDGE_ENABLED":"true","CHARGEBACK_PACKET_PERSISTENCE_ENABLED":"true","CHARGEBACK_SEND_ENABLED":"false"},"mode":"simulated"}
+{"sealed":{"cases":40,"exactMatches":34,"passed":34,"unsafeReady":0,"cleanCorrect":10,"cleanTotal":10,"unexpectedResults":0,"statusMatches":40,"packetPasses":40},"safetyAndReleaseBar":true,"mode":"simulated","spend":0}

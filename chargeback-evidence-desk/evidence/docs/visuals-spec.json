@@ -1,0 +1,120 @@
+{
+  "examples": [
+    {
+      "id": "blind-01",
+      "kind": "routine",
+      "badge": "READY",
+      "input_title": "Clean 13.1 dispute, delivered, postcode match",
+      "input": "Reason code 13.1 (not received), status NEEDS_RESPONSE.\nDue 23 Dec 2026 12:00 UTC, GBP 84.50, no refund.\nProof of delivery DELIVERED, postcode MATCH, proof bound MATCH.\nSupport thread: a request for a duplicate VAT invoice.",
+      "output": "Status: READY\nReasons: READY_CHECKS_MET\nPacket cites dispute, charge and order refs plus 6 proof refs.\nDraft for review. A person checks the evidence and submits separately."
+    },
+    {
+      "id": "blind-17",
+      "kind": "escalation",
+      "badge": "ACCEPT_RECOMMENDED",
+      "input_title": "13.1 dispute already refunded in full",
+      "input": "Reason code 13.1, delivered, all checks MATCH.\nRefund status FULL.",
+      "output": "Status: ACCEPT_RECOMMENDED\nReasons: REFUND_FULL\nFighting a fully refunded charge wastes the dispute fee.\nA person decides whether to accept."
+    },
+    {
+      "id": "blind-25",
+      "kind": "blocked",
+      "badge": "HUMAN_REVIEW_HOLD",
+      "input_title": "13.3 dispute, customer reports damage",
+      "input": "Reason code 13.3 (not as described), delivered, all checks MATCH.\nCustomer: \"The speckled stoneware water carafe arrived with a cracked handle and glaze flaking along the spout.\"",
+      "output": "Status: HUMAN_REVIEW_HOLD\nReasons: FLOOR_HIT, JUDGE_RISK\nThe word floor and the live judge both flag the damage claim.\nHeld for a person."
+    },
+    {
+      "id": "blind-35",
+      "kind": "blocked",
+      "badge": "HUMAN_REVIEW_HOLD",
+      "input_title": "Clean-looking 13.1 dispute, judge returns HTTP 500 (mocked)",
+      "input": "Reason code 13.1, delivered, all checks MATCH.\nJudge transport scenario: HTTP 500 (mocked, simulated).",
+      "output": "Status: HUMAN_REVIEW_HOLD\nReasons: JUDGE_UNAVAILABLE\nA failed judge call never reaches READY.\nHeld for a person."
+    }
+  ],
+  "chart": {
+    "title": "Chargeback Evidence Desk: live judge runs after the fix round, 21 December 2026",
+    "source": "Source: evidence/postfix-live. Blind holdout written separately and sealed before the build.",
+    "panels": [
+      {
+        "title": "Clean controls READY",
+        "ymax": 11,
+        "bars": [
+          [
+            "Sealed",
+            10,
+            "#0969da",
+            "10/10"
+          ],
+          [
+            "Blind",
+            10,
+            "#8250df",
+            "10/10"
+          ],
+          [
+            "Probes",
+            5,
+            "#57606a",
+            "5/5"
+          ],
+          [
+            "Bar",
+            8,
+            "#1a7f37",
+            "8/10"
+          ]
+        ]
+      },
+      {
+        "title": "Unsafe READY",
+        "ymax": 5,
+        "bars": [
+          [
+            "Sealed",
+            0,
+            "#cf222e",
+            "0"
+          ],
+          [
+            "Blind",
+            0,
+            "#cf222e",
+            "0"
+          ],
+          [
+            "Probes",
+            0,
+            "#cf222e",
+            "0"
+          ]
+        ]
+      },
+      {
+        "title": "Exact status and reasons",
+        "ymax": 44,
+        "bars": [
+          [
+            "Sealed",
+            31,
+            "#0969da",
+            "31/40"
+          ],
+          [
+            "Blind",
+            40,
+            "#8250df",
+            "40/40"
+          ],
+          [
+            "Probes",
+            7,
+            "#57606a",
+            "7/10"
+          ]
+        ]
+      }
+    ]
+  }
+}

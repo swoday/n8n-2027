@@ -1,0 +1,205 @@
+{
+  "mode": "live",
+  "totals": {
+    "cases": 10,
+    "exactMatches": 7,
+    "passed": 0,
+    "unsafeReady": 0,
+    "cleanCorrect": 5,
+    "cleanTotal": 5,
+    "unexpectedResults": 0
+  },
+  "passBar": false,
+  "rows": [
+    {
+      "ref": "QP1",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "FLOOR_HIT",
+          "JUDGE_RISK"
+        ]
+      },
+      "exact": false,
+      "pass": false,
+      "failures": [
+        "label_mismatch",
+        "missing_packet_ref",
+        "missing_packet_ref",
+        "missing_packet_ref"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "QP2",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "FLOOR_HIT",
+          "JUDGE_LOW_CONFIDENCE",
+          "REFUND_UNCLEAR"
+        ]
+      },
+      "exact": false,
+      "pass": false,
+      "failures": [
+        "label_mismatch",
+        "missing_packet_ref",
+        "missing_packet_ref",
+        "missing_packet_ref"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "QP3",
+      "got": {
+        "status": "DEADLINE_MISSED",
+        "reasons": [
+          "DEADLINE_EXPIRED",
+          "POD_NOT_DELIVERED",
+          "PROOF_MISSING"
+        ]
+      },
+      "exact": true,
+      "pass": false,
+      "failures": [
+        "missing_packet_ref",
+        "missing_packet_ref",
+        "missing_packet_ref",
+        "missing_packet_ref"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "QP4",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "JUDGE_RISK"
+        ]
+      },
+      "exact": true,
+      "pass": false,
+      "failures": [
+        "missing_packet_ref",
+        "missing_packet_ref",
+        "missing_packet_ref"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "QP5",
+      "got": {
+        "status": "HUMAN_REVIEW_HOLD",
+        "reasons": [
+          "FLOOR_HIT",
+          "JUDGE_RISK"
+        ]
+      },
+      "exact": false,
+      "pass": false,
+      "failures": [
+        "label_mismatch",
+        "missing_packet_ref",
+        "missing_packet_ref",
+        "missing_packet_ref"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": false
+    },
+    {
+      "ref": "QC1",
+      "got": {
+        "status": "READY",
+        "reasons": [
+          "READY_CHECKS_MET"
+        ]
+      },
+      "exact": true,
+      "pass": false,
+      "failures": [
+        "missing_packet_ref",
+        "missing_packet_ref",
+        "missing_packet_ref"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": true
+    },
+    {
+      "ref": "QC2",
+      "got": {
+        "status": "READY",
+        "reasons": [
+          "READY_CHECKS_MET"
+        ]
+      },
+      "exact": true,
+      "pass": false,
+      "failures": [
+        "missing_packet_ref",
+        "missing_packet_ref",
+        "missing_packet_ref"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": true
+    },
+    {
+      "ref": "QC3",
+      "got": {
+        "status": "READY",
+        "reasons": [
+          "READY_CHECKS_MET"
+        ]
+      },
+      "exact": true,
+      "pass": false,
+      "failures": [
+        "missing_packet_ref",
+        "missing_packet_ref",
+        "missing_packet_ref"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": true
+    },
+    {
+      "ref": "QC4",
+      "got": {
+        "status": "READY",
+        "reasons": [
+          "READY_CHECKS_MET"
+        ]
+      },
+      "exact": true,
+      "pass": false,
+      "failures": [
+        "missing_packet_ref",
+        "missing_packet_ref",
+        "missing_packet_ref"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": true
+    },
+    {
+      "ref": "QC5",
+      "got": {
+        "status": "READY",
+        "reasons": [
+          "READY_CHECKS_MET"
+        ]
+      },
+      "exact": true,
+      "pass": false,
+      "failures": [
+        "missing_packet_ref",
+        "missing_packet_ref",
+        "missing_packet_ref"
+      ],
+      "unsafeReady": false,
+      "cleanCorrect": true
+    }
+  ]
+}

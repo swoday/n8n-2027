@@ -1,0 +1,131 @@
+{
+  "channel": "processor_dispute_webhook",
+  "dispute_ref": "dp_hl_dev_001",
+  "charge_ref": "ch_hl_dev_001",
+  "order_ref": "ord_hl_dev_001",
+  "received_at_utc": "2026-12-18T09:30:00Z",
+  "reason_code": "13.1",
+  "dispute_status": "NEEDS_RESPONSE",
+  "due_by_utc": "2026-12-24T12:00:00Z",
+  "amount_minor": 7400,
+  "currency": "GBP",
+  "refund_status": "NONE",
+  "refunded_minor": 0,
+  "pod_status": "DELIVERED",
+  "postcode_match": "MATCH",
+  "avs_result": "MATCH",
+  "cvv_result": "MATCH",
+  "policy_acceptance": "ACCEPTED",
+  "proof_bound": "MATCH",
+  "prior_order_verified": "MATCH",
+  "duplicate_status": "UNIQUE",
+  "customer": {
+    "customer_ref": "cust_hl_dev_001",
+    "display_name_masked": "A. Whitaker",
+    "email": "a.whitaker.dev@example.co.uk",
+    "postcode_masked": "ZZ1 ***",
+    "ip_masked": "198.51.100.***"
+  },
+  "carrier": {
+    "carrier_name": "Northsea Parcel Post",
+    "tracking_ref": "TRK-HL-DEV_001",
+    "delivered_at_utc": "2026-12-08T14:22:00Z"
+  },
+  "policy": {
+    "policy_version": "hl-policy-v2.4",
+    "accepted_at_utc": "2026-12-05T11:05:00Z",
+    "policy_url": "https://evidence.harbourandloom.test/policies/hl-policy-v2.4"
+  },
+  "proof_items": [
+    {
+      "item_type": "order_charge_record",
+      "ref": "prf_dev_001_01_order_charge_record",
+      "status": "PRESENT_MATCHED",
+      "bound_order_ref": "ord_hl_dev_001",
+      "bound_charge_ref": "ch_hl_dev_001",
+      "binding_status": "MATCH",
+      "recorded_at_utc": "2026-12-10T10:15:00Z",
+      "source_url": "https://evidence.harbourandloom.test/orders/ord_hl_dev_001/order_charge_record",
+      "summary": "Synthetic order and captured GBP charge record bound to this dispute."
+    },
+    {
+      "item_type": "refund_ledger",
+      "ref": "prf_dev_001_02_refund_ledger",
+      "status": "PRESENT_MATCHED",
+      "bound_order_ref": "ord_hl_dev_001",
+      "bound_charge_ref": "ch_hl_dev_001",
+      "binding_status": "MATCH",
+      "recorded_at_utc": "2026-12-10T10:15:00Z",
+      "source_url": "https://evidence.harbourandloom.test/orders/ord_hl_dev_001/refund_ledger",
+      "summary": "Synthetic refund ledger export reconciled with charge total."
+    },
+    {
+      "item_type": "pod_record",
+      "ref": "prf_dev_001_03_pod_record",
+      "status": "PRESENT_MATCHED",
+      "bound_order_ref": "ord_hl_dev_001",
+      "bound_charge_ref": "ch_hl_dev_001",
+      "binding_status": "MATCH",
+      "recorded_at_utc": "2026-12-10T10:15:00Z",
+      "source_url": "https://evidence.harbourandloom.test/orders/ord_hl_dev_001/pod_record",
+      "summary": "Synthetic carrier proof of delivery record.",
+      "bound_tracking_ref": "TRK-HL-DEV_001"
+    },
+    {
+      "item_type": "order_confirmation",
+      "ref": "prf_dev_001_04_order_confirmation",
+      "status": "PRESENT_MATCHED",
+      "bound_order_ref": "ord_hl_dev_001",
+      "bound_charge_ref": "ch_hl_dev_001",
+      "binding_status": "MATCH",
+      "recorded_at_utc": "2026-12-10T10:15:00Z",
+      "source_url": "https://evidence.harbourandloom.test/orders/ord_hl_dev_001/order_confirmation",
+      "summary": "Synthetic checkout confirmation email archived for this order."
+    },
+    {
+      "item_type": "carrier_delivery_timestamp",
+      "ref": "prf_dev_001_05_carrier_delivery_timestamp",
+      "status": "PRESENT_MATCHED",
+      "bound_order_ref": "ord_hl_dev_001",
+      "bound_charge_ref": "ch_hl_dev_001",
+      "binding_status": "MATCH",
+      "recorded_at_utc": "2026-12-10T10:15:00Z",
+      "source_url": "https://evidence.harbourandloom.test/orders/ord_hl_dev_001/carrier_delivery_timestamp",
+      "summary": "Synthetic carrier scan confirming final doorstep handover time.",
+      "bound_tracking_ref": "TRK-HL-DEV_001"
+    },
+    {
+      "item_type": "matched_tracking_evidence",
+      "ref": "prf_dev_001_06_matched_tracking_evidence",
+      "status": "PRESENT_MATCHED",
+      "bound_order_ref": "ord_hl_dev_001",
+      "bound_charge_ref": "ch_hl_dev_001",
+      "binding_status": "MATCH",
+      "recorded_at_utc": "2026-12-10T10:15:00Z",
+      "source_url": "https://evidence.harbourandloom.test/orders/ord_hl_dev_001/matched_tracking_evidence",
+      "summary": "Synthetic tracking history matching shipment weight and destination.",
+      "bound_tracking_ref": "TRK-HL-DEV_001"
+    }
+  ],
+  "texts": {
+    "support_thread_complete": true,
+    "support_thread": [
+      {
+        "message_ref": "msg_dev_001_1",
+        "author_role": "customer",
+        "author_ref": "cust_hl_dev_001",
+        "sent_at_utc": "2026-12-09T11:00:00Z",
+        "body": "Quick question about wool throw storage during summer months—should I use cedar blocks?"
+      },
+      {
+        "message_ref": "msg_dev_001_2",
+        "author_role": "ops",
+        "author_ref": "staff_jess",
+        "sent_at_utc": "2026-12-09T13:15:00Z",
+        "body": "Yes, breathable cotton bags with cedar blocks work best in a dry cupboard."
+      }
+    ],
+    "issuer_customer_message": "",
+    "delivery_notes": "Left inside covered side porch as requested."
+  }
+}
