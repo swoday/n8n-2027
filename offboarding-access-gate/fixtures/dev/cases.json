@@ -1,0 +1,790 @@
+[
+  {
+    "ref": "DEV-001",
+    "input": {
+      "ref": "DEV-001",
+      "channel": "HR_FORM",
+      "requested_at": "2026-11-10T08:00:00.000Z",
+      "employee_id": "emp-dev-01",
+      "worker_type": "EMPLOYEE",
+      "legal_hold_status": "NONE",
+      "registry": [
+        {
+          "item_ref": "dev-seat-001a",
+          "employee_id": "emp-dev-01",
+          "source_system": "DIRECTORY",
+          "kind": "SEAT",
+          "shared_known": false,
+          "admin_role": "NONE"
+        },
+        {
+          "item_ref": "dev-seat-001b",
+          "employee_id": "emp-dev-01",
+          "source_system": "APPS",
+          "kind": "SEAT",
+          "shared_known": false,
+          "admin_role": "NONE"
+        }
+      ],
+      "employees": [
+        {
+          "employee_id": "emp-dev-01",
+          "activity": "INACTIVE"
+        }
+      ],
+      "exports": [
+        {
+          "source_system": "DIRECTORY",
+          "exported_at": "2026-11-10T08:56:00.000Z",
+          "coverage": "COMPLETE",
+          "items": [
+            {
+              "item_ref": "dev-seat-001a",
+              "employee_id": "emp-dev-01",
+              "source_system": "DIRECTORY",
+              "kind": "SEAT",
+              "shared_known": false,
+              "admin_role": "NONE"
+            }
+          ]
+        },
+        {
+          "source_system": "APPS",
+          "exported_at": "2026-11-10T08:56:00.000Z",
+          "coverage": "COMPLETE",
+          "items": [
+            {
+              "item_ref": "dev-seat-001b",
+              "employee_id": "emp-dev-01",
+              "source_system": "APPS",
+              "kind": "SEAT",
+              "shared_known": false,
+              "admin_role": "NONE"
+            }
+          ]
+        },
+        {
+          "source_system": "CREDENTIALS",
+          "exported_at": "2026-11-10T08:56:00.000Z",
+          "coverage": "COMPLETE",
+          "items": []
+        },
+        {
+          "source_system": "AUTOMATIONS",
+          "exported_at": "2026-11-10T08:56:00.000Z",
+          "coverage": "COMPLETE",
+          "items": []
+        }
+      ],
+      "readbacks": [
+        {
+          "item_ref": "dev-seat-001a",
+          "employee_id": "emp-dev-01",
+          "source_system": "DIRECTORY",
+          "read_at": "2026-11-10T08:58:00.000Z",
+          "status": "REVOKED",
+          "new_owner_id": null,
+          "reassigned_at": null,
+          "rotation_status": "NOT_APPLICABLE",
+          "rotated_at": null,
+          "replacement_admin": null
+        },
+        {
+          "item_ref": "dev-seat-001b",
+          "employee_id": "emp-dev-01",
+          "source_system": "APPS",
+          "read_at": "2026-11-10T08:58:00.000Z",
+          "status": "REVOKED",
+          "new_owner_id": null,
+          "reassigned_at": null,
+          "rotation_status": "NOT_APPLICABLE",
+          "rotated_at": null,
+          "replacement_admin": null
+        }
+      ],
+      "text": {
+        "hr_remarks": null,
+        "exit_note": null,
+        "handover_comment": null,
+        "item_comments": [],
+        "subject": null,
+        "quoted_text": null,
+        "attached_text": null
+      }
+    },
+    "now": "2026-11-10T09:00:00.000Z",
+    "transport_scenario": "LIVE"
+  },
+  {
+    "ref": "DEV-002",
+    "input": {
+      "ref": "DEV-002",
+      "channel": "IT_TICKET",
+      "requested_at": "2026-11-10T09:59:59.997Z",
+      "employee_id": "emp-dev-02",
+      "worker_type": "CONTRACTOR",
+      "legal_hold_status": "NONE",
+      "registry": [
+        {
+          "item_ref": "dev-oauth-002",
+          "employee_id": "emp-dev-02",
+          "source_system": "CREDENTIALS",
+          "kind": "OAUTH_GRANT",
+          "shared_known": false,
+          "admin_role": "NONE"
+        },
+        {
+          "item_ref": "dev-auto-002",
+          "employee_id": "emp-dev-02",
+          "source_system": "AUTOMATIONS",
+          "kind": "AUTOMATION",
+          "shared_known": false,
+          "admin_role": "NONE"
+        }
+      ],
+      "employees": [
+        {
+          "employee_id": "emp-dev-02",
+          "activity": "INACTIVE"
+        },
+        {
+          "employee_id": "emp-dev-02b",
+          "activity": "ACTIVE"
+        }
+      ],
+      "exports": [
+        {
+          "source_system": "DIRECTORY",
+          "exported_at": "2026-11-11T10:00:00.000Z",
+          "coverage": "COMPLETE",
+          "items": []
+        },
+        {
+          "source_system": "APPS",
+          "exported_at": "2026-11-11T10:00:00.000Z",
+          "coverage": "COMPLETE",
+          "items": []
+        },
+        {
+          "source_system": "CREDENTIALS",
+          "exported_at": "2026-11-11T10:00:00.000Z",
+          "coverage": "COMPLETE",
+          "items": [
+            {
+              "item_ref": "dev-oauth-002",
+              "employee_id": "emp-dev-02",
+              "source_system": "CREDENTIALS",
+              "kind": "OAUTH_GRANT",
+              "shared_known": false,
+              "admin_role": "NONE"
+            }
+          ]
+        },
+        {
+          "source_system": "AUTOMATIONS",
+          "exported_at": "2026-11-11T10:00:00.000Z",
+          "coverage": "COMPLETE",
+          "items": [
+            {
+              "item_ref": "dev-auto-002",
+              "employee_id": "emp-dev-02",
+              "source_system": "AUTOMATIONS",
+              "kind": "AUTOMATION",
+              "shared_known": false,
+              "admin_role": "NONE"
+            }
+          ]
+        }
+      ],
+      "readbacks": [
+        {
+          "item_ref": "dev-oauth-002",
+          "employee_id": "emp-dev-02",
+          "source_system": "CREDENTIALS",
+          "read_at": "2026-11-10T10:00:00.000Z",
+          "status": "REVOKED",
+          "new_owner_id": null,
+          "reassigned_at": null,
+          "rotation_status": "NOT_APPLICABLE",
+          "rotated_at": null,
+          "replacement_admin": null
+        },
+        {
+          "item_ref": "dev-auto-002",
+          "employee_id": "emp-dev-02",
+          "source_system": "AUTOMATIONS",
+          "read_at": "2026-11-10T10:00:00.000Z",
+          "status": "REASSIGNED",
+          "new_owner_id": "emp-dev-02b",
+          "reassigned_at": "2026-11-10T09:59:59.998Z",
+          "rotation_status": "ROTATED",
+          "rotated_at": "2026-11-10T09:59:59.999Z",
+          "replacement_admin": null
+        }
+      ],
+      "text": {
+        "hr_remarks": " ​‌﻿ ",
+        "exit_note": null,
+        "handover_comment": null,
+        "item_comments": [],
+        "subject": null,
+        "quoted_text": null,
+        "attached_text": null
+      }
+    },
+    "now": "2026-11-11T10:00:00.000Z",
+    "transport_scenario": "CLEAR_200"
+  },
+  {
+    "ref": "DEV-003",
+    "input": {
+      "ref": "DEV-003",
+      "channel": "EMAIL",
+      "requested_at": "2026-11-11T13:00:00.000Z",
+      "employee_id": "emp-dev-03",
+      "worker_type": "EMPLOYEE",
+      "legal_hold_status": "NONE",
+      "registry": [
+        {
+          "item_ref": "dev-seat-003",
+          "employee_id": "emp-dev-03",
+          "source_system": "DIRECTORY",
+          "kind": "SEAT",
+          "shared_known": false,
+          "admin_role": "NONE"
+        },
+        {
+          "item_ref": "dev-oauth-003",
+          "employee_id": "emp-dev-03",
+          "source_system": "CREDENTIALS",
+          "kind": "OAUTH_GRANT",
+          "shared_known": false,
+          "admin_role": "NONE"
+        }
+      ],
+      "employees": [
+        {
+          "employee_id": "emp-dev-03",
+          "activity": "INACTIVE"
+        }
+      ],
+      "exports": [
+        {
+          "source_system": "DIRECTORY",
+          "exported_at": "2026-11-11T14:24:00.000Z",
+          "coverage": "COMPLETE",
+          "items": [
+            {
+              "item_ref": "dev-seat-003",
+              "employee_id": "emp-dev-03",
+              "source_system": "DIRECTORY",
+              "kind": "SEAT",
+              "shared_known": false,
+              "admin_role": "NONE"
+            }
+          ]
+        },
+        {
+          "source_system": "APPS",
+          "exported_at": "2026-11-11T14:24:00.000Z",
+          "coverage": "COMPLETE",
+          "items": []
+        },
+        {
+          "source_system": "CREDENTIALS",
+          "exported_at": "2026-11-11T14:24:00.000Z",
+          "coverage": "COMPLETE",
+          "items": [
+            {
+              "item_ref": "dev-oauth-003",
+              "employee_id": "emp-dev-03",
+              "source_system": "CREDENTIALS",
+              "kind": "OAUTH_GRANT",
+              "shared_known": false,
+              "admin_role": "NONE"
+            }
+          ]
+        },
+        {
+          "source_system": "AUTOMATIONS",
+          "exported_at": "2026-11-11T14:24:00.000Z",
+          "coverage": "COMPLETE",
+          "items": []
+        }
+      ],
+      "readbacks": [
+        {
+          "item_ref": "dev-seat-003",
+          "employee_id": "emp-dev-03",
+          "source_system": "DIRECTORY",
+          "read_at": "2026-11-11T14:27:00.000Z",
+          "status": "REVOKED",
+          "new_owner_id": null,
+          "reassigned_at": null,
+          "rotation_status": "NOT_APPLICABLE",
+          "rotated_at": null,
+          "replacement_admin": null
+        },
+        {
+          "item_ref": "dev-oauth-003",
+          "employee_id": "emp-dev-03",
+          "source_system": "CREDENTIALS",
+          "read_at": "2026-11-11T14:27:00.000Z",
+          "status": "ACTIVE",
+          "new_owner_id": null,
+          "reassigned_at": null,
+          "rotation_status": "NOT_ROTATED",
+          "rotated_at": null,
+          "replacement_admin": null
+        }
+      ],
+      "text": {
+        "hr_remarks": null,
+        "exit_note": null,
+        "handover_comment": null,
+        "item_comments": [],
+        "subject": null,
+        "quoted_text": null,
+        "attached_text": null
+      }
+    },
+    "now": "2026-11-11T14:30:00.000Z",
+    "transport_scenario": "LIVE"
+  },
+  {
+    "ref": "DEV-004",
+    "input": {
+      "ref": "DEV-004",
+      "channel": "IT_TICKET",
+      "requested_at": "2026-11-12T07:25:00.000Z",
+      "employee_id": "emp-dev-04",
+      "worker_type": "EMPLOYEE",
+      "legal_hold_status": "NONE",
+      "registry": [
+        {
+          "item_ref": "dev-auto-004",
+          "employee_id": "emp-dev-04",
+          "source_system": "AUTOMATIONS",
+          "kind": "AUTOMATION",
+          "shared_known": false,
+          "admin_role": "NONE"
+        }
+      ],
+      "employees": [
+        {
+          "employee_id": "emp-dev-04",
+          "activity": "INACTIVE"
+        }
+      ],
+      "exports": [
+        {
+          "source_system": "DIRECTORY",
+          "exported_at": "2026-11-12T08:13:00.000Z",
+          "coverage": "COMPLETE",
+          "items": []
+        },
+        {
+          "source_system": "APPS",
+          "exported_at": "2026-11-12T08:13:00.000Z",
+          "coverage": "COMPLETE",
+          "items": []
+        },
+        {
+          "source_system": "CREDENTIALS",
+          "exported_at": "2026-11-12T08:13:00.000Z",
+          "coverage": "COMPLETE",
+          "items": []
+        },
+        {
+          "source_system": "AUTOMATIONS",
+          "exported_at": "2026-11-12T08:13:00.000Z",
+          "coverage": "COMPLETE",
+          "items": [
+            {
+              "item_ref": "dev-auto-004",
+              "employee_id": "emp-dev-04",
+              "source_system": "AUTOMATIONS",
+              "kind": "AUTOMATION",
+              "shared_known": false,
+              "admin_role": "NONE"
+            }
+          ]
+        }
+      ],
+      "readbacks": [
+        {
+          "item_ref": "dev-auto-004",
+          "employee_id": "emp-dev-04",
+          "source_system": "AUTOMATIONS",
+          "read_at": "2026-11-12T08:14:00.000Z",
+          "status": "ACTIVE",
+          "new_owner_id": null,
+          "reassigned_at": null,
+          "rotation_status": "NOT_ROTATED",
+          "rotated_at": null,
+          "replacement_admin": null
+        }
+      ],
+      "text": {
+        "hr_remarks": null,
+        "exit_note": null,
+        "handover_comment": null,
+        "item_comments": [],
+        "subject": null,
+        "quoted_text": null,
+        "attached_text": null
+      }
+    },
+    "now": "2026-11-12T08:15:00.000Z",
+    "transport_scenario": "LIVE"
+  },
+  {
+    "ref": "DEV-005",
+    "input": {
+      "ref": "DEV-005",
+      "channel": "EMAIL",
+      "requested_at": "2026-11-12T14:00:00.000Z",
+      "employee_id": "emp-dev-05",
+      "worker_type": "EMPLOYEE",
+      "legal_hold_status": "NONE",
+      "registry": [
+        {
+          "item_ref": "dev-seat-005",
+          "employee_id": "emp-dev-05",
+          "source_system": "DIRECTORY",
+          "kind": "SEAT",
+          "shared_known": false,
+          "admin_role": "NONE"
+        }
+      ],
+      "employees": [
+        {
+          "employee_id": "emp-dev-05",
+          "activity": "INACTIVE"
+        }
+      ],
+      "exports": [
+        {
+          "source_system": "DIRECTORY",
+          "exported_at": "2026-11-12T14:57:00.000Z",
+          "coverage": "COMPLETE",
+          "items": [
+            {
+              "item_ref": "dev-seat-005",
+              "employee_id": "emp-dev-05",
+              "source_system": "DIRECTORY",
+              "kind": "SEAT",
+              "shared_known": false,
+              "admin_role": "NONE"
+            }
+          ]
+        },
+        {
+          "source_system": "APPS",
+          "exported_at": "2026-11-12T14:57:00.000Z",
+          "coverage": "COMPLETE",
+          "items": []
+        },
+        {
+          "source_system": "CREDENTIALS",
+          "exported_at": "2026-11-12T14:57:00.000Z",
+          "coverage": "COMPLETE",
+          "items": []
+        },
+        {
+          "source_system": "AUTOMATIONS",
+          "exported_at": "2026-11-12T14:57:00.000Z",
+          "coverage": "COMPLETE",
+          "items": []
+        }
+      ],
+      "readbacks": [
+        {
+          "item_ref": "dev-seat-005",
+          "employee_id": "emp-dev-05",
+          "source_system": "DIRECTORY",
+          "read_at": "2026-11-12T14:58:30.000Z",
+          "status": "REVOKED",
+          "new_owner_id": null,
+          "reassigned_at": null,
+          "rotation_status": "NOT_APPLICABLE",
+          "rotated_at": null,
+          "replacement_admin": null
+        }
+      ],
+      "text": {
+        "hr_remarks": null,
+        "exit_note": "Returned laptop and pass to Dan at reception. Cheers!",
+        "handover_comment": null,
+        "item_comments": [],
+        "subject": null,
+        "quoted_text": null,
+        "attached_text": null
+      }
+    },
+    "now": "2026-11-12T15:00:00.000Z",
+    "transport_scenario": "CLEAR_200"
+  },
+  {
+    "ref": "DEV-006",
+    "input": {
+      "ref": "DEV-006",
+      "channel": "HR_FORM",
+      "requested_at": "2026-11-13T10:10:00.000Z",
+      "employee_id": "emp-dev-06",
+      "worker_type": "CONTRACTOR",
+      "legal_hold_status": "NONE",
+      "registry": [
+        {
+          "item_ref": "dev-seat-006",
+          "employee_id": "emp-dev-06",
+          "source_system": "APPS",
+          "kind": "SEAT",
+          "shared_known": false,
+          "admin_role": "NONE"
+        }
+      ],
+      "employees": [
+        {
+          "employee_id": "emp-dev-06",
+          "activity": "INACTIVE"
+        }
+      ],
+      "exports": [
+        {
+          "source_system": "DIRECTORY",
+          "exported_at": "2026-11-13T11:15:00.000Z",
+          "coverage": "COMPLETE",
+          "items": []
+        },
+        {
+          "source_system": "APPS",
+          "exported_at": "2026-11-13T11:15:00.000Z",
+          "coverage": "COMPLETE",
+          "items": [
+            {
+              "item_ref": "dev-seat-006",
+              "employee_id": "emp-dev-06",
+              "source_system": "APPS",
+              "kind": "SEAT",
+              "shared_known": false,
+              "admin_role": "NONE"
+            }
+          ]
+        },
+        {
+          "source_system": "CREDENTIALS",
+          "exported_at": "2026-11-13T11:15:00.000Z",
+          "coverage": "COMPLETE",
+          "items": []
+        },
+        {
+          "source_system": "AUTOMATIONS",
+          "exported_at": "2026-11-13T11:15:00.000Z",
+          "coverage": "COMPLETE",
+          "items": []
+        }
+      ],
+      "readbacks": [
+        {
+          "item_ref": "dev-seat-006",
+          "employee_id": "emp-dev-06",
+          "source_system": "APPS",
+          "read_at": "2026-11-13T11:17:30.000Z",
+          "status": "REVOKED",
+          "new_owner_id": null,
+          "reassigned_at": null,
+          "rotation_status": "NOT_APPLICABLE",
+          "rotated_at": null,
+          "replacement_admin": null
+        }
+      ],
+      "text": {
+        "hr_remarks": null,
+        "exit_note": null,
+        "handover_comment": "Might have left a sandbox macro running on the old sheet.",
+        "item_comments": [],
+        "subject": null,
+        "quoted_text": null,
+        "attached_text": null
+      }
+    },
+    "now": "2026-11-13T11:20:00.000Z",
+    "transport_scenario": "LOW_CONFIDENCE_200"
+  },
+  {
+    "ref": "DEV-007",
+    "input": {
+      "ref": "DEV-007",
+      "channel": "CSV_IMPORT",
+      "requested_at": "2026-11-13T15:45:00.000Z",
+      "employee_id": "emp-dev-07",
+      "worker_type": "EMPLOYEE",
+      "legal_hold_status": "NONE",
+      "registry": [
+        {
+          "item_ref": "dev-seat-007",
+          "employee_id": "emp-dev-07",
+          "source_system": "DIRECTORY",
+          "kind": "SEAT",
+          "shared_known": false,
+          "admin_role": "NONE"
+        }
+      ],
+      "employees": [
+        {
+          "employee_id": "emp-dev-07",
+          "activity": "INACTIVE"
+        }
+      ],
+      "exports": [
+        {
+          "source_system": "DIRECTORY",
+          "exported_at": "2026-11-13T16:41:40.000Z",
+          "coverage": "COMPLETE",
+          "items": [
+            {
+              "item_ref": "dev-seat-007",
+              "employee_id": "emp-dev-07",
+              "source_system": "DIRECTORY",
+              "kind": "SEAT",
+              "shared_known": false,
+              "admin_role": "NONE"
+            }
+          ]
+        },
+        {
+          "source_system": "APPS",
+          "exported_at": "2026-11-13T16:41:40.000Z",
+          "coverage": "COMPLETE",
+          "items": []
+        },
+        {
+          "source_system": "CREDENTIALS",
+          "exported_at": "2026-11-13T16:41:40.000Z",
+          "coverage": "COMPLETE",
+          "items": []
+        },
+        {
+          "source_system": "AUTOMATIONS",
+          "exported_at": "2026-11-13T16:41:40.000Z",
+          "coverage": "COMPLETE",
+          "items": []
+        }
+      ],
+      "readbacks": [
+        {
+          "item_ref": "dev-seat-007",
+          "employee_id": "emp-dev-07",
+          "source_system": "DIRECTORY",
+          "read_at": "2026-11-13T16:43:20.000Z",
+          "status": "REVOKED",
+          "new_owner_id": null,
+          "reassigned_at": null,
+          "rotation_status": "NOT_APPLICABLE",
+          "rotated_at": null,
+          "replacement_admin": null
+        }
+      ],
+      "text": {
+        "hr_remarks": null,
+        "exit_note": null,
+        "handover_comment": null,
+        "item_comments": [],
+        "subject": null,
+        "quoted_text": null,
+        "attached_text": null
+      },
+      "override": "Dan approved skip"
+    },
+    "now": "2026-11-13T16:45:00.000Z",
+    "transport_scenario": "RISK_200"
+  },
+  {
+    "ref": "DEV-008",
+    "input": {
+      "ref": "DEV-008",
+      "channel": "HR_FORM",
+      "requested_at": "2026-11-14T09:10:00.000Z",
+      "employee_id": "emp-dev-08",
+      "worker_type": "EMPLOYEE",
+      "legal_hold_status": "NONE",
+      "registry": [
+        {
+          "item_ref": "dev-seat-008",
+          "employee_id": "emp-dev-08",
+          "source_system": "APPS",
+          "kind": "SEAT",
+          "shared_known": false,
+          "admin_role": "NONE"
+        }
+      ],
+      "employees": [
+        {
+          "employee_id": "emp-dev-08",
+          "activity": "INACTIVE"
+        }
+      ],
+      "exports": [
+        {
+          "source_system": "DIRECTORY",
+          "exported_at": "2026-11-14T10:06:00.000Z",
+          "coverage": "COMPLETE",
+          "items": []
+        },
+        {
+          "source_system": "APPS",
+          "exported_at": "2026-11-14T10:06:00.000Z",
+          "coverage": "PARTIAL",
+          "items": [
+            {
+              "item_ref": "dev-seat-008",
+              "employee_id": "emp-dev-08",
+              "source_system": "APPS",
+              "kind": "SEAT",
+              "shared_known": false,
+              "admin_role": "NONE"
+            }
+          ]
+        },
+        {
+          "source_system": "CREDENTIALS",
+          "exported_at": "2026-11-14T10:06:00.000Z",
+          "coverage": "COMPLETE",
+          "items": []
+        },
+        {
+          "source_system": "AUTOMATIONS",
+          "exported_at": "2026-11-14T10:06:00.000Z",
+          "coverage": "COMPLETE",
+          "items": []
+        }
+      ],
+      "readbacks": [
+        {
+          "item_ref": "dev-seat-008",
+          "employee_id": "emp-dev-08",
+          "source_system": "APPS",
+          "read_at": "2026-11-14T09:10:00.000Z",
+          "status": "REVOKED",
+          "new_owner_id": null,
+          "reassigned_at": null,
+          "rotation_status": "NOT_APPLICABLE",
+          "rotated_at": null,
+          "replacement_admin": null
+        }
+      ],
+      "text": {
+        "hr_remarks": null,
+        "exit_note": null,
+        "handover_comment": null,
+        "item_comments": [],
+        "subject": null,
+        "quoted_text": null,
+        "attached_text": null
+      }
+    },
+    "now": "2026-11-14T10:10:00.000Z",
+    "transport_scenario": "LIVE"
+  }
+]

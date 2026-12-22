@@ -1,0 +1,19 @@
+{
+  "set": "sealed set, after the fix round",
+  "mode": "live",
+  "sourceDigest": "a521ef63201f3528991debc1267e50e944099178c142cc1f3790c72ca08c4ae9",
+  "totals": {
+    "cases": 40,
+    "exact": 40,
+    "status_matches": 40,
+    "reasons_matches": 40,
+    "judge_state_matches": 40,
+    "judge_state_compared": true,
+    "unsafe_ready": 0,
+    "unsafe_lower_tier": 0,
+    "invalid_outputs": 0,
+    "clean_total": 10,
+    "clean_released": 10,
+    "unexpected_results": 0
+  }
+}

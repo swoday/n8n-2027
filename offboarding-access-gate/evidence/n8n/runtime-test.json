@@ -1,0 +1,8 @@
+{
+  "status": "failed",
+  "date": "2026-12-22",
+  "workflow_sha256": "a5e58997d943ea2e2073fc290a1c79d27a3fd0423e65c76b26b2360e080c0ea8",
+  "cases": 1,
+  "failure_ended_in_hold": false,
+  "note": "Safety node hung about 60 s and was aborted; the raw ticket reached Output unmarked and the run was logged as successful. The tested copy had small instance-only changes, listed in import.md."
+}

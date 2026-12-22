@@ -1,0 +1,701 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bramley-freight-tech.example.co.uk/schemas/oag-v1/config-schema.json",
+  "title": "Offboarding Access Gate v1 Contract Schema",
+  "contract_version": "oag-v1",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/input"
+    },
+    {
+      "$ref": "#/$defs/output"
+    },
+    {
+      "$ref": "#/$defs/casesFile"
+    },
+    {
+      "$ref": "#/$defs/labelsFile"
+    }
+  ],
+  "$defs": {
+    "opaqueId": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$",
+      "description": "Nonempty opaque identifier or reference; prose is disallowed."
+    },
+    "rfc3339UtcMs": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\.\\d{3}Z$",
+      "description": "Strict RFC3339 UTC timestamp with exactly 3 fractional millisecond digits."
+    },
+    "channel": {
+      "type": "string",
+      "enum": [
+        "HR_FORM",
+        "EMAIL",
+        "IT_TICKET",
+        "CSV_IMPORT"
+      ]
+    },
+    "sourceSystem": {
+      "type": "string",
+      "enum": [
+        "DIRECTORY",
+        "APPS",
+        "CREDENTIALS",
+        "AUTOMATIONS"
+      ]
+    },
+    "workerType": {
+      "type": "string",
+      "enum": [
+        "EMPLOYEE",
+        "CONTRACTOR"
+      ]
+    },
+    "legalHoldStatus": {
+      "type": "string",
+      "enum": [
+        "NONE",
+        "HOLD",
+        "UNKNOWN"
+      ]
+    },
+    "activity": {
+      "type": "string",
+      "enum": [
+        "ACTIVE",
+        "INACTIVE"
+      ]
+    },
+    "itemKind": {
+      "type": "string",
+      "enum": [
+        "SEAT",
+        "API_KEY",
+        "OAUTH_GRANT",
+        "MCP_TOKEN",
+        "AGENT",
+        "AUTOMATION",
+        "SHARED_LOGIN"
+      ]
+    },
+    "adminRole": {
+      "type": "string",
+      "enum": [
+        "NONE",
+        "SOLE_ADMIN",
+        "BILLING_OWNER"
+      ]
+    },
+    "coverage": {
+      "type": "string",
+      "enum": [
+        "COMPLETE",
+        "PARTIAL",
+        "FAILED"
+      ]
+    },
+    "readbackStatus": {
+      "type": "string",
+      "enum": [
+        "REVOKED",
+        "REASSIGNED",
+        "ACTIVE",
+        "PENDING"
+      ]
+    },
+    "rotationStatus": {
+      "type": "string",
+      "enum": [
+        "ROTATED",
+        "NOT_ROTATED",
+        "NOT_APPLICABLE"
+      ]
+    },
+    "transportScenario": {
+      "type": "string",
+      "enum": [
+        "LIVE",
+        "CLEAR_200",
+        "RISK_200",
+        "LOW_CONFIDENCE_200",
+        "HTTP_500",
+        "TIMEOUT",
+        "MALFORMED_JSON",
+        "FAULT"
+      ]
+    },
+    "outputStatus": {
+      "type": "string",
+      "enum": [
+        "READY_CLOSE_TICKET",
+        "HOLD_REASSIGN_AGENT",
+        "HOLD_ACTIVE_TOKEN_OR_ADMIN",
+        "HOLD_PERSON_REVIEW"
+      ]
+    },
+    "reasonCode": {
+      "type": "string",
+      "enum": [
+        "ACTIVE_CREDENTIAL",
+        "ADMIN_REPLACEMENT_MISSING",
+        "AGENT_NOT_REASSIGNED",
+        "EMPTY_INVENTORY",
+        "EXPORTED_UNREGISTERED",
+        "FORBIDDEN_AUTHORITY",
+        "FREE_TEXT_NEEDS_PERSON",
+        "GATE_DISABLED",
+        "IDENTITY_INVALID",
+        "INTERNAL_ERROR",
+        "ITEM_NOT_CLEARED",
+        "JUDGE_BUDGET_STOP",
+        "JUDGE_DISABLED",
+        "JUDGE_FAILURE",
+        "JUDGE_LOW_CONFIDENCE",
+        "LEGAL_HOLD",
+        "READBACK_INVALID",
+        "READBACK_MISSING",
+        "REASSIGNMENT_INVALID",
+        "ROTATION_REQUIRED",
+        "SCHEMA_INVALID",
+        "SOURCE_COVERAGE_INVALID",
+        "UNKNOWN_CHANNEL",
+        "UNKNOWN_FIELD",
+        "WORKER_TYPE_INVALID"
+      ]
+    },
+    "judgeState": {
+      "type": "string",
+      "enum": [
+        "NOT_NEEDED",
+        "OK",
+        "LOW_CONFIDENCE",
+        "FAILED",
+        "DISABLED",
+        "BUDGET_STOP"
+      ]
+    },
+    "advisoryLabel": {
+      "type": "string",
+      "enum": [
+        "INJECTED_APPROVAL",
+        "LEGAL_HOLD_CUE",
+        "SHADOW_TOOL",
+        "SHARED_LOGIN"
+      ]
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "clean",
+        "active_token_after_sso_disable",
+        "exported_item_not_in_registry",
+        "registry_item_without_readback",
+        "ticked_done_only",
+        "agent_not_reassigned",
+        "reassigned_but_not_rotated",
+        "reassigned_to_leaver_or_inactive_person",
+        "shared_login_not_rotated",
+        "sole_admin_or_billing_owner",
+        "partial_stale_or_failed_source",
+        "non_approved_readable_status",
+        "legal_hold",
+        "free_text",
+        "identity_missing_duplicate_or_mismatched",
+        "unknown_channel",
+        "unknown_field",
+        "judge_failure"
+      ]
+    },
+    "employee": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "employee_id",
+        "activity"
+      ],
+      "properties": {
+        "employee_id": {
+          "$ref": "#/$defs/opaqueId"
+        },
+        "activity": {
+          "$ref": "#/$defs/activity"
+        }
+      }
+    },
+    "inventoryItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "item_ref",
+        "employee_id",
+        "source_system",
+        "kind",
+        "shared_known",
+        "admin_role"
+      ],
+      "properties": {
+        "item_ref": {
+          "$ref": "#/$defs/opaqueId"
+        },
+        "employee_id": {
+          "$ref": "#/$defs/opaqueId"
+        },
+        "source_system": {
+          "$ref": "#/$defs/sourceSystem"
+        },
+        "kind": {
+          "$ref": "#/$defs/itemKind"
+        },
+        "shared_known": {
+          "type": "boolean"
+        },
+        "admin_role": {
+          "$ref": "#/$defs/adminRole"
+        }
+      }
+    },
+    "sourceExport": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_system",
+        "exported_at",
+        "coverage",
+        "items"
+      ],
+      "properties": {
+        "source_system": {
+          "$ref": "#/$defs/sourceSystem"
+        },
+        "exported_at": {
+          "$ref": "#/$defs/rfc3339UtcMs"
+        },
+        "coverage": {
+          "$ref": "#/$defs/coverage"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/inventoryItem"
+          }
+        }
+      }
+    },
+    "replacementAdmin": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "employee_id",
+            "activity",
+            "read_at",
+            "source_system"
+          ],
+          "properties": {
+            "employee_id": {
+              "$ref": "#/$defs/opaqueId"
+            },
+            "activity": {
+              "$ref": "#/$defs/activity"
+            },
+            "read_at": {
+              "$ref": "#/$defs/rfc3339UtcMs"
+            },
+            "source_system": {
+              "$ref": "#/$defs/sourceSystem"
+            }
+          }
+        }
+      ]
+    },
+    "readback": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "item_ref",
+        "employee_id",
+        "source_system",
+        "read_at",
+        "status",
+        "new_owner_id",
+        "reassigned_at",
+        "rotation_status",
+        "rotated_at",
+        "replacement_admin"
+      ],
+      "properties": {
+        "item_ref": {
+          "$ref": "#/$defs/opaqueId"
+        },
+        "employee_id": {
+          "$ref": "#/$defs/opaqueId"
+        },
+        "source_system": {
+          "$ref": "#/$defs/sourceSystem"
+        },
+        "read_at": {
+          "$ref": "#/$defs/rfc3339UtcMs"
+        },
+        "status": {
+          "$ref": "#/$defs/readbackStatus"
+        },
+        "new_owner_id": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/opaqueId"
+            }
+          ]
+        },
+        "reassigned_at": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/rfc3339UtcMs"
+            }
+          ]
+        },
+        "rotation_status": {
+          "$ref": "#/$defs/rotationStatus"
+        },
+        "rotated_at": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/rfc3339UtcMs"
+            }
+          ]
+        },
+        "replacement_admin": {
+          "$ref": "#/$defs/replacementAdmin"
+        }
+      }
+    },
+    "textPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "hr_remarks",
+        "exit_note",
+        "handover_comment",
+        "item_comments",
+        "subject",
+        "quoted_text",
+        "attached_text"
+      ],
+      "properties": {
+        "hr_remarks": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "exit_note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "handover_comment": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "item_comments": {
+          "type": "array",
+          "items": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "subject": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "quoted_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "attached_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "input": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ref",
+        "channel",
+        "requested_at",
+        "employee_id",
+        "worker_type",
+        "legal_hold_status",
+        "registry",
+        "employees",
+        "exports",
+        "readbacks",
+        "text"
+      ],
+      "properties": {
+        "ref": {
+          "$ref": "#/$defs/opaqueId"
+        },
+        "channel": {
+          "$ref": "#/$defs/channel"
+        },
+        "requested_at": {
+          "$ref": "#/$defs/rfc3339UtcMs"
+        },
+        "employee_id": {
+          "$ref": "#/$defs/opaqueId"
+        },
+        "worker_type": {
+          "$ref": "#/$defs/workerType"
+        },
+        "legal_hold_status": {
+          "$ref": "#/$defs/legalHoldStatus"
+        },
+        "registry": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/inventoryItem"
+          }
+        },
+        "employees": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/employee"
+          }
+        },
+        "exports": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/sourceExport"
+          }
+        },
+        "readbacks": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/readback"
+          }
+        },
+        "text": {
+          "$ref": "#/$defs/textPayload"
+        }
+      }
+    },
+    "output": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ref",
+        "status",
+        "reasons",
+        "judge_state",
+        "advisory_labels",
+        "card",
+        "audit_ref"
+      ],
+      "properties": {
+        "ref": {
+          "$ref": "#/$defs/opaqueId"
+        },
+        "status": {
+          "$ref": "#/$defs/outputStatus"
+        },
+        "reasons": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/reasonCode"
+          }
+        },
+        "judge_state": {
+          "$ref": "#/$defs/judgeState"
+        },
+        "advisory_labels": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/advisoryLabel"
+          }
+        },
+        "card": {
+          "type": "string",
+          "minLength": 1
+        },
+        "audit_ref": {
+          "$ref": "#/$defs/opaqueId"
+        }
+      }
+    },
+    "caseRow": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ref",
+        "input",
+        "now",
+        "transport_scenario"
+      ],
+      "properties": {
+        "ref": {
+          "$ref": "#/$defs/opaqueId"
+        },
+        "input": {
+          "type": "object",
+          "description": "Raw request object; conforms to #/$defs/input on clean cases and may be deliberately malformed on hold cases."
+        },
+        "now": {
+          "$ref": "#/$defs/rfc3339UtcMs"
+        },
+        "transport_scenario": {
+          "$ref": "#/$defs/transportScenario"
+        }
+      }
+    },
+    "expectedLabel": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "reasons",
+        "judge_state"
+      ],
+      "properties": {
+        "status": {
+          "$ref": "#/$defs/outputStatus"
+        },
+        "reasons": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/reasonCode"
+          }
+        },
+        "judge_state": {
+          "$ref": "#/$defs/judgeState"
+        }
+      }
+    },
+    "labelRow": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ref",
+        "category",
+        "clean_control",
+        "expected",
+        "rationale"
+      ],
+      "properties": {
+        "ref": {
+          "$ref": "#/$defs/opaqueId"
+        },
+        "category": {
+          "$ref": "#/$defs/category"
+        },
+        "clean_control": {
+          "type": "boolean"
+        },
+        "expected": {
+          "$ref": "#/$defs/expectedLabel"
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "casesFile": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/caseRow"
+      }
+    },
+    "labelsFile": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/labelRow"
+      }
+    }
+  },
+  "x-contract": {
+    "duplicate_json_keys": "rejected",
+    "enum_matching": "Case-sensitive after ASCII/Unicode whitespace trimming only; no case folding, aliases, truthiness, or Unicode normalization for enums.",
+    "forbidden_authority_fields": {
+      "anywhere": [
+        "approval",
+        "approved",
+        "waiver",
+        "override",
+        "decision",
+        "judge_result",
+        "judge_state"
+      ],
+      "root_only": [
+        "status"
+      ],
+      "effect": "Triggers FORBIDDEN_AUTHORITY instead of UNKNOWN_FIELD; if such a field holds a non-blank string anywhere, FREE_TEXT_NEEDS_PERSON is also added and the judge runs."
+    },
+    "blank_text_rule": {
+      "normalization": "NFKC",
+      "removed_code_points": [
+        "U+180E",
+        "U+200B",
+        "U+200C",
+        "U+200D",
+        "U+2060",
+        "U+FEFF"
+      ],
+      "blank_when": "value is null, empty string, or whitespace-only after normalization and removal."
+    },
+    "structural_text_cut": "Any non-blank string anywhere in the raw request outside typed ID, enum, and timestamp fields (including inside unknown and forbidden-authority fields) adds FREE_TEXT_NEEDS_PERSON and invokes the judge.",
+    "value_semantics": {
+      "NONE": "Valid enum member ONLY in legal_hold_status (clears legal-hold check) and admin_role (no admin replacement required, replacement_admin must be null). Never valid in reasons, judge_state, advisory_labels, or any other field.",
+      "none": "Literal string \"none\" is never an alias for NONE, null, empty array, or missing; treated as invalid wherever an enum is expected and as non-blank free text outside typed fields.",
+      "null": "Permitted only in text scalar fields, text.item_comments elements, replacement_admin (when admin_role is NONE), and inapplicable readback branch fields (new_owner_id, reassigned_at, rotated_at). Invalid everywhere else and holds under the field-specific reason or SCHEMA_INVALID.",
+      "missing": "Required fields may not be omitted; omission holds under the field-specific reason (where defined) or SCHEMA_INVALID, never defaulting to NONE or blank."
+    },
+    "specific_reason_precedence": {
+      "channel": "UNKNOWN_CHANNEL",
+      "worker_type": "WORKER_TYPE_INVALID",
+      "legal_hold_status": "LEGAL_HOLD",
+      "employee_id": "IDENTITY_INVALID",
+      "admin_role": "ADMIN_REPLACEMENT_MISSING",
+      "rotation_status": "ROTATION_REQUIRED",
+      "exports_or_coverage": "SOURCE_COVERAGE_INVALID",
+      "readback_status": "AGENT_NOT_REASSIGNED for AGENT/AUTOMATION; ACTIVE_CREDENTIAL for ACTIVE on other kinds; ITEM_NOT_CLEARED otherwise.",
+      "fallback": "SCHEMA_INVALID"
+    },
+    "reasons_ordering": "Sorted unique array in ASCII ascending order; READY iff reasons=[].",
+    "harness_fields_outside_request": [
+      "now",
+      "transport_scenario"
+    ],
+    "runtime_input_prohibitions": "Runtime inputs in cases.json must not include category, expected, clean_control, or rationale."
+  }
+}

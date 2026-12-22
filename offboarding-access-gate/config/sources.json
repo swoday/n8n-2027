@@ -1,0 +1,16 @@
+{
+  "contract_version": "oag-v1",
+  "requiredSources": [
+    "DIRECTORY",
+    "APPS",
+    "CREDENTIALS",
+    "AUTOMATIONS"
+  ],
+  "coverage_enum": [
+    "COMPLETE",
+    "PARTIAL",
+    "FAILED"
+  ],
+  "required_coverage": "COMPLETE",
+  "invalid_coverage_reason": "SOURCE_COVERAGE_INVALID"
+}

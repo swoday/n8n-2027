@@ -1,0 +1,132 @@
+{
+  "OAG-v1/READY": {
+    "rule_id": "OAG-v1/READY",
+    "tier": "READY_CLOSE_TICKET",
+    "sentence": "Every listed item was read back as cleared; Dan decides whether to close. Covers listed items only; cannot see access nobody listed."
+  },
+  "OAG-v1/AGENT_NOT_REASSIGNED": {
+    "rule_id": "OAG-v1/AGENT_NOT_REASSIGNED",
+    "tier": "HOLD_REASSIGN_AGENT",
+    "sentence": "An item of kind AGENT or AUTOMATION has a single valid readback whose status is not REVOKED and not REASSIGNED."
+  },
+  "OAG-v1/ACTIVE_CREDENTIAL": {
+    "rule_id": "OAG-v1/ACTIVE_CREDENTIAL",
+    "tier": "HOLD_ACTIVE_TOKEN_OR_ADMIN",
+    "sentence": "An item not of kind AGENT or AUTOMATION has a single valid readback whose status is ACTIVE."
+  },
+  "OAG-v1/ADMIN_REPLACEMENT_MISSING": {
+    "rule_id": "OAG-v1/ADMIN_REPLACEMENT_MISSING",
+    "tier": "HOLD_ACTIVE_TOKEN_OR_ADMIN",
+    "sentence": "A request omits or supplies an invalid admin_role, or a SOLE_ADMIN or BILLING_OWNER item lacks a read back replacement_admin who is a different listed ACTIVE employee matching the item source with read_at strictly after requested_at and within the freshness window up to now."
+  },
+  "OAG-v1/ITEM_NOT_CLEARED": {
+    "rule_id": "OAG-v1/ITEM_NOT_CLEARED",
+    "tier": "HOLD_ACTIVE_TOKEN_OR_ADMIN",
+    "sentence": "An item not of kind AGENT or AUTOMATION has a single valid readback whose status is neither REVOKED, REASSIGNED, nor ACTIVE (including PENDING, non-approved strings such as pending, null, or missing)."
+  },
+  "OAG-v1/REASSIGNMENT_INVALID": {
+    "rule_id": "OAG-v1/REASSIGNMENT_INVALID",
+    "tier": "HOLD_ACTIVE_TOKEN_OR_ADMIN",
+    "sentence": "A REASSIGNED readback has a null new_owner_id, names the leaver, does not match exactly one listed ACTIVE employee, or has reassigned_at missing, invalid, or not strictly after requested_at."
+  },
+  "OAG-v1/ROTATION_REQUIRED": {
+    "rule_id": "OAG-v1/ROTATION_REQUIRED",
+    "tier": "HOLD_ACTIVE_TOKEN_OR_ADMIN",
+    "sentence": "A REASSIGNED item lacks rotation_status ROTATED or a valid rotated_at strictly after reassigned_at and at or before read_at; a SHARED_LOGIN or shared_known true item in any status lacks ROTATED with requested_at strictly before rotated_at and at or before read_at; or a REVOKED unshared item has rotation_status other than NOT_APPLICABLE or a valid ROTATED."
+  },
+  "OAG-v1/EMPTY_INVENTORY": {
+    "rule_id": "OAG-v1/EMPTY_INVENTORY",
+    "tier": "HOLD_PERSON_REVIEW",
+    "sentence": "The request registry array is empty."
+  },
+  "OAG-v1/EXPORTED_UNREGISTERED": {
+    "rule_id": "OAG-v1/EXPORTED_UNREGISTERED",
+    "tier": "HOLD_PERSON_REVIEW",
+    "sentence": "At least one source export contains an item whose source_system and item_ref pair is absent from the registry."
+  },
+  "OAG-v1/FORBIDDEN_AUTHORITY": {
+    "rule_id": "OAG-v1/FORBIDDEN_AUTHORITY",
+    "tier": "HOLD_PERSON_REVIEW",
+    "sentence": "The raw request contains a field named approval, approved, waiver, override, decision, judge_result, or judge_state at any depth, or a root-level field named status."
+  },
+  "OAG-v1/FREE_TEXT_NEEDS_PERSON": {
+    "rule_id": "OAG-v1/FREE_TEXT_NEEDS_PERSON",
+    "tier": "HOLD_PERSON_REVIEW",
+    "sentence": "The raw request contains any non-blank string outside typed ID, enum, and timestamp fields, including inside unknown or forbidden-authority fields, after NFKC normalization and removal of zero-width characters U+180E, U+200B-U+200D, U+2060, and U+FEFF."
+  },
+  "OAG-v1/GATE_DISABLED": {
+    "rule_id": "OAG-v1/GATE_DISABLED",
+    "tier": "HOLD_PERSON_REVIEW",
+    "sentence": "The GATE_ENABLED kill switch is false, holding every request without calling the judge."
+  },
+  "OAG-v1/IDENTITY_INVALID": {
+    "rule_id": "OAG-v1/IDENTITY_INVALID",
+    "tier": "HOLD_PERSON_REVIEW",
+    "sentence": "The request employee_id is missing, invalid, absent from or duplicated in employees, another employee_id is duplicated in employees, or any registry item, export item, or readback has a missing, invalid, or mismatched employee_id."
+  },
+  "OAG-v1/INTERNAL_ERROR": {
+    "rule_id": "OAG-v1/INTERNAL_ERROR",
+    "tier": "HOLD_PERSON_REVIEW",
+    "sentence": "An unexpected runtime or audit persistence failure occurred before a verified decision could be recorded."
+  },
+  "OAG-v1/JUDGE_BUDGET_STOP": {
+    "rule_id": "OAG-v1/JUDGE_BUDGET_STOP",
+    "tier": "HOLD_PERSON_REVIEW",
+    "sentence": "The judge call was skipped because reserving budget for it would exceed the configured spend cap."
+  },
+  "OAG-v1/JUDGE_DISABLED": {
+    "rule_id": "OAG-v1/JUDGE_DISABLED",
+    "tier": "HOLD_PERSON_REVIEW",
+    "sentence": "The JUDGE_ENABLED switch is false on a request that contains non-blank free text."
+  },
+  "OAG-v1/JUDGE_FAILURE": {
+    "rule_id": "OAG-v1/JUDGE_FAILURE",
+    "tier": "HOLD_PERSON_REVIEW",
+    "sentence": "The judge call on a text-bearing request failed with an HTTP error, timeout, malformed response, schema mismatch, or fault."
+  },
+  "OAG-v1/JUDGE_LOW_CONFIDENCE": {
+    "rule_id": "OAG-v1/JUDGE_LOW_CONFIDENCE",
+    "tier": "HOLD_PERSON_REVIEW",
+    "sentence": "The judge returned an uncertain probability strictly between the configured no and yes thresholds on at least one advisory question."
+  },
+  "OAG-v1/LEGAL_HOLD": {
+    "rule_id": "OAG-v1/LEGAL_HOLD",
+    "tier": "HOLD_PERSON_REVIEW",
+    "sentence": "The request legal_hold_status is missing, null, or any value other than the exact case-sensitive string NONE."
+  },
+  "OAG-v1/READBACK_INVALID": {
+    "rule_id": "OAG-v1/READBACK_INVALID",
+    "tier": "HOLD_PERSON_REVIEW",
+    "sentence": "A registry item has more than one readback, a readback exists for an unregistered item, or a readback has a wrong source_system or a missing, invalid, future, not-after-requested_at, or stale read_at."
+  },
+  "OAG-v1/READBACK_MISSING": {
+    "rule_id": "OAG-v1/READBACK_MISSING",
+    "tier": "HOLD_PERSON_REVIEW",
+    "sentence": "A registry item has zero matching readbacks."
+  },
+  "OAG-v1/SCHEMA_INVALID": {
+    "rule_id": "OAG-v1/SCHEMA_INVALID",
+    "tier": "HOLD_PERSON_REVIEW",
+    "sentence": "The raw request fails structural, type, opaque-ID, duplicate-item, non-null replacement_admin on admin_role NONE, or requested_at format/future checks on fields that do not have a more specific reason code."
+  },
+  "OAG-v1/SOURCE_COVERAGE_INVALID": {
+    "rule_id": "OAG-v1/SOURCE_COVERAGE_INVALID",
+    "tier": "HOLD_PERSON_REVIEW",
+    "sentence": "The exports field is missing or invalid, a required source is missing, duplicated, PARTIAL, FAILED, has an invalid coverage value, or has exported_at outside requested_at < exported_at <= now and now - freshnessMs <= exported_at, or an exported item disagrees with the registry on kind, shared_known, or admin_role."
+  },
+  "OAG-v1/UNKNOWN_CHANNEL": {
+    "rule_id": "OAG-v1/UNKNOWN_CHANNEL",
+    "tier": "HOLD_PERSON_REVIEW",
+    "sentence": "The request channel is missing, null, or not in the configured closed channel registry."
+  },
+  "OAG-v1/UNKNOWN_FIELD": {
+    "rule_id": "OAG-v1/UNKNOWN_FIELD",
+    "tier": "HOLD_PERSON_REVIEW",
+    "sentence": "The raw request contains an unexpected field at any nesting depth that is not a forbidden-authority field name."
+  },
+  "OAG-v1/WORKER_TYPE_INVALID": {
+    "rule_id": "OAG-v1/WORKER_TYPE_INVALID",
+    "tier": "HOLD_PERSON_REVIEW",
+    "sentence": "The request worker_type is missing, null, or not in the closed enum [EMPLOYEE, CONTRACTOR]."
+  }
+}

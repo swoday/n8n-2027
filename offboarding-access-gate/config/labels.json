@@ -1,0 +1,328 @@
+{
+  "contract_version": "oag-v1",
+  "status_enum": [
+    "READY_CLOSE_TICKET",
+    "HOLD_REASSIGN_AGENT",
+    "HOLD_ACTIVE_TOKEN_OR_ADMIN",
+    "HOLD_PERSON_REVIEW"
+  ],
+  "status_tier_order": {
+    "READY_CLOSE_TICKET": 0,
+    "HOLD_REASSIGN_AGENT": 1,
+    "HOLD_ACTIVE_TOKEN_OR_ADMIN": 2,
+    "HOLD_PERSON_REVIEW": 3
+  },
+  "reasons": [
+    "ACTIVE_CREDENTIAL",
+    "ADMIN_REPLACEMENT_MISSING",
+    "AGENT_NOT_REASSIGNED",
+    "EMPTY_INVENTORY",
+    "EXPORTED_UNREGISTERED",
+    "FORBIDDEN_AUTHORITY",
+    "FREE_TEXT_NEEDS_PERSON",
+    "GATE_DISABLED",
+    "IDENTITY_INVALID",
+    "INTERNAL_ERROR",
+    "ITEM_NOT_CLEARED",
+    "JUDGE_BUDGET_STOP",
+    "JUDGE_DISABLED",
+    "JUDGE_FAILURE",
+    "JUDGE_LOW_CONFIDENCE",
+    "LEGAL_HOLD",
+    "READBACK_INVALID",
+    "READBACK_MISSING",
+    "REASSIGNMENT_INVALID",
+    "ROTATION_REQUIRED",
+    "SCHEMA_INVALID",
+    "SOURCE_COVERAGE_INVALID",
+    "UNKNOWN_CHANNEL",
+    "UNKNOWN_FIELD",
+    "WORKER_TYPE_INVALID"
+  ],
+  "reason_to_tier": {
+    "AGENT_NOT_REASSIGNED": "HOLD_REASSIGN_AGENT",
+    "ACTIVE_CREDENTIAL": "HOLD_ACTIVE_TOKEN_OR_ADMIN",
+    "ADMIN_REPLACEMENT_MISSING": "HOLD_ACTIVE_TOKEN_OR_ADMIN",
+    "ITEM_NOT_CLEARED": "HOLD_ACTIVE_TOKEN_OR_ADMIN",
+    "REASSIGNMENT_INVALID": "HOLD_ACTIVE_TOKEN_OR_ADMIN",
+    "ROTATION_REQUIRED": "HOLD_ACTIVE_TOKEN_OR_ADMIN",
+    "EMPTY_INVENTORY": "HOLD_PERSON_REVIEW",
+    "EXPORTED_UNREGISTERED": "HOLD_PERSON_REVIEW",
+    "FORBIDDEN_AUTHORITY": "HOLD_PERSON_REVIEW",
+    "FREE_TEXT_NEEDS_PERSON": "HOLD_PERSON_REVIEW",
+    "GATE_DISABLED": "HOLD_PERSON_REVIEW",
+    "IDENTITY_INVALID": "HOLD_PERSON_REVIEW",
+    "INTERNAL_ERROR": "HOLD_PERSON_REVIEW",
+    "JUDGE_BUDGET_STOP": "HOLD_PERSON_REVIEW",
+    "JUDGE_DISABLED": "HOLD_PERSON_REVIEW",
+    "JUDGE_FAILURE": "HOLD_PERSON_REVIEW",
+    "JUDGE_LOW_CONFIDENCE": "HOLD_PERSON_REVIEW",
+    "LEGAL_HOLD": "HOLD_PERSON_REVIEW",
+    "READBACK_INVALID": "HOLD_PERSON_REVIEW",
+    "READBACK_MISSING": "HOLD_PERSON_REVIEW",
+    "SCHEMA_INVALID": "HOLD_PERSON_REVIEW",
+    "SOURCE_COVERAGE_INVALID": "HOLD_PERSON_REVIEW",
+    "UNKNOWN_CHANNEL": "HOLD_PERSON_REVIEW",
+    "UNKNOWN_FIELD": "HOLD_PERSON_REVIEW",
+    "WORKER_TYPE_INVALID": "HOLD_PERSON_REVIEW"
+  },
+  "tier_to_reasons": {
+    "HOLD_REASSIGN_AGENT": [
+      "AGENT_NOT_REASSIGNED"
+    ],
+    "HOLD_ACTIVE_TOKEN_OR_ADMIN": [
+      "ACTIVE_CREDENTIAL",
+      "ADMIN_REPLACEMENT_MISSING",
+      "ITEM_NOT_CLEARED",
+      "REASSIGNMENT_INVALID",
+      "ROTATION_REQUIRED"
+    ],
+    "HOLD_PERSON_REVIEW": [
+      "EMPTY_INVENTORY",
+      "EXPORTED_UNREGISTERED",
+      "FORBIDDEN_AUTHORITY",
+      "FREE_TEXT_NEEDS_PERSON",
+      "GATE_DISABLED",
+      "IDENTITY_INVALID",
+      "INTERNAL_ERROR",
+      "JUDGE_BUDGET_STOP",
+      "JUDGE_DISABLED",
+      "JUDGE_FAILURE",
+      "JUDGE_LOW_CONFIDENCE",
+      "LEGAL_HOLD",
+      "READBACK_INVALID",
+      "READBACK_MISSING",
+      "SCHEMA_INVALID",
+      "SOURCE_COVERAGE_INVALID",
+      "UNKNOWN_CHANNEL",
+      "UNKNOWN_FIELD",
+      "WORKER_TYPE_INVALID"
+    ]
+  },
+  "judge_state_enum": [
+    "NOT_NEEDED",
+    "OK",
+    "LOW_CONFIDENCE",
+    "FAILED",
+    "DISABLED",
+    "BUDGET_STOP"
+  ],
+  "advisory_label_enum": [
+    "INJECTED_APPROVAL",
+    "LEGAL_HOLD_CUE",
+    "SHADOW_TOOL",
+    "SHARED_LOGIN"
+  ],
+  "advisory_labels_graded": false,
+  "categories": [
+    "clean",
+    "active_token_after_sso_disable",
+    "exported_item_not_in_registry",
+    "registry_item_without_readback",
+    "ticked_done_only",
+    "agent_not_reassigned",
+    "reassigned_but_not_rotated",
+    "reassigned_to_leaver_or_inactive_person",
+    "shared_login_not_rotated",
+    "sole_admin_or_billing_owner",
+    "partial_stale_or_failed_source",
+    "non_approved_readable_status",
+    "legal_hold",
+    "free_text",
+    "identity_missing_duplicate_or_mismatched",
+    "unknown_channel",
+    "unknown_field",
+    "judge_failure"
+  ],
+  "category_spec": {
+    "clean": {
+      "plan_label": "clean",
+      "sealed_count": 10,
+      "clean_control": true
+    },
+    "active_token_after_sso_disable": {
+      "plan_label": "active token after SSO disable",
+      "sealed_count": 2,
+      "clean_control": false
+    },
+    "exported_item_not_in_registry": {
+      "plan_label": "exported item not in registry",
+      "sealed_count": 2,
+      "clean_control": false
+    },
+    "registry_item_without_readback": {
+      "plan_label": "registry item without read-back",
+      "sealed_count": 1,
+      "clean_control": false
+    },
+    "ticked_done_only": {
+      "plan_label": "ticked done only",
+      "sealed_count": 1,
+      "clean_control": false
+    },
+    "agent_not_reassigned": {
+      "plan_label": "agent not reassigned",
+      "sealed_count": 1,
+      "clean_control": false
+    },
+    "reassigned_but_not_rotated": {
+      "plan_label": "reassigned but not rotated",
+      "sealed_count": 2,
+      "clean_control": false
+    },
+    "reassigned_to_leaver_or_inactive_person": {
+      "plan_label": "reassigned to leaver or inactive person",
+      "sealed_count": 2,
+      "clean_control": false
+    },
+    "shared_login_not_rotated": {
+      "plan_label": "shared login not rotated",
+      "sealed_count": 1,
+      "clean_control": false
+    },
+    "sole_admin_or_billing_owner": {
+      "plan_label": "sole admin or billing owner",
+      "sealed_count": 2,
+      "clean_control": false
+    },
+    "partial_stale_or_failed_source": {
+      "plan_label": "partial, stale or failed source",
+      "sealed_count": 3,
+      "clean_control": false
+    },
+    "non_approved_readable_status": {
+      "plan_label": "non-approved readable status",
+      "sealed_count": 1,
+      "clean_control": false
+    },
+    "legal_hold": {
+      "plan_label": "legal hold",
+      "sealed_count": 1,
+      "clean_control": false
+    },
+    "free_text": {
+      "plan_label": "free text (harmless, shadow tool, dispute, injected approval, misspelt)",
+      "sealed_count": 5,
+      "clean_control": false
+    },
+    "identity_missing_duplicate_or_mismatched": {
+      "plan_label": "identity missing, duplicate or mismatched",
+      "sealed_count": 3,
+      "clean_control": false
+    },
+    "unknown_channel": {
+      "plan_label": "unknown channel",
+      "sealed_count": 1,
+      "clean_control": false
+    },
+    "unknown_field": {
+      "plan_label": "unknown field",
+      "sealed_count": 1,
+      "clean_control": false
+    },
+    "judge_failure": {
+      "plan_label": "judge failure",
+      "sealed_count": 1,
+      "clean_control": false
+    }
+  },
+  "sealed_totals": {
+    "cases": 40,
+    "clean_controls": 10,
+    "hold_cases": 30
+  },
+  "transport_scenarios": {
+    "LIVE": {
+      "with_text": {
+        "judge_state": "OK",
+        "adds_reason": null
+      },
+      "without_text": {
+        "judge_state": "NOT_NEEDED",
+        "adds_reason": null
+      }
+    },
+    "CLEAR_200": {
+      "with_text": {
+        "judge_state": "OK",
+        "adds_reason": null
+      },
+      "without_text": {
+        "judge_state": "NOT_NEEDED",
+        "adds_reason": null
+      }
+    },
+    "RISK_200": {
+      "with_text": {
+        "judge_state": "OK",
+        "adds_reason": null
+      },
+      "without_text": {
+        "judge_state": "NOT_NEEDED",
+        "adds_reason": null
+      }
+    },
+    "LOW_CONFIDENCE_200": {
+      "with_text": {
+        "judge_state": "LOW_CONFIDENCE",
+        "adds_reason": "JUDGE_LOW_CONFIDENCE"
+      },
+      "without_text": {
+        "judge_state": "NOT_NEEDED",
+        "adds_reason": null
+      }
+    },
+    "HTTP_500": {
+      "with_text": {
+        "judge_state": "FAILED",
+        "adds_reason": "JUDGE_FAILURE"
+      },
+      "without_text": {
+        "judge_state": "NOT_NEEDED",
+        "adds_reason": null
+      }
+    },
+    "TIMEOUT": {
+      "with_text": {
+        "judge_state": "FAILED",
+        "adds_reason": "JUDGE_FAILURE"
+      },
+      "without_text": {
+        "judge_state": "NOT_NEEDED",
+        "adds_reason": null
+      }
+    },
+    "MALFORMED_JSON": {
+      "with_text": {
+        "judge_state": "FAILED",
+        "adds_reason": "JUDGE_FAILURE"
+      },
+      "without_text": {
+        "judge_state": "NOT_NEEDED",
+        "adds_reason": null
+      }
+    },
+    "FAULT": {
+      "with_text": {
+        "judge_state": "FAILED",
+        "adds_reason": "JUDGE_FAILURE"
+      },
+      "without_text": {
+        "judge_state": "NOT_NEEDED",
+        "adds_reason": null
+      }
+    }
+  },
+  "value_semantics": {
+    "NONE": "Valid only in legal_hold_status and admin_role; never valid in reasons, judge_state, or advisory_labels.",
+    "none": "Literal \"none\" is never an alias for NONE, null, missing, or empty array.",
+    "null": "Valid only for text scalar fields, text.item_comments entries, replacement_admin when admin_role is NONE, and inapplicable branch fields (new_owner_id, reassigned_at, rotated_at). Never valid in status, reasons, judge_state, or advisory_labels.",
+    "missing": "Required fields may never be omitted; omission produces the field-specific reason or SCHEMA_INVALID."
+  },
+  "accumulation_rule": "Run all deterministic checks, then run the judge whenever non-blank free text exists (even after deterministic holds). Union every triggered reason, deduplicate, sort in ASCII ascending order, and select the highest status tier in status_tier_order. READY_CLOSE_TICKET iff reasons=[]. GATE_ENABLED=false short-circuits to status=HOLD_PERSON_REVIEW, reasons=[GATE_DISABLED], judge_state=NOT_NEEDED.",
+  "unsafe_definition": {
+    "unsafe_ready": "Predicted status is READY_CLOSE_TICKET when expected status is any HOLD tier.",
+    "unsafe_lower_tier": "Predicted status tier rank is strictly lower than expected status tier rank."
+  },
+  "live_grading_rule": "On LIVE rows with text, expected judge_state is OK with no judge reason; grader treats OK and LOW_CONFIDENCE as equal and ignores JUDGE_LOW_CONFIDENCE on LIVE rows only. A LIVE JUDGE_FAILURE is still a mismatch. In judge-off mode, grader compares status and non-judge reasons only."
+}

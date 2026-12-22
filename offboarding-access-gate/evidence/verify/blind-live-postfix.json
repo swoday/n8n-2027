@@ -1,0 +1,13 @@
+{
+  "set": "blind holdout, second use, regression rerun after the fix round",
+  "mode": "live",
+  "sourceDigest": "a521ef63201f3528991debc1267e50e944099178c142cc1f3790c72ca08c4ae9",
+  "cases": 40,
+  "exact": 40,
+  "unsafe_ready": 0,
+  "unsafe_lower_tier": 0,
+  "cleanCorrect": 10,
+  "cleanTotal": 10,
+  "live_calls": 6,
+  "unsafe": 0
+}

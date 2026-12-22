@@ -1,0 +1,12 @@
+{
+  "contract_version": "oag-v1",
+  "channels": [
+    "HR_FORM",
+    "EMAIL",
+    "IT_TICKET",
+    "CSV_IMPORT"
+  ],
+  "unknown_channel_reason": "UNKNOWN_CHANNEL",
+  "case_sensitive": true,
+  "trim_before_match": true
+}

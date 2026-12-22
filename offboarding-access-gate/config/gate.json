@@ -1,0 +1,26 @@
+{
+  "contract_version": "oag-v1",
+  "freshnessMs": 86400000,
+  "judgeTimeoutMs": 5000,
+  "thresholds": {
+    "yes": 0.8,
+    "no": 0.2
+  },
+  "timestampFormat": {
+    "standard": "RFC3339-UTC-ms",
+    "regex": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\.\\d{3}Z$",
+    "compareAs": "epoch_ms_integer"
+  },
+  "bounds": {
+    "requested_at": "requested_at <= now",
+    "exported_at": "requested_at < exported_at <= now && exported_at >= now - freshnessMs",
+    "read_at": "requested_at < read_at <= now && read_at >= now - freshnessMs",
+    "reassigned_rotated": "requested_at < reassigned_at < rotated_at <= read_at",
+    "shared_or_revoked_rotated": "requested_at < rotated_at <= read_at",
+    "replacement_admin_read_at": "requested_at < replacement_admin.read_at <= now && replacement_admin.read_at >= now - freshnessMs"
+  },
+  "switches_default": {
+    "GATE_ENABLED": true,
+    "JUDGE_ENABLED": true
+  }
+}

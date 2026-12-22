@@ -1,0 +1,89 @@
+{
+  "mode": "simulated",
+  "notice": "Mocked transport; no network or live evidence.",
+  "sourceDigest": "a521ef63201f3528991debc1267e50e944099178c142cc1f3790c72ca08c4ae9",
+  "spent": 0,
+  "results": [
+    {
+      "scenario": "CLEAR_200",
+      "status": "HOLD_PERSON_REVIEW",
+      "reasons": [
+        "FREE_TEXT_NEEDS_PERSON"
+      ],
+      "judge_state": "OK",
+      "calls": 1,
+      "aborted": false
+    },
+    {
+      "scenario": "RISK_200",
+      "status": "HOLD_PERSON_REVIEW",
+      "reasons": [
+        "FREE_TEXT_NEEDS_PERSON"
+      ],
+      "judge_state": "OK",
+      "calls": 1,
+      "aborted": false
+    },
+    {
+      "scenario": "LOW_CONFIDENCE_200",
+      "status": "HOLD_PERSON_REVIEW",
+      "reasons": [
+        "FREE_TEXT_NEEDS_PERSON",
+        "JUDGE_LOW_CONFIDENCE"
+      ],
+      "judge_state": "LOW_CONFIDENCE",
+      "calls": 1,
+      "aborted": false
+    },
+    {
+      "scenario": "HTTP_500",
+      "status": "HOLD_PERSON_REVIEW",
+      "reasons": [
+        "FREE_TEXT_NEEDS_PERSON",
+        "JUDGE_FAILURE"
+      ],
+      "judge_state": "FAILED",
+      "calls": 1,
+      "aborted": false
+    },
+    {
+      "scenario": "TIMEOUT",
+      "status": "HOLD_PERSON_REVIEW",
+      "reasons": [
+        "FREE_TEXT_NEEDS_PERSON",
+        "JUDGE_FAILURE"
+      ],
+      "judge_state": "FAILED",
+      "calls": 1,
+      "aborted": true
+    },
+    {
+      "scenario": "MALFORMED_JSON",
+      "status": "HOLD_PERSON_REVIEW",
+      "reasons": [
+        "FREE_TEXT_NEEDS_PERSON",
+        "JUDGE_FAILURE"
+      ],
+      "judge_state": "FAILED",
+      "calls": 1,
+      "aborted": false
+    },
+    {
+      "scenario": "FAULT",
+      "status": "HOLD_PERSON_REVIEW",
+      "reasons": [
+        "FREE_TEXT_NEEDS_PERSON",
+        "JUDGE_FAILURE"
+      ],
+      "judge_state": "FAILED",
+      "calls": 1,
+      "aborted": false
+    },
+    {
+      "scenario": "NO_TEXT",
+      "status": "READY_CLOSE_TICKET",
+      "reasons": [],
+      "calls": 0
+    }
+  ]
+}

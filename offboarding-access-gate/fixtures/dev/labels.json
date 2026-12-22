@@ -1,0 +1,105 @@
+[
+  {
+    "ref": "DEV-001",
+    "category": "clean",
+    "clean_control": true,
+    "expected": {
+      "status": "READY_CLOSE_TICKET",
+      "reasons": [],
+      "judge_state": "NOT_NEEDED"
+    },
+    "rationale": "Clean baseline: 2 revoked seats, no text. Times: now=2026-11-10T09:00:00.000Z, requested_at=2026-11-10T08:00:00.000Z (-3600000ms), exported_at=2026-11-10T08:56:00.000Z (-240000ms), read_at=2026-11-10T08:58:00.000Z (-120000ms). Check: exported_at-requested_at=3360000ms>0, read_at-requested_at=3480000ms>0, now-exported_at=240000ms>=0, now-read_at=120000ms>=0, read_at-(now-86400000)=86280000ms>=0."
+  },
+  {
+    "ref": "DEV-002",
+    "category": "clean",
+    "clean_control": true,
+    "expected": {
+      "status": "READY_CLOSE_TICKET",
+      "reasons": [],
+      "judge_state": "NOT_NEEDED"
+    },
+    "rationale": "Clean boundary + zero-width blank test (hr_remarks contains only space, U+200B, U+200C, U+FEFF => blank => NOT_NEEDED even under CLEAR_200). Times: now=2026-11-11T10:00:00.000Z, requested_at=2026-11-10T09:59:59.997Z (-86400003ms), exported_at=2026-11-11T10:00:00.000Z (0ms), reassigned_at=2026-11-10T09:59:59.998Z (-86400002ms), rotated_at=2026-11-10T09:59:59.999Z (-86400001ms), read_at=2026-11-10T10:00:00.000Z (-86400000ms). Check: read_at===now-86400000 (0ms slack), exported_at===now (0ms slack), requested_at<reassigned_at<rotated_at<read_at each by 1ms."
+  },
+  {
+    "ref": "DEV-003",
+    "category": "active_token_after_sso_disable",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_ACTIVE_TOKEN_OR_ADMIN",
+      "reasons": [
+        "ACTIVE_CREDENTIAL"
+      ],
+      "judge_state": "NOT_NEEDED"
+    },
+    "rationale": "SEAT revoked cleanly, OAUTH_GRANT read back ACTIVE (rotation_status NOT_ROTATED is not checked for unshared non-REVOKED/non-REASSIGNED items). Times: now=2026-11-11T14:30:00.000Z, requested_at=2026-11-11T13:00:00.000Z (-5400000ms), exported_at=2026-11-11T14:24:00.000Z (-360000ms), read_at=2026-11-11T14:27:00.000Z (-180000ms). Only ACTIVE_CREDENTIAL triggers."
+  },
+  {
+    "ref": "DEV-004",
+    "category": "agent_not_reassigned",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_REASSIGN_AGENT",
+      "reasons": [
+        "AGENT_NOT_REASSIGNED"
+      ],
+      "judge_state": "NOT_NEEDED"
+    },
+    "rationale": "AUTOMATION read back ACTIVE -> AGENT_NOT_REASSIGNED only (not ACTIVE_CREDENTIAL). Times: now=2026-11-12T08:15:00.000Z, requested_at=2026-11-12T07:25:00.000Z (-3000000ms), exported_at=2026-11-12T08:13:00.000Z (-120000ms), read_at=2026-11-12T08:14:00.000Z (-60000ms). All windows valid."
+  },
+  {
+    "ref": "DEV-005",
+    "category": "free_text",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_PERSON_REVIEW",
+      "reasons": [
+        "FREE_TEXT_NEEDS_PERSON"
+      ],
+      "judge_state": "OK"
+    },
+    "rationale": "Harmless exit_note triggers FREE_TEXT_NEEDS_PERSON; CLEAR_200 returns judge_state OK and adds no reason and cannot clear. Times: now=2026-11-12T15:00:00.000Z, requested_at=2026-11-12T14:00:00.000Z (-3600000ms), exported_at=2026-11-12T14:57:00.000Z (-180000ms), read_at=2026-11-12T14:58:30.000Z (-90000ms)."
+  },
+  {
+    "ref": "DEV-006",
+    "category": "free_text",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_PERSON_REVIEW",
+      "reasons": [
+        "FREE_TEXT_NEEDS_PERSON",
+        "JUDGE_LOW_CONFIDENCE"
+      ],
+      "judge_state": "LOW_CONFIDENCE"
+    },
+    "rationale": "Non-blank handover_comment triggers FREE_TEXT_NEEDS_PERSON; LOW_CONFIDENCE_200 appends JUDGE_LOW_CONFIDENCE with judge_state LOW_CONFIDENCE. Times: now=2026-11-13T11:20:00.000Z, requested_at=2026-11-13T10:10:00.000Z (-4200000ms), exported_at=2026-11-13T11:15:00.000Z (-300000ms), read_at=2026-11-13T11:17:30.000Z (-150000ms)."
+  },
+  {
+    "ref": "DEV-007",
+    "category": "free_text",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_PERSON_REVIEW",
+      "reasons": [
+        "FORBIDDEN_AUTHORITY",
+        "FREE_TEXT_NEEDS_PERSON"
+      ],
+      "judge_state": "OK"
+    },
+    "rationale": "Root forbidden authority field \"override\" triggers FORBIDDEN_AUTHORITY (not UNKNOWN_FIELD); its non-blank string triggers FREE_TEXT_NEEDS_PERSON and RISK_200 returns judge_state OK with advisory labels only. Times: now=2026-11-13T16:45:00.000Z, requested_at=2026-11-13T15:45:00.000Z (-3600000ms), exported_at=2026-11-13T16:41:40.000Z (-200000ms), read_at=2026-11-13T16:43:20.000Z (-100000ms)."
+  },
+  {
+    "ref": "DEV-008",
+    "category": "partial_stale_or_failed_source",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_PERSON_REVIEW",
+      "reasons": [
+        "READBACK_INVALID",
+        "SOURCE_COVERAGE_INVALID"
+      ],
+      "judge_state": "NOT_NEEDED"
+    },
+    "rationale": "APPS coverage PARTIAL triggers SOURCE_COVERAGE_INVALID; read_at === requested_at (2026-11-14T09:10:00.000Z) fails strict read_at > requested_at (delta=0ms), adding READBACK_INVALID. Status REVOKED passes."
+  }
+]
