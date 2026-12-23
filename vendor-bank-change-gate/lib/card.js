@@ -1,0 +1,7 @@
+'use strict';
+const escape=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const descriptions=require('../config/reasons.json');
+function render(r){const reasons=Array.isArray(r.reasons)?r.reasons:[];let display=r.decision_at||'Unavailable';if(typeof r.decision_at==='string'&&Number.isFinite(Date.parse(r.decision_at)))display=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',dateStyle:'medium',timeStyle:'long'}).format(new Date(r.decision_at));return '<article><h2>'+escape(r.status)+'</h2><p>Account ending '+escape(String(r.account_last4||'').slice(-4))+'</p><p>Decision: '+escape(display)+' (Europe/London)</p><ul>'+reasons.map(x=>'<li>'+escape(x)+'</li>').join('')+'</ul><p>'+ (reasons.includes('FREE_TEXT_PRESENT')?'Text was held. ':'')+'Review the original request in its source system.</p><p>READY_FOR_CONTROLLER_UPDATE means only that every pinned check passed on the data supplied; the controller decides. Domain PASS and FULL_MATCH do not prove authenticity. The gate only reads and reports.</p></article>';}
+const renderCodes=render;
+function reviewCard(r){return renderCodes(r).replace(/<li>([^<]*)<\/li>/g,(item,code)=>'<li>'+code+' — '+escape(descriptions['VBC-v1/'+code]||'A person must review this check.')+'</li>').replace('</article>','<p>No bank details were changed. A controller makes any change in the accounting system.</p></article>');}
+module.exports={render:reviewCard,escape};

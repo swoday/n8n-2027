@@ -1,0 +1,27 @@
+{
+  "contractVersion": "VBC-v1",
+  "entry": "run",
+  "channels": [
+    {
+      "id": "EMAIL",
+      "label": "Supplier Email Intake",
+      "authExempt": false
+    },
+    {
+      "id": "SUPPLIER_PORTAL",
+      "label": "Supplier Portal Intake",
+      "authExempt": false
+    },
+    {
+      "id": "PHONE_NOTE",
+      "label": "Phone Note Intake",
+      "authExempt": false
+    },
+    {
+      "id": "CSV_IMPORT",
+      "label": "Batch CSV Import Intake",
+      "authExempt": false
+    }
+  ],
+  "note": "Every registered channel enters the same single gate function and requires separately supplied mock SPF and DKIM evidence. Unknown channels hold."
+}

@@ -1,0 +1,11 @@
+{
+  "contractVersion": "VBC-v1",
+  "freeMailDomains": [
+    "freemail.test",
+    "webmail.test",
+    "personalmail.test",
+    "quickmail.test",
+    "inbox.test"
+  ],
+  "note": "Synthetic free-mail domain list for demo evaluation only. Suffix recognition alone never establishes trust, and domain match never clears a request alone."
+}

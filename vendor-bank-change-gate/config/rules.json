@@ -1,0 +1,15 @@
+{
+  "contractVersion": "VBC-v1",
+  "vendorAgeDays": 30,
+  "vendorAgeRule": "requested_at - created_at must be strictly greater than vendorAgeDays * dayMs",
+  "callbackMaxAgeDays": 7,
+  "callbackAgeRule": "decision_at - occurred_at must be less than or equal to callbackMaxAgeDays * dayMs, and occurred_at must be strictly after requested_at and at or before decision_at",
+  "changeIntervalDays": 30,
+  "changeIntervalRule": "requested_at - last_change_at must be greater than or equal to changeIntervalDays * dayMs; null means no prior change and clears this check only",
+  "freezeCapMinor": 1000000,
+  "freezeCurrency": "GBP",
+  "freezeCapRule": "With payment.currency === freezeCurrency, hold when (run_status === OPEN and run_amount_minor >= freezeCapMinor) or (unpaid_amount_minor >= freezeCapMinor). Amounts are not summed.",
+  "dayMs": 86400000,
+  "displayTimeZone": "Europe/London",
+  "note": "Synthetic demo defaults for Bramley & Stone Builders Merchants Ltd, not legal or industry standards. The GBP 10,000 figure is a synthetic exposure cap, not a fee."
+}

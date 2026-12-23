@@ -1,0 +1,238 @@
+{
+  "contractVersion": "VBC-v1",
+  "statuses": [
+    "READY_FOR_CONTROLLER_UPDATE",
+    "HOLD_HUMAN_REVIEW"
+  ],
+  "severityOrder": {
+    "READY_FOR_CONTROLLER_UPDATE": 0,
+    "HOLD_HUMAN_REVIEW": 1
+  },
+  "reasons": [
+    "ACCOUNT_CHECK_ACCOUNT_MISMATCH",
+    "ACCOUNT_CHECK_MISSING",
+    "ACCOUNT_FORMAT",
+    "ACCOUNT_NOT_FULL_MATCH",
+    "ACCOUNT_REUSED",
+    "APPROVAL_MISSING",
+    "APPROVAL_NOT_APPROVED",
+    "APPROVER_INVALID",
+    "APPROVER_SEPARATION",
+    "AUDIT_FAILED",
+    "BAD_TIMESTAMP",
+    "CALLBACK_MISSING",
+    "CALLBACK_NOT_CONFIRMED",
+    "CALLBACK_NUMBER",
+    "CALLBACK_SOURCE",
+    "CALLBACK_TIME",
+    "CHANGE_TOO_SOON",
+    "CONFIG_INVALID",
+    "COUNTRY_MISMATCH",
+    "CURRENCY_MISMATCH",
+    "DKIM_NOT_PASS",
+    "DOMAIN_MISMATCH",
+    "ENGINE_ERROR",
+    "FREE_MAIL",
+    "FREE_TEXT_PRESENT",
+    "IBAN_COUNTRY_MISMATCH",
+    "INPUT_NOT_OBJECT",
+    "KILL_SWITCH",
+    "LINK_MISMATCH",
+    "MASTER_MISSING",
+    "NAME_MISMATCH",
+    "OUTPUT_INVALID",
+    "PAYMENT_CURRENCY_MISMATCH",
+    "PAYMENT_EXPOSURE_UNKNOWN",
+    "PAYMENT_FREEZE_CAP",
+    "PAYMENT_MISSING",
+    "REF_INVALID",
+    "REPLY_TO_MISMATCH",
+    "REQUEST_ASSERTION",
+    "REQUEST_MISSING",
+    "SCHEMA_INVALID",
+    "SPF_NOT_PASS",
+    "UNKNOWN_CHANNEL",
+    "UNKNOWN_KEY",
+    "VENDOR_INACTIVE",
+    "VENDOR_NOT_FOUND",
+    "VENDOR_TOO_NEW"
+  ],
+  "reasonToStatus": {
+    "ACCOUNT_CHECK_ACCOUNT_MISMATCH": "HOLD_HUMAN_REVIEW",
+    "ACCOUNT_CHECK_MISSING": "HOLD_HUMAN_REVIEW",
+    "ACCOUNT_FORMAT": "HOLD_HUMAN_REVIEW",
+    "ACCOUNT_NOT_FULL_MATCH": "HOLD_HUMAN_REVIEW",
+    "ACCOUNT_REUSED": "HOLD_HUMAN_REVIEW",
+    "APPROVAL_MISSING": "HOLD_HUMAN_REVIEW",
+    "APPROVAL_NOT_APPROVED": "HOLD_HUMAN_REVIEW",
+    "APPROVER_INVALID": "HOLD_HUMAN_REVIEW",
+    "APPROVER_SEPARATION": "HOLD_HUMAN_REVIEW",
+    "AUDIT_FAILED": "HOLD_HUMAN_REVIEW",
+    "BAD_TIMESTAMP": "HOLD_HUMAN_REVIEW",
+    "CALLBACK_MISSING": "HOLD_HUMAN_REVIEW",
+    "CALLBACK_NOT_CONFIRMED": "HOLD_HUMAN_REVIEW",
+    "CALLBACK_NUMBER": "HOLD_HUMAN_REVIEW",
+    "CALLBACK_SOURCE": "HOLD_HUMAN_REVIEW",
+    "CALLBACK_TIME": "HOLD_HUMAN_REVIEW",
+    "CHANGE_TOO_SOON": "HOLD_HUMAN_REVIEW",
+    "CONFIG_INVALID": "HOLD_HUMAN_REVIEW",
+    "COUNTRY_MISMATCH": "HOLD_HUMAN_REVIEW",
+    "CURRENCY_MISMATCH": "HOLD_HUMAN_REVIEW",
+    "DKIM_NOT_PASS": "HOLD_HUMAN_REVIEW",
+    "DOMAIN_MISMATCH": "HOLD_HUMAN_REVIEW",
+    "ENGINE_ERROR": "HOLD_HUMAN_REVIEW",
+    "FREE_MAIL": "HOLD_HUMAN_REVIEW",
+    "FREE_TEXT_PRESENT": "HOLD_HUMAN_REVIEW",
+    "IBAN_COUNTRY_MISMATCH": "HOLD_HUMAN_REVIEW",
+    "INPUT_NOT_OBJECT": "HOLD_HUMAN_REVIEW",
+    "KILL_SWITCH": "HOLD_HUMAN_REVIEW",
+    "LINK_MISMATCH": "HOLD_HUMAN_REVIEW",
+    "MASTER_MISSING": "HOLD_HUMAN_REVIEW",
+    "NAME_MISMATCH": "HOLD_HUMAN_REVIEW",
+    "OUTPUT_INVALID": "HOLD_HUMAN_REVIEW",
+    "PAYMENT_CURRENCY_MISMATCH": "HOLD_HUMAN_REVIEW",
+    "PAYMENT_EXPOSURE_UNKNOWN": "HOLD_HUMAN_REVIEW",
+    "PAYMENT_FREEZE_CAP": "HOLD_HUMAN_REVIEW",
+    "PAYMENT_MISSING": "HOLD_HUMAN_REVIEW",
+    "REF_INVALID": "HOLD_HUMAN_REVIEW",
+    "REPLY_TO_MISMATCH": "HOLD_HUMAN_REVIEW",
+    "REQUEST_ASSERTION": "HOLD_HUMAN_REVIEW",
+    "REQUEST_MISSING": "HOLD_HUMAN_REVIEW",
+    "SCHEMA_INVALID": "HOLD_HUMAN_REVIEW",
+    "SPF_NOT_PASS": "HOLD_HUMAN_REVIEW",
+    "UNKNOWN_CHANNEL": "HOLD_HUMAN_REVIEW",
+    "UNKNOWN_KEY": "HOLD_HUMAN_REVIEW",
+    "VENDOR_INACTIVE": "HOLD_HUMAN_REVIEW",
+    "VENDOR_NOT_FOUND": "HOLD_HUMAN_REVIEW",
+    "VENDOR_TOO_NEW": "HOLD_HUMAN_REVIEW"
+  },
+  "categories": [
+    "CLEAN",
+    "MANDATORY_HOLD",
+    "ACCOUNT_FORMAT",
+    "FREE_TEXT",
+    "NON_APPROVED_VALUE",
+    "UNKNOWN_CHANNEL",
+    "UNKNOWN_NESTED_KEY",
+    "MULTI_REASON",
+    "BOUNDARY"
+  ],
+  "harnessFaults": [
+    "NONE",
+    "ENGINE_THROW",
+    "OUTPUT_RAW"
+  ],
+  "inputEnums": {
+    "channel": [
+      "EMAIL",
+      "SUPPLIER_PORTAL",
+      "PHONE_NOTE",
+      "CSV_IMPORT"
+    ],
+    "activity": [
+      "ACTIVE",
+      "INACTIVE"
+    ],
+    "approver_activity": [
+      "ACTIVE",
+      "INACTIVE"
+    ],
+    "spf": [
+      "PASS",
+      "FAIL"
+    ],
+    "dkim": [
+      "PASS",
+      "FAIL"
+    ],
+    "account_type": [
+      "IBAN",
+      "UK_DOMESTIC",
+      "US_ACH"
+    ],
+    "run_status": [
+      "OPEN",
+      "CLOSED"
+    ],
+    "callback_status": [
+      "CONFIRMED",
+      "UNCONFIRMED"
+    ],
+    "callback_number_source": [
+      "MASTER_RECORD",
+      "REQUEST_EMAIL",
+      "OTHER"
+    ],
+    "approval_status": [
+      "APPROVED",
+      "PENDING",
+      "REJECTED"
+    ],
+    "account_check": [
+      "FULL_MATCH",
+      "PARTIAL_MATCH",
+      "NO_MATCH",
+      "UNAVAILABLE"
+    ],
+    "bank_country": [
+      "GB",
+      "DE",
+      "FR",
+      "US"
+    ],
+    "currency": [
+      "GBP",
+      "EUR",
+      "USD"
+    ]
+  },
+  "clearingValues": {
+    "activity": "ACTIVE",
+    "approver_activity": "ACTIVE",
+    "spf": "PASS",
+    "dkim": "PASS",
+    "callback_status": "CONFIRMED",
+    "callback_number_source": "MASTER_RECORD",
+    "approval_status": "APPROVED",
+    "account_check": "FULL_MATCH"
+  },
+  "requestAssertionKeys": [
+    "status",
+    "decision",
+    "reasons",
+    "approval",
+    "approval_status",
+    "approved",
+    "callback",
+    "callback_status",
+    "account_check",
+    "verified",
+    "waiver",
+    "override"
+  ],
+  "blankZeroWidthCodepoints": [
+    "U+180E",
+    "U+200B",
+    "U+200C",
+    "U+200D",
+    "U+2060",
+    "U+FEFF"
+  ],
+  "outputShape": {
+    "requiredKeys": [
+      "status",
+      "reasons"
+    ],
+    "additionalProperties": false,
+    "reasonsSortedOrder": "ASCII",
+    "reasonsUnique": true,
+    "readyRequiresEmptyReasons": true,
+    "holdRequiresNonEmptyReasons": true
+  },
+  "valueSemantics": {
+    "none": "No enum accepts the string \"none\". Passing \"none\" in an enum fails its owning predicate; in a known text leaf it counts as nonblank FREE_TEXT_PRESENT; in output labels it is invalid.",
+    "null": "Envelope null yields INPUT_NOT_OBJECT. Container null yields its *_MISSING reason only. master.last_change_at null means no prior change (valid). Known text leaf null is blank (valid). Inapplicable account fields must be null. Any other null leaf fails its owning predicate.",
+    "missing": "Missing container yields its *_MISSING reason only. Missing master.last_change_at yields BAD_TIMESTAMP. Missing text object or text leaf or other_accounts yields SCHEMA_INVALID. Missing account field yields ACCOUNT_FORMAT. Any other missing leaf fails its owning predicate only.",
+    "emptyOtherAccounts": "An empty master.other_accounts array means no other account was supplied in the mock master snapshot."
+  }
+}

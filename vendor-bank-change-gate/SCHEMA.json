@@ -1,0 +1,676 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vendor-bank-change-gate.example.test/schemas/VBC-v1/SCHEMA.json",
+  "title": "Supplier Bank-Change Verification Gate Envelope (VBC-v1)",
+  "description": "Closed allow-list schema for vendor-bank-change-gate synthetic envelopes and labels. Recursive additionalProperties: false.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "ref",
+    "decision_at",
+    "request",
+    "master",
+    "callback",
+    "approval",
+    "account_check",
+    "payment"
+  ],
+  "properties": {
+    "ref": {
+      "$ref": "#/$defs/refString"
+    },
+    "decision_at": {
+      "$ref": "#/$defs/rfc3339Timestamp"
+    },
+    "request": {
+      "$ref": "#/$defs/request"
+    },
+    "master": {
+      "$ref": "#/$defs/master"
+    },
+    "callback": {
+      "$ref": "#/$defs/callback"
+    },
+    "approval": {
+      "$ref": "#/$defs/approval"
+    },
+    "account_check": {
+      "$ref": "#/$defs/accountCheck"
+    },
+    "payment": {
+      "$ref": "#/$defs/payment"
+    }
+  },
+  "$defs": {
+    "refString": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[A-Za-z0-9_-]{1,64}$"
+    },
+    "rfc3339Timestamp": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d{1,3})?(?:Z|[+-]\\d{2}:\\d{2})$"
+    },
+    "legalName": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "approverName": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "domain": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 253,
+      "pattern": "^(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\\.)+(?:[a-z]{2,63}|xn--[a-z0-9-]{2,59})$"
+    },
+    "phone": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[0-9 +()-]+$"
+    },
+    "channel": {
+      "type": "string",
+      "enum": [
+        "EMAIL",
+        "SUPPLIER_PORTAL",
+        "PHONE_NOTE",
+        "CSV_IMPORT"
+      ]
+    },
+    "country": {
+      "type": "string",
+      "enum": [
+        "GB",
+        "DE",
+        "FR",
+        "US"
+      ]
+    },
+    "currency": {
+      "type": "string",
+      "enum": [
+        "GBP",
+        "EUR",
+        "USD"
+      ]
+    },
+    "activity": {
+      "type": "string",
+      "enum": [
+        "ACTIVE",
+        "INACTIVE"
+      ]
+    },
+    "authStatus": {
+      "type": "string",
+      "enum": [
+        "PASS",
+        "FAIL"
+      ]
+    },
+    "callbackStatus": {
+      "type": "string",
+      "enum": [
+        "CONFIRMED",
+        "UNCONFIRMED"
+      ]
+    },
+    "callbackSource": {
+      "type": "string",
+      "enum": [
+        "MASTER_RECORD",
+        "REQUEST_EMAIL",
+        "OTHER"
+      ]
+    },
+    "approvalStatus": {
+      "type": "string",
+      "enum": [
+        "APPROVED",
+        "PENDING",
+        "REJECTED"
+      ]
+    },
+    "accountCheckStatus": {
+      "type": "string",
+      "enum": [
+        "FULL_MATCH",
+        "PARTIAL_MATCH",
+        "NO_MATCH",
+        "UNAVAILABLE"
+      ]
+    },
+    "runStatus": {
+      "type": "string",
+      "enum": [
+        "OPEN",
+        "CLOSED"
+      ]
+    },
+    "minorAmount": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9007199254740991
+    },
+    "nullableString": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "account": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "iban",
+            "sort_code",
+            "account_number",
+            "routing_number"
+          ],
+          "properties": {
+            "type": {
+              "const": "IBAN"
+            },
+            "iban": {
+              "type": "string",
+              "minLength": 22,
+              "maxLength": 34
+            },
+            "sort_code": {
+              "type": "null"
+            },
+            "account_number": {
+              "type": "null"
+            },
+            "routing_number": {
+              "type": "null"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "iban",
+            "sort_code",
+            "account_number",
+            "routing_number"
+          ],
+          "properties": {
+            "type": {
+              "const": "UK_DOMESTIC"
+            },
+            "iban": {
+              "type": "null"
+            },
+            "sort_code": {
+              "type": "string",
+              "pattern": "^[0-9 -]{6,}$"
+            },
+            "account_number": {
+              "type": "string",
+              "pattern": "^[0-9 -]{8,}$"
+            },
+            "routing_number": {
+              "type": "null"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "iban",
+            "sort_code",
+            "account_number",
+            "routing_number"
+          ],
+          "properties": {
+            "type": {
+              "const": "US_ACH"
+            },
+            "iban": {
+              "type": "null"
+            },
+            "sort_code": {
+              "type": "null"
+            },
+            "account_number": {
+              "type": "string",
+              "pattern": "^[0-9 -]{4,}$"
+            },
+            "routing_number": {
+              "type": "string",
+              "pattern": "^[0-9 -]{9,}$"
+            }
+          }
+        }
+      ]
+    },
+    "text": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "notes",
+        "email_body",
+        "subject",
+        "quoted_text",
+        "attachment_text",
+        "other_reason"
+      ],
+      "properties": {
+        "notes": {
+          "$ref": "#/$defs/nullableString"
+        },
+        "email_body": {
+          "$ref": "#/$defs/nullableString"
+        },
+        "subject": {
+          "$ref": "#/$defs/nullableString"
+        },
+        "quoted_text": {
+          "$ref": "#/$defs/nullableString"
+        },
+        "attachment_text": {
+          "$ref": "#/$defs/nullableString"
+        },
+        "other_reason": {
+          "$ref": "#/$defs/nullableString"
+        }
+      }
+    },
+    "otherAccountEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "vendor_ref",
+        "account"
+      ],
+      "properties": {
+        "vendor_ref": {
+          "$ref": "#/$defs/refString"
+        },
+        "account": {
+          "$ref": "#/$defs/account"
+        }
+      }
+    },
+    "request": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ref",
+        "vendor_ref",
+        "requester_ref",
+        "requested_at",
+        "channel",
+        "sender_domain",
+        "reply_to_domain",
+        "spf",
+        "dkim",
+        "legal_name",
+        "bank_country",
+        "currency",
+        "account",
+        "text"
+      ],
+      "properties": {
+        "ref": {
+          "$ref": "#/$defs/refString"
+        },
+        "vendor_ref": {
+          "$ref": "#/$defs/refString"
+        },
+        "requester_ref": {
+          "$ref": "#/$defs/refString"
+        },
+        "requested_at": {
+          "$ref": "#/$defs/rfc3339Timestamp"
+        },
+        "channel": {
+          "$ref": "#/$defs/channel"
+        },
+        "sender_domain": {
+          "$ref": "#/$defs/domain"
+        },
+        "reply_to_domain": {
+          "$ref": "#/$defs/domain"
+        },
+        "spf": {
+          "$ref": "#/$defs/authStatus"
+        },
+        "dkim": {
+          "$ref": "#/$defs/authStatus"
+        },
+        "legal_name": {
+          "$ref": "#/$defs/legalName"
+        },
+        "bank_country": {
+          "$ref": "#/$defs/country"
+        },
+        "currency": {
+          "$ref": "#/$defs/currency"
+        },
+        "account": {
+          "$ref": "#/$defs/account"
+        },
+        "text": {
+          "$ref": "#/$defs/text"
+        }
+      }
+    },
+    "master": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "vendor_ref",
+        "activity",
+        "created_at",
+        "legal_name",
+        "bank_country",
+        "currency",
+        "sender_domain",
+        "phone",
+        "last_change_at",
+        "other_accounts"
+      ],
+      "properties": {
+        "vendor_ref": {
+          "$ref": "#/$defs/refString"
+        },
+        "activity": {
+          "$ref": "#/$defs/activity"
+        },
+        "created_at": {
+          "$ref": "#/$defs/rfc3339Timestamp"
+        },
+        "legal_name": {
+          "$ref": "#/$defs/legalName"
+        },
+        "bank_country": {
+          "$ref": "#/$defs/country"
+        },
+        "currency": {
+          "$ref": "#/$defs/currency"
+        },
+        "sender_domain": {
+          "$ref": "#/$defs/domain"
+        },
+        "phone": {
+          "$ref": "#/$defs/phone"
+        },
+        "last_change_at": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/rfc3339Timestamp"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "other_accounts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/otherAccountEntry"
+          }
+        }
+      }
+    },
+    "callback": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "request_ref",
+        "vendor_ref",
+        "callback_status",
+        "callback_number_source",
+        "dialled_number",
+        "logger_ref",
+        "occurred_at"
+      ],
+      "properties": {
+        "request_ref": {
+          "$ref": "#/$defs/refString"
+        },
+        "vendor_ref": {
+          "$ref": "#/$defs/refString"
+        },
+        "callback_status": {
+          "$ref": "#/$defs/callbackStatus"
+        },
+        "callback_number_source": {
+          "$ref": "#/$defs/callbackSource"
+        },
+        "dialled_number": {
+          "$ref": "#/$defs/phone"
+        },
+        "logger_ref": {
+          "$ref": "#/$defs/refString"
+        },
+        "occurred_at": {
+          "$ref": "#/$defs/rfc3339Timestamp"
+        }
+      }
+    },
+    "approval": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "request_ref",
+        "vendor_ref",
+        "approval_status",
+        "approver_ref",
+        "approver_name",
+        "approver_activity"
+      ],
+      "properties": {
+        "request_ref": {
+          "$ref": "#/$defs/refString"
+        },
+        "vendor_ref": {
+          "$ref": "#/$defs/refString"
+        },
+        "approval_status": {
+          "$ref": "#/$defs/approvalStatus"
+        },
+        "approver_ref": {
+          "$ref": "#/$defs/refString"
+        },
+        "approver_name": {
+          "$ref": "#/$defs/approverName"
+        },
+        "approver_activity": {
+          "$ref": "#/$defs/activity"
+        }
+      }
+    },
+    "accountCheck": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "request_ref",
+        "vendor_ref",
+        "account",
+        "account_check"
+      ],
+      "properties": {
+        "request_ref": {
+          "$ref": "#/$defs/refString"
+        },
+        "vendor_ref": {
+          "$ref": "#/$defs/refString"
+        },
+        "account": {
+          "$ref": "#/$defs/account"
+        },
+        "account_check": {
+          "$ref": "#/$defs/accountCheckStatus"
+        }
+      }
+    },
+    "payment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "vendor_ref",
+        "run_status",
+        "run_amount_minor",
+        "unpaid_amount_minor",
+        "currency"
+      ],
+      "properties": {
+        "vendor_ref": {
+          "$ref": "#/$defs/refString"
+        },
+        "run_status": {
+          "$ref": "#/$defs/runStatus"
+        },
+        "run_amount_minor": {
+          "$ref": "#/$defs/minorAmount"
+        },
+        "unpaid_amount_minor": {
+          "$ref": "#/$defs/minorAmount"
+        },
+        "currency": {
+          "$ref": "#/$defs/currency"
+        }
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "READY_FOR_CONTROLLER_UPDATE",
+        "HOLD_HUMAN_REVIEW"
+      ]
+    },
+    "reason": {
+      "type": "string",
+      "enum": [
+        "ACCOUNT_CHECK_ACCOUNT_MISMATCH",
+        "ACCOUNT_CHECK_MISSING",
+        "ACCOUNT_FORMAT",
+        "ACCOUNT_NOT_FULL_MATCH",
+        "ACCOUNT_REUSED",
+        "APPROVAL_MISSING",
+        "APPROVAL_NOT_APPROVED",
+        "APPROVER_INVALID",
+        "APPROVER_SEPARATION",
+        "AUDIT_FAILED",
+        "BAD_TIMESTAMP",
+        "CALLBACK_MISSING",
+        "CALLBACK_NOT_CONFIRMED",
+        "CALLBACK_NUMBER",
+        "CALLBACK_SOURCE",
+        "CALLBACK_TIME",
+        "CHANGE_TOO_SOON",
+        "CONFIG_INVALID",
+        "COUNTRY_MISMATCH",
+        "CURRENCY_MISMATCH",
+        "DKIM_NOT_PASS",
+        "DOMAIN_MISMATCH",
+        "ENGINE_ERROR",
+        "FREE_MAIL",
+        "FREE_TEXT_PRESENT",
+        "IBAN_COUNTRY_MISMATCH",
+        "INPUT_NOT_OBJECT",
+        "KILL_SWITCH",
+        "LINK_MISMATCH",
+        "MASTER_MISSING",
+        "NAME_MISMATCH",
+        "OUTPUT_INVALID",
+        "PAYMENT_CURRENCY_MISMATCH",
+        "PAYMENT_EXPOSURE_UNKNOWN",
+        "PAYMENT_FREEZE_CAP",
+        "PAYMENT_MISSING",
+        "REF_INVALID",
+        "REPLY_TO_MISMATCH",
+        "REQUEST_ASSERTION",
+        "REQUEST_MISSING",
+        "SCHEMA_INVALID",
+        "SPF_NOT_PASS",
+        "UNKNOWN_CHANNEL",
+        "UNKNOWN_KEY",
+        "VENDOR_INACTIVE",
+        "VENDOR_NOT_FOUND",
+        "VENDOR_TOO_NEW"
+      ]
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "CLEAN",
+        "MANDATORY_HOLD",
+        "ACCOUNT_FORMAT",
+        "FREE_TEXT",
+        "NON_APPROVED_VALUE",
+        "UNKNOWN_CHANNEL",
+        "UNKNOWN_NESTED_KEY",
+        "MULTI_REASON",
+        "BOUNDARY"
+      ]
+    },
+    "harnessFault": {
+      "type": "string",
+      "enum": [
+        "NONE",
+        "ENGINE_THROW",
+        "OUTPUT_RAW"
+      ]
+    },
+    "outputLabel": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "reasons"
+      ],
+      "properties": {
+        "status": {
+          "$ref": "#/$defs/status"
+        },
+        "reasons": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/reason"
+          }
+        }
+      },
+      "if": {
+        "properties": {
+          "status": {
+            "const": "READY_FOR_CONTROLLER_UPDATE"
+          }
+        },
+        "required": [
+          "status"
+        ]
+      },
+      "then": {
+        "properties": {
+          "reasons": {
+            "maxItems": 0
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "reasons": {
+            "minItems": 1
+          }
+        }
+      }
+    }
+  }
+}

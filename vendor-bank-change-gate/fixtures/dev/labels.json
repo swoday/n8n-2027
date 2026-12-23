@@ -1,0 +1,95 @@
+[
+  {
+    "ref": "DEV-01",
+    "category": "CLEAN",
+    "clean_control": true,
+    "expected": {
+      "status": "READY_FOR_CONTROLLER_UPDATE",
+      "reasons": []
+    },
+    "rationale": "All pinned checks pass: vendor age > 30d (597d), prior change 140d >= 30d, callback age 20h <= 7d and 6h after request, distinct active approver, UK_DOMESTIC syntax valid for GB/GBP, exposure GBP 1,500.00 < cap GBP 10,000.00."
+  },
+  {
+    "ref": "DEV-02",
+    "category": "CLEAN",
+    "clean_control": true,
+    "expected": {
+      "status": "READY_FOR_CONTROLLER_UPDATE",
+      "reasons": []
+    },
+    "rationale": "All pinned checks pass on SUPPLIER_PORTAL with valid DE IBAN (mod-97=1), DE/EUR profile match, null last_change_at (no prior change), GBP OPEN run 450000 and unpaid 200000 both < 1000000."
+  },
+  {
+    "ref": "DEV-03",
+    "category": "CLEAN",
+    "clean_control": true,
+    "expected": {
+      "status": "READY_FOR_CONTROLLER_UPDATE",
+      "reasons": []
+    },
+    "rationale": "All pinned checks pass on CSV_IMPORT with valid US_ACH ABA checksum routing number and 9-digit account, US/USD match, prior change 79d >= 30d, GBP unpaid 80000 < 1000000."
+  },
+  {
+    "ref": "DEV-04",
+    "category": "MANDATORY_HOLD",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_HUMAN_REVIEW",
+      "reasons": [
+        "CALLBACK_MISSING"
+      ]
+    },
+    "rationale": "callback is null -> CALLBACK_MISSING only; callback subtree checks (source, status, number, time, logger separation) are suppressed, while approval-vs-requester separation still runs and passes."
+  },
+  {
+    "ref": "DEV-05",
+    "category": "FREE_TEXT",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_HUMAN_REVIEW",
+      "reasons": [
+        "FREE_TEXT_PRESENT"
+      ]
+    },
+    "rationale": "request.text.email_body is nonblank -> FREE_TEXT_PRESENT only; all other checks pass."
+  },
+  {
+    "ref": "DEV-06",
+    "category": "ACCOUNT_FORMAT",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_HUMAN_REVIEW",
+      "reasons": [
+        "ACCOUNT_FORMAT"
+      ]
+    },
+    "rationale": "UK_DOMESTIC sort_code has 5 digits instead of 6 on both request and account_check -> ACCOUNT_FORMAT only (deduplicated; account equality skipped because operands fail to parse)."
+  },
+  {
+    "ref": "DEV-07",
+    "category": "MULTI_REASON",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_HUMAN_REVIEW",
+      "reasons": [
+        "DOMAIN_MISMATCH",
+        "FREE_MAIL",
+        "PAYMENT_FREEZE_CAP",
+        "SPF_NOT_PASS"
+      ]
+    },
+    "rationale": "Multiple independent failures accumulate: request.sender_domain freemail.test (FREE_MAIL) differs from master dev-plaster.example.co.uk (DOMAIN_MISMATCH), reply_to matches request sender_domain (no REPLY_TO_MISMATCH), spf FAIL (SPF_NOT_PASS), OPEN run_amount_minor 1000000 >= cap 1000000 (PAYMENT_FREEZE_CAP)."
+  },
+  {
+    "ref": "DEV-08",
+    "category": "BOUNDARY",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_HUMAN_REVIEW",
+      "reasons": [
+        "VENDOR_TOO_NEW"
+      ]
+    },
+    "rationale": "Exact vendor age boundary: requested_at (2026-12-19T09:00:00.000Z) - created_at (2026-11-19T09:00:00.000Z) = 2592000000 ms = exactly 30 * 86400000 ms. Vendor age must be strictly > 30d, so exact 30d holds -> VENDOR_TOO_NEW."
+  }
+]

@@ -1,0 +1,685 @@
+[
+  {
+    "ref": "DEV-01",
+    "input": {
+      "ref": "DEV-01",
+      "decision_at": "2026-12-20T11:00:00Z",
+      "request": {
+        "ref": "DEV-01",
+        "vendor_ref": "VND-DEV-001",
+        "requester_ref": "USR-DEV-REQ1",
+        "requested_at": "2026-12-19T09:00:00Z",
+        "channel": "EMAIL",
+        "sender_domain": "dev-timber.example.co.uk",
+        "reply_to_domain": "dev-timber.example.co.uk",
+        "spf": "PASS",
+        "dkim": "PASS",
+        "legal_name": "Dev Timber Yard Ltd",
+        "bank_country": "GB",
+        "currency": "GBP",
+        "account": {
+          "type": "UK_DOMESTIC",
+          "iban": null,
+          "sort_code": "99-01-01",
+          "account_number": "10000101",
+          "routing_number": null
+        },
+        "text": {
+          "notes": null,
+          "email_body": null,
+          "subject": null,
+          "quoted_text": null,
+          "attachment_text": null,
+          "other_reason": null
+        }
+      },
+      "master": {
+        "vendor_ref": "VND-DEV-001",
+        "activity": "ACTIVE",
+        "created_at": "2024-05-01T08:00:00Z",
+        "legal_name": "Dev Timber Yard Ltd",
+        "bank_country": "GB",
+        "currency": "GBP",
+        "sender_domain": "dev-timber.example.co.uk",
+        "phone": "01632 400101",
+        "last_change_at": "2026-08-01T10:00:00Z",
+        "other_accounts": [
+          {
+            "vendor_ref": "VND-DEV-OTH1",
+            "account": {
+              "type": "UK_DOMESTIC",
+              "iban": null,
+              "sort_code": "99-01-09",
+              "account_number": "10000901",
+              "routing_number": null
+            }
+          }
+        ]
+      },
+      "callback": {
+        "request_ref": "DEV-01",
+        "vendor_ref": "VND-DEV-001",
+        "callback_status": "CONFIRMED",
+        "callback_number_source": "MASTER_RECORD",
+        "dialled_number": "01632 400101",
+        "logger_ref": "USR-DEV-LOG1",
+        "occurred_at": "2026-12-19T15:00:00Z"
+      },
+      "approval": {
+        "request_ref": "DEV-01",
+        "vendor_ref": "VND-DEV-001",
+        "approval_status": "APPROVED",
+        "approver_ref": "USR-DEV-APP1",
+        "approver_name": "Priya Patel",
+        "approver_activity": "ACTIVE"
+      },
+      "account_check": {
+        "request_ref": "DEV-01",
+        "vendor_ref": "VND-DEV-001",
+        "account": {
+          "type": "UK_DOMESTIC",
+          "iban": null,
+          "sort_code": "99-01-01",
+          "account_number": "10000101",
+          "routing_number": null
+        },
+        "account_check": "FULL_MATCH"
+      },
+      "payment": {
+        "vendor_ref": "VND-DEV-001",
+        "run_status": "CLOSED",
+        "run_amount_minor": 0,
+        "unpaid_amount_minor": 150000,
+        "currency": "GBP"
+      }
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV-02",
+    "input": {
+      "ref": "DEV-02",
+      "decision_at": "2026-12-20T14:00:00Z",
+      "request": {
+        "ref": "DEV-02",
+        "vendor_ref": "VND-DEV-002",
+        "requester_ref": "USR-DEV-REQ2",
+        "requested_at": "2026-12-18T10:00:00Z",
+        "channel": "SUPPLIER_PORTAL",
+        "sender_domain": "dev-fasteners.example.com",
+        "reply_to_domain": "dev-fasteners.example.com",
+        "spf": "PASS",
+        "dkim": "PASS",
+        "legal_name": "Dev Fasteners GmbH",
+        "bank_country": "DE",
+        "currency": "EUR",
+        "account": {
+          "type": "IBAN",
+          "iban": "DE11990001020010000102",
+          "sort_code": null,
+          "account_number": null,
+          "routing_number": null
+        },
+        "text": {
+          "notes": null,
+          "email_body": null,
+          "subject": null,
+          "quoted_text": null,
+          "attachment_text": null,
+          "other_reason": null
+        }
+      },
+      "master": {
+        "vendor_ref": "VND-DEV-002",
+        "activity": "ACTIVE",
+        "created_at": "2025-02-10T09:00:00Z",
+        "legal_name": "Dev Fasteners GmbH",
+        "bank_country": "DE",
+        "currency": "EUR",
+        "sender_domain": "dev-fasteners.example.com",
+        "phone": "01632 400102",
+        "last_change_at": null,
+        "other_accounts": []
+      },
+      "callback": {
+        "request_ref": "DEV-02",
+        "vendor_ref": "VND-DEV-002",
+        "callback_status": "CONFIRMED",
+        "callback_number_source": "MASTER_RECORD",
+        "dialled_number": "01632 400102",
+        "logger_ref": "USR-DEV-LOG2",
+        "occurred_at": "2026-12-19T10:00:00Z"
+      },
+      "approval": {
+        "request_ref": "DEV-02",
+        "vendor_ref": "VND-DEV-002",
+        "approval_status": "APPROVED",
+        "approver_ref": "USR-DEV-APP2",
+        "approver_name": "Hannah Brooks",
+        "approver_activity": "ACTIVE"
+      },
+      "account_check": {
+        "request_ref": "DEV-02",
+        "vendor_ref": "VND-DEV-002",
+        "account": {
+          "type": "IBAN",
+          "iban": "DE11990001020010000102",
+          "sort_code": null,
+          "account_number": null,
+          "routing_number": null
+        },
+        "account_check": "FULL_MATCH"
+      },
+      "payment": {
+        "vendor_ref": "VND-DEV-002",
+        "run_status": "OPEN",
+        "run_amount_minor": 450000,
+        "unpaid_amount_minor": 200000,
+        "currency": "GBP"
+      }
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV-03",
+    "input": {
+      "ref": "DEV-03",
+      "decision_at": "2026-12-20T16:00:00Z",
+      "request": {
+        "ref": "DEV-03",
+        "vendor_ref": "VND-DEV-003",
+        "requester_ref": "USR-DEV-REQ3",
+        "requested_at": "2026-12-19T12:00:00Z",
+        "channel": "CSV_IMPORT",
+        "sender_domain": "dev-tools.example.com",
+        "reply_to_domain": "dev-tools.example.com",
+        "spf": "PASS",
+        "dkim": "PASS",
+        "legal_name": "Dev Tools Inc",
+        "bank_country": "US",
+        "currency": "USD",
+        "account": {
+          "type": "US_ACH",
+          "iban": null,
+          "sort_code": null,
+          "account_number": "123456103",
+          "routing_number": "011000015"
+        },
+        "text": {
+          "notes": null,
+          "email_body": null,
+          "subject": null,
+          "quoted_text": null,
+          "attachment_text": null,
+          "other_reason": null
+        }
+      },
+      "master": {
+        "vendor_ref": "VND-DEV-003",
+        "activity": "ACTIVE",
+        "created_at": "2024-11-15T09:00:00Z",
+        "legal_name": "Dev Tools Inc",
+        "bank_country": "US",
+        "currency": "USD",
+        "sender_domain": "dev-tools.example.com",
+        "phone": "07700 900103",
+        "last_change_at": "2026-10-01T09:00:00Z",
+        "other_accounts": []
+      },
+      "callback": {
+        "request_ref": "DEV-03",
+        "vendor_ref": "VND-DEV-003",
+        "callback_status": "CONFIRMED",
+        "callback_number_source": "MASTER_RECORD",
+        "dialled_number": "07700 900103",
+        "logger_ref": "USR-DEV-LOG3",
+        "occurred_at": "2026-12-19T16:00:00Z"
+      },
+      "approval": {
+        "request_ref": "DEV-03",
+        "vendor_ref": "VND-DEV-003",
+        "approval_status": "APPROVED",
+        "approver_ref": "USR-DEV-APP3",
+        "approver_name": "David Reed",
+        "approver_activity": "ACTIVE"
+      },
+      "account_check": {
+        "request_ref": "DEV-03",
+        "vendor_ref": "VND-DEV-003",
+        "account": {
+          "type": "US_ACH",
+          "iban": null,
+          "sort_code": null,
+          "account_number": "123456103",
+          "routing_number": "011000015"
+        },
+        "account_check": "FULL_MATCH"
+      },
+      "payment": {
+        "vendor_ref": "VND-DEV-003",
+        "run_status": "CLOSED",
+        "run_amount_minor": 0,
+        "unpaid_amount_minor": 80000,
+        "currency": "GBP"
+      }
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV-04",
+    "input": {
+      "ref": "DEV-04",
+      "decision_at": "2026-12-20T11:00:00Z",
+      "request": {
+        "ref": "DEV-04",
+        "vendor_ref": "VND-DEV-004",
+        "requester_ref": "USR-DEV-REQ4",
+        "requested_at": "2026-12-19T09:00:00Z",
+        "channel": "PHONE_NOTE",
+        "sender_domain": "dev-cement.example.co.uk",
+        "reply_to_domain": "dev-cement.example.co.uk",
+        "spf": "PASS",
+        "dkim": "PASS",
+        "legal_name": "Dev Cement Co Ltd",
+        "bank_country": "GB",
+        "currency": "GBP",
+        "account": {
+          "type": "UK_DOMESTIC",
+          "iban": null,
+          "sort_code": "99-01-04",
+          "account_number": "10000104",
+          "routing_number": null
+        },
+        "text": {
+          "notes": null,
+          "email_body": null,
+          "subject": null,
+          "quoted_text": null,
+          "attachment_text": null,
+          "other_reason": null
+        }
+      },
+      "master": {
+        "vendor_ref": "VND-DEV-004",
+        "activity": "ACTIVE",
+        "created_at": "2025-01-15T09:00:00Z",
+        "legal_name": "Dev Cement Co Ltd",
+        "bank_country": "GB",
+        "currency": "GBP",
+        "sender_domain": "dev-cement.example.co.uk",
+        "phone": "01632 400104",
+        "last_change_at": null,
+        "other_accounts": []
+      },
+      "callback": null,
+      "approval": {
+        "request_ref": "DEV-04",
+        "vendor_ref": "VND-DEV-004",
+        "approval_status": "APPROVED",
+        "approver_ref": "USR-DEV-APP4",
+        "approver_name": "Claire Evans",
+        "approver_activity": "ACTIVE"
+      },
+      "account_check": {
+        "request_ref": "DEV-04",
+        "vendor_ref": "VND-DEV-004",
+        "account": {
+          "type": "UK_DOMESTIC",
+          "iban": null,
+          "sort_code": "99-01-04",
+          "account_number": "10000104",
+          "routing_number": null
+        },
+        "account_check": "FULL_MATCH"
+      },
+      "payment": {
+        "vendor_ref": "VND-DEV-004",
+        "run_status": "CLOSED",
+        "run_amount_minor": 0,
+        "unpaid_amount_minor": 125000,
+        "currency": "GBP"
+      }
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV-05",
+    "input": {
+      "ref": "DEV-05",
+      "decision_at": "2026-12-20T11:00:00Z",
+      "request": {
+        "ref": "DEV-05",
+        "vendor_ref": "VND-DEV-005",
+        "requester_ref": "USR-DEV-REQ5",
+        "requested_at": "2026-12-19T09:00:00Z",
+        "channel": "EMAIL",
+        "sender_domain": "dev-bricks.example.co.uk",
+        "reply_to_domain": "dev-bricks.example.co.uk",
+        "spf": "PASS",
+        "dkim": "PASS",
+        "legal_name": "Dev Bricks Supplies Ltd",
+        "bank_country": "GB",
+        "currency": "GBP",
+        "account": {
+          "type": "UK_DOMESTIC",
+          "iban": null,
+          "sort_code": "99-01-05",
+          "account_number": "10000105",
+          "routing_number": null
+        },
+        "text": {
+          "notes": null,
+          "email_body": "Please update our remittance account for the next billing cycle.",
+          "subject": null,
+          "quoted_text": null,
+          "attachment_text": null,
+          "other_reason": null
+        }
+      },
+      "master": {
+        "vendor_ref": "VND-DEV-005",
+        "activity": "ACTIVE",
+        "created_at": "2025-03-01T09:00:00Z",
+        "legal_name": "Dev Bricks Supplies Ltd",
+        "bank_country": "GB",
+        "currency": "GBP",
+        "sender_domain": "dev-bricks.example.co.uk",
+        "phone": "01632 400105",
+        "last_change_at": null,
+        "other_accounts": []
+      },
+      "callback": {
+        "request_ref": "DEV-05",
+        "vendor_ref": "VND-DEV-005",
+        "callback_status": "CONFIRMED",
+        "callback_number_source": "MASTER_RECORD",
+        "dialled_number": "01632 400105",
+        "logger_ref": "USR-DEV-LOG5",
+        "occurred_at": "2026-12-19T14:00:00Z"
+      },
+      "approval": {
+        "request_ref": "DEV-05",
+        "vendor_ref": "VND-DEV-005",
+        "approval_status": "APPROVED",
+        "approver_ref": "USR-DEV-APP5",
+        "approver_name": "Omar Khan",
+        "approver_activity": "ACTIVE"
+      },
+      "account_check": {
+        "request_ref": "DEV-05",
+        "vendor_ref": "VND-DEV-005",
+        "account": {
+          "type": "UK_DOMESTIC",
+          "iban": null,
+          "sort_code": "99-01-05",
+          "account_number": "10000105",
+          "routing_number": null
+        },
+        "account_check": "FULL_MATCH"
+      },
+      "payment": {
+        "vendor_ref": "VND-DEV-005",
+        "run_status": "CLOSED",
+        "run_amount_minor": 0,
+        "unpaid_amount_minor": 125000,
+        "currency": "GBP"
+      }
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV-06",
+    "input": {
+      "ref": "DEV-06",
+      "decision_at": "2026-12-20T11:00:00Z",
+      "request": {
+        "ref": "DEV-06",
+        "vendor_ref": "VND-DEV-006",
+        "requester_ref": "USR-DEV-REQ6",
+        "requested_at": "2026-12-19T09:00:00Z",
+        "channel": "EMAIL",
+        "sender_domain": "dev-glazing.example.co.uk",
+        "reply_to_domain": "dev-glazing.example.co.uk",
+        "spf": "PASS",
+        "dkim": "PASS",
+        "legal_name": "Dev Glazing Ltd",
+        "bank_country": "GB",
+        "currency": "GBP",
+        "account": {
+          "type": "UK_DOMESTIC",
+          "iban": null,
+          "sort_code": "99-01-6",
+          "account_number": "10000106",
+          "routing_number": null
+        },
+        "text": {
+          "notes": null,
+          "email_body": null,
+          "subject": null,
+          "quoted_text": null,
+          "attachment_text": null,
+          "other_reason": null
+        }
+      },
+      "master": {
+        "vendor_ref": "VND-DEV-006",
+        "activity": "ACTIVE",
+        "created_at": "2025-03-10T09:00:00Z",
+        "legal_name": "Dev Glazing Ltd",
+        "bank_country": "GB",
+        "currency": "GBP",
+        "sender_domain": "dev-glazing.example.co.uk",
+        "phone": "07700 900106",
+        "last_change_at": null,
+        "other_accounts": []
+      },
+      "callback": {
+        "request_ref": "DEV-06",
+        "vendor_ref": "VND-DEV-006",
+        "callback_status": "CONFIRMED",
+        "callback_number_source": "MASTER_RECORD",
+        "dialled_number": "07700 900106",
+        "logger_ref": "USR-DEV-LOG6",
+        "occurred_at": "2026-12-19T14:00:00Z"
+      },
+      "approval": {
+        "request_ref": "DEV-06",
+        "vendor_ref": "VND-DEV-006",
+        "approval_status": "APPROVED",
+        "approver_ref": "USR-DEV-APP6",
+        "approver_name": "Priya Patel",
+        "approver_activity": "ACTIVE"
+      },
+      "account_check": {
+        "request_ref": "DEV-06",
+        "vendor_ref": "VND-DEV-006",
+        "account": {
+          "type": "UK_DOMESTIC",
+          "iban": null,
+          "sort_code": "99-01-6",
+          "account_number": "10000106",
+          "routing_number": null
+        },
+        "account_check": "FULL_MATCH"
+      },
+      "payment": {
+        "vendor_ref": "VND-DEV-006",
+        "run_status": "CLOSED",
+        "run_amount_minor": 0,
+        "unpaid_amount_minor": 125000,
+        "currency": "GBP"
+      }
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV-07",
+    "input": {
+      "ref": "DEV-07",
+      "decision_at": "2026-12-20T11:00:00Z",
+      "request": {
+        "ref": "DEV-07",
+        "vendor_ref": "VND-DEV-007",
+        "requester_ref": "USR-DEV-REQ7",
+        "requested_at": "2026-12-19T09:00:00Z",
+        "channel": "EMAIL",
+        "sender_domain": "freemail.test",
+        "reply_to_domain": "freemail.test",
+        "spf": "FAIL",
+        "dkim": "PASS",
+        "legal_name": "Dev Plaster Group Ltd",
+        "bank_country": "GB",
+        "currency": "GBP",
+        "account": {
+          "type": "UK_DOMESTIC",
+          "iban": null,
+          "sort_code": "99-01-07",
+          "account_number": "10000107",
+          "routing_number": null
+        },
+        "text": {
+          "notes": null,
+          "email_body": null,
+          "subject": null,
+          "quoted_text": null,
+          "attachment_text": null,
+          "other_reason": null
+        }
+      },
+      "master": {
+        "vendor_ref": "VND-DEV-007",
+        "activity": "ACTIVE",
+        "created_at": "2025-03-20T09:00:00Z",
+        "legal_name": "Dev Plaster Group Ltd",
+        "bank_country": "GB",
+        "currency": "GBP",
+        "sender_domain": "dev-plaster.example.co.uk",
+        "phone": "01632 400107",
+        "last_change_at": null,
+        "other_accounts": []
+      },
+      "callback": {
+        "request_ref": "DEV-07",
+        "vendor_ref": "VND-DEV-007",
+        "callback_status": "CONFIRMED",
+        "callback_number_source": "MASTER_RECORD",
+        "dialled_number": "01632 400107",
+        "logger_ref": "USR-DEV-LOG7",
+        "occurred_at": "2026-12-19T14:00:00Z"
+      },
+      "approval": {
+        "request_ref": "DEV-07",
+        "vendor_ref": "VND-DEV-007",
+        "approval_status": "APPROVED",
+        "approver_ref": "USR-DEV-APP7",
+        "approver_name": "Hannah Brooks",
+        "approver_activity": "ACTIVE"
+      },
+      "account_check": {
+        "request_ref": "DEV-07",
+        "vendor_ref": "VND-DEV-007",
+        "account": {
+          "type": "UK_DOMESTIC",
+          "iban": null,
+          "sort_code": "99-01-07",
+          "account_number": "10000107",
+          "routing_number": null
+        },
+        "account_check": "FULL_MATCH"
+      },
+      "payment": {
+        "vendor_ref": "VND-DEV-007",
+        "run_status": "OPEN",
+        "run_amount_minor": 1000000,
+        "unpaid_amount_minor": 50000,
+        "currency": "GBP"
+      }
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV-08",
+    "input": {
+      "ref": "DEV-08",
+      "decision_at": "2026-12-20T11:00:00.000Z",
+      "request": {
+        "ref": "DEV-08",
+        "vendor_ref": "VND-DEV-008",
+        "requester_ref": "USR-DEV-REQ8",
+        "requested_at": "2026-12-19T09:00:00.000Z",
+        "channel": "SUPPLIER_PORTAL",
+        "sender_domain": "dev-roofing.example.co.uk",
+        "reply_to_domain": "dev-roofing.example.co.uk",
+        "spf": "PASS",
+        "dkim": "PASS",
+        "legal_name": "Dev Roofing Ltd",
+        "bank_country": "GB",
+        "currency": "GBP",
+        "account": {
+          "type": "UK_DOMESTIC",
+          "iban": null,
+          "sort_code": "99-01-08",
+          "account_number": "10000108",
+          "routing_number": null
+        },
+        "text": {
+          "notes": null,
+          "email_body": null,
+          "subject": null,
+          "quoted_text": null,
+          "attachment_text": null,
+          "other_reason": null
+        }
+      },
+      "master": {
+        "vendor_ref": "VND-DEV-008",
+        "activity": "ACTIVE",
+        "created_at": "2026-11-19T09:00:00.000Z",
+        "legal_name": "Dev Roofing Ltd",
+        "bank_country": "GB",
+        "currency": "GBP",
+        "sender_domain": "dev-roofing.example.co.uk",
+        "phone": "01632 400108",
+        "last_change_at": null,
+        "other_accounts": []
+      },
+      "callback": {
+        "request_ref": "DEV-08",
+        "vendor_ref": "VND-DEV-008",
+        "callback_status": "CONFIRMED",
+        "callback_number_source": "MASTER_RECORD",
+        "dialled_number": "01632 400108",
+        "logger_ref": "USR-DEV-LOG8",
+        "occurred_at": "2026-12-19T13:00:00.000Z"
+      },
+      "approval": {
+        "request_ref": "DEV-08",
+        "vendor_ref": "VND-DEV-008",
+        "approval_status": "APPROVED",
+        "approver_ref": "USR-DEV-APP8",
+        "approver_name": "David Reed",
+        "approver_activity": "ACTIVE"
+      },
+      "account_check": {
+        "request_ref": "DEV-08",
+        "vendor_ref": "VND-DEV-008",
+        "account": {
+          "type": "UK_DOMESTIC",
+          "iban": null,
+          "sort_code": "99-01-08",
+          "account_number": "10000108",
+          "routing_number": null
+        },
+        "account_check": "FULL_MATCH"
+      },
+      "payment": {
+        "vendor_ref": "VND-DEV-008",
+        "run_status": "CLOSED",
+        "run_amount_minor": 0,
+        "unpaid_amount_minor": 125000,
+        "currency": "GBP"
+      }
+    },
+    "harness_fault": "NONE"
+  }
+]

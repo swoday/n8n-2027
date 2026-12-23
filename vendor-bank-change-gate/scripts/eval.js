@@ -1,0 +1,5 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),{parse}=require('../lib/schema'),{execute}=require('./run-holdout'),{evaluate}=require('./grade'),{root}=require('./source-digest');
+function main(argv){if(argv.length!==1||!['--dev','--sealed'].includes(argv[0]))throw Error('explicit dev or sealed mode required');const mode=argv[0].slice(2),dir=mode==='dev'?'fixtures/dev':'answer-key';process.env.GATE_ENABLED='true';console.log('GATE_ENABLED=true');const cases=parse(fs.readFileSync(path.join(root,dir,'cases.json'),'utf8')),labels=parse(fs.readFileSync(path.join(root,dir,'labels.json'),'utf8')),report=evaluate(cases,labels,execute(cases,{gateEnabled:true,mode}));fs.mkdirSync(path.join(root,'evidence'),{recursive:true});fs.writeFileSync(path.join(root,'evidence/eval-'+mode+'.json'),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report));return report;}
+if(require.main===module){try{main(process.argv.slice(2));}catch{console.error('GATE_ENABLED=true; evaluation failed');process.exitCode=1;}}
+module.exports={main};

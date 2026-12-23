@@ -1,0 +1,107 @@
+{
+ "status": "passed",
+ "date": "2026-12-23",
+ "workflow_sha256": "bb1deaed3f9c1ed662edfc74dcccfe1ab778536ce5a3059b20fc48ecdbc2862e",
+ "cases": 11,
+ "failure_ended_in_hold": true,
+ "results": [
+  {
+   "case": "Clean request",
+   "status": "READY_FOR_CONTROLLER_UPDATE",
+   "reasons": [],
+   "node": "Output",
+   "run": "success"
+  },
+  {
+   "case": "Free text present",
+   "status": "HOLD_HUMAN_REVIEW",
+   "reasons": [
+    "FREE_TEXT_PRESENT"
+   ],
+   "node": "Output",
+   "run": "success"
+  },
+  {
+   "case": "Engine failure caught inside the gate node",
+   "status": "HOLD_HUMAN_REVIEW",
+   "reasons": [
+    "ENGINE_ERROR"
+   ],
+   "node": "Output",
+   "run": "success"
+  },
+  {
+   "case": "Unknown fixture name",
+   "status": "HOLD_HUMAN_REVIEW",
+   "reasons": [
+    "ENGINE_ERROR"
+   ],
+   "node": "Output",
+   "run": "success"
+  },
+  {
+   "case": "Loader node throws",
+   "status": "HOLD_HUMAN_REVIEW",
+   "reasons": [
+    "ENGINE_ERROR"
+   ],
+   "node": "Output",
+   "run": "success"
+  },
+  {
+   "case": "Gate node throws",
+   "status": "HOLD_HUMAN_REVIEW",
+   "reasons": [
+    "ENGINE_ERROR"
+   ],
+   "node": "Output",
+   "run": "success"
+  },
+  {
+   "case": "Audit node throws",
+   "status": "HOLD_HUMAN_REVIEW",
+   "reasons": [
+    "ENGINE_ERROR"
+   ],
+   "node": "Output",
+   "run": "success"
+  },
+  {
+   "case": "Output node throws",
+   "status": "HOLD_HUMAN_REVIEW",
+   "reasons": [
+    "OUTPUT_INVALID"
+   ],
+   "node": "Last Resort Hold",
+   "run": "success"
+  },
+  {
+   "case": "Gate node replaced by a pass-through",
+   "status": "HOLD_HUMAN_REVIEW",
+   "reasons": [
+    "OUTPUT_INVALID"
+   ],
+   "node": "Output",
+   "run": "success"
+  },
+  {
+   "case": "Validation node replaced by a pass-through",
+   "status": "HOLD_HUMAN_REVIEW",
+   "reasons": [
+    "OUTPUT_INVALID"
+   ],
+   "node": "Output",
+   "run": "success"
+  },
+  {
+   "case": "Audit node replaced by a pass-through (clean input)",
+   "status": "HOLD_HUMAN_REVIEW",
+   "reasons": [
+    "AUDIT_FAILED"
+   ],
+   "node": "Output",
+   "run": "success"
+  }
+ ],
+ "note": "Fixed workflow (after the fix round). Inactive instance copy, manual runs, synthetic data, no sends. Hang or runner abort not tested. The sha256 is of the tested file; the published workflow.json differs only in its display name and the source digest it embeds."
+}

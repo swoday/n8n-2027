@@ -1,0 +1,59 @@
+{
+  "contractVersion": "VBC-v1",
+  "countries": [
+    "GB",
+    "DE",
+    "FR",
+    "US"
+  ],
+  "currencies": [
+    "GBP",
+    "EUR",
+    "USD"
+  ],
+  "accountTypes": [
+    "IBAN",
+    "UK_DOMESTIC",
+    "US_ACH"
+  ],
+  "ibanLengths": {
+    "GB": 22,
+    "DE": 22,
+    "FR": 27
+  },
+  "ibanPatterns": {
+    "GB": "^GB[0-9]{2}[A-Z]{4}[0-9]{14}$",
+    "DE": "^DE[0-9]{2}[0-9]{18}$",
+    "FR": "^FR[0-9]{2}[0-9]{10}[A-Z0-9]{11}[0-9]{2}$"
+  },
+  "ibanEquivalence": {
+    "GB": {
+      "equivalentType": "UK_DOMESTIC",
+      "sortCodeSlice": [
+        8,
+        14
+      ],
+      "accountNumberSlice": [
+        14,
+        22
+      ],
+      "note": "0-based exclusive slice indices on uppercase space-stripped GB IBAN (characters 9-14 and 15-22)."
+    }
+  },
+  "domesticRules": {
+    "UK_DOMESTIC": {
+      "requiredCountry": "GB",
+      "sortCodeDigits": 6,
+      "accountNumberDigits": 8,
+      "validationScope": "syntax_only_not_modulus_service"
+    },
+    "US_ACH": {
+      "requiredCountry": "US",
+      "routingNumberDigits": 9,
+      "routingChecksum": "ABA_3_7_1_MOD_10",
+      "accountNumberMinDigits": 4,
+      "accountNumberMaxDigits": 17
+    }
+  },
+  "outputRedaction": "last4_only"
+}

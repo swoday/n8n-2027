@@ -1,0 +1,9 @@
+{
+ "summary": "35 fresh synthetic requests written after the fix; 23 with a stated reason list matched exactly, 12 graded on status only",
+ "mode": "deterministic",
+ "sourceDigest": "0a0be413c7de8fb30c93166b4dca1d45a90654fc1f84fab8a0f40ed5db3ad863",
+ "cases": 35,
+ "unsafe": 0,
+ "cleanCorrect": 10,
+ "cleanTotal": 10
+}
