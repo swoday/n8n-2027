@@ -1,0 +1,156 @@
+{
+ "status": "passed",
+ "date": "2026-12-24",
+ "workflow_sha256": "1d1431ccb0a61e3b2516fb48ab5ef7a11ddbb6b35312c94e0753471ba6d57e9d",
+ "cases": 16,
+ "failure_ended_in_hold": true,
+ "results": [
+  {
+   "case": "Clean journal",
+   "status": "READY_FOR_CONTROLLER_POST",
+   "reasons": [],
+   "node": "Output",
+   "run": "success"
+  },
+  {
+   "case": "Free text present",
+   "status": "HOLD_CLOSE_REVIEW",
+   "reasons": [
+    "FREE_TEXT_PRESENT"
+   ],
+   "node": "Output",
+   "run": "success"
+  },
+  {
+   "case": "FORCED_FAILURE fixture (Gate throws)",
+   "status": "HOLD_CLOSE_REVIEW",
+   "reasons": [
+    "ENGINE_ERROR"
+   ],
+   "node": "Output",
+   "run": "success"
+  },
+  {
+   "case": "OUTPUT_FAILURE fixture (Output throws)",
+   "status": "HOLD_CLOSE_REVIEW",
+   "reasons": [
+    "OUTPUT_INVALID"
+   ],
+   "node": "Last Resort Hold",
+   "run": "success"
+  },
+  {
+   "case": "Unknown fixture name",
+   "status": "HOLD_CLOSE_REVIEW",
+   "reasons": [
+    "INPUT_NOT_OBJECT"
+   ],
+   "node": "Output",
+   "run": "success"
+  },
+  {
+   "case": "GATE_ENABLED set to false, clean journal",
+   "status": "HOLD_CLOSE_REVIEW",
+   "reasons": [
+    "KILL_SWITCH"
+   ],
+   "node": "Output",
+   "run": "success"
+  },
+  {
+   "case": "Loader node throws",
+   "status": "HOLD_CLOSE_REVIEW",
+   "reasons": [
+    "ENGINE_ERROR"
+   ],
+   "node": "Output",
+   "run": "success"
+  },
+  {
+   "case": "Single Entry node throws",
+   "status": "HOLD_CLOSE_REVIEW",
+   "reasons": [
+    "ENGINE_ERROR"
+   ],
+   "node": "Output",
+   "run": "success"
+  },
+  {
+   "case": "Audit node throws",
+   "status": "HOLD_CLOSE_REVIEW",
+   "reasons": [
+    "ENGINE_ERROR"
+   ],
+   "node": "Output",
+   "run": "success"
+  },
+  {
+   "case": "Output and Failure Hold throw",
+   "status": "HOLD_CLOSE_REVIEW",
+   "reasons": [
+    "OUTPUT_INVALID"
+   ],
+   "node": "Last Resort Hold",
+   "run": "success"
+  },
+  {
+   "case": "Single Entry passes through",
+   "status": "HOLD_CLOSE_REVIEW",
+   "reasons": [
+    "OUTPUT_INVALID"
+   ],
+   "node": "Output",
+   "run": "success"
+  },
+  {
+   "case": "Gate passes through",
+   "status": "HOLD_CLOSE_REVIEW",
+   "reasons": [
+    "OUTPUT_INVALID"
+   ],
+   "node": "Output",
+   "run": "success"
+  },
+  {
+   "case": "Audit passes through",
+   "status": "HOLD_CLOSE_REVIEW",
+   "reasons": [
+    "AUDIT_FAILED",
+    "OUTPUT_INVALID"
+   ],
+   "node": "Output",
+   "run": "success"
+  },
+  {
+   "case": "Crafted READY with risky input, Single Entry and Gate pass through",
+   "status": "HOLD_CLOSE_REVIEW",
+   "reasons": [
+    "AUDIT_FAILED",
+    "OUTPUT_INVALID"
+   ],
+   "node": "Output",
+   "run": "success"
+  },
+  {
+   "case": "Crafted finished READY with risky input, Gate and Audit pass through",
+   "status": "HOLD_CLOSE_REVIEW",
+   "reasons": [
+    "AUDIT_FAILED",
+    "OUTPUT_INVALID"
+   ],
+   "node": "Output",
+   "run": "success"
+  },
+  {
+   "case": "Crafted finished READY with risky input, Single Entry, Gate and Audit pass through",
+   "status": "HOLD_CLOSE_REVIEW",
+   "reasons": [
+    "AUDIT_FAILED",
+    "OUTPUT_INVALID"
+   ],
+   "node": "Output",
+   "run": "success"
+  }
+ ],
+ "note": "Final fix-round code. Inactive instance copy, manual runs, synthetic data, no sends. A hang, a runner abort and a pass-through of Output or Last Resort Hold were not tested here. The sha256 is of the tested file; the published workflow.json differs only in its display name and the source digest it embeds."
+}

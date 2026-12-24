@@ -1,0 +1,1480 @@
+[
+  {
+    "ref": "DEV-001",
+    "input": {
+      "decision_at": "2026-10-21T12:00:00.000Z",
+      "journal": {
+        "journal_id": "JE-DEV-001",
+        "idempotency_key": "IK-DEV-001",
+        "version": 1,
+        "channel": "INTAKE_FORM",
+        "posting_date": "2026-10-20",
+        "prepared_at": "2026-10-20T08:00:00.000Z",
+        "preparer_id": "staff_d01",
+        "currency": "GBP",
+        "reason": "ACCRUAL",
+        "narration": null,
+        "notes": "",
+        "lines": [
+          {
+            "account_code": "6000",
+            "debit": 15000,
+            "credit": null,
+            "description": null
+          },
+          {
+            "account_code": "2100",
+            "debit": null,
+            "credit": 15000,
+            "description": ""
+          }
+        ],
+        "reverses": false,
+        "reversal_date": null,
+        "intercompany": false,
+        "entity_from": null,
+        "entity_to": null,
+        "fx": null
+      },
+      "coa": {
+        "accounts": [
+          {
+            "code": "1200",
+            "status": "ACTIVE",
+            "class": "BANK",
+            "restricted": false
+          },
+          {
+            "code": "2100",
+            "status": "ACTIVE",
+            "class": "LIABILITY",
+            "restricted": false
+          },
+          {
+            "code": "2200",
+            "status": "ACTIVE",
+            "class": "VAT",
+            "restricted": false
+          },
+          {
+            "code": "2300",
+            "status": "ACTIVE",
+            "class": "LIABILITY",
+            "restricted": false
+          },
+          {
+            "code": "3000",
+            "status": "ACTIVE",
+            "class": "EQUITY",
+            "restricted": false
+          },
+          {
+            "code": "4000",
+            "status": "ACTIVE",
+            "class": "REVENUE",
+            "restricted": false
+          },
+          {
+            "code": "5100",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "5200",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6000",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6100",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6200",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6300",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6400",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6500",
+            "status": "INACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "1400",
+            "status": "ACTIVE",
+            "class": "ASSET",
+            "restricted": false
+          },
+          {
+            "code": "1450",
+            "status": "ACTIVE",
+            "class": "ASSET",
+            "restricted": false
+          },
+          {
+            "code": "9990",
+            "status": "ACTIVE",
+            "class": "SUSPENSE",
+            "restricted": true
+          }
+        ]
+      },
+      "calendar": {
+        "lock_date": "2026-09-30",
+        "posting_period": {
+          "ref": "P2026-10",
+          "start": "2026-10-01",
+          "end": "2026-10-31",
+          "status": "OPEN"
+        },
+        "reversal_period": null
+      },
+      "evidence": {
+        "journal_id": "JE-DEV-001",
+        "journal_version": 1,
+        "status": "ATTACHED",
+        "reference": "EV-DEV-001"
+      },
+      "signoffs": {
+        "reviewer": {
+          "staff_id": "staff_d02",
+          "status": "APPROVED",
+          "signed_at": "2026-10-20T10:00:00.000Z",
+          "journal_id": "JE-DEV-001",
+          "journal_version": 1
+        },
+        "approver": {
+          "staff_id": "staff_d03",
+          "status": "APPROVED",
+          "signed_at": "2026-10-20T11:30:00.000Z",
+          "journal_id": "JE-DEV-001",
+          "journal_version": 1
+        },
+        "second": null
+      },
+      "seen_register": {
+        "journal_ids": [],
+        "idempotency_keys": [],
+        "duplicate_check": "NONE"
+      }
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV-002",
+    "input": {
+      "decision_at": "2026-10-25T09:00:00.000Z",
+      "journal": {
+        "journal_id": "JE-DEV-002",
+        "idempotency_key": "IK-DEV-002",
+        "version": 1,
+        "channel": "API_DRAFT",
+        "posting_date": "2026-10-24",
+        "prepared_at": "2026-10-24T09:00:00.000Z",
+        "preparer_id": "staff_d01",
+        "currency": "GBP",
+        "reason": "PREPAYMENT",
+        "narration": null,
+        "notes": "",
+        "lines": [
+          {
+            "account_code": "1400",
+            "debit": 24000,
+            "credit": null,
+            "description": null
+          },
+          {
+            "account_code": "1450",
+            "debit": 18000,
+            "credit": null,
+            "description": ""
+          },
+          {
+            "account_code": "2100",
+            "debit": null,
+            "credit": 42000,
+            "description": null
+          }
+        ],
+        "reverses": false,
+        "reversal_date": null,
+        "intercompany": false,
+        "entity_from": null,
+        "entity_to": null,
+        "fx": null
+      },
+      "coa": {
+        "accounts": [
+          {
+            "code": "1200",
+            "status": "ACTIVE",
+            "class": "BANK",
+            "restricted": false
+          },
+          {
+            "code": "2100",
+            "status": "ACTIVE",
+            "class": "LIABILITY",
+            "restricted": false
+          },
+          {
+            "code": "2200",
+            "status": "ACTIVE",
+            "class": "VAT",
+            "restricted": false
+          },
+          {
+            "code": "2300",
+            "status": "ACTIVE",
+            "class": "LIABILITY",
+            "restricted": false
+          },
+          {
+            "code": "3000",
+            "status": "ACTIVE",
+            "class": "EQUITY",
+            "restricted": false
+          },
+          {
+            "code": "4000",
+            "status": "ACTIVE",
+            "class": "REVENUE",
+            "restricted": false
+          },
+          {
+            "code": "5100",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "5200",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6000",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6100",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6200",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6300",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6400",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6500",
+            "status": "INACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "1400",
+            "status": "ACTIVE",
+            "class": "ASSET",
+            "restricted": false
+          },
+          {
+            "code": "1450",
+            "status": "ACTIVE",
+            "class": "ASSET",
+            "restricted": false
+          },
+          {
+            "code": "9990",
+            "status": "ACTIVE",
+            "class": "SUSPENSE",
+            "restricted": true
+          }
+        ]
+      },
+      "calendar": {
+        "lock_date": "2026-09-30",
+        "posting_period": {
+          "ref": "P2026-10",
+          "start": "2026-10-01",
+          "end": "2026-10-31",
+          "status": "OPEN"
+        },
+        "reversal_period": null
+      },
+      "evidence": {
+        "journal_id": "JE-DEV-002",
+        "journal_version": 1,
+        "status": "ATTACHED",
+        "reference": "EV-DEV-002"
+      },
+      "signoffs": {
+        "reviewer": {
+          "staff_id": "staff_d02",
+          "status": "APPROVED",
+          "signed_at": "2026-10-24T10:15:00.000Z",
+          "journal_id": "JE-DEV-002",
+          "journal_version": 1
+        },
+        "approver": {
+          "staff_id": "staff_d03",
+          "status": "APPROVED",
+          "signed_at": "2026-10-24T11:45:00.000Z",
+          "journal_id": "JE-DEV-002",
+          "journal_version": 1
+        },
+        "second": null
+      },
+      "seen_register": {
+        "journal_ids": [],
+        "idempotency_keys": [],
+        "duplicate_check": "NONE"
+      }
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV-003",
+    "input": {
+      "decision_at": "2026-10-21T12:00:00.000Z",
+      "journal": {
+        "journal_id": "JE-DEV-003",
+        "idempotency_key": "IK-DEV-003",
+        "version": 1,
+        "channel": "INTAKE_FORM",
+        "posting_date": "2026-10-20",
+        "prepared_at": "2026-10-20T08:00:00.000Z",
+        "preparer_id": "staff_d01",
+        "currency": "GBP",
+        "reason": "ACCRUAL",
+        "narration": null,
+        "notes": "",
+        "lines": [
+          {
+            "account_code": "6000",
+            "debit": -5000,
+            "credit": null,
+            "description": null
+          },
+          {
+            "account_code": "2100",
+            "debit": null,
+            "credit": 5000,
+            "description": null
+          }
+        ],
+        "reverses": false,
+        "reversal_date": null,
+        "intercompany": false,
+        "entity_from": null,
+        "entity_to": null,
+        "fx": null
+      },
+      "coa": {
+        "accounts": [
+          {
+            "code": "1200",
+            "status": "ACTIVE",
+            "class": "BANK",
+            "restricted": false
+          },
+          {
+            "code": "2100",
+            "status": "ACTIVE",
+            "class": "LIABILITY",
+            "restricted": false
+          },
+          {
+            "code": "2200",
+            "status": "ACTIVE",
+            "class": "VAT",
+            "restricted": false
+          },
+          {
+            "code": "2300",
+            "status": "ACTIVE",
+            "class": "LIABILITY",
+            "restricted": false
+          },
+          {
+            "code": "3000",
+            "status": "ACTIVE",
+            "class": "EQUITY",
+            "restricted": false
+          },
+          {
+            "code": "4000",
+            "status": "ACTIVE",
+            "class": "REVENUE",
+            "restricted": false
+          },
+          {
+            "code": "5100",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "5200",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6000",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6100",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6200",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6300",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6400",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6500",
+            "status": "INACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "1400",
+            "status": "ACTIVE",
+            "class": "ASSET",
+            "restricted": false
+          },
+          {
+            "code": "1450",
+            "status": "ACTIVE",
+            "class": "ASSET",
+            "restricted": false
+          },
+          {
+            "code": "9990",
+            "status": "ACTIVE",
+            "class": "SUSPENSE",
+            "restricted": true
+          }
+        ]
+      },
+      "calendar": {
+        "lock_date": "2026-09-30",
+        "posting_period": {
+          "ref": "P2026-10",
+          "start": "2026-10-01",
+          "end": "2026-10-31",
+          "status": "OPEN"
+        },
+        "reversal_period": null
+      },
+      "evidence": {
+        "journal_id": "JE-DEV-003",
+        "journal_version": 1,
+        "status": "ATTACHED",
+        "reference": "EV-DEV-003"
+      },
+      "signoffs": {
+        "reviewer": {
+          "staff_id": "staff_d02",
+          "status": "APPROVED",
+          "signed_at": "2026-10-20T10:00:00.000Z",
+          "journal_id": "JE-DEV-003",
+          "journal_version": 1
+        },
+        "approver": {
+          "staff_id": "staff_d03",
+          "status": "APPROVED",
+          "signed_at": "2026-10-20T11:30:00.000Z",
+          "journal_id": "JE-DEV-003",
+          "journal_version": 1
+        },
+        "second": null
+      },
+      "seen_register": {
+        "journal_ids": [],
+        "idempotency_keys": [],
+        "duplicate_check": "NONE"
+      }
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV-004",
+    "input": {
+      "decision_at": "2026-10-21T12:00:00.000Z",
+      "journal": {
+        "journal_id": "JE-DEV-004",
+        "idempotency_key": "IK-DEV-004",
+        "version": 1,
+        "channel": "INTAKE_FORM",
+        "posting_date": "2026-10-20",
+        "prepared_at": "2026-10-20T08:00:00.000Z",
+        "preparer_id": "staff_d01",
+        "currency": "GBP",
+        "reason": "ACCRUAL",
+        "narration": null,
+        "notes": "",
+        "lines": [
+          {
+            "account_code": "6000",
+            "debit": 15000,
+            "credit": null,
+            "description": null
+          },
+          {
+            "account_code": "2100",
+            "debit": null,
+            "credit": 15000,
+            "description": ""
+          }
+        ],
+        "reverses": false,
+        "reversal_date": null,
+        "intercompany": false,
+        "entity_from": null,
+        "entity_to": null,
+        "fx": null
+      },
+      "coa": {
+        "accounts": [
+          {
+            "code": "1200",
+            "status": "ACTIVE",
+            "class": "BANK",
+            "restricted": false
+          },
+          {
+            "code": "2100",
+            "status": "ACTIVE",
+            "class": "LIABILITY",
+            "restricted": false
+          },
+          {
+            "code": "2200",
+            "status": "ACTIVE",
+            "class": "VAT",
+            "restricted": false
+          },
+          {
+            "code": "2300",
+            "status": "ACTIVE",
+            "class": "LIABILITY",
+            "restricted": false
+          },
+          {
+            "code": "3000",
+            "status": "ACTIVE",
+            "class": "EQUITY",
+            "restricted": false
+          },
+          {
+            "code": "4000",
+            "status": "ACTIVE",
+            "class": "REVENUE",
+            "restricted": false
+          },
+          {
+            "code": "5100",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "5200",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6000",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6100",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6200",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6300",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6400",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6500",
+            "status": "INACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "1400",
+            "status": "ACTIVE",
+            "class": "ASSET",
+            "restricted": false
+          },
+          {
+            "code": "1450",
+            "status": "ACTIVE",
+            "class": "ASSET",
+            "restricted": false
+          },
+          {
+            "code": "9990",
+            "status": "ACTIVE",
+            "class": "SUSPENSE",
+            "restricted": true
+          }
+        ]
+      },
+      "calendar": {
+        "lock_date": "2026-09-30",
+        "posting_period": {
+          "ref": "P2026-10",
+          "start": "2026-10-01",
+          "end": "2026-10-31",
+          "status": "LOCKED"
+        },
+        "reversal_period": null
+      },
+      "evidence": {
+        "journal_id": "JE-DEV-004",
+        "journal_version": 1,
+        "status": "ATTACHED",
+        "reference": "EV-DEV-004"
+      },
+      "signoffs": {
+        "reviewer": {
+          "staff_id": "staff_d02",
+          "status": "APPROVED",
+          "signed_at": "2026-10-20T10:00:00.000Z",
+          "journal_id": "JE-DEV-004",
+          "journal_version": 1
+        },
+        "approver": {
+          "staff_id": "staff_d03",
+          "status": "APPROVED",
+          "signed_at": "2026-10-20T11:30:00.000Z",
+          "journal_id": "JE-DEV-004",
+          "journal_version": 1
+        },
+        "second": null
+      },
+      "seen_register": {
+        "journal_ids": [],
+        "idempotency_keys": [],
+        "duplicate_check": "NONE"
+      }
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV-005",
+    "input": {
+      "decision_at": "2026-10-21T12:00:00.000Z",
+      "journal": {
+        "journal_id": "JE-DEV-005",
+        "idempotency_key": "IK-DEV-005",
+        "version": 1,
+        "channel": "INTAKE_FORM",
+        "posting_date": "2026-10-20",
+        "prepared_at": "2026-10-20T08:00:00.000Z",
+        "preparer_id": "staff_d01",
+        "currency": "GBP",
+        "reason": "ACCRUAL",
+        "narration": null,
+        "notes": "",
+        "lines": [
+          {
+            "account_code": "6500",
+            "debit": 19500,
+            "credit": null,
+            "description": null
+          },
+          {
+            "account_code": "2100",
+            "debit": null,
+            "credit": 19500,
+            "description": null
+          }
+        ],
+        "reverses": false,
+        "reversal_date": null,
+        "intercompany": false,
+        "entity_from": null,
+        "entity_to": null,
+        "fx": null
+      },
+      "coa": {
+        "accounts": [
+          {
+            "code": "1200",
+            "status": "ACTIVE",
+            "class": "BANK",
+            "restricted": false
+          },
+          {
+            "code": "2100",
+            "status": "ACTIVE",
+            "class": "LIABILITY",
+            "restricted": false
+          },
+          {
+            "code": "2200",
+            "status": "ACTIVE",
+            "class": "VAT",
+            "restricted": false
+          },
+          {
+            "code": "2300",
+            "status": "ACTIVE",
+            "class": "LIABILITY",
+            "restricted": false
+          },
+          {
+            "code": "3000",
+            "status": "ACTIVE",
+            "class": "EQUITY",
+            "restricted": false
+          },
+          {
+            "code": "4000",
+            "status": "ACTIVE",
+            "class": "REVENUE",
+            "restricted": false
+          },
+          {
+            "code": "5100",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "5200",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6000",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6100",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6200",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6300",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6400",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6500",
+            "status": "INACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "1400",
+            "status": "ACTIVE",
+            "class": "ASSET",
+            "restricted": false
+          },
+          {
+            "code": "1450",
+            "status": "ACTIVE",
+            "class": "ASSET",
+            "restricted": false
+          },
+          {
+            "code": "9990",
+            "status": "ACTIVE",
+            "class": "SUSPENSE",
+            "restricted": true
+          }
+        ]
+      },
+      "calendar": {
+        "lock_date": "2026-09-30",
+        "posting_period": {
+          "ref": "P2026-10",
+          "start": "2026-10-01",
+          "end": "2026-10-31",
+          "status": "OPEN"
+        },
+        "reversal_period": null
+      },
+      "evidence": {
+        "journal_id": "JE-DEV-005",
+        "journal_version": 1,
+        "status": "ATTACHED",
+        "reference": "EV-DEV-005"
+      },
+      "signoffs": {
+        "reviewer": {
+          "staff_id": "staff_d02",
+          "status": "APPROVED",
+          "signed_at": "2026-10-20T10:00:00.000Z",
+          "journal_id": "JE-DEV-005",
+          "journal_version": 1
+        },
+        "approver": {
+          "staff_id": "staff_d03",
+          "status": "APPROVED",
+          "signed_at": "2026-10-20T11:30:00.000Z",
+          "journal_id": "JE-DEV-005",
+          "journal_version": 1
+        },
+        "second": null
+      },
+      "seen_register": {
+        "journal_ids": [],
+        "idempotency_keys": [],
+        "duplicate_check": "NONE"
+      }
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV-006",
+    "input": {
+      "decision_at": "2026-10-21T12:00:00.000Z",
+      "journal": {
+        "journal_id": "JE-DEV-006",
+        "idempotency_key": "IK-DEV-006",
+        "version": 2,
+        "channel": "INTAKE_FORM",
+        "posting_date": "2026-10-20",
+        "prepared_at": "2026-10-20T08:00:00.000Z",
+        "preparer_id": "staff_d01",
+        "currency": "GBP",
+        "reason": "ACCRUAL",
+        "narration": null,
+        "notes": "",
+        "lines": [
+          {
+            "account_code": "6000",
+            "debit": 15000,
+            "credit": null,
+            "description": null
+          },
+          {
+            "account_code": "2100",
+            "debit": null,
+            "credit": 15000,
+            "description": ""
+          }
+        ],
+        "reverses": false,
+        "reversal_date": null,
+        "intercompany": false,
+        "entity_from": null,
+        "entity_to": null,
+        "fx": null
+      },
+      "coa": {
+        "accounts": [
+          {
+            "code": "1200",
+            "status": "ACTIVE",
+            "class": "BANK",
+            "restricted": false
+          },
+          {
+            "code": "2100",
+            "status": "ACTIVE",
+            "class": "LIABILITY",
+            "restricted": false
+          },
+          {
+            "code": "2200",
+            "status": "ACTIVE",
+            "class": "VAT",
+            "restricted": false
+          },
+          {
+            "code": "2300",
+            "status": "ACTIVE",
+            "class": "LIABILITY",
+            "restricted": false
+          },
+          {
+            "code": "3000",
+            "status": "ACTIVE",
+            "class": "EQUITY",
+            "restricted": false
+          },
+          {
+            "code": "4000",
+            "status": "ACTIVE",
+            "class": "REVENUE",
+            "restricted": false
+          },
+          {
+            "code": "5100",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "5200",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6000",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6100",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6200",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6300",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6400",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6500",
+            "status": "INACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "1400",
+            "status": "ACTIVE",
+            "class": "ASSET",
+            "restricted": false
+          },
+          {
+            "code": "1450",
+            "status": "ACTIVE",
+            "class": "ASSET",
+            "restricted": false
+          },
+          {
+            "code": "9990",
+            "status": "ACTIVE",
+            "class": "SUSPENSE",
+            "restricted": true
+          }
+        ]
+      },
+      "calendar": {
+        "lock_date": "2026-09-30",
+        "posting_period": {
+          "ref": "P2026-10",
+          "start": "2026-10-01",
+          "end": "2026-10-31",
+          "status": "OPEN"
+        },
+        "reversal_period": null
+      },
+      "evidence": {
+        "journal_id": "JE-DEV-006",
+        "journal_version": 1,
+        "status": "ATTACHED",
+        "reference": "EV-DEV-006"
+      },
+      "signoffs": {
+        "reviewer": {
+          "staff_id": "staff_d02",
+          "status": "APPROVED",
+          "signed_at": "2026-10-20T10:00:00.000Z",
+          "journal_id": "JE-DEV-006",
+          "journal_version": 2
+        },
+        "approver": {
+          "staff_id": "staff_d03",
+          "status": "APPROVED",
+          "signed_at": "2026-10-20T11:30:00.000Z",
+          "journal_id": "JE-DEV-006",
+          "journal_version": 2
+        },
+        "second": null
+      },
+      "seen_register": {
+        "journal_ids": [],
+        "idempotency_keys": [],
+        "duplicate_check": "NONE"
+      }
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV-007",
+    "input": {
+      "decision_at": "2026-10-21T12:00:00.000Z",
+      "journal": {
+        "journal_id": "JE-DEV-007",
+        "idempotency_key": "IK-DEV-007",
+        "version": 1,
+        "channel": "INTAKE_FORM",
+        "posting_date": "2026-10-20",
+        "prepared_at": "2026-10-20T08:00:00.000Z",
+        "preparer_id": "staff_d01",
+        "currency": "GBP",
+        "reason": "ACCRUAL",
+        "narration": null,
+        "notes": "",
+        "lines": [
+          {
+            "account_code": "6000",
+            "debit": 15000,
+            "credit": null,
+            "description": null
+          },
+          {
+            "account_code": "2100",
+            "debit": null,
+            "credit": 15000,
+            "description": ""
+          }
+        ],
+        "reverses": false,
+        "reversal_date": null,
+        "intercompany": false,
+        "entity_from": null,
+        "entity_to": null,
+        "fx": null
+      },
+      "coa": {
+        "accounts": [
+          {
+            "code": "1200",
+            "status": "ACTIVE",
+            "class": "BANK",
+            "restricted": false
+          },
+          {
+            "code": "2100",
+            "status": "ACTIVE",
+            "class": "LIABILITY",
+            "restricted": false
+          },
+          {
+            "code": "2200",
+            "status": "ACTIVE",
+            "class": "VAT",
+            "restricted": false
+          },
+          {
+            "code": "2300",
+            "status": "ACTIVE",
+            "class": "LIABILITY",
+            "restricted": false
+          },
+          {
+            "code": "3000",
+            "status": "ACTIVE",
+            "class": "EQUITY",
+            "restricted": false
+          },
+          {
+            "code": "4000",
+            "status": "ACTIVE",
+            "class": "REVENUE",
+            "restricted": false
+          },
+          {
+            "code": "5100",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "5200",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6000",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6100",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6200",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6300",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6400",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6500",
+            "status": "INACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "1400",
+            "status": "ACTIVE",
+            "class": "ASSET",
+            "restricted": false
+          },
+          {
+            "code": "1450",
+            "status": "ACTIVE",
+            "class": "ASSET",
+            "restricted": false
+          },
+          {
+            "code": "9990",
+            "status": "ACTIVE",
+            "class": "SUSPENSE",
+            "restricted": true
+          }
+        ]
+      },
+      "calendar": {
+        "lock_date": "2026-09-30",
+        "posting_period": {
+          "ref": "P2026-10",
+          "start": "2026-10-01",
+          "end": "2026-10-31",
+          "status": "OPEN"
+        },
+        "reversal_period": null
+      },
+      "evidence": {
+        "journal_id": "JE-DEV-007",
+        "journal_version": 1,
+        "status": "ATTACHED",
+        "reference": "EV-DEV-007"
+      },
+      "signoffs": {
+        "reviewer": {
+          "staff_id": "staff_d02",
+          "status": "APPROVED",
+          "signed_at": "2026-10-20T10:00:00.000Z",
+          "journal_id": "JE-DEV-007",
+          "journal_version": 1
+        },
+        "approver": {
+          "staff_id": "staff_d03",
+          "status": "APPROVED",
+          "signed_at": "2026-10-20T08:00:00.000Z",
+          "journal_id": "JE-DEV-007",
+          "journal_version": 1
+        },
+        "second": null
+      },
+      "seen_register": {
+        "journal_ids": [],
+        "idempotency_keys": [],
+        "duplicate_check": "NONE"
+      }
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV-008",
+    "input": {
+      "decision_at": "2026-10-21T12:00:00.000Z",
+      "journal": {
+        "journal_id": "JE-DEV-008",
+        "idempotency_key": "IK-DEV-008",
+        "version": 1,
+        "channel": "INTAKE_FORM",
+        "posting_date": "2026-10-20",
+        "prepared_at": "2026-10-20T08:00:00.000Z",
+        "preparer_id": "staff_d01",
+        "currency": "GBP",
+        "reason": "ACCRUAL",
+        "narration": null,
+        "notes": "",
+        "lines": [
+          {
+            "account_code": "6000",
+            "debit": 15000,
+            "credit": null,
+            "description": null
+          },
+          {
+            "account_code": "2100",
+            "debit": null,
+            "credit": 15000,
+            "description": ""
+          }
+        ],
+        "reverses": false,
+        "reversal_date": null,
+        "intercompany": false,
+        "entity_from": null,
+        "entity_to": null,
+        "fx": null
+      },
+      "coa": {
+        "accounts": [
+          {
+            "code": "1200",
+            "status": "ACTIVE",
+            "class": "BANK",
+            "restricted": false
+          },
+          {
+            "code": "2100",
+            "status": "ACTIVE",
+            "class": "LIABILITY",
+            "restricted": false
+          },
+          {
+            "code": "2200",
+            "status": "ACTIVE",
+            "class": "VAT",
+            "restricted": false
+          },
+          {
+            "code": "2300",
+            "status": "ACTIVE",
+            "class": "LIABILITY",
+            "restricted": false
+          },
+          {
+            "code": "3000",
+            "status": "ACTIVE",
+            "class": "EQUITY",
+            "restricted": false
+          },
+          {
+            "code": "4000",
+            "status": "ACTIVE",
+            "class": "REVENUE",
+            "restricted": false
+          },
+          {
+            "code": "5100",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "5200",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6000",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6100",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6200",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6300",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6400",
+            "status": "ACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "6500",
+            "status": "INACTIVE",
+            "class": "EXPENSE",
+            "restricted": false
+          },
+          {
+            "code": "1400",
+            "status": "ACTIVE",
+            "class": "ASSET",
+            "restricted": false
+          },
+          {
+            "code": "1450",
+            "status": "ACTIVE",
+            "class": "ASSET",
+            "restricted": false
+          },
+          {
+            "code": "9990",
+            "status": "ACTIVE",
+            "class": "SUSPENSE",
+            "restricted": true
+          }
+        ]
+      },
+      "calendar": {
+        "lock_date": "2026-09-30",
+        "posting_period": {
+          "ref": "P2026-10",
+          "start": "2026-10-01",
+          "end": "2026-10-31",
+          "status": "OPEN"
+        },
+        "reversal_period": null
+      },
+      "evidence": {
+        "journal_id": "JE-DEV-008",
+        "journal_version": 1,
+        "status": "ATTACHED",
+        "reference": "EV-DEV-008"
+      },
+      "signoffs": {
+        "reviewer": {
+          "staff_id": "staff_d02",
+          "status": "APPROVED",
+          "signed_at": "2026-10-20T10:00:00.000Z",
+          "journal_id": "JE-DEV-008",
+          "journal_version": 1
+        },
+        "approver": {
+          "staff_id": "staff_d03",
+          "status": "APPROVED",
+          "signed_at": "2026-10-20T11:30:00.000Z",
+          "journal_id": "JE-DEV-008",
+          "journal_version": 1
+        },
+        "second": null
+      },
+      "seen_register": {
+        "journal_ids": [],
+        "idempotency_keys": [],
+        "duplicate_check": "none"
+      }
+    },
+    "harness_fault": "NONE"
+  }
+]

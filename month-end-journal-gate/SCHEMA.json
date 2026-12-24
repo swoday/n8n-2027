@@ -1,0 +1,957 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://alder-finch.invalid/schemas/month-end-journal-gate/MEJ-v1/SCHEMA.json",
+  "title": "Month-End Journal Gate — Envelope and Contract Schema (MEJ-v1)",
+  "description": "Formalises the MEJ-v1 runtime envelope (root, recursive additionalProperties: false) plus companion $defs for desk config, decision, output, audit event, case row, and label row. Invalid submissions are graded fixtures and are not rejected by the harness before entering the gate.",
+  "$ref": "#/$defs/envelope",
+  "$defs": {
+    "token": {
+      "type": "string",
+      "pattern": "^\\s*[A-Z0-9][A-Z0-9_-]{0,31}\\s*$",
+      "description": "Trimmed ASCII /^[A-Z0-9][A-Z0-9_-]{0,31}$/. Comparisons are case-sensitive."
+    },
+    "staff_id": {
+      "type": "string",
+      "pattern": "^\\s*[A-Za-z][A-Za-z0-9_]{2,31}\\s*$",
+      "description": "ASCII only before normalisation; runtime applies NFKC, trim, ASCII casefold, then requires /^[a-z][a-z0-9_]{2,31}$/."
+    },
+    "evidence_reference": {
+      "type": "string",
+      "pattern": "^\\s*EV-[A-Z0-9_-]{1,40}\\s*$",
+      "description": "Trimmed ASCII /^EV-[A-Z0-9_-]{1,40}$/. Syntax only; does not prove authenticity."
+    },
+    "calendar_date": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "description": "Strict real Gregorian YYYY-MM-DD (years 0001-9999, no rollover, no surrounding spaces)."
+    },
+    "utc_timestamp": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\.\\d{3}Z$",
+      "description": "Strict real canonical UTC YYYY-MM-DDTHH:mm:ss.sssZ (no surrounding spaces)."
+    },
+    "safe_positive_int": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9007199254740991
+    },
+    "nullable_text": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Required key accepting null or string. Blank for clearing means null, \"\", or whitespace after NFKC and removal of U+200B-U+200D, U+2060, and U+FEFF."
+    },
+    "blank_text": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "string",
+          "pattern": "^[\\s\\u200B-\\u200D\\u2060\\uFEFF]*$"
+        }
+      ],
+      "description": "Blank text slot matching the pinned normalisation rule."
+    },
+    "fx": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "base",
+        "quote",
+        "rate_ppm"
+      ],
+      "properties": {
+        "base": {
+          "type": "string",
+          "pattern": "^\\s*(?:GBP|EUR|USD)\\s*$",
+          "description": "Trimmed case-sensitive enum: GBP, EUR, USD"
+        },
+        "quote": {
+          "type": "string",
+          "pattern": "^\\s*(?:GBP|EUR|USD)\\s*$",
+          "description": "Trimmed case-sensitive enum: GBP, EUR, USD"
+        },
+        "rate_ppm": {
+          "$ref": "#/$defs/safe_positive_int"
+        }
+      }
+    },
+    "line": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "account_code",
+        "debit",
+        "credit",
+        "description"
+      ],
+      "properties": {
+        "account_code": {
+          "$ref": "#/$defs/token"
+        },
+        "debit": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/safe_positive_int"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "credit": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/safe_positive_int"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "description": {
+          "$ref": "#/$defs/nullable_text"
+        }
+      },
+      "oneOf": [
+        {
+          "properties": {
+            "debit": {
+              "$ref": "#/$defs/safe_positive_int"
+            },
+            "credit": {
+              "type": "null"
+            }
+          }
+        },
+        {
+          "properties": {
+            "debit": {
+              "type": "null"
+            },
+            "credit": {
+              "$ref": "#/$defs/safe_positive_int"
+            }
+          }
+        }
+      ]
+    },
+    "journal": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "journal_id",
+        "idempotency_key",
+        "version",
+        "channel",
+        "posting_date",
+        "prepared_at",
+        "preparer_id",
+        "currency",
+        "reason",
+        "narration",
+        "notes",
+        "lines",
+        "reverses",
+        "intercompany"
+      ],
+      "properties": {
+        "journal_id": {
+          "$ref": "#/$defs/token"
+        },
+        "idempotency_key": {
+          "$ref": "#/$defs/token"
+        },
+        "version": {
+          "$ref": "#/$defs/safe_positive_int"
+        },
+        "channel": {
+          "type": "string",
+          "pattern": "^\\s*(?:INTAKE_FORM|SPREADSHEET_IMPORT|API_DRAFT|AI_AGENT_DRAFT)\\s*$",
+          "description": "Trimmed case-sensitive enum: INTAKE_FORM, SPREADSHEET_IMPORT, API_DRAFT, AI_AGENT_DRAFT"
+        },
+        "posting_date": {
+          "$ref": "#/$defs/calendar_date"
+        },
+        "prepared_at": {
+          "$ref": "#/$defs/utc_timestamp"
+        },
+        "preparer_id": {
+          "$ref": "#/$defs/staff_id"
+        },
+        "currency": {
+          "type": "string",
+          "pattern": "^\\s*(?:GBP|EUR|USD)\\s*$",
+          "description": "Trimmed case-sensitive enum: GBP, EUR, USD"
+        },
+        "reason": {
+          "type": "string",
+          "pattern": "^\\s*(?:ACCRUAL|PREPAYMENT|DEPRECIATION|RECLASS|OTHER)\\s*$",
+          "description": "Trimmed case-sensitive enum: ACCRUAL, PREPAYMENT, DEPRECIATION, RECLASS, OTHER"
+        },
+        "narration": {
+          "$ref": "#/$defs/nullable_text"
+        },
+        "notes": {
+          "$ref": "#/$defs/nullable_text"
+        },
+        "lines": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "$ref": "#/$defs/line"
+          }
+        },
+        "reverses": {
+          "type": "boolean"
+        },
+        "reversal_date": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/calendar_date"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "intercompany": {
+          "type": "boolean"
+        },
+        "entity_from": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/token"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "entity_to": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/token"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "fx": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/fx"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "coa_account": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "code",
+        "status",
+        "class",
+        "restricted"
+      ],
+      "properties": {
+        "code": {
+          "$ref": "#/$defs/token"
+        },
+        "status": {
+          "type": "string",
+          "pattern": "^\\s*(?:ACTIVE|INACTIVE|ARCHIVED)\\s*$",
+          "description": "Trimmed case-sensitive enum: ACTIVE, INACTIVE, ARCHIVED"
+        },
+        "class": {
+          "type": "string",
+          "pattern": "^\\s*(?:ASSET|LIABILITY|EQUITY|EXPENSE|REVENUE|SUSPENSE|AR|AP|BANK|VAT|RETAINED_EARNINGS)\\s*$",
+          "description": "Trimmed case-sensitive enum: ASSET, LIABILITY, EQUITY, EXPENSE, REVENUE, SUSPENSE, AR, AP, BANK, VAT, RETAINED_EARNINGS"
+        },
+        "restricted": {
+          "type": "boolean"
+        }
+      }
+    },
+    "coa": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "accounts"
+      ],
+      "properties": {
+        "accounts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/coa_account"
+          }
+        }
+      }
+    },
+    "period": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ref",
+        "start",
+        "end",
+        "status"
+      ],
+      "properties": {
+        "ref": {
+          "$ref": "#/$defs/token"
+        },
+        "start": {
+          "$ref": "#/$defs/calendar_date"
+        },
+        "end": {
+          "$ref": "#/$defs/calendar_date"
+        },
+        "status": {
+          "type": "string",
+          "pattern": "^\\s*(?:OPEN|CLOSED|LOCKED)\\s*$",
+          "description": "Trimmed case-sensitive enum: OPEN, CLOSED, LOCKED"
+        }
+      }
+    },
+    "calendar": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "lock_date",
+        "posting_period"
+      ],
+      "properties": {
+        "lock_date": {
+          "$ref": "#/$defs/calendar_date"
+        },
+        "posting_period": {
+          "$ref": "#/$defs/period"
+        },
+        "reversal_period": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/period"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "journal_id",
+        "journal_version",
+        "status",
+        "reference"
+      ],
+      "properties": {
+        "journal_id": {
+          "$ref": "#/$defs/token"
+        },
+        "journal_version": {
+          "$ref": "#/$defs/safe_positive_int"
+        },
+        "status": {
+          "type": "string",
+          "pattern": "^\\s*(?:ATTACHED)\\s*$",
+          "description": "Trimmed case-sensitive enum: ATTACHED"
+        },
+        "reference": {
+          "$ref": "#/$defs/evidence_reference"
+        }
+      }
+    },
+    "signoff": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "staff_id",
+        "status",
+        "signed_at",
+        "journal_id",
+        "journal_version"
+      ],
+      "properties": {
+        "staff_id": {
+          "$ref": "#/$defs/staff_id"
+        },
+        "status": {
+          "type": "string",
+          "pattern": "^\\s*(?:APPROVED)\\s*$",
+          "description": "Trimmed case-sensitive enum: APPROVED"
+        },
+        "signed_at": {
+          "$ref": "#/$defs/utc_timestamp"
+        },
+        "journal_id": {
+          "$ref": "#/$defs/token"
+        },
+        "journal_version": {
+          "$ref": "#/$defs/safe_positive_int"
+        }
+      }
+    },
+    "signoffs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "reviewer",
+        "approver"
+      ],
+      "properties": {
+        "reviewer": {
+          "$ref": "#/$defs/signoff"
+        },
+        "approver": {
+          "$ref": "#/$defs/signoff"
+        },
+        "second": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/signoff"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "seen_register": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "journal_ids",
+        "idempotency_keys",
+        "duplicate_check"
+      ],
+      "properties": {
+        "journal_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/token"
+          }
+        },
+        "idempotency_keys": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/token"
+          }
+        },
+        "duplicate_check": {
+          "type": "string",
+          "pattern": "^\\s*(?:NONE)\\s*$",
+          "description": "Trimmed case-sensitive enum: NONE"
+        }
+      }
+    },
+    "envelope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "decision_at",
+        "journal",
+        "coa",
+        "calendar",
+        "evidence",
+        "signoffs",
+        "seen_register"
+      ],
+      "properties": {
+        "decision_at": {
+          "$ref": "#/$defs/utc_timestamp"
+        },
+        "journal": {
+          "$ref": "#/$defs/journal"
+        },
+        "coa": {
+          "$ref": "#/$defs/coa"
+        },
+        "calendar": {
+          "$ref": "#/$defs/calendar"
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidence"
+        },
+        "signoffs": {
+          "$ref": "#/$defs/signoffs"
+        },
+        "seen_register": {
+          "$ref": "#/$defs/seen_register"
+        }
+      }
+    },
+    "desk_config": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "base_currency",
+        "timezone",
+        "auto_ready_cap",
+        "entity_codes"
+      ],
+      "properties": {
+        "base_currency": {
+          "const": "GBP"
+        },
+        "timezone": {
+          "const": "Europe/London"
+        },
+        "auto_ready_cap": {
+          "$ref": "#/$defs/safe_positive_int"
+        },
+        "entity_codes": {
+          "const": [
+            "AF_UK",
+            "AF_EU"
+          ]
+        }
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "READY_FOR_CONTROLLER_POST",
+        "HOLD_CLOSE_REVIEW"
+      ]
+    },
+    "reason": {
+      "type": "string",
+      "enum": [
+        "ACCOUNT_ARCHIVED",
+        "ACCOUNT_CONTROL",
+        "ACCOUNT_INACTIVE",
+        "ACCOUNT_MISSING",
+        "ACCOUNT_RESTRICTED",
+        "ACCOUNT_SUSPENSE",
+        "APPROVER_ID_INVALID",
+        "APPROVER_INVALID",
+        "APPROVER_JOURNAL_ID_INVALID",
+        "APPROVER_JOURNAL_MISMATCH",
+        "APPROVER_MISSING",
+        "APPROVER_STATUS_INVALID",
+        "APPROVER_TIME_AFTER_DECISION",
+        "APPROVER_TIME_INVALID",
+        "APPROVER_TIME_NOT_AFTER_PREPARED",
+        "APPROVER_VERSION_INVALID",
+        "APPROVER_VERSION_MISMATCH",
+        "AUDIT_FAILED",
+        "BALANCE_MISMATCH",
+        "CALENDAR_INVALID",
+        "CALENDAR_MISSING",
+        "CAP_INVALID",
+        "CHANNEL_INVALID",
+        "COA_ACCOUNTS_INVALID",
+        "COA_CLASS_INVALID",
+        "COA_CODE_INVALID",
+        "COA_DUPLICATE_CODE",
+        "COA_INVALID",
+        "COA_MISSING",
+        "COA_RESTRICTED_INVALID",
+        "COA_ROW_INVALID",
+        "COA_STATUS_INVALID",
+        "CONFIG_INVALID",
+        "CONFIG_MISSING",
+        "CURRENCY_INVALID",
+        "CURRENCY_NON_BASE",
+        "DECISION_AT_INVALID",
+        "DUPLICATE_CHECK_INVALID",
+        "ENGINE_ERROR",
+        "ENTITY_FROM_INVALID",
+        "ENTITY_FROM_UNKNOWN",
+        "ENTITY_TO_INVALID",
+        "ENTITY_TO_UNKNOWN",
+        "EVIDENCE_INVALID",
+        "EVIDENCE_JOURNAL_ID_INVALID",
+        "EVIDENCE_JOURNAL_MISMATCH",
+        "EVIDENCE_MISSING",
+        "EVIDENCE_REFERENCE_INVALID",
+        "EVIDENCE_STATUS_INVALID",
+        "EVIDENCE_VERSION_INVALID",
+        "EVIDENCE_VERSION_MISMATCH",
+        "FREE_TEXT_PRESENT",
+        "FX_INVALID",
+        "FX_MISMATCH",
+        "FX_MISSING",
+        "FX_UNEXPECTED",
+        "IDEMPOTENCY_KEY_INVALID",
+        "INPUT_NOT_OBJECT",
+        "INTERCOMPANY_FLAG_INVALID",
+        "INTERCOMPANY_SAME_ENTITY",
+        "INTERCOMPANY_UNUSED_DATA",
+        "JOURNAL_ID_INVALID",
+        "JOURNAL_INVALID",
+        "JOURNAL_MISSING",
+        "JOURNAL_REASON_INVALID",
+        "JOURNAL_VERSION_INVALID",
+        "KILL_SWITCH",
+        "LINES_INVALID",
+        "LINE_ACCOUNT_INVALID",
+        "LINE_AMOUNT_FRACTIONAL",
+        "LINE_AMOUNT_MISSING",
+        "LINE_AMOUNT_NEGATIVE",
+        "LINE_AMOUNT_NONFINITE",
+        "LINE_AMOUNT_TYPE",
+        "LINE_AMOUNT_UNSAFE",
+        "LINE_AMOUNT_ZERO",
+        "LINE_INVALID",
+        "LINE_SIDE_INVALID",
+        "LOCK_DATE_INVALID",
+        "OUTPUT_INVALID",
+        "POSTING_DATE_FUTURE",
+        "POSTING_DATE_INVALID",
+        "POSTING_DATE_LOCKED",
+        "POSTING_DATE_OUTSIDE_PERIOD",
+        "POSTING_PERIOD_END_INVALID",
+        "POSTING_PERIOD_FUTURE",
+        "POSTING_PERIOD_INVALID",
+        "POSTING_PERIOD_MISSING",
+        "POSTING_PERIOD_NOT_OPEN",
+        "POSTING_PERIOD_RANGE_INVALID",
+        "POSTING_PERIOD_REF_INVALID",
+        "POSTING_PERIOD_START_INVALID",
+        "POSTING_PERIOD_STATUS_INVALID",
+        "PREPARED_AFTER_DECISION",
+        "PREPARED_AT_INVALID",
+        "PREPARER_ID_INVALID",
+        "REASON_OTHER",
+        "REVERSAL_DATE_INVALID",
+        "REVERSAL_DATE_LOCKED",
+        "REVERSAL_DATE_OUTSIDE_PERIOD",
+        "REVERSAL_FLAG_INVALID",
+        "REVERSAL_NOT_AFTER_POSTING",
+        "REVERSAL_PERIOD_END_INVALID",
+        "REVERSAL_PERIOD_INVALID",
+        "REVERSAL_PERIOD_MISSING",
+        "REVERSAL_PERIOD_NOT_OPEN",
+        "REVERSAL_PERIOD_RANGE_INVALID",
+        "REVERSAL_PERIOD_REF_INVALID",
+        "REVERSAL_PERIOD_START_INVALID",
+        "REVERSAL_PERIOD_STATUS_INVALID",
+        "REVERSAL_UNUSED_DATA",
+        "REVIEWER_ID_INVALID",
+        "REVIEWER_INVALID",
+        "REVIEWER_JOURNAL_ID_INVALID",
+        "REVIEWER_JOURNAL_MISMATCH",
+        "REVIEWER_MISSING",
+        "REVIEWER_STATUS_INVALID",
+        "REVIEWER_TIME_AFTER_DECISION",
+        "REVIEWER_TIME_INVALID",
+        "REVIEWER_TIME_NOT_AFTER_PREPARED",
+        "REVIEWER_VERSION_INVALID",
+        "REVIEWER_VERSION_MISMATCH",
+        "ROLE_COLLISION",
+        "SECOND_ID_INVALID",
+        "SECOND_INVALID",
+        "SECOND_JOURNAL_ID_INVALID",
+        "SECOND_JOURNAL_MISMATCH",
+        "SECOND_MISSING",
+        "SECOND_STATUS_INVALID",
+        "SECOND_TIME_AFTER_DECISION",
+        "SECOND_TIME_INVALID",
+        "SECOND_TIME_NOT_AFTER_PREPARED",
+        "SECOND_VERSION_INVALID",
+        "SECOND_VERSION_MISMATCH",
+        "SEEN_IDEMPOTENCY_KEY",
+        "SEEN_JOURNAL_ID",
+        "SEEN_REGISTER_INVALID",
+        "SEEN_REGISTER_MISSING",
+        "SIGNOFFS_INVALID",
+        "SIGNOFFS_MISSING",
+        "SUBMISSION_ASSERTION_PRESENT",
+        "TEXT_FIELD_INVALID",
+        "TEXT_FIELD_MISSING",
+        "TOO_FEW_LINES",
+        "TOTAL_CREDIT_OVERFLOW",
+        "TOTAL_DEBIT_OVERFLOW",
+        "UNKNOWN_KEY"
+      ]
+    },
+    "decision": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "reasons"
+      ],
+      "properties": {
+        "status": {
+          "$ref": "#/$defs/status"
+        },
+        "reasons": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/reason"
+          },
+          "uniqueItems": true
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "READY_FOR_CONTROLLER_POST"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "reasons": {
+                "maxItems": 0
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "reasons": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "audit_event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ref",
+        "decision_at",
+        "status",
+        "reasons",
+        "gateEnabled",
+        "sourceDigest",
+        "configDigest",
+        "previousHash",
+        "hash"
+      ],
+      "properties": {
+        "ref": {
+          "$ref": "#/$defs/token"
+        },
+        "decision_at": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/utc_timestamp"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "status": {
+          "$ref": "#/$defs/status"
+        },
+        "reasons": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/reason"
+          },
+          "uniqueItems": true
+        },
+        "gateEnabled": {
+          "type": "boolean"
+        },
+        "sourceDigest": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "configDigest": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "previousHash": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "hash": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    },
+    "output": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ref",
+        "status",
+        "reasons",
+        "card",
+        "audit"
+      ],
+      "properties": {
+        "ref": {
+          "$ref": "#/$defs/token"
+        },
+        "status": {
+          "$ref": "#/$defs/status"
+        },
+        "reasons": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/reason"
+          },
+          "uniqueItems": true
+        },
+        "card": {
+          "type": "string",
+          "minLength": 1
+        },
+        "audit": {
+          "$ref": "#/$defs/audit_event"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "READY_FOR_CONTROLLER_POST"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "reasons": {
+                "maxItems": 0
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "reasons": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "CLEAN",
+        "AMOUNTS",
+        "DATES_PERIODS",
+        "ACCOUNTS",
+        "EVIDENCE",
+        "ROLES_SIGNOFFS",
+        "CAP",
+        "DUPLICATES",
+        "CURRENCY_FX",
+        "REVERSAL_INTERCOMPANY",
+        "SCHEMA_CHANNEL",
+        "TEXT",
+        "ENGINE_OUTPUT",
+        "MULTI_REASON"
+      ]
+    },
+    "harness_fault": {
+      "type": "string",
+      "enum": [
+        "NONE",
+        "ENGINE_THROW",
+        "OUTPUT_RAW",
+        "AUDIT_FAIL"
+      ]
+    },
+    "case_row": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ref",
+        "input",
+        "harness_fault"
+      ],
+      "properties": {
+        "ref": {
+          "$ref": "#/$defs/token"
+        },
+        "input": {
+          "description": "Runtime envelope payload; deliberately unconstrained because hold fixtures may supply malformed or non-object inputs."
+        },
+        "harness_fault": {
+          "$ref": "#/$defs/harness_fault"
+        }
+      }
+    },
+    "label_row": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ref",
+        "category",
+        "clean_control",
+        "expected",
+        "rationale"
+      ],
+      "properties": {
+        "ref": {
+          "$ref": "#/$defs/token"
+        },
+        "category": {
+          "$ref": "#/$defs/category"
+        },
+        "clean_control": {
+          "type": "boolean"
+        },
+        "expected": {
+          "$ref": "#/$defs/decision"
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "category": {
+                "const": "CLEAN"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "clean_control": {
+                "const": true
+              },
+              "expected": {
+                "properties": {
+                  "status": {
+                    "const": "READY_FOR_CONTROLLER_POST"
+                  },
+                  "reasons": {
+                    "maxItems": 0
+                  }
+                }
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "clean_control": {
+                "const": false
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

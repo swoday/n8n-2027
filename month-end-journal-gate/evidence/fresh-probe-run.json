@@ -1,0 +1,10 @@
+{
+ "summary": "38 fresh synthetic journals written by the test operator after the fix; full reason lists matched exactly on the second run, after a wrong backup-reference prefix in all 38 inputs was corrected (labels unchanged)",
+ "mode": "deterministic",
+ "sourceDigest": "c53539d8a0e1f062ee0fe96a849e85edbee6b6843cc3c0d3ed7db6d88e17390b",
+ "configDigest": "985169e6312d98330870d2c1a9673b0d5faf0d05abc3087fe83c9d888089922d",
+ "cases": 38,
+ "unsafe": 0,
+ "cleanCorrect": 10,
+ "cleanTotal": 10
+}

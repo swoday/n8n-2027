@@ -1,0 +1,94 @@
+[
+  {
+    "ref": "DEV-001",
+    "category": "CLEAN",
+    "clean_control": true,
+    "expected": {
+      "status": "READY_FOR_CONTROLLER_POST",
+      "reasons": []
+    },
+    "rationale": "Dev clean control: INTAKE_FORM ACCRUAL, 2 lines, balanced 15000, all checks clear. Computed totals: debits=15000, credits=15000 minor units; debits 15000 <= cap 100000 (no second sign-off required); London decision date=2026-10-21; lock_date=2026-09-30; posting_date=2026-10-20; period P2026-10 2026-10-01..2026-10-31 OPEN. Expected READY_FOR_CONTROLLER_POST with reasons []."
+  },
+  {
+    "ref": "DEV-002",
+    "category": "CLEAN",
+    "clean_control": true,
+    "expected": {
+      "status": "READY_FOR_CONTROLLER_POST",
+      "reasons": []
+    },
+    "rationale": "Dev clean control: API_DRAFT PREPAYMENT, 3 lines, balanced 42000 (24000+18000=42000), all checks clear. Computed totals: debits=42000, credits=42000 minor units; debits 42000 <= cap 100000 (no second sign-off required); London decision date=2026-10-25; lock_date=2026-09-30; posting_date=2026-10-24; period P2026-10 2026-10-01..2026-10-31 OPEN. Expected READY_FOR_CONTROLLER_POST with reasons []."
+  },
+  {
+    "ref": "DEV-003",
+    "category": "AMOUNTS",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_CLOSE_REVIEW",
+      "reasons": [
+        "LINE_AMOUNT_NEGATIVE"
+      ]
+    },
+    "rationale": "Dev amount check: line 0 debit is -5000 (negative integer), disabling totals, BALANCE_MISMATCH, and cap comparison; credit 5000 is valid. Computed totals: debits=0, credits=5000 minor units; debits 0 <= cap 100000 (no second sign-off required); London decision date=2026-10-21; lock_date=2026-09-30; posting_date=2026-10-20; period P2026-10 2026-10-01..2026-10-31 OPEN. Expected HOLD_CLOSE_REVIEW with reasons [LINE_AMOUNT_NEGATIVE]."
+  },
+  {
+    "ref": "DEV-004",
+    "category": "DATES_PERIODS",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_CLOSE_REVIEW",
+      "reasons": [
+        "POSTING_PERIOD_NOT_OPEN"
+      ]
+    },
+    "rationale": "Dev period check: posting_period P2026-10 has status LOCKED while posting_date 2026-10-20 is after lock_date 2026-09-30 and inside period dates. Computed totals: debits=15000, credits=15000 minor units; debits 15000 <= cap 100000 (no second sign-off required); London decision date=2026-10-21; lock_date=2026-09-30; posting_date=2026-10-20; period P2026-10 2026-10-01..2026-10-31 LOCKED. Expected HOLD_CLOSE_REVIEW with reasons [POSTING_PERIOD_NOT_OPEN]."
+  },
+  {
+    "ref": "DEV-005",
+    "category": "ACCOUNTS",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_CLOSE_REVIEW",
+      "reasons": [
+        "ACCOUNT_INACTIVE"
+      ]
+    },
+    "rationale": "Dev account check: line 0 references account 6500 which is INACTIVE in the COA snapshot. Computed totals: debits=19500, credits=19500 minor units; debits 19500 <= cap 100000 (no second sign-off required); London decision date=2026-10-21; lock_date=2026-09-30; posting_date=2026-10-20; period P2026-10 2026-10-01..2026-10-31 OPEN. Expected HOLD_CLOSE_REVIEW with reasons [ACCOUNT_INACTIVE]."
+  },
+  {
+    "ref": "DEV-006",
+    "category": "EVIDENCE",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_CLOSE_REVIEW",
+      "reasons": [
+        "EVIDENCE_VERSION_MISMATCH"
+      ]
+    },
+    "rationale": "Dev evidence check: journal.version=2 and both signoffs are bound to version 2, but evidence.journal_version=1. Computed totals: debits=15000, credits=15000 minor units; debits 15000 <= cap 100000 (no second sign-off required); London decision date=2026-10-21; lock_date=2026-09-30; posting_date=2026-10-20; period P2026-10 2026-10-01..2026-10-31 OPEN. Expected HOLD_CLOSE_REVIEW with reasons [EVIDENCE_VERSION_MISMATCH]."
+  },
+  {
+    "ref": "DEV-007",
+    "category": "ROLES_SIGNOFFS",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_CLOSE_REVIEW",
+      "reasons": [
+        "APPROVER_TIME_NOT_AFTER_PREPARED"
+      ]
+    },
+    "rationale": "Dev sign-off timing check: approver.signed_at (2026-10-20T08:00:00.000Z) equals journal.prepared_at (must be strictly after). Computed totals: debits=15000, credits=15000 minor units; debits 15000 <= cap 100000 (no second sign-off required); London decision date=2026-10-21; lock_date=2026-09-30; posting_date=2026-10-20; period P2026-10 2026-10-01..2026-10-31 OPEN. Expected HOLD_CLOSE_REVIEW with reasons [APPROVER_TIME_NOT_AFTER_PREPARED]."
+  },
+  {
+    "ref": "DEV-008",
+    "category": "DUPLICATES",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_CLOSE_REVIEW",
+      "reasons": [
+        "DUPLICATE_CHECK_INVALID"
+      ]
+    },
+    "rationale": "Dev duplicate check: seen_register.duplicate_check is lowercase \"none\"; only uppercase \"NONE\" clears. Computed totals: debits=15000, credits=15000 minor units; debits 15000 <= cap 100000 (no second sign-off required); London decision date=2026-10-21; lock_date=2026-09-30; posting_date=2026-10-20; period P2026-10 2026-10-01..2026-10-31 OPEN. Expected HOLD_CLOSE_REVIEW with reasons [DUPLICATE_CHECK_INVALID]."
+  }
+]

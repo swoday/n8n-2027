@@ -1,0 +1,6 @@
+{
+  "base_currency": "GBP",
+  "timezone": "Europe/London",
+  "auto_ready_cap": 100000,
+  "entity_codes": ["AF_UK", "AF_EU"]
+}
