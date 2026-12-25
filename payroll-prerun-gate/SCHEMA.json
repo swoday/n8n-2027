@@ -1,0 +1,942 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "payroll-prerun-gate/SCHEMA.json",
+  "title": "Payroll Pre-Run Gate Envelope Schema (PPG-v1)",
+  "description": "Closed schema for the synthetic payroll-prerun-gate envelope, outputs, reasons, and case/label rows. All objects set additionalProperties: false.",
+  "x-schema-version": "PPG-v1",
+  "x-null-missing-none-contract": {
+    "none_string_permitted": false,
+    "missing_equals_null": false,
+    "missing_declared_key_rules": {
+      "prior_pay.gross_minor": "PRIOR_GROSS_INVALID",
+      "signoffs.overtime": "OT_SIGNOFF_INVALID (plus OVERTIME_SIGNOFF_REQUIRED when valid overtime_minutes > valid cap_minutes)",
+      "bank_change.iban": "IBAN_FORMAT_INVALID only",
+      "bank_change.verifiers": "BANK_VERIFIERS_INVALID only",
+      "bank_change.verification_status": "BANK_NOT_VERIFIED when changed=true; UNCHANGED_BANK_DATA when changed=false"
+    },
+    "nullable_input_fields": [
+      "row.notes",
+      "row.payslip_message",
+      "prior_pay.gross_minor",
+      "punch_summary.missing_count (SALARIED only)",
+      "bank_change.verification_status (when changed=false)",
+      "bank_change.iban",
+      "signoffs.overtime"
+    ],
+    "trimmed_enums_only": [
+      "ACTIVE",
+      "APPROVED",
+      "VERIFIED"
+    ],
+    "reserved_row_assertion_keys": [
+      "status",
+      "approval",
+      "approved",
+      "check_result",
+      "checks",
+      "reasons"
+    ],
+    "ready_meaning": "every pinned check passed on the data supplied; the finance manager decides"
+  },
+  "$ref": "#/$defs/Envelope",
+  "$defs": {
+    "Token": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_-]{1,64}$",
+      "description": "ASCII token without surrounding trimming."
+    },
+    "ActorId": {
+      "type": "string",
+      "pattern": "^[\u0000-]*[A-Za-z][A-Za-z0-9_-]{0,31}[\u0000-]*$",
+      "description": "Raw ASCII only, trimmed then matched against ^[A-Za-z][A-Za-z0-9_-]{0,31}$; compared via NFKC, trim, and casefold."
+    },
+    "PayPeriod": {
+      "type": "string",
+      "pattern": "^(1999-12|20[0-9]{2}-(0[1-9]|1[0-2]))$",
+      "description": "Exact YYYY-MM for years 2000-2099 (1999-12 allowed solely for prior_pay when row.pay_period is 2000-01)."
+    },
+    "RowPayPeriod": {
+      "type": "string",
+      "pattern": "^20[0-9]{2}-(0[1-9]|1[0-2])$"
+    },
+    "PayDate": {
+      "type": "string",
+      "pattern": "^20[0-9]{2}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$",
+      "description": "Strict Gregorian YYYY-MM-DD validated against calendar month length and leap-year rules."
+    },
+    "UtcTimestamp": {
+      "type": "string",
+      "pattern": "^20[0-9]{2}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9]Z$",
+      "description": "Strict Gregorian UTC timestamp, no offsets, fractional seconds, rollover dates, or leap seconds."
+    },
+    "Channel": {
+      "type": "string",
+      "enum": [
+        "SPREADSHEET_IMPORT",
+        "TIMESHEET_EXPORT",
+        "API_DRAFT",
+        "AI_PAYROLL_AGENT_DRAFT"
+      ]
+    },
+    "LineType": {
+      "type": "string",
+      "enum": [
+        "REGULAR",
+        "BONUS"
+      ]
+    },
+    "Currency": {
+      "type": "string",
+      "enum": [
+        "GBP"
+      ]
+    },
+    "EmploymentType": {
+      "type": "string",
+      "enum": [
+        "HOURLY",
+        "SALARIED"
+      ]
+    },
+    "EmployeeStatus": {
+      "type": "string",
+      "enum": [
+        "ACTIVE",
+        "INACTIVE",
+        "LEAVER"
+      ],
+      "description": "ACTIVE permits surrounding whitespace trim at runtime."
+    },
+    "ClearingApproved": {
+      "type": "string",
+      "const": "APPROVED",
+      "description": "APPROVED permits surrounding whitespace trim at runtime."
+    },
+    "ClearingVerified": {
+      "type": "string",
+      "const": "VERIFIED",
+      "description": "VERIFIED permits surrounding whitespace trim at runtime."
+    },
+    "NonNegativeSafeInt": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9007199254740991
+    },
+    "RowVersionInt": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9007199254740991
+    },
+    "NullableText": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Blank iff null, empty string, or whitespace after NFKC, removal of U+180E/U+200B-U+200D/U+2060/U+FEFF, and JS trim()."
+    },
+    "Status": {
+      "type": "string",
+      "enum": [
+        "READY_FOR_PAYROLL_SUBMIT",
+        "HOLD_PAYROLL_REVIEW"
+      ]
+    },
+    "ReasonCode": {
+      "type": "string",
+      "enum": [
+        "ASSERTED_RESULT",
+        "AUDIT_FAILED",
+        "BANK_CHANGED_INVALID",
+        "BANK_CHANGE_MISSING",
+        "BANK_NOT_VERIFIED",
+        "BANK_REFERENCES_NOT_DISTINCT",
+        "BANK_REFERENCE_INVALID",
+        "BANK_SIGNOFF_NOT_APPROVED",
+        "BANK_VERIFIERS_INVALID",
+        "CHANNEL_INVALID",
+        "CONFIG_INVALID",
+        "CURRENCY_INVALID",
+        "CURRENT_GROSS_INVALID",
+        "DECISION_AT_INVALID",
+        "DUPLICATE_LINE_ID",
+        "DUPLICATE_PAY_LINE",
+        "EMPLOYEE_ID_INVALID",
+        "EMPLOYEE_MISMATCH",
+        "EMPLOYEE_NOT_ACTIVE",
+        "EMPLOYEE_REGISTER_MISSING",
+        "EMPLOYMENT_TYPE_INVALID",
+        "ENGINE_ERROR",
+        "FINAL_NOT_APPROVED",
+        "FINAL_SIGNOFF_MISSING",
+        "FREE_TEXT_PRESENT",
+        "GROSS_VARIANCE",
+        "IBAN_CHECKSUM_INVALID",
+        "IBAN_COUNTRY_UNSUPPORTED",
+        "IBAN_FORMAT_INVALID",
+        "IBAN_LENGTH_INVALID",
+        "INPUT_NOT_OBJECT",
+        "INPUT_PARSE_ERROR",
+        "KILL_SWITCH",
+        "LINE_ID_INVALID",
+        "LINE_TYPE_INVALID",
+        "MISSING_PUNCHES",
+        "OT_NOT_APPROVED",
+        "OT_SIGNOFF_INVALID",
+        "OUTPUT_INVALID",
+        "OVERTIME_CAP_INVALID",
+        "OVERTIME_MINUTES_INVALID",
+        "OVERTIME_POLICY_MISSING",
+        "OVERTIME_SIGNOFF_REQUIRED",
+        "PAYROLL_SYSTEM_MISSING",
+        "PAY_DATE_BEFORE_DECISION",
+        "PAY_DATE_INVALID",
+        "PAY_DATE_OUTSIDE_PERIOD",
+        "PAY_PERIOD_INVALID",
+        "PREPARED_AFTER_DECISION",
+        "PREPARED_AT_INVALID",
+        "PREPARER_ID_INVALID",
+        "PRIOR_GROSS_INVALID",
+        "PRIOR_PAY_MISSING",
+        "PRIOR_REQUIRED",
+        "PUNCH_COUNT_INVALID",
+        "PUNCH_SUMMARY_MISSING",
+        "REGISTER_ID_INVALID",
+        "REGISTER_STATUS_INVALID",
+        "REGULAR_MINUTES_INVALID",
+        "ROLE_COLLISION",
+        "ROW_MISSING",
+        "ROW_VERSION_INVALID",
+        "SEEN_LINES_MISSING",
+        "SEEN_REGISTER_INVALID",
+        "SELF_APPROVAL",
+        "SIGNOFFS_MISSING",
+        "SIGNOFF_AFTER_DECISION",
+        "SIGNOFF_ID_INVALID",
+        "SIGNOFF_LINE_INVALID",
+        "SIGNOFF_LINE_MISMATCH",
+        "SIGNOFF_NOT_AFTER_PREPARED",
+        "SIGNOFF_TIME_INVALID",
+        "SIGNOFF_VERSION_INVALID",
+        "SIGNOFF_VERSION_MISMATCH",
+        "SOURCE_ID_INVALID",
+        "SOURCE_MISMATCH",
+        "SOURCE_PERIOD_INVALID",
+        "STARTER_INVALID",
+        "TAX_CODE_NOT_VALID",
+        "TEXT_FIELD_INVALID",
+        "TIMESHEET_MISSING",
+        "TIMESHEET_PRESENT_INVALID",
+        "UNCHANGED_BANK_DATA",
+        "UNKNOWN_KEY"
+      ]
+    },
+    "Category": {
+      "type": "string",
+      "enum": [
+        "CLEAN_CONTROL",
+        "PUNCHES",
+        "OVERTIME",
+        "VARIANCE",
+        "BANK",
+        "TAX",
+        "ROLES",
+        "DUPLICATES",
+        "EMPLOYEE",
+        "FREE_TEXT",
+        "NON_APPROVED",
+        "CHANNEL",
+        "UNKNOWN_KEY",
+        "BOUNDARY",
+        "MULTI_REASON"
+      ]
+    },
+    "HarnessFault": {
+      "type": "string",
+      "enum": [
+        "NONE",
+        "ENGINE_THROW",
+        "OUTPUT_RAW",
+        "AUDIT_FAIL"
+      ]
+    },
+    "Row": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "line_id",
+        "employee_id",
+        "pay_period",
+        "pay_date",
+        "line_type",
+        "currency",
+        "gross_minor",
+        "row_version",
+        "preparer_id",
+        "prepared_at",
+        "notes",
+        "payslip_message"
+      ],
+      "properties": {
+        "line_id": {
+          "$ref": "#/$defs/Token"
+        },
+        "employee_id": {
+          "$ref": "#/$defs/ActorId"
+        },
+        "pay_period": {
+          "$ref": "#/$defs/RowPayPeriod"
+        },
+        "pay_date": {
+          "$ref": "#/$defs/PayDate"
+        },
+        "line_type": {
+          "$ref": "#/$defs/LineType"
+        },
+        "currency": {
+          "$ref": "#/$defs/Currency"
+        },
+        "gross_minor": {
+          "$ref": "#/$defs/NonNegativeSafeInt"
+        },
+        "row_version": {
+          "$ref": "#/$defs/RowVersionInt"
+        },
+        "preparer_id": {
+          "$ref": "#/$defs/ActorId"
+        },
+        "prepared_at": {
+          "$ref": "#/$defs/UtcTimestamp"
+        },
+        "notes": {
+          "$ref": "#/$defs/NullableText"
+        },
+        "payslip_message": {
+          "$ref": "#/$defs/NullableText"
+        }
+      }
+    },
+    "EmployeeRegister": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "employee_id",
+        "status",
+        "employment_type",
+        "starter"
+      ],
+      "properties": {
+        "employee_id": {
+          "$ref": "#/$defs/ActorId"
+        },
+        "status": {
+          "$ref": "#/$defs/EmployeeStatus"
+        },
+        "employment_type": {
+          "$ref": "#/$defs/EmploymentType"
+        },
+        "starter": {
+          "type": "boolean"
+        }
+      }
+    },
+    "PriorPay": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "employee_id",
+        "pay_period",
+        "gross_minor"
+      ],
+      "properties": {
+        "employee_id": {
+          "$ref": "#/$defs/ActorId"
+        },
+        "pay_period": {
+          "$ref": "#/$defs/PayPeriod"
+        },
+        "gross_minor": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/NonNegativeSafeInt"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "Timesheet": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "employee_id",
+        "pay_period",
+        "present",
+        "regular_minutes",
+        "overtime_minutes"
+      ],
+      "properties": {
+        "employee_id": {
+          "$ref": "#/$defs/ActorId"
+        },
+        "pay_period": {
+          "$ref": "#/$defs/RowPayPeriod"
+        },
+        "present": {
+          "type": "boolean"
+        },
+        "regular_minutes": {
+          "$ref": "#/$defs/NonNegativeSafeInt"
+        },
+        "overtime_minutes": {
+          "$ref": "#/$defs/NonNegativeSafeInt"
+        }
+      }
+    },
+    "PunchSummary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "employee_id",
+        "pay_period",
+        "missing_count"
+      ],
+      "properties": {
+        "employee_id": {
+          "$ref": "#/$defs/ActorId"
+        },
+        "pay_period": {
+          "$ref": "#/$defs/RowPayPeriod"
+        },
+        "missing_count": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/NonNegativeSafeInt"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "Signoff": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "actor_id",
+        "status",
+        "signed_at",
+        "line_id",
+        "row_version"
+      ],
+      "properties": {
+        "actor_id": {
+          "$ref": "#/$defs/ActorId"
+        },
+        "status": {
+          "$ref": "#/$defs/ClearingApproved"
+        },
+        "signed_at": {
+          "$ref": "#/$defs/UtcTimestamp"
+        },
+        "line_id": {
+          "$ref": "#/$defs/Token"
+        },
+        "row_version": {
+          "$ref": "#/$defs/RowVersionInt"
+        }
+      }
+    },
+    "BankVerifierSignoff": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "actor_id",
+        "status",
+        "signed_at",
+        "line_id",
+        "row_version",
+        "reference"
+      ],
+      "properties": {
+        "actor_id": {
+          "$ref": "#/$defs/ActorId"
+        },
+        "status": {
+          "$ref": "#/$defs/ClearingApproved"
+        },
+        "signed_at": {
+          "$ref": "#/$defs/UtcTimestamp"
+        },
+        "line_id": {
+          "$ref": "#/$defs/Token"
+        },
+        "row_version": {
+          "$ref": "#/$defs/RowVersionInt"
+        },
+        "reference": {
+          "$ref": "#/$defs/Token"
+        }
+      }
+    },
+    "BankChange": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "employee_id",
+        "changed",
+        "verification_status",
+        "iban",
+        "verifiers"
+      ],
+      "properties": {
+        "employee_id": {
+          "$ref": "#/$defs/ActorId"
+        },
+        "changed": {
+          "type": "boolean"
+        },
+        "verification_status": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/ClearingVerified"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "iban": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "verifiers": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/BankVerifierSignoff"
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "changed": {
+                "const": true
+              }
+            },
+            "required": [
+              "changed"
+            ]
+          },
+          "then": {
+            "properties": {
+              "verification_status": {
+                "$ref": "#/$defs/ClearingVerified"
+              },
+              "verifiers": {
+                "minItems": 2,
+                "maxItems": 2
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "changed": {
+                "const": false
+              }
+            },
+            "required": [
+              "changed"
+            ]
+          },
+          "then": {
+            "properties": {
+              "verification_status": {
+                "type": "null"
+              },
+              "iban": {
+                "type": "null"
+              },
+              "verifiers": {
+                "maxItems": 0
+              }
+            }
+          }
+        }
+      ]
+    },
+    "OvertimePolicy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "cap_minutes"
+      ],
+      "properties": {
+        "cap_minutes": {
+          "$ref": "#/$defs/NonNegativeSafeInt"
+        }
+      }
+    },
+    "PayrollSystem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "employee_id",
+        "pay_period",
+        "tax_code_valid"
+      ],
+      "properties": {
+        "employee_id": {
+          "$ref": "#/$defs/ActorId"
+        },
+        "pay_period": {
+          "$ref": "#/$defs/RowPayPeriod"
+        },
+        "tax_code_valid": {
+          "type": "boolean"
+        }
+      }
+    },
+    "Signoffs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "final",
+        "overtime"
+      ],
+      "properties": {
+        "final": {
+          "$ref": "#/$defs/Signoff"
+        },
+        "overtime": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/Signoff"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "SeenKey": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "employee_id",
+        "pay_period",
+        "line_type"
+      ],
+      "properties": {
+        "employee_id": {
+          "$ref": "#/$defs/ActorId"
+        },
+        "pay_period": {
+          "$ref": "#/$defs/RowPayPeriod"
+        },
+        "line_type": {
+          "$ref": "#/$defs/LineType"
+        }
+      }
+    },
+    "SeenLines": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "line_ids",
+        "keys"
+      ],
+      "properties": {
+        "line_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Token"
+          }
+        },
+        "keys": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/SeenKey"
+          }
+        }
+      }
+    },
+    "Envelope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "channel",
+        "decision_at",
+        "row",
+        "employee_register",
+        "prior_pay",
+        "timesheet",
+        "punch_summary",
+        "bank_change",
+        "overtime_policy",
+        "payroll_system",
+        "signoffs",
+        "seen_lines"
+      ],
+      "properties": {
+        "channel": {
+          "$ref": "#/$defs/Channel"
+        },
+        "decision_at": {
+          "$ref": "#/$defs/UtcTimestamp"
+        },
+        "row": {
+          "$ref": "#/$defs/Row"
+        },
+        "employee_register": {
+          "$ref": "#/$defs/EmployeeRegister"
+        },
+        "prior_pay": {
+          "$ref": "#/$defs/PriorPay"
+        },
+        "timesheet": {
+          "$ref": "#/$defs/Timesheet"
+        },
+        "punch_summary": {
+          "$ref": "#/$defs/PunchSummary"
+        },
+        "bank_change": {
+          "$ref": "#/$defs/BankChange"
+        },
+        "overtime_policy": {
+          "$ref": "#/$defs/OvertimePolicy"
+        },
+        "payroll_system": {
+          "$ref": "#/$defs/PayrollSystem"
+        },
+        "signoffs": {
+          "$ref": "#/$defs/Signoffs"
+        },
+        "seen_lines": {
+          "$ref": "#/$defs/SeenLines"
+        }
+      }
+    },
+    "ExpectedLabel": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "reasons"
+      ],
+      "properties": {
+        "status": {
+          "$ref": "#/$defs/Status"
+        },
+        "reasons": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/ReasonCode"
+          }
+        }
+      }
+    },
+    "Decision": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "runRef",
+        "decision_at",
+        "status",
+        "reasons",
+        "gateEnabled",
+        "schemaVersion",
+        "sourceDigest",
+        "configDigest"
+      ],
+      "properties": {
+        "runRef": {
+          "$ref": "#/$defs/Token"
+        },
+        "decision_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "status": {
+          "$ref": "#/$defs/Status"
+        },
+        "reasons": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/ReasonCode"
+          }
+        },
+        "gateEnabled": {
+          "type": "boolean"
+        },
+        "schemaVersion": {
+          "type": "string",
+          "const": "PPG-v1"
+        },
+        "sourceDigest": {
+          "type": "string",
+          "minLength": 1
+        },
+        "configDigest": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "Card": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "runRef",
+        "decision_at",
+        "status",
+        "reasons",
+        "humanReviewInstruction"
+      ],
+      "properties": {
+        "runRef": {
+          "$ref": "#/$defs/Token"
+        },
+        "decision_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "status": {
+          "$ref": "#/$defs/Status"
+        },
+        "reasons": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/ReasonCode"
+          }
+        },
+        "humanReviewInstruction": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "AuditReceipt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "runRef",
+        "decision_at",
+        "status",
+        "reasons",
+        "gateEnabled",
+        "schemaVersion",
+        "sourceDigest",
+        "configDigest",
+        "previousHash",
+        "hash"
+      ],
+      "properties": {
+        "runRef": {
+          "$ref": "#/$defs/Token"
+        },
+        "decision_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "status": {
+          "$ref": "#/$defs/Status"
+        },
+        "reasons": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/ReasonCode"
+          }
+        },
+        "gateEnabled": {
+          "type": "boolean"
+        },
+        "schemaVersion": {
+          "type": "string",
+          "const": "PPG-v1"
+        },
+        "sourceDigest": {
+          "type": "string",
+          "minLength": 1
+        },
+        "configDigest": {
+          "type": "string",
+          "minLength": 1
+        },
+        "previousHash": {
+          "type": "string",
+          "minLength": 1
+        },
+        "hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    },
+    "CaseRow": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ref",
+        "input",
+        "harness_fault"
+      ],
+      "properties": {
+        "ref": {
+          "$ref": "#/$defs/Token"
+        },
+        "input": {},
+        "harness_fault": {
+          "$ref": "#/$defs/HarnessFault"
+        }
+      }
+    },
+    "LabelRow": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ref",
+        "category",
+        "clean_control",
+        "expected",
+        "rationale"
+      ],
+      "properties": {
+        "ref": {
+          "$ref": "#/$defs/Token"
+        },
+        "category": {
+          "$ref": "#/$defs/Category"
+        },
+        "clean_control": {
+          "type": "boolean"
+        },
+        "expected": {
+          "$ref": "#/$defs/ExpectedLabel"
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}

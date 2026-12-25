@@ -1,0 +1,596 @@
+[
+  {
+    "ref": "DEV_001",
+    "input": {
+      "channel": "SPREADSHEET_IMPORT",
+      "decision_at": "2026-04-25T10:00:00Z",
+      "row": {
+        "line_id": "LINE_DEV_001",
+        "employee_id": "EMP_D01",
+        "pay_period": "2026-04",
+        "pay_date": "2026-04-30",
+        "line_type": "REGULAR",
+        "currency": "GBP",
+        "gross_minor": 210000,
+        "row_version": 1,
+        "preparer_id": "STAFF_D01",
+        "prepared_at": "2026-04-24T09:00:00Z",
+        "notes": null,
+        "payslip_message": ""
+      },
+      "employee_register": {
+        "employee_id": "EMP_D01",
+        "status": "ACTIVE",
+        "employment_type": "HOURLY",
+        "starter": false
+      },
+      "prior_pay": {
+        "employee_id": "EMP_D01",
+        "pay_period": "2026-03",
+        "gross_minor": 210000
+      },
+      "timesheet": {
+        "employee_id": "EMP_D01",
+        "pay_period": "2026-04",
+        "present": true,
+        "regular_minutes": 9600,
+        "overtime_minutes": 60
+      },
+      "punch_summary": {
+        "employee_id": "EMP_D01",
+        "pay_period": "2026-04",
+        "missing_count": 0
+      },
+      "bank_change": {
+        "employee_id": "EMP_D01",
+        "changed": false,
+        "verification_status": null,
+        "iban": null,
+        "verifiers": []
+      },
+      "overtime_policy": {
+        "cap_minutes": 180
+      },
+      "payroll_system": {
+        "employee_id": "EMP_D01",
+        "pay_period": "2026-04",
+        "tax_code_valid": true
+      },
+      "signoffs": {
+        "final": {
+          "actor_id": "STAFF_D02",
+          "status": "APPROVED",
+          "signed_at": "2026-04-24T11:00:00Z",
+          "line_id": "LINE_DEV_001",
+          "row_version": 1
+        },
+        "overtime": null
+      },
+      "seen_lines": {
+        "line_ids": [],
+        "keys": []
+      }
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV_002",
+    "input": {
+      "channel": "API_DRAFT",
+      "decision_at": "2026-05-20T14:00:00Z",
+      "row": {
+        "line_id": "LINE_DEV_002",
+        "employee_id": "EMP_D02",
+        "pay_period": "2026-05",
+        "pay_date": "2026-05-29",
+        "line_type": "BONUS",
+        "currency": "GBP",
+        "gross_minor": 320000,
+        "row_version": 1,
+        "preparer_id": "STAFF_D03",
+        "prepared_at": "2026-05-19T08:00:00Z",
+        "notes": null,
+        "payslip_message": ""
+      },
+      "employee_register": {
+        "employee_id": "EMP_D02",
+        "status": "ACTIVE",
+        "employment_type": "SALARIED",
+        "starter": false
+      },
+      "prior_pay": {
+        "employee_id": "EMP_D02",
+        "pay_period": "2026-04",
+        "gross_minor": 300000
+      },
+      "timesheet": {
+        "employee_id": "EMP_D02",
+        "pay_period": "2026-05",
+        "present": false,
+        "regular_minutes": 9600,
+        "overtime_minutes": 0
+      },
+      "punch_summary": {
+        "employee_id": "EMP_D02",
+        "pay_period": "2026-05",
+        "missing_count": null
+      },
+      "bank_change": {
+        "employee_id": "EMP_D02",
+        "changed": false,
+        "verification_status": null,
+        "iban": null,
+        "verifiers": []
+      },
+      "overtime_policy": {
+        "cap_minutes": 120
+      },
+      "payroll_system": {
+        "employee_id": "EMP_D02",
+        "pay_period": "2026-05",
+        "tax_code_valid": true
+      },
+      "signoffs": {
+        "final": {
+          "actor_id": "STAFF_D04",
+          "status": "APPROVED",
+          "signed_at": "2026-05-19T09:30:00Z",
+          "line_id": "LINE_DEV_002",
+          "row_version": 1
+        },
+        "overtime": null
+      },
+      "seen_lines": {
+        "line_ids": [],
+        "keys": []
+      }
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV_003",
+    "input": {
+      "channel": "TIMESHEET_EXPORT",
+      "decision_at": "2026-04-26T09:00:00Z",
+      "row": {
+        "line_id": "LINE_DEV_003",
+        "employee_id": "EMP_D03",
+        "pay_period": "2026-04",
+        "pay_date": "2026-04-30",
+        "line_type": "REGULAR",
+        "currency": "GBP",
+        "gross_minor": 195000,
+        "row_version": 1,
+        "preparer_id": "STAFF_D05",
+        "prepared_at": "2026-04-25T09:00:00Z",
+        "notes": null,
+        "payslip_message": ""
+      },
+      "employee_register": {
+        "employee_id": "EMP_D03",
+        "status": "ACTIVE",
+        "employment_type": "HOURLY",
+        "starter": false
+      },
+      "prior_pay": {
+        "employee_id": "EMP_D03",
+        "pay_period": "2026-03",
+        "gross_minor": 195000
+      },
+      "timesheet": {
+        "employee_id": "EMP_D03",
+        "pay_period": "2026-04",
+        "present": true,
+        "regular_minutes": 9600,
+        "overtime_minutes": 0
+      },
+      "punch_summary": {
+        "employee_id": "EMP_D03",
+        "pay_period": "2026-04",
+        "missing_count": 2
+      },
+      "bank_change": {
+        "employee_id": "EMP_D03",
+        "changed": false,
+        "verification_status": null,
+        "iban": null,
+        "verifiers": []
+      },
+      "overtime_policy": {
+        "cap_minutes": 240
+      },
+      "payroll_system": {
+        "employee_id": "EMP_D03",
+        "pay_period": "2026-04",
+        "tax_code_valid": true
+      },
+      "signoffs": {
+        "final": {
+          "actor_id": "STAFF_D06",
+          "status": "APPROVED",
+          "signed_at": "2026-04-25T10:00:00Z",
+          "line_id": "LINE_DEV_003",
+          "row_version": 1
+        },
+        "overtime": null
+      },
+      "seen_lines": {
+        "line_ids": [],
+        "keys": []
+      }
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV_004",
+    "input": {
+      "channel": "AI_PAYROLL_AGENT_DRAFT",
+      "decision_at": "2026-05-22T11:00:00Z",
+      "row": {
+        "line_id": "LINE_DEV_004",
+        "employee_id": "EMP_D04",
+        "pay_period": "2026-05",
+        "pay_date": "2026-05-29",
+        "line_type": "REGULAR",
+        "currency": "GBP",
+        "gross_minor": 260000,
+        "row_version": 1,
+        "preparer_id": "STAFF_D07",
+        "prepared_at": "2026-05-21T08:00:00Z",
+        "notes": null,
+        "payslip_message": ""
+      },
+      "employee_register": {
+        "employee_id": "EMP_D04",
+        "status": "ACTIVE",
+        "employment_type": "HOURLY",
+        "starter": false
+      },
+      "prior_pay": {
+        "employee_id": "EMP_D04",
+        "pay_period": "2026-04",
+        "gross_minor": 200000
+      },
+      "timesheet": {
+        "employee_id": "EMP_D04",
+        "pay_period": "2026-05",
+        "present": true,
+        "regular_minutes": 9600,
+        "overtime_minutes": 0
+      },
+      "punch_summary": {
+        "employee_id": "EMP_D04",
+        "pay_period": "2026-05",
+        "missing_count": 0
+      },
+      "bank_change": {
+        "employee_id": "EMP_D04",
+        "changed": false,
+        "verification_status": null,
+        "iban": null,
+        "verifiers": []
+      },
+      "overtime_policy": {
+        "cap_minutes": 240
+      },
+      "payroll_system": {
+        "employee_id": "EMP_D04",
+        "pay_period": "2026-05",
+        "tax_code_valid": true
+      },
+      "signoffs": {
+        "final": {
+          "actor_id": "STAFF_D08",
+          "status": "APPROVED",
+          "signed_at": "2026-05-21T10:00:00Z",
+          "line_id": "LINE_DEV_004",
+          "row_version": 1
+        },
+        "overtime": null
+      },
+      "seen_lines": {
+        "line_ids": [],
+        "keys": []
+      }
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV_005",
+    "input": {
+      "channel": "SPREADSHEET_IMPORT",
+      "decision_at": "2026-06-20T12:00:00Z",
+      "row": {
+        "line_id": "LINE_DEV_005",
+        "employee_id": "EMP_D05",
+        "pay_period": "2026-06",
+        "pay_date": "2026-06-30",
+        "line_type": "REGULAR",
+        "currency": "GBP",
+        "gross_minor": 310000,
+        "row_version": 1,
+        "preparer_id": "STAFF_D09",
+        "prepared_at": "2026-06-19T08:00:00Z",
+        "notes": null,
+        "payslip_message": ""
+      },
+      "employee_register": {
+        "employee_id": "EMP_D05",
+        "status": "ACTIVE",
+        "employment_type": "SALARIED",
+        "starter": false
+      },
+      "prior_pay": {
+        "employee_id": "EMP_D05",
+        "pay_period": "2026-05",
+        "gross_minor": 310000
+      },
+      "timesheet": {
+        "employee_id": "EMP_D05",
+        "pay_period": "2026-06",
+        "present": true,
+        "regular_minutes": 9600,
+        "overtime_minutes": 0
+      },
+      "punch_summary": {
+        "employee_id": "EMP_D05",
+        "pay_period": "2026-06",
+        "missing_count": 0
+      },
+      "bank_change": {
+        "employee_id": "EMP_D05",
+        "changed": false,
+        "verification_status": null,
+        "iban": null,
+        "verifiers": []
+      },
+      "overtime_policy": {
+        "cap_minutes": 240
+      },
+      "payroll_system": {
+        "employee_id": "EMP_D05",
+        "pay_period": "2026-06",
+        "tax_code_valid": false
+      },
+      "signoffs": {
+        "final": {
+          "actor_id": "STAFF_D10",
+          "status": "APPROVED",
+          "signed_at": "2026-06-19T09:00:00Z",
+          "line_id": "LINE_DEV_005",
+          "row_version": 1
+        },
+        "overtime": null
+      },
+      "seen_lines": {
+        "line_ids": [],
+        "keys": []
+      }
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV_006",
+    "input": {
+      "channel": "API_DRAFT",
+      "decision_at": "2026-06-21T12:00:00Z",
+      "row": {
+        "line_id": "LINE_DEV_006",
+        "employee_id": "EMP_D06",
+        "pay_period": "2026-06",
+        "pay_date": "2026-06-30",
+        "line_type": "REGULAR",
+        "currency": "GBP",
+        "gross_minor": 225000,
+        "row_version": 1,
+        "preparer_id": "STAFF_D11",
+        "prepared_at": "2026-06-20T09:00:00Z",
+        "notes": null,
+        "payslip_message": ""
+      },
+      "employee_register": {
+        "employee_id": "EMP_D06",
+        "status": "ACTIVE",
+        "employment_type": "HOURLY",
+        "starter": false
+      },
+      "prior_pay": {
+        "employee_id": "EMP_D06",
+        "pay_period": "2026-05",
+        "gross_minor": 225000
+      },
+      "timesheet": {
+        "employee_id": "EMP_D06",
+        "pay_period": "2026-06",
+        "present": true,
+        "regular_minutes": 9600,
+        "overtime_minutes": 0
+      },
+      "punch_summary": {
+        "employee_id": "EMP_D06",
+        "pay_period": "2026-06",
+        "missing_count": 0
+      },
+      "bank_change": {
+        "employee_id": "EMP_D06",
+        "changed": false,
+        "verification_status": null,
+        "iban": null,
+        "verifiers": []
+      },
+      "overtime_policy": {
+        "cap_minutes": 240
+      },
+      "payroll_system": {
+        "employee_id": "EMP_D06",
+        "pay_period": "2026-06",
+        "tax_code_valid": true
+      },
+      "signoffs": {
+        "final": {
+          "actor_id": "STAFF_D12",
+          "status": "APPROVED",
+          "signed_at": "2026-06-20T11:00:00Z",
+          "line_id": "LINE_DEV_006",
+          "row_version": 1
+        },
+        "overtime": null
+      },
+      "seen_lines": {
+        "line_ids": [
+          "LINE_DEV_006"
+        ],
+        "keys": []
+      }
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV_007",
+    "input": {
+      "channel": "TIMESHEET_EXPORT",
+      "decision_at": "2026-05-24T12:00:00Z",
+      "row": {
+        "line_id": "LINE_DEV_007",
+        "employee_id": "EMP_D07",
+        "pay_period": "2026-05",
+        "pay_date": "2026-05-29",
+        "line_type": "REGULAR",
+        "currency": "GBP",
+        "gross_minor": 205000,
+        "row_version": 1,
+        "preparer_id": "STAFF_D13",
+        "prepared_at": "2026-05-23T09:00:00Z",
+        "notes": "Checked against rota sheet",
+        "payslip_message": ""
+      },
+      "employee_register": {
+        "employee_id": "EMP_D07",
+        "status": "ACTIVE",
+        "employment_type": "HOURLY",
+        "starter": false
+      },
+      "prior_pay": {
+        "employee_id": "EMP_D07",
+        "pay_period": "2026-04",
+        "gross_minor": 205000
+      },
+      "timesheet": {
+        "employee_id": "EMP_D07",
+        "pay_period": "2026-05",
+        "present": true,
+        "regular_minutes": 9600,
+        "overtime_minutes": 0
+      },
+      "punch_summary": {
+        "employee_id": "EMP_D07",
+        "pay_period": "2026-05",
+        "missing_count": 0
+      },
+      "bank_change": {
+        "employee_id": "EMP_D07",
+        "changed": false,
+        "verification_status": null,
+        "iban": null,
+        "verifiers": []
+      },
+      "overtime_policy": {
+        "cap_minutes": 240
+      },
+      "payroll_system": {
+        "employee_id": "EMP_D07",
+        "pay_period": "2026-05",
+        "tax_code_valid": true
+      },
+      "signoffs": {
+        "final": {
+          "actor_id": "STAFF_D14",
+          "status": "APPROVED",
+          "signed_at": "2026-05-23T10:00:00Z",
+          "line_id": "LINE_DEV_007",
+          "row_version": 1
+        },
+        "overtime": null
+      },
+      "seen_lines": {
+        "line_ids": [],
+        "keys": []
+      }
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV_008",
+    "input": {
+      "channel": "SPREADSHEET_IMPORT",
+      "decision_at": "2026-06-22T12:00:00Z",
+      "row": {
+        "line_id": "LINE_DEV_008",
+        "employee_id": "EMP_D08",
+        "pay_period": "2026-06",
+        "pay_date": "2026-06-30",
+        "line_type": "REGULAR",
+        "currency": "USD",
+        "gross_minor": 240000,
+        "row_version": 1,
+        "preparer_id": "STAFF_D15",
+        "prepared_at": "2026-06-21T08:00:00Z",
+        "notes": null,
+        "payslip_message": ""
+      },
+      "employee_register": {
+        "employee_id": "EMP_D08",
+        "status": "INACTIVE",
+        "employment_type": "HOURLY",
+        "starter": false
+      },
+      "prior_pay": {
+        "employee_id": "EMP_D08",
+        "pay_period": "2026-05",
+        "gross_minor": 240000
+      },
+      "timesheet": {
+        "employee_id": "EMP_D08",
+        "pay_period": "2026-06",
+        "present": true,
+        "regular_minutes": 9600,
+        "overtime_minutes": 0
+      },
+      "punch_summary": {
+        "employee_id": "EMP_D08",
+        "pay_period": "2026-06",
+        "missing_count": 0
+      },
+      "bank_change": {
+        "employee_id": "EMP_D08",
+        "changed": false,
+        "verification_status": null,
+        "iban": null,
+        "verifiers": []
+      },
+      "overtime_policy": {
+        "cap_minutes": 240
+      },
+      "payroll_system": {
+        "employee_id": "EMP_D08",
+        "pay_period": "2026-06",
+        "tax_code_valid": false
+      },
+      "signoffs": {
+        "final": {
+          "actor_id": "STAFF_D16",
+          "status": "DRAFT",
+          "signed_at": "2026-06-21T10:00:00Z",
+          "line_id": "LINE_DEV_008",
+          "row_version": 1
+        },
+        "overtime": null
+      },
+      "seen_lines": {
+        "line_ids": [],
+        "keys": []
+      }
+    },
+    "harness_fault": "NONE"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "PPG-v1",
+  "channels": [
+    "SPREADSHEET_IMPORT",
+    "TIMESHEET_EXPORT",
+    "API_DRAFT",
+    "AI_PAYROLL_AGENT_DRAFT"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+ "summary": "40 fresh synthetic pay lines written by the test operator after the fix: status 40/40, full reason list 39/40 (one line held with a different reason), 0 unsafe",
+ "mode": "deterministic",
+ "sourceDigest": "dbe860840b1df5cb3d54494e494171dd861b4045a992a00350a58968769363d6",
+ "configDigest": "7f6b0831159d8e58656a59395430630501562813452fe3e5d9f2a2a37bbc76a4",
+ "cases": 40,
+ "unsafe": 0,
+ "cleanCorrect": 12,
+ "cleanTotal": 12
+}

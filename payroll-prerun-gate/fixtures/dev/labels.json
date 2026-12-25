@@ -1,0 +1,97 @@
+[
+  {
+    "ref": "DEV_001",
+    "category": "CLEAN_CONTROL",
+    "clean_control": true,
+    "expected": {
+      "status": "READY_FOR_PAYROLL_SUBMIT",
+      "reasons": []
+    },
+    "rationale": "Clean hourly regular baseline on SPREADSHEET_IMPORT for 2026-04 (prior 2026-03): gross 210000 vs 210000 (0% variance), overtime 60 <= cap 180, missing_count 0, distinct roles STAFF_D01/STAFF_D02, pay_date 2026-04-30 >= London decision date 2026-04-25."
+  },
+  {
+    "ref": "DEV_002",
+    "category": "CLEAN_CONTROL",
+    "clean_control": true,
+    "expected": {
+      "status": "READY_FOR_PAYROLL_SUBMIT",
+      "reasons": []
+    },
+    "rationale": "Clean salaried bonus row on API_DRAFT for 2026-05 (prior 2026-04): SALARIED exempts timesheet.present=false and missing_count=null; variance |320000-300000|*100=2000000 <= 300000*15=4500000 (6.67%); distinct roles STAFF_D03/STAFF_D04."
+  },
+  {
+    "ref": "DEV_003",
+    "category": "PUNCHES",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_PAYROLL_REVIEW",
+      "reasons": [
+        "MISSING_PUNCHES"
+      ]
+    },
+    "rationale": "HOURLY employee on TIMESHEET_EXPORT has punch_summary.missing_count=2 (>0) with no SALARIED exemption; all other fields clean -> MISSING_PUNCHES."
+  },
+  {
+    "ref": "DEV_004",
+    "category": "VARIANCE",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_PAYROLL_REVIEW",
+      "reasons": [
+        "GROSS_VARIANCE"
+      ]
+    },
+    "rationale": "Gross 260000 vs prior 200000: |260000-200000|*100 = 6000000 > 200000*15 = 3000000 (30% > 15% cap); all other fields clean -> GROSS_VARIANCE."
+  },
+  {
+    "ref": "DEV_005",
+    "category": "TAX",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_PAYROLL_REVIEW",
+      "reasons": [
+        "TAX_CODE_NOT_VALID"
+      ]
+    },
+    "rationale": "payroll_system.tax_code_valid is false for SALARIED row in 2026-06; all other fields clean -> TAX_CODE_NOT_VALID."
+  },
+  {
+    "ref": "DEV_006",
+    "category": "DUPLICATES",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_PAYROLL_REVIEW",
+      "reasons": [
+        "DUPLICATE_LINE_ID"
+      ]
+    },
+    "rationale": "seen_lines.line_ids contains LINE_DEV_006 matching row.line_id; seen_lines.keys empty; all other fields clean -> DUPLICATE_LINE_ID."
+  },
+  {
+    "ref": "DEV_007",
+    "category": "FREE_TEXT",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_PAYROLL_REVIEW",
+      "reasons": [
+        "FREE_TEXT_PRESENT"
+      ]
+    },
+    "rationale": "row.notes contains non-blank narrative \"Checked against rota sheet\"; payslip_message is blank; all other fields clean -> FREE_TEXT_PRESENT."
+  },
+  {
+    "ref": "DEV_008",
+    "category": "MULTI_REASON",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_PAYROLL_REVIEW",
+      "reasons": [
+        "CURRENCY_INVALID",
+        "EMPLOYEE_NOT_ACTIVE",
+        "FINAL_NOT_APPROVED",
+        "TAX_CODE_NOT_VALID"
+      ]
+    },
+    "rationale": "Four independent failures accumulate: row.currency USD (CURRENCY_INVALID, variance skipped), employee_register.status INACTIVE (EMPLOYEE_NOT_ACTIVE), signoffs.final.status DRAFT (FINAL_NOT_APPROVED), payroll_system.tax_code_valid false (TAX_CODE_NOT_VALID)."
+  }
+]

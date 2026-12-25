@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "PPG-v1",
+  "timezone": "Europe/London",
+  "variancePercent": 15,
+  "currency": "GBP",
+  "ibanCountryLengths": {
+    "DE": 22,
+    "FR": 27,
+    "GB": 22,
+    "IE": 22,
+    "NL": 18
+  },
+  "gateEnabled": false
+}

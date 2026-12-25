@@ -1,0 +1,12 @@
+{
+ "set": "blind holdout, rerun after the fix (second use, regression check)",
+ "date": "2026-12-25",
+ "sourceDigest": "dbe860840b1df5cb3d54494e494171dd861b4045a992a00350a58968769363d6",
+ "cases": 40,
+ "status_correct": 40,
+ "reasons_graded": 40,
+ "exact": 40,
+ "unsafe": 0,
+ "cleanTotal": 10,
+ "cleanCorrect": 10
+}

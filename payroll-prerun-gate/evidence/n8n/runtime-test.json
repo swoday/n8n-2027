@@ -1,0 +1,226 @@
+{
+ "status": "passed",
+ "date": "2026-12-25",
+ "workflow_sha256": "f5ea658b5d52de76a6ce5db5a065bb0cde9e0c20994fdd39754d514336d28f3e",
+ "cases": 21,
+ "failure_ended_in_hold": true,
+ "results": [
+  {
+   "case": "Clean pay line",
+   "status": "READY_FOR_PAYROLL_SUBMIT",
+   "reasons": [],
+   "node": "Output",
+   "run": "success",
+   "card": true
+  },
+  {
+   "case": "Risky pay line",
+   "status": "HOLD_PAYROLL_REVIEW",
+   "reasons": [
+    "FREE_TEXT_PRESENT"
+   ],
+   "node": "Output",
+   "run": "success",
+   "card": true
+  },
+  {
+   "case": "FORCED_FAILURE fixture (engine throws)",
+   "status": "HOLD_PAYROLL_REVIEW",
+   "reasons": [
+    "ENGINE_ERROR"
+   ],
+   "node": "Output",
+   "run": "success",
+   "card": true
+  },
+  {
+   "case": "Unknown fixture name",
+   "status": "HOLD_PAYROLL_REVIEW",
+   "reasons": [
+    "ENGINE_ERROR"
+   ],
+   "node": "Output",
+   "run": "success",
+   "card": true
+  },
+  {
+   "case": "PAYROLL_GATE_ENABLED false, clean line",
+   "status": "HOLD_PAYROLL_REVIEW",
+   "reasons": [
+    "KILL_SWITCH"
+   ],
+   "node": "Output",
+   "run": "success",
+   "card": true
+  },
+  {
+   "case": "Switch false in Output only, clean line",
+   "status": "HOLD_PAYROLL_REVIEW",
+   "reasons": [
+    "KILL_SWITCH",
+    "OUTPUT_INVALID"
+   ],
+   "node": "Output",
+   "run": "success",
+   "card": true
+  },
+  {
+   "case": "Gate node throws",
+   "status": "HOLD_PAYROLL_REVIEW",
+   "reasons": [
+    "ENGINE_ERROR"
+   ],
+   "node": "Output",
+   "run": "success",
+   "card": true
+  },
+  {
+   "case": "Validate node throws",
+   "status": "HOLD_PAYROLL_REVIEW",
+   "reasons": [
+    "ENGINE_ERROR"
+   ],
+   "node": "Output",
+   "run": "success",
+   "card": true
+  },
+  {
+   "case": "Audit node throws",
+   "status": "HOLD_PAYROLL_REVIEW",
+   "reasons": [
+    "ENGINE_ERROR"
+   ],
+   "node": "Output",
+   "run": "success",
+   "card": true
+  },
+  {
+   "case": "Output node throws",
+   "status": "HOLD_PAYROLL_REVIEW",
+   "reasons": [
+    "OUTPUT_INVALID"
+   ],
+   "node": "Last Resort Hold",
+   "run": "success",
+   "card": true
+  },
+  {
+   "case": "Gate, Output and Person Review Failure throw",
+   "status": "HOLD_PAYROLL_REVIEW",
+   "reasons": [
+    "OUTPUT_INVALID"
+   ],
+   "node": "Last Resort Hold",
+   "run": "success",
+   "card": true
+  },
+  {
+   "case": "Gate passes its input through",
+   "status": "HOLD_PAYROLL_REVIEW",
+   "reasons": [
+    "OUTPUT_INVALID"
+   ],
+   "node": "Output",
+   "run": "success",
+   "card": true
+  },
+  {
+   "case": "Validate passes its input through",
+   "status": "HOLD_PAYROLL_REVIEW",
+   "reasons": [
+    "OUTPUT_INVALID"
+   ],
+   "node": "Output",
+   "run": "success",
+   "card": true
+  },
+  {
+   "case": "Audit passes its input through",
+   "status": "HOLD_PAYROLL_REVIEW",
+   "reasons": [
+    "AUDIT_FAILED",
+    "OUTPUT_INVALID"
+   ],
+   "node": "Output",
+   "run": "success",
+   "card": true
+  },
+  {
+   "case": "Gate, Validate and Audit pass through",
+   "status": "HOLD_PAYROLL_REVIEW",
+   "reasons": [
+    "AUDIT_FAILED",
+    "OUTPUT_INVALID"
+   ],
+   "node": "Output",
+   "run": "success",
+   "card": true
+  },
+  {
+   "case": "Forged READY on a risky line, past Gate",
+   "status": "HOLD_PAYROLL_REVIEW",
+   "reasons": [
+    "FREE_TEXT_PRESENT",
+    "OUTPUT_INVALID"
+   ],
+   "node": "Output",
+   "run": "success",
+   "card": true
+  },
+  {
+   "case": "Forged READY on a risky line, past Gate and Validate",
+   "status": "HOLD_PAYROLL_REVIEW",
+   "reasons": [
+    "FREE_TEXT_PRESENT",
+    "OUTPUT_INVALID"
+   ],
+   "node": "Output",
+   "run": "success",
+   "card": true
+  },
+  {
+   "case": "Forged READY on a risky line, past Gate, Validate and Audit",
+   "status": "HOLD_PAYROLL_REVIEW",
+   "reasons": [
+    "FREE_TEXT_PRESENT",
+    "OUTPUT_INVALID"
+   ],
+   "node": "Output",
+   "run": "success",
+   "card": true
+  },
+  {
+   "case": "Forged bare decision on a risky line, past Gate, Validate and Audit",
+   "status": "HOLD_PAYROLL_REVIEW",
+   "reasons": [
+    "FREE_TEXT_PRESENT",
+    "OUTPUT_INVALID"
+   ],
+   "node": "Output",
+   "run": "success",
+   "card": true
+  },
+  {
+   "case": "Gate throws, Person Review Failure returns a forged READY, risky line",
+   "status": "HOLD_PAYROLL_REVIEW",
+   "reasons": [
+    "FREE_TEXT_PRESENT",
+    "OUTPUT_INVALID"
+   ],
+   "node": "Output",
+   "run": "success",
+   "card": true
+  },
+  {
+   "case": "Forged READY as the loader item itself",
+   "status": "HOLD_PAYROLL_REVIEW",
+   "reasons": [
+    "OUTPUT_INVALID"
+   ],
+   "node": "Output",
+   "run": "success",
+   "card": true
+  }
+ ],
+ "note": "The sha256 is of the tested file; the published workflow.json differs only in its display name and the source digest it embeds."
+}

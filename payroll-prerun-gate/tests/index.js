@@ -1,0 +1,10 @@
+'use strict';
+const D = require('../scripts/source-digest');
+D.enable(true);
+console.log(JSON.stringify({mode:'node-tests',PAYROLL_GATE_ENABLED:true,sourceDigest:D.sourceDigest(),configDigest:D.configDigest()}));
+require('./core.test');
+require('./boundaries.test');
+require('./time.test');
+require('./integrity.test');
+require('./workflow.test');
+require('./output-recheck.test');
