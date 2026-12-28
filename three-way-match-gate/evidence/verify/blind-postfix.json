@@ -1,0 +1,13 @@
+{
+ "set": "blind holdout, rerun after the fix",
+ "date": "2026-12-28",
+ "sourceDigest": "bda705047d4d68b5951a2fcca4ca3d25ca6179211945637162085cd90aa1b754",
+ "configDigest": "6d73b26167784520d52f669dd9adc0a246c22ddcadc3154ef8a650e785cc96a5",
+ "cases": 40,
+ "status_correct": 40,
+ "reasons_graded": 40,
+ "exact": 40,
+ "unsafe": 0,
+ "cleanTotal": 10,
+ "cleanCorrect": 10
+}

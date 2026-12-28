@@ -1,0 +1,12 @@
+{
+ "summary": "39 fresh synthetic three-way match cases written by the runner after the fix and the local commit: status 39/39, full reason list 39/39 after one label correction (FRESH_14 omitted QTY_OVER_ORDERED; 4 prior + 17 invoice = 21, above ordered 20), 0 unsafe, clean 12/12, gate off 0 READY",
+ "mode": "deterministic",
+ "constrained": true,
+ "commit": "4aebbe9",
+ "sourceDigest": "bda705047d4d68b5951a2fcca4ca3d25ca6179211945637162085cd90aa1b754",
+ "configDigest": "6d73b26167784520d52f669dd9adc0a246c22ddcadc3154ef8a650e785cc96a5",
+ "cases": 39,
+ "unsafe": 0,
+ "cleanCorrect": 12,
+ "cleanTotal": 12
+}

@@ -1,0 +1,37 @@
+{
+ "status": "passed",
+ "date": "2026-12-28",
+ "workflow_sha256": "882127737a55d99988e09fdb60736fd35fab5a009fa27a31b7e515e15a426562",
+ "cases": 3,
+ "failure_ended_in_hold": true,
+ "results": [
+  {
+   "case": "Clean fixture CLEAN",
+   "status": "READY_FOR_AP_APPROVAL",
+   "reasons": [],
+   "node": "Output",
+   "run": "success",
+   "card": true
+  },
+  {
+   "case": "Risky fixture RISKY",
+   "status": "HOLD_AP_REVIEW",
+   "reasons": [
+    "FREE_TEXT_PRESENT"
+   ],
+   "node": "Output",
+   "run": "success",
+   "card": true
+  },
+  {
+   "case": "FORCED_FAILURE fixture (engine throws)",
+   "status": "HOLD_AP_REVIEW",
+   "reasons": [
+    "ENGINE_ERROR"
+   ],
+   "node": "Output",
+   "run": "success",
+   "card": true
+  }
+ ]
+}

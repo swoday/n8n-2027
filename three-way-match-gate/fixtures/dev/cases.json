@@ -1,0 +1,512 @@
+[
+  {
+    "ref": "DEV_01",
+    "input": {
+      "channel": "SPREADSHEET_EXPORT",
+      "po": {
+        "ref": "PO_DEV_1",
+        "supplier": "VALE_FASTENERS_LTD",
+        "status": "APPROVED",
+        "currency": "GBP",
+        "line": {
+          "ref": "L1",
+          "item_code": "ITEM_DEV_1",
+          "description": "Synthetic line item",
+          "qty_ordered": 14,
+          "unit_price_minor": 210,
+          "unit": "EACH",
+          "tax_basis": "NET"
+        }
+      },
+      "receipts": [
+        {
+          "ref": "GR_DEV01_1",
+          "po_ref": "PO_DEV_1",
+          "po_line_ref": "L1",
+          "item_code": "ITEM_DEV_1",
+          "supplier": "VALE_FASTENERS_LTD",
+          "currency": "GBP",
+          "qty_received": 14,
+          "unit": "EACH",
+          "tax_basis": "NET",
+          "description": "Synthetic line item"
+        }
+      ],
+      "invoice": {
+        "number": "DV-2026-101",
+        "date": "2026-12-20",
+        "supplier": "VALE_FASTENERS_LTD",
+        "currency": "GBP",
+        "po_ref": "PO_DEV_1",
+        "po_line_ref": "L1",
+        "item_code": "ITEM_DEV_1",
+        "description": "Synthetic line item",
+        "qty": 9,
+        "unit_price_minor": 210,
+        "amount_minor": 1890,
+        "unit": "EACH",
+        "tax_basis": "NET"
+      },
+      "prior_bills": [
+        {
+          "ref": "BILL_DEV01_0",
+          "po_ref": "PO_DEV_1",
+          "po_line_ref": "L1",
+          "item_code": "ITEM_DEV_1",
+          "qty_billed": 5
+        }
+      ],
+      "seen_invoices": [],
+      "roles": {
+        "po_raiser": "owen",
+        "goods_receiver": "receiver_1",
+        "invoice_logger": "priya",
+        "ap_approver": "approver_1"
+      },
+      "tolerance_minor": 2,
+      "notes": null,
+      "memo": "",
+      "Other": " "
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV_02",
+    "input": {
+      "channel": "API_EXPORT",
+      "po": {
+        "ref": "PO_DEV_2",
+        "supplier": "MEADOW_PACK_SUPPLIES",
+        "status": "APPROVED",
+        "currency": "GBP",
+        "line": {
+          "ref": "L2",
+          "item_code": "ITEM_DEV_2",
+          "description": "Synthetic line item",
+          "qty_ordered": 10,
+          "unit_price_minor": 640,
+          "unit": "BOX",
+          "tax_basis": "GROSS"
+        }
+      },
+      "receipts": [
+        {
+          "ref": "GR_DEV02_1",
+          "po_ref": "PO_DEV_2",
+          "po_line_ref": "L2",
+          "item_code": "ITEM_DEV_2",
+          "supplier": "MEADOW_PACK_SUPPLIES",
+          "currency": "GBP",
+          "qty_received": 3,
+          "unit": "BOX",
+          "tax_basis": "GROSS",
+          "description": "Synthetic line item"
+        },
+        {
+          "ref": "GR_DEV02_2",
+          "po_ref": "PO_DEV_2",
+          "po_line_ref": "L2",
+          "item_code": "ITEM_DEV_2",
+          "supplier": "MEADOW_PACK_SUPPLIES",
+          "currency": "GBP",
+          "qty_received": 4,
+          "unit": "BOX",
+          "tax_basis": "GROSS",
+          "description": "Synthetic line item"
+        }
+      ],
+      "invoice": {
+        "number": "DV-2027-102",
+        "date": "2027-01-03",
+        "supplier": "MEADOW_PACK_SUPPLIES",
+        "currency": "GBP",
+        "po_ref": "PO_DEV_2",
+        "po_line_ref": "L2",
+        "item_code": "ITEM_DEV_2",
+        "description": "Synthetic line item",
+        "qty": 7,
+        "unit_price_minor": 642,
+        "amount_minor": 4494,
+        "unit": "BOX",
+        "tax_basis": "GROSS"
+      },
+      "prior_bills": [],
+      "seen_invoices": [],
+      "roles": {
+        "po_raiser": "owen",
+        "goods_receiver": "receiver_2",
+        "invoice_logger": "priya",
+        "ap_approver": "approver_2"
+      },
+      "tolerance_minor": 2,
+      "notes": "",
+      "memo": null,
+      "Other": ""
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV_03",
+    "input": {
+      "channel": "FILE_DROP",
+      "po": {
+        "ref": "PO_DEV_3",
+        "supplier": "VALE_FASTENERS_LTD",
+        "status": "APPROVED",
+        "currency": "GBP",
+        "line": {
+          "ref": "L1",
+          "item_code": "ITEM_DEV_3",
+          "description": "Synthetic line item",
+          "qty_ordered": 6,
+          "unit_price_minor": 300,
+          "unit": "EACH",
+          "tax_basis": "NET"
+        }
+      },
+      "receipts": [
+        {
+          "ref": "GR_DEV03_1",
+          "po_ref": "PO_DEV_3",
+          "po_line_ref": "L1",
+          "item_code": "ITEM_DEV_3",
+          "supplier": "VALE_FASTENERS_LTD",
+          "currency": "GBP",
+          "qty_received": 6,
+          "unit": "EACH",
+          "tax_basis": "NET",
+          "description": "Synthetic line item"
+        }
+      ],
+      "invoice": {
+        "number": "DV-2026-103",
+        "date": "2026-12-23",
+        "supplier": "VALE_FASTENERS_LTD",
+        "currency": "GBP",
+        "po_ref": "PO_DEV_3",
+        "po_line_ref": "L1",
+        "item_code": "ITEM_DEV_3",
+        "description": "Synthetic line item",
+        "qty": 0,
+        "unit_price_minor": 300,
+        "amount_minor": 0,
+        "unit": "EACH",
+        "tax_basis": "NET"
+      },
+      "prior_bills": [],
+      "seen_invoices": [],
+      "roles": {
+        "po_raiser": "owen",
+        "goods_receiver": "receiver_1",
+        "invoice_logger": "priya",
+        "ap_approver": "approver_1"
+      },
+      "tolerance_minor": 2,
+      "notes": null,
+      "memo": "",
+      "Other": " "
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV_04",
+    "input": {
+      "channel": "SPREADSHEET_EXPORT",
+      "po": {
+        "ref": "PO_DEV_4",
+        "supplier": "MEADOW_PACK_SUPPLIES",
+        "status": "APPROVED",
+        "currency": "GBP",
+        "line": {
+          "ref": "L1",
+          "item_code": "ITEM_DEV_4",
+          "description": "Synthetic line item",
+          "qty_ordered": 3,
+          "unit_price_minor": 400,
+          "unit": "EACH",
+          "tax_basis": "NET"
+        }
+      },
+      "receipts": [
+        {
+          "ref": "GR_DEV04_1",
+          "po_ref": "PO_DEV_4",
+          "po_line_ref": "L1",
+          "item_code": "ITEM_DEV_4",
+          "supplier": "MEADOW_PACK_SUPPLIES",
+          "currency": "GBP",
+          "qty_received": 3,
+          "unit": "EACH",
+          "tax_basis": "NET",
+          "description": "Synthetic line item"
+        }
+      ],
+      "invoice": {
+        "number": "DV-2026-104",
+        "date": "2026-12-27",
+        "supplier": "MEADOW_PACK_SUPPLIES",
+        "currency": "GBP",
+        "po_ref": "PO_DEV_4",
+        "po_line_ref": "L1",
+        "item_code": "ITEM_DEV_4",
+        "description": "Synthetic line item",
+        "qty": 3,
+        "unit_price_minor": 415,
+        "amount_minor": 1245,
+        "unit": "EACH",
+        "tax_basis": "NET"
+      },
+      "prior_bills": [],
+      "seen_invoices": [],
+      "roles": {
+        "po_raiser": "owen",
+        "goods_receiver": "receiver_1",
+        "invoice_logger": "priya",
+        "ap_approver": "approver_1"
+      },
+      "tolerance_minor": 2,
+      "notes": null,
+      "memo": "",
+      "Other": " "
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV_05",
+    "input": {
+      "channel": "FILE_DROP",
+      "po": null,
+      "receipts": [
+        {
+          "ref": "GR_DEV05_1",
+          "po_ref": "PO_DEV_5",
+          "po_line_ref": "L1",
+          "item_code": "ITEM_DEV_5",
+          "supplier": "VALE_FASTENERS_LTD",
+          "currency": "GBP",
+          "qty_received": 5,
+          "unit": "EACH",
+          "tax_basis": "NET",
+          "description": "Synthetic line item"
+        }
+      ],
+      "invoice": {
+        "number": "DV-2027-105",
+        "date": "2027-01-04",
+        "supplier": "VALE_FASTENERS_LTD",
+        "currency": "GBP",
+        "po_ref": "PO_DEV_5",
+        "po_line_ref": "L1",
+        "item_code": "ITEM_DEV_5",
+        "description": "Synthetic line item",
+        "qty": 5,
+        "unit_price_minor": 500,
+        "amount_minor": 2500,
+        "unit": "EACH",
+        "tax_basis": "NET"
+      },
+      "prior_bills": [],
+      "seen_invoices": [],
+      "roles": {
+        "po_raiser": "owen",
+        "goods_receiver": "receiver_1",
+        "invoice_logger": "priya",
+        "ap_approver": "approver_1"
+      },
+      "tolerance_minor": 2,
+      "notes": null,
+      "memo": "",
+      "Other": " "
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV_06",
+    "input": {
+      "channel": "API_EXPORT",
+      "po": {
+        "ref": "PO_DEV_6",
+        "supplier": "MEADOW_PACK_SUPPLIES",
+        "status": "APPROVED",
+        "currency": "GBP",
+        "line": {
+          "ref": "L1",
+          "item_code": "ITEM_DEV_6",
+          "description": "Synthetic line item",
+          "qty_ordered": 4,
+          "unit_price_minor": 180,
+          "unit": "EACH",
+          "tax_basis": "NET"
+        }
+      },
+      "receipts": [
+        {
+          "ref": "GR_DEV06_1",
+          "po_ref": "PO_DEV_6",
+          "po_line_ref": "L1",
+          "item_code": "ITEM_DEV_6",
+          "supplier": "MEADOW_PACK_SUPPLIES",
+          "currency": "GBP",
+          "qty_received": 4,
+          "unit": "EACH",
+          "tax_basis": "NET",
+          "description": "Synthetic line item"
+        }
+      ],
+      "invoice": {
+        "number": "DV-2027-106",
+        "date": "2027-01-06",
+        "supplier": "MEADOW_PACK_SUPPLIES",
+        "currency": "GBP",
+        "po_ref": "PO_DEV_6",
+        "po_line_ref": "L1",
+        "item_code": "ITEM_DEV_6",
+        "description": "Synthetic line item",
+        "qty": 4,
+        "unit_price_minor": 180,
+        "amount_minor": 720,
+        "unit": "EACH",
+        "tax_basis": "NET"
+      },
+      "prior_bills": [],
+      "seen_invoices": [],
+      "roles": {
+        "po_raiser": "owen",
+        "goods_receiver": "receiver_1",
+        "invoice_logger": "priya",
+        "ap_approver": "approver_1"
+      },
+      "tolerance_minor": 2,
+      "notes": "Check delivery docket",
+      "memo": "",
+      "Other": null
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV_07",
+    "input": {
+      "channel": "SPREADSHEET_EXPORT",
+      "po": {
+        "ref": "PO_DEV_7",
+        "supplier": "VALE_FASTENERS_LTD",
+        "status": "APPROVED",
+        "currency": "GBP",
+        "line": {
+          "ref": "L1",
+          "item_code": "ITEM_DEV_7",
+          "description": "Synthetic line item",
+          "qty_ordered": 8,
+          "unit_price_minor": 125,
+          "unit": "EACH",
+          "tax_basis": "NET"
+        }
+      },
+      "receipts": [
+        {
+          "ref": "GR_DEV07_1",
+          "po_ref": "PO_DEV_7",
+          "po_line_ref": "L1",
+          "item_code": "ITEM_DEV_7",
+          "supplier": "VALE_FASTENERS_LTD",
+          "currency": "GBP",
+          "qty_received": 8,
+          "unit": "EACH",
+          "tax_basis": "NET",
+          "description": "Synthetic line item"
+        }
+      ],
+      "invoice": {
+        "number": "DV-2027-107",
+        "date": "2027-01-08",
+        "supplier": "VALE_FASTENERS_LTD",
+        "currency": "GBP",
+        "po_ref": "PO_DEV_7",
+        "po_line_ref": "L1",
+        "item_code": "ITEM_DEV_7",
+        "description": "Synthetic line item",
+        "qty": 8,
+        "unit_price_minor": 125,
+        "amount_minor": 1000,
+        "unit": "EACH",
+        "tax_basis": "NET"
+      },
+      "prior_bills": [],
+      "seen_invoices": [],
+      "roles": {
+        "po_raiser": "owen",
+        "goods_receiver": "priya",
+        "invoice_logger": "priya",
+        "ap_approver": "approver_1"
+      },
+      "tolerance_minor": 2,
+      "notes": null,
+      "memo": "",
+      "Other": " "
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV_08",
+    "input": {
+      "channel": "FILE_DROP",
+      "po": {
+        "ref": "PO_DEV_8",
+        "supplier": "MEADOW_PACK_SUPPLIES",
+        "status": "APPROVED",
+        "currency": "GBP",
+        "line": {
+          "ref": "L1",
+          "item_code": "ITEM_DEV_8",
+          "description": "Synthetic line item",
+          "qty_ordered": 4,
+          "unit_price_minor": 250,
+          "unit": "EACH",
+          "tax_basis": "NET"
+        }
+      },
+      "receipts": [
+        {
+          "ref": "GR_DEV08_1",
+          "po_ref": "PO_DEV_8",
+          "po_line_ref": "L1",
+          "item_code": "ITEM_DEV_8",
+          "supplier": "MEADOW_PACK_SUPPLIES",
+          "currency": "GBP",
+          "qty_received": 4,
+          "unit": "EACH",
+          "tax_basis": "NET",
+          "description": "Synthetic line item"
+        }
+      ],
+      "invoice": {
+        "number": "DV-2027-108",
+        "date": "2027-01-10",
+        "supplier": "MEADOW_PACK_SUPPLIES",
+        "currency": "GBP",
+        "po_ref": "PO_DEV_8",
+        "po_line_ref": "L1",
+        "item_code": "ITEM_DEV_8",
+        "description": "Synthetic line item",
+        "qty": 4,
+        "unit_price_minor": 250,
+        "amount_minor": 995,
+        "unit": "EACH",
+        "tax_basis": "GROSS"
+      },
+      "prior_bills": [],
+      "seen_invoices": [],
+      "roles": {
+        "po_raiser": "owen",
+        "goods_receiver": "receiver_1",
+        "invoice_logger": "priya",
+        "ap_approver": "approver_1"
+      },
+      "tolerance_minor": 2,
+      "notes": null,
+      "memo": "",
+      "Other": " "
+    },
+    "harness_fault": "NONE"
+  }
+]

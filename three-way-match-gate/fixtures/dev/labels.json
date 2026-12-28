@@ -1,0 +1,95 @@
+[
+  {
+    "ref": "DEV_01",
+    "category": "CLEAN",
+    "clean_control": true,
+    "expected": {
+      "status": "READY_FOR_AP_APPROVAL",
+      "reasons": []
+    },
+    "rationale": "Clean baseline across SPREADSHEET_EXPORT. ordered=14, received=14, prior=5, inv=9 -> 5+9=14<=14 (ordered and received). |210-210|=0<=2. amount=9*210=1890. GBP, EACH, NET, APPROVED, 4 distinct roles, blank text."
+  },
+  {
+    "ref": "DEV_02",
+    "category": "CLEAN",
+    "clean_control": true,
+    "expected": {
+      "status": "READY_FOR_AP_APPROVAL",
+      "reasons": []
+    },
+    "rationale": "Clean API_EXPORT with partial receipts 3+4=7 and price difference +2 equal to tolerance. ordered=10, received=7, prior=0, inv=7 -> 7<=7 received and 7<=10 ordered. |642-640|=2<=2. amount=7*642=4494. 4 distinct roles, blank text."
+  },
+  {
+    "ref": "DEV_03",
+    "category": "NUMERIC",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_AP_REVIEW",
+      "reasons": [
+        "ZERO_QUANTITY"
+      ]
+    },
+    "rationale": "Valid invoice qty is 0 -> ZERO_QUANTITY. Arithmetic remains defined: amount=0*300=0 matches invAmount=0; 0+0=0<=6 ordered and received; |300-300|=0<=2."
+  },
+  {
+    "ref": "DEV_04",
+    "category": "PRICE_BASIS",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_AP_REVIEW",
+      "reasons": [
+        "PRICE_VARIANCE"
+      ]
+    },
+    "rationale": "Unit price 415 vs PO 400: |415-400|=15>2 tolerance -> PRICE_VARIANCE. Exact amount=3*415=1245 matches. qty=3<=3 ordered and received."
+  },
+  {
+    "ref": "DEV_05",
+    "category": "DOCUMENT",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_AP_REVIEW",
+      "reasons": [
+        "PO_MISSING"
+      ]
+    },
+    "rationale": "po is null -> PO_MISSING. PO-dependent checks (status, link, price variance, unit/tax/supplier vs PO, ordered qty) are skipped. Receipt/invoice amount=5*500=2500, currency GBP, unit EACH, tax NET, 4 distinct roles, blank text all pass."
+  },
+  {
+    "ref": "DEV_06",
+    "category": "FREE_TEXT",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_AP_REVIEW",
+      "reasons": [
+        "FREE_TEXT_PRESENT"
+      ]
+    },
+    "rationale": "notes is non-blank (\"Check delivery docket\") -> FREE_TEXT_PRESENT. memo and Other are blank. All numeric checks clear: 4<=4, amount=4*180=720, |180-180|=0<=2."
+  },
+  {
+    "ref": "DEV_07",
+    "category": "ROLES",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_AP_REVIEW",
+      "reasons": [
+        "ROLE_NOT_DISTINCT"
+      ]
+    },
+    "rationale": "goods_receiver (\"priya\") equals invoice_logger (\"priya\") -> ROLE_NOT_DISTINCT. All other checks clear: 8<=8, amount=8*125=1000, |125-125|=0<=2."
+  },
+  {
+    "ref": "DEV_08",
+    "category": "MULTI",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_AP_REVIEW",
+      "reasons": [
+        "AMOUNT_MISMATCH",
+        "TAX_BASIS_MISMATCH"
+      ]
+    },
+    "rationale": "Two independent violations accumulate in ASCII order: invoice.amount_minor=995 != 4*250=1000 (AMOUNT_MISMATCH) and invoice.tax_basis=\"GROSS\" != PO/receipt \"NET\" (TAX_BASIS_MISMATCH)."
+  }
+]

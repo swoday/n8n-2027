@@ -1,0 +1,9 @@
+'use strict';
+const {sha256}=require('./sha256'),N=require('./normalise'),R=require('./router'),codes=new Set(Object.keys(require('../config/reasons.json')).filter(k=>k!=='TWM-v1/READY').map(k=>k.slice(7)));
+const genesis='0'.repeat(64),fields='configDigest,hash,inputDigest,previousHash,reasons,ref,sourceDigest,status,switch';
+function canonical(v,depth=0){if(depth>32)throw Error('depth');if(v===undefined)return 'null';if(v===null||typeof v!=='object')return JSON.stringify(v);if(Array.isArray(v)){const parts=[];for(let i=0;i<v.length;i++)parts.push(canonical(N.get(v,String(i)),depth+1));return '['+parts.join(',')+']';}return '{'+Object.keys(v).sort().map(k=>JSON.stringify(k)+':'+canonical(v[k],depth+1)).join(',')+'}';}
+function decisionValid(v){return N.object(v)&&Array.isArray(N.get(v,'reasons'))&&v.reasons.every(r=>typeof r==='string'&&codes.has(r))&&JSON.stringify(v.reasons)===JSON.stringify([...new Set(v.reasons)].sort())&&N.get(v,'status')===R.accumulate(v.reasons).status;}
+function append(event,previousHash=genesis){const row={ref:event.ref,inputDigest:event.inputDigest,configDigest:event.configDigest,sourceDigest:event.sourceDigest,switch:event.switch,status:event.status,reasons:[...event.reasons],previousHash};return {...row,hash:sha256(canonical(row))};}
+function verify(row){try{if(!N.object(row)||Object.keys(row).sort().join(',')!==fields||!N.token(N.get(row,'ref'))||typeof N.get(row,'switch')!=='boolean'||!decisionValid(row)||!['hash','previousHash','inputDigest','sourceDigest','configDigest'].every(k=>typeof N.get(row,k)==='string'&&row[k].length===64&&/^[a-f0-9]{64}$/.test(row[k])))return false;const {hash,...body}=row;return hash===sha256(canonical(body));}catch{return false;}}
+function retain(rows){return rows.slice(-200);}
+module.exports={canonical,append,verify,genesis,decisionValid,retain};

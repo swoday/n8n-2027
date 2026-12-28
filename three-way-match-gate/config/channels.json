@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "channels": [
+    "SPREADSHEET_EXPORT",
+    "FILE_DROP",
+    "API_EXPORT"
+  ]
+}

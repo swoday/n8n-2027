@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "base_currency": "GBP",
+  "tolerance_minor": 2,
+  "audit_retention_rows": 200
+}

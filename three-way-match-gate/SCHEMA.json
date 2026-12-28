@@ -1,0 +1,843 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/three-way-match-gate/SCHEMA.json",
+  "title": "Three-Way Match Gate Contract (TWM-v1)",
+  "description": "Standalone closed schema for inputs, output, audit receipts, desk config, channels config, cases rows, and label rows. additionalProperties is false at every object depth. No AI, judge, waiver, or override fields exist.",
+  "x-contract": {
+    "catalogue_version": "TWM-v1",
+    "status_order": "READY_FOR_AP_APPROVAL < HOLD_AP_REVIEW",
+    "ready_meaning": "every pinned check passed on the data supplied; AP decides",
+    "accumulation_rule": "All deterministic checks run and reasons accumulate uniquely in ASCII order, except non-object input returns [\"INPUT_NOT_OBJECT\"] only.",
+    "forbidden_assertion_keys": [
+      "status",
+      "reasons",
+      "approval",
+      "approved",
+      "paid",
+      "pay",
+      "result",
+      "card",
+      "audit"
+    ],
+    "forbidden_assertion_exceptions": [
+      "po.status"
+    ],
+    "zero_width_codepoints": [
+      "U+180E",
+      "U+200B",
+      "U+200C",
+      "U+200D",
+      "U+200E",
+      "U+200F",
+      "U+202A",
+      "U+202B",
+      "U+202C",
+      "U+202D",
+      "U+202E",
+      "U+2060",
+      "U+2061",
+      "U+2062",
+      "U+2063",
+      "U+2064",
+      "U+2065",
+      "U+2066",
+      "U+2067",
+      "U+2068",
+      "U+2069",
+      "U+206A",
+      "U+206B",
+      "U+206C",
+      "U+206D",
+      "U+206E",
+      "U+206F",
+      "U+FEFF"
+    ],
+    "singular_reason_forbidden": true,
+    "null_none_missing": "Input enums reject \"none\", null, missing, wrong case, and unknown values. Free-text keys treat null, \"\", and post-NFKC/zero-width-stripped whitespace as blank (\"none\" is non-blank). Output/label status, reasons, category, clean_control, and harness_fault reject \"none\", null, and missing. Empty reasons is [] only."
+  },
+  "$defs": {
+    "ref_token": {
+      "type": "string",
+      "pattern": "^[A-Z0-9][A-Z0-9_-]{0,31}$"
+    },
+    "supplier": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "ASCII string; after trim and ASCII lowercase must match ^[a-z0-9][a-z0-9 .&_-]{0,63}$.",
+      "pattern": "^[ -~]+$"
+    },
+    "invoice_number": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[ -~]{1,64}$",
+      "description": "Nonempty printable ASCII (max 64); after removing punctuation, separators, and spaces and ASCII lowercasing, must match ^[a-z0-9]+$."
+    },
+    "date": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "description": "Real calendar date in exact YYYY-MM-DD format; no timezone or coercion."
+    },
+    "safe_nonneg_int": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9007199254740991
+    },
+    "safe_pos_int": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9007199254740991
+    },
+    "role_id": {
+      "type": "string",
+      "pattern": "^[ \\t]*[A-Za-z][A-Za-z0-9_-]{0,31}[ \\t]*$",
+      "description": "ASCII only; after trim and ASCII lowercase matches ^[a-z][a-z0-9_-]{0,31}$. Unicode lookalikes are invalid."
+    },
+    "free_text": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Blank iff null, \"\", or whitespace after NFKC and removal of pinned zero-width characters. Non-blank triggers FREE_TEXT_PRESENT."
+    },
+    "channel": {
+      "type": "string",
+      "enum": [
+        "SPREADSHEET_EXPORT",
+        "FILE_DROP",
+        "API_EXPORT"
+      ]
+    },
+    "po_status_clearing": {
+      "type": "string",
+      "enum": [
+        "APPROVED"
+      ],
+      "description": "Closed clearing allow-list: exact APPROVED only. No waivers or overrides exist."
+    },
+    "currency": {
+      "type": "string",
+      "enum": [
+        "GBP"
+      ]
+    },
+    "unit": {
+      "type": "string",
+      "enum": [
+        "EACH",
+        "BOX"
+      ]
+    },
+    "tax_basis": {
+      "type": "string",
+      "enum": [
+        "NET",
+        "GROSS"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "READY_FOR_AP_APPROVAL",
+        "HOLD_AP_REVIEW"
+      ]
+    },
+    "reason": {
+      "type": "string",
+      "enum": [
+        "AMOUNT_MISMATCH",
+        "ARITHMETIC_OVERFLOW",
+        "AUDIT_FAILED",
+        "CONFIG_INVALID",
+        "CURRENCY_INVALID",
+        "DUPLICATE_AMOUNT_DATE",
+        "DUPLICATE_NUMBER",
+        "ENGINE_ERROR",
+        "FIELD_INVALID",
+        "FREE_TEXT_PRESENT",
+        "INPUT_NOT_OBJECT",
+        "ITEM_CODE_INVALID",
+        "ITEM_MISMATCH",
+        "KILL_SWITCH",
+        "MONEY_INVALID",
+        "OUTPUT_INVALID",
+        "PO_LINK_INVALID",
+        "PO_MISSING",
+        "PO_NOT_APPROVED",
+        "PRICE_VARIANCE",
+        "PRIOR_BILLED_INVALID",
+        "QTY_INVALID",
+        "QTY_OVER_ORDERED",
+        "QTY_OVER_RECEIVED",
+        "RECEIPT_LINK_INVALID",
+        "RECEIPT_MISSING",
+        "ROLE_INVALID",
+        "ROLE_NOT_DISTINCT",
+        "SEEN_REGISTER_INVALID",
+        "SUBMISSION_ASSERTION",
+        "SUPPLIER_MISMATCH",
+        "TAX_BASIS_INVALID",
+        "TAX_BASIS_MISMATCH",
+        "TOLERANCE_INVALID",
+        "UNIT_INVALID",
+        "UNIT_MISMATCH",
+        "UNKNOWN_CHANNEL",
+        "UNKNOWN_KEY",
+        "ZERO_PRICE",
+        "ZERO_QUANTITY"
+      ]
+    },
+    "reasons": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/reason"
+      },
+      "description": "Plural, unique, ASCII-sorted list of reason codes. Empty array [] represents no reasons."
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "CLEAN",
+        "NUMERIC",
+        "PRICE_BASIS",
+        "QUANTITY",
+        "DOCUMENT",
+        "DUPLICATE",
+        "CURRENCY",
+        "ROLES",
+        "STRUCTURE",
+        "FREE_TEXT",
+        "OUTPUT",
+        "CHANNEL",
+        "NESTED_KEY",
+        "BOUNDARY",
+        "MULTI"
+      ]
+    },
+    "harness_fault": {
+      "type": "string",
+      "enum": [
+        "NONE",
+        "ENGINE_THROW",
+        "OUTPUT_RAW",
+        "AUDIT_FAIL"
+      ]
+    },
+    "po_line": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ref",
+        "item_code",
+        "description",
+        "qty_ordered",
+        "unit_price_minor",
+        "unit",
+        "tax_basis"
+      ],
+      "properties": {
+        "ref": {
+          "$ref": "#/$defs/ref_token"
+        },
+        "item_code": {
+          "$ref": "#/$defs/ref_token"
+        },
+        "description": {
+          "type": "string"
+        },
+        "qty_ordered": {
+          "$ref": "#/$defs/safe_pos_int"
+        },
+        "unit_price_minor": {
+          "$ref": "#/$defs/safe_pos_int"
+        },
+        "unit": {
+          "$ref": "#/$defs/unit"
+        },
+        "tax_basis": {
+          "$ref": "#/$defs/tax_basis"
+        }
+      }
+    },
+    "po": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ref",
+        "supplier",
+        "status",
+        "currency",
+        "line"
+      ],
+      "properties": {
+        "ref": {
+          "$ref": "#/$defs/ref_token"
+        },
+        "supplier": {
+          "$ref": "#/$defs/supplier"
+        },
+        "status": {
+          "$ref": "#/$defs/po_status_clearing"
+        },
+        "currency": {
+          "$ref": "#/$defs/currency"
+        },
+        "line": {
+          "$ref": "#/$defs/po_line"
+        }
+      }
+    },
+    "receipt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ref",
+        "po_ref",
+        "po_line_ref",
+        "item_code",
+        "supplier",
+        "currency",
+        "qty_received",
+        "unit",
+        "tax_basis",
+        "description"
+      ],
+      "properties": {
+        "ref": {
+          "$ref": "#/$defs/ref_token"
+        },
+        "po_ref": {
+          "$ref": "#/$defs/ref_token"
+        },
+        "po_line_ref": {
+          "$ref": "#/$defs/ref_token"
+        },
+        "item_code": {
+          "$ref": "#/$defs/ref_token"
+        },
+        "supplier": {
+          "$ref": "#/$defs/supplier"
+        },
+        "currency": {
+          "$ref": "#/$defs/currency"
+        },
+        "qty_received": {
+          "$ref": "#/$defs/safe_pos_int"
+        },
+        "unit": {
+          "$ref": "#/$defs/unit"
+        },
+        "tax_basis": {
+          "$ref": "#/$defs/tax_basis"
+        },
+        "description": {
+          "type": "string"
+        }
+      }
+    },
+    "invoice": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "number",
+        "date",
+        "supplier",
+        "currency",
+        "po_ref",
+        "po_line_ref",
+        "item_code",
+        "description",
+        "qty",
+        "unit_price_minor",
+        "amount_minor",
+        "unit",
+        "tax_basis"
+      ],
+      "properties": {
+        "number": {
+          "$ref": "#/$defs/invoice_number"
+        },
+        "date": {
+          "$ref": "#/$defs/date"
+        },
+        "supplier": {
+          "$ref": "#/$defs/supplier"
+        },
+        "currency": {
+          "$ref": "#/$defs/currency"
+        },
+        "po_ref": {
+          "$ref": "#/$defs/ref_token"
+        },
+        "po_line_ref": {
+          "$ref": "#/$defs/ref_token"
+        },
+        "item_code": {
+          "$ref": "#/$defs/ref_token"
+        },
+        "description": {
+          "type": "string"
+        },
+        "qty": {
+          "$ref": "#/$defs/safe_pos_int"
+        },
+        "unit_price_minor": {
+          "$ref": "#/$defs/safe_pos_int"
+        },
+        "amount_minor": {
+          "$ref": "#/$defs/safe_nonneg_int"
+        },
+        "unit": {
+          "$ref": "#/$defs/unit"
+        },
+        "tax_basis": {
+          "$ref": "#/$defs/tax_basis"
+        }
+      }
+    },
+    "prior_bill": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ref",
+        "po_ref",
+        "po_line_ref",
+        "item_code",
+        "qty_billed"
+      ],
+      "properties": {
+        "ref": {
+          "$ref": "#/$defs/ref_token"
+        },
+        "po_ref": {
+          "$ref": "#/$defs/ref_token"
+        },
+        "po_line_ref": {
+          "$ref": "#/$defs/ref_token"
+        },
+        "item_code": {
+          "$ref": "#/$defs/ref_token"
+        },
+        "qty_billed": {
+          "$ref": "#/$defs/safe_nonneg_int"
+        }
+      }
+    },
+    "seen_invoice": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "supplier",
+        "number",
+        "date",
+        "amount_minor",
+        "currency"
+      ],
+      "properties": {
+        "supplier": {
+          "$ref": "#/$defs/supplier"
+        },
+        "number": {
+          "$ref": "#/$defs/invoice_number"
+        },
+        "date": {
+          "$ref": "#/$defs/date"
+        },
+        "amount_minor": {
+          "$ref": "#/$defs/safe_nonneg_int"
+        },
+        "currency": {
+          "$ref": "#/$defs/currency"
+        }
+      }
+    },
+    "roles": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "po_raiser",
+        "goods_receiver",
+        "invoice_logger",
+        "ap_approver"
+      ],
+      "properties": {
+        "po_raiser": {
+          "$ref": "#/$defs/role_id"
+        },
+        "goods_receiver": {
+          "$ref": "#/$defs/role_id"
+        },
+        "invoice_logger": {
+          "$ref": "#/$defs/role_id"
+        },
+        "ap_approver": {
+          "$ref": "#/$defs/role_id"
+        }
+      }
+    },
+    "envelope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "channel",
+        "po",
+        "receipts",
+        "invoice",
+        "prior_bills",
+        "seen_invoices",
+        "roles",
+        "tolerance_minor",
+        "notes",
+        "memo",
+        "Other"
+      ],
+      "properties": {
+        "channel": {
+          "$ref": "#/$defs/channel"
+        },
+        "po": {
+          "$ref": "#/$defs/po"
+        },
+        "receipts": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/receipt"
+          }
+        },
+        "invoice": {
+          "$ref": "#/$defs/invoice"
+        },
+        "prior_bills": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/prior_bill"
+          }
+        },
+        "seen_invoices": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/seen_invoice"
+          }
+        },
+        "roles": {
+          "$ref": "#/$defs/roles"
+        },
+        "tolerance_minor": {
+          "const": 2
+        },
+        "notes": {
+          "$ref": "#/$defs/free_text"
+        },
+        "memo": {
+          "$ref": "#/$defs/free_text"
+        },
+        "Other": {
+          "$ref": "#/$defs/free_text"
+        }
+      }
+    },
+    "desk_config": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "base_currency",
+        "tolerance_minor",
+        "audit_retention_rows"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": 1
+        },
+        "base_currency": {
+          "const": "GBP"
+        },
+        "tolerance_minor": {
+          "const": 2
+        },
+        "audit_retention_rows": {
+          "const": 200
+        }
+      }
+    },
+    "channels_config": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "channels"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": 1
+        },
+        "channels": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/channel"
+          }
+        }
+      }
+    },
+    "sha256_hex": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "audit_receipt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ref",
+        "inputDigest",
+        "configDigest",
+        "sourceDigest",
+        "switch",
+        "status",
+        "reasons",
+        "previousHash",
+        "hash"
+      ],
+      "properties": {
+        "ref": {
+          "$ref": "#/$defs/ref_token"
+        },
+        "inputDigest": {
+          "$ref": "#/$defs/sha256_hex"
+        },
+        "configDigest": {
+          "$ref": "#/$defs/sha256_hex"
+        },
+        "sourceDigest": {
+          "$ref": "#/$defs/sha256_hex"
+        },
+        "switch": {
+          "type": "boolean"
+        },
+        "status": {
+          "$ref": "#/$defs/status"
+        },
+        "reasons": {
+          "$ref": "#/$defs/reasons"
+        },
+        "previousHash": {
+          "$ref": "#/$defs/sha256_hex"
+        },
+        "hash": {
+          "$ref": "#/$defs/sha256_hex"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "READY_FOR_AP_APPROVAL"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "reasons": {
+                "maxItems": 0
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "reasons": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "output": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ref",
+        "status",
+        "reasons",
+        "card",
+        "audit"
+      ],
+      "properties": {
+        "ref": {
+          "$ref": "#/$defs/ref_token"
+        },
+        "status": {
+          "$ref": "#/$defs/status"
+        },
+        "reasons": {
+          "$ref": "#/$defs/reasons"
+        },
+        "card": {
+          "type": "string"
+        },
+        "audit": {
+          "$ref": "#/$defs/audit_receipt"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "READY_FOR_AP_APPROVAL"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "reasons": {
+                "maxItems": 0
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "reasons": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "case_row": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ref",
+        "input",
+        "harness_fault"
+      ],
+      "properties": {
+        "ref": {
+          "$ref": "#/$defs/ref_token"
+        },
+        "input": {
+          "description": "Full intake envelope or deliberately invalid JSON value for hold test cases. Must carry no category, label, or rationale."
+        },
+        "harness_fault": {
+          "$ref": "#/$defs/harness_fault"
+        }
+      }
+    },
+    "expected_decision": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "reasons"
+      ],
+      "properties": {
+        "status": {
+          "$ref": "#/$defs/status"
+        },
+        "reasons": {
+          "$ref": "#/$defs/reasons"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "READY_FOR_AP_APPROVAL"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "reasons": {
+                "maxItems": 0
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "reasons": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "label_row": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ref",
+        "category",
+        "clean_control",
+        "expected",
+        "rationale"
+      ],
+      "properties": {
+        "ref": {
+          "$ref": "#/$defs/ref_token"
+        },
+        "category": {
+          "$ref": "#/$defs/category"
+        },
+        "clean_control": {
+          "type": "boolean"
+        },
+        "expected": {
+          "$ref": "#/$defs/expected_decision"
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "category": {
+                "const": "CLEAN"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "clean_control": {
+                "const": true
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "clean_control": {
+                "const": false
+              }
+            }
+          }
+        }
+      ]
+    },
+    "cases_file": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/case_row"
+      }
+    },
+    "labels_file": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/label_row"
+      }
+    }
+  },
+  "$ref": "#/$defs/envelope"
+}
