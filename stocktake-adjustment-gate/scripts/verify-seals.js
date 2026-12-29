@@ -1,0 +1,11 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),D=require('./source-digest');
+const pinned={'answer-key/cases.json':'ef5c60d9aad0e505ab2f699c864c99af18bd0374b7323bb7d9b4083a5c39675b','answer-key/labels.json':'c17ddf3839ead462a9f62fde605252ce6e5df6c431a7ad7203836fe8004d5c32','answer-key/schema.json':'881a8261afa3649768d2be783a4d7e823ee2bed98f73b5c4c3df5eadf441dbe3'};
+function verify(gateEnabled){if(typeof gateEnabled!=='boolean')throw Error('switch');process.env.GATE_ENABLED=String(gateEnabled);const files=new Map(Object.entries(pinned)),manifest=D.readJSON(path.join(D.root,'answer-key/seal.json')),bad=[];
+ function walk(v,key){if(typeof v==='string'&&/^[a-f0-9]{64}$/.test(v)&&typeof key==='string'&&/\.(json|md)$/.test(key))files.set(key,v);else if(v&&typeof v==='object'){const file=Object.prototype.hasOwnProperty.call(v,'path')?v.path:Object.prototype.hasOwnProperty.call(v,'file')?v.file:null;if(file&&Object.prototype.hasOwnProperty.call(v,'sha256'))files.set(file,v.sha256);for(const [k,x]of Object.entries(v))walk(x,k);}}
+ walk(manifest);if(files.size<=3)throw Error('unrecognised seal');for(const [file,digest]of files){if(typeof file!=='string'||file.includes('..')||!(/^(answer-key|config|fixtures)\/[A-Za-z0-9._-]+\.json$/.test(file)||['SCHEMA.json','LABEL-CONTRACT.md'].includes(file)))throw Error('manifest boundary');if(D.hash(fs.readFileSync(path.join(D.root,file)))!==digest)bad.push(file);}
+ // Fixed pins cannot be overridden by a manifest entry.
+ for(const [file,digest]of Object.entries(pinned))if(D.hash(fs.readFileSync(path.join(D.root,file)))!==digest&&!bad.includes(file))bad.push(file);
+ return {...D.metadata('seal-verification',gateEnabled),verified:files.size,mismatching_refs:bad,passed:bad.length===0};}
+if(require.main===module){try{const a=D.flags(process.argv.slice(2));console.log('GATE_ENABLED='+a.gateEnabled);const r=verify(a.gateEnabled);D.save(path.join(D.root,'evidence/seal-verification.json'),r);console.log(JSON.stringify(r));if(!r.passed)process.exitCode=1;}catch{process.env.GATE_ENABLED='false';console.error('GATE_ENABLED=false; seal verification requires --gate-enabled true|false and valid sealed files');process.exitCode=1;}}
+module.exports={verify};

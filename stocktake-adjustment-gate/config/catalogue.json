@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "STOCKTAKE_V1",
+  "business": "Fernhill Homeware Ltd",
+  "syntheticOnly": true,
+  "matchMode": "EXACT_CASE_SENSITIVE",
+  "skuSupported": false,
+  "csvHeaderMap": {
+    "handle": "Handle",
+    "option1": "Option1 Value",
+    "option2": "Option2 Value",
+    "option3": "Option3 Value",
+    "location": "Location"
+  },
+  "locations": [
+    "WH_A",
+    "WH_B"
+  ],
+  "items": [
+    {
+      "handle": "fern-mug",
+      "option1": "Green",
+      "option2": "",
+      "option3": "",
+      "location": "WH_A",
+      "unit": "EA"
+    },
+    {
+      "handle": "fern-mug",
+      "option1": "Green",
+      "option2": "",
+      "option3": "",
+      "location": "WH_B",
+      "unit": "EA"
+    },
+    {
+      "handle": "fern-bowl",
+      "option1": "White",
+      "option2": "",
+      "option3": "",
+      "location": "WH_A",
+      "unit": "EA"
+    },
+    {
+      "handle": "fern-bowl",
+      "option1": "White",
+      "option2": "",
+      "option3": "",
+      "location": "WH_B",
+      "unit": "EA"
+    }
+  ]
+}

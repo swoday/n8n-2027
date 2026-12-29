@@ -1,0 +1,12 @@
+'use strict';
+const clone=v=>JSON.parse(JSON.stringify(v));
+function clean(index=0){const bowl=index%2===1,item={handle:bowl?'fern-bowl':'fern-mug',option1:bowl?'White':'Green',option2:'',option3:'',location:index%4<2?'WH_A':'WH_B'},qty=index===0?0:10+index;
+ return {schemaVersion:'STOCKTAKE_V1',channel:['SPREADSHEET_EXPORT','FILE_DROP','API_EXPORT'][index%3],scope:[clone(item)],snapshots:[{item:clone(item),qty,unit:'EA',at:'2026-12-29T08:00:00Z'}],counts:[{countId:'C1',item:clone(item),qty,unit:'EA',at:'2026-12-29T10:00:00Z',applied:'NOT_APPLIED',countReason:'NONE',note:null,memo:'',Other:' '}],movements:[],recounts:[],previousAdjustments:[],roles:[{countId:'C1',counter:'Theo',approver:'Mara',poster:null}],note:null,memo:'',Other:''};}
+function movement(v,extra={}){return {movementId:'M1',item:clone(v.scope[0]),qty:0,unit:'EA',at:'2026-12-29T09:00:00Z',direction:'IN',...extra};}
+function recount(v,extra={}){return {countId:'C1',item:clone(v.scope[0]),qty:v.counts[0].qty,unit:'EA',at:'2026-12-29T10:10:00Z',recounter:'Robin',note:null,memo:'',Other:'',...extra};}
+function history(v,extra={}){return {adjustmentId:'A1',countId:'C1',item:clone(v.scope[0]),qty:0,unit:'EA',at:'2026-12-29T10:20:00Z',direction:'OUT',...extra};}
+function smoke(index){const v=clean(index);if(index>=4&&index<8){v.movements.push(movement(v,{qty:2}));v.counts[0].qty+=2;}if(index>=8){v.counts[0].qty++;v.recounts.push(recount(v));v.roles[0].poster='Pat';}if(index===11){const second=clean(10);second.counts[0].countId='C2';second.roles[0].countId='C2';for(const name of ['scope','snapshots','counts','roles'])v[name].push(...second[name]);}return v;}
+function options(extra={}){return {config:clone(require('../lib/schema').defaultConfig),gateEnabled:true,ref:'TEST',sourceDigest:require('../scripts/source-digest').sourceDigest(),...extra};}
+function decide(v,extra={}){return require('../lib/engine').run(v,options(extra));}
+function save(name,body){const fs=require('node:fs'),p=require('node:path'),o=options();fs.mkdirSync(p.join(__dirname,'../evidence'),{recursive:true});fs.writeFileSync(p.join(__dirname,'../evidence',name),JSON.stringify({mode:'offline-tests',judge_mode:'not_applicable',GATE_ENABLED:true,sourceDigest:o.sourceDigest,configDigest:require('../scripts/source-digest').configDigest(),...body},null,2)+'\n');}
+module.exports={clean,clone,movement,recount,history,smoke,options,decide,save};

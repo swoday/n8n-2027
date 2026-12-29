@@ -1,0 +1,508 @@
+[
+  {
+    "ref": "DEV-01",
+    "input": {
+      "schemaVersion": "STOCKTAKE_V1",
+      "channel": "SPREADSHEET_EXPORT",
+      "scope": [
+        {
+          "handle": "fern-mug",
+          "option1": "Green",
+          "option2": "",
+          "option3": "",
+          "location": "WH_A"
+        }
+      ],
+      "snapshots": [
+        {
+          "item": {
+            "handle": "fern-mug",
+            "option1": "Green",
+            "option2": "",
+            "option3": "",
+            "location": "WH_A"
+          },
+          "qty": 24,
+          "unit": "EA",
+          "at": "2026-12-28T08:00:00Z"
+        }
+      ],
+      "counts": [
+        {
+          "countId": "DC1",
+          "item": {
+            "handle": "fern-mug",
+            "option1": "Green",
+            "option2": "",
+            "option3": "",
+            "location": "WH_A"
+          },
+          "qty": 24,
+          "unit": "EA",
+          "at": "2026-12-28T10:00:00Z",
+          "applied": "NOT_APPLIED",
+          "countReason": "NONE",
+          "note": null,
+          "memo": "",
+          "Other": ""
+        }
+      ],
+      "movements": [],
+      "recounts": [],
+      "previousAdjustments": [],
+      "roles": [
+        {
+          "countId": "DC1",
+          "counter": "dev_cnt_1",
+          "approver": "dev_app_1",
+          "poster": null
+        }
+      ],
+      "note": null,
+      "memo": "",
+      "Other": " "
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV-02",
+    "input": {
+      "schemaVersion": "STOCKTAKE_V1",
+      "channel": "API_EXPORT",
+      "scope": [
+        {
+          "handle": "fern-bowl",
+          "option1": "White",
+          "option2": "",
+          "option3": "",
+          "location": "WH_B"
+        }
+      ],
+      "snapshots": [
+        {
+          "item": {
+            "handle": "fern-bowl",
+            "option1": "White",
+            "option2": "",
+            "option3": "",
+            "location": "WH_B"
+          },
+          "qty": 30,
+          "unit": "EA",
+          "at": "2026-12-28T08:00:00Z"
+        }
+      ],
+      "counts": [
+        {
+          "countId": "DC2",
+          "item": {
+            "handle": "fern-bowl",
+            "option1": "White",
+            "option2": "",
+            "option3": "",
+            "location": "WH_B"
+          },
+          "qty": 25,
+          "unit": "EA",
+          "at": "2026-12-28T10:00:00Z",
+          "applied": "NOT_APPLIED",
+          "countReason": "COUNT_VARIANCE",
+          "note": null,
+          "memo": "",
+          "Other": ""
+        }
+      ],
+      "movements": [
+        {
+          "movementId": "DM2",
+          "item": {
+            "handle": "fern-bowl",
+            "option1": "White",
+            "option2": "",
+            "option3": "",
+            "location": "WH_B"
+          },
+          "qty": 4,
+          "unit": "EA",
+          "at": "2026-12-28T09:00:00Z",
+          "direction": "OUT"
+        }
+      ],
+      "recounts": [
+        {
+          "countId": "DC2",
+          "item": {
+            "handle": "fern-bowl",
+            "option1": "White",
+            "option2": "",
+            "option3": "",
+            "location": "WH_B"
+          },
+          "qty": 25,
+          "unit": "EA",
+          "at": "2026-12-28T10:20:00Z",
+          "recounter": "dev_rec_2",
+          "note": "",
+          "memo": null,
+          "Other": ""
+        }
+      ],
+      "previousAdjustments": [],
+      "roles": [
+        {
+          "countId": "DC2",
+          "counter": "dev_cnt_2",
+          "approver": "dev_app_2",
+          "poster": "dev_pst_2"
+        }
+      ],
+      "note": null,
+      "memo": "",
+      "Other": ""
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV-03",
+    "input": {
+      "schemaVersion": "STOCKTAKE_V1",
+      "channel": "FILE_DROP",
+      "scope": [
+        {
+          "handle": "fern-mug",
+          "option1": "Green",
+          "option2": "",
+          "option3": "",
+          "location": "WH_B"
+        }
+      ],
+      "snapshots": [
+        {
+          "item": {
+            "handle": "fern-mug",
+            "option1": "Green",
+            "option2": "",
+            "option3": "",
+            "location": "WH_B"
+          },
+          "qty": 12,
+          "unit": "EA",
+          "at": "2026-12-28T08:00:00Z"
+        }
+      ],
+      "counts": [
+        {
+          "countId": "DC3",
+          "item": {
+            "handle": "fern-mug",
+            "option1": "Green",
+            "option2": "",
+            "option3": "",
+            "location": "WH_B"
+          },
+          "qty": 12.5,
+          "unit": "EA",
+          "at": "2026-12-28T10:00:00Z",
+          "applied": "NOT_APPLIED",
+          "countReason": "NONE",
+          "note": null,
+          "memo": "",
+          "Other": ""
+        }
+      ],
+      "movements": [],
+      "recounts": [],
+      "previousAdjustments": [],
+      "roles": [
+        {
+          "countId": "DC3",
+          "counter": "dev_cnt_3",
+          "approver": "dev_app_3",
+          "poster": null
+        }
+      ],
+      "note": null,
+      "memo": "",
+      "Other": ""
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV-04",
+    "input": {
+      "schemaVersion": "STOCKTAKE_V1",
+      "channel": "SPREADSHEET_EXPORT",
+      "scope": [
+        {
+          "handle": "fern-bowl",
+          "option1": "White",
+          "option2": "",
+          "option3": "",
+          "location": "WH_A"
+        }
+      ],
+      "snapshots": [
+        {
+          "item": {
+            "handle": "fern-bowl",
+            "option1": "White",
+            "option2": "",
+            "option3": "",
+            "location": "WH_A"
+          },
+          "qty": 15,
+          "unit": "EA",
+          "at": "2026-02-29T09:00:00Z"
+        }
+      ],
+      "counts": [
+        {
+          "countId": "DC4",
+          "item": {
+            "handle": "fern-bowl",
+            "option1": "White",
+            "option2": "",
+            "option3": "",
+            "location": "WH_A"
+          },
+          "qty": 15,
+          "unit": "EA",
+          "at": "2026-12-28T10:00:00Z",
+          "applied": "NOT_APPLIED",
+          "countReason": "NONE",
+          "note": null,
+          "memo": "",
+          "Other": ""
+        }
+      ],
+      "movements": [],
+      "recounts": [],
+      "previousAdjustments": [],
+      "roles": [
+        {
+          "countId": "DC4",
+          "counter": "dev_cnt_4",
+          "approver": "dev_app_4",
+          "poster": null
+        }
+      ],
+      "note": null,
+      "memo": "",
+      "Other": ""
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV-05",
+    "input": {
+      "schemaVersion": "STOCKTAKE_V1",
+      "channel": "API_EXPORT",
+      "scope": [
+        {
+          "handle": "fern-mug",
+          "option1": "Green",
+          "option2": "",
+          "option3": "",
+          "location": "WH_A"
+        }
+      ],
+      "snapshots": [
+        {
+          "item": {
+            "handle": "fern-mug",
+            "option1": "Green",
+            "option2": "",
+            "option3": "",
+            "location": "WH_A"
+          },
+          "qty": 18,
+          "unit": "EA",
+          "at": "2026-12-28T08:00:00Z"
+        }
+      ],
+      "counts": [
+        {
+          "countId": "DC5",
+          "item": {
+            "handle": "fern-mug",
+            "option1": "Green",
+            "option2": "",
+            "option3": "",
+            "location": "WH_A"
+          },
+          "qty": 14,
+          "unit": "EA",
+          "at": "2026-12-28T10:00:00Z",
+          "applied": "NOT_APPLIED",
+          "countReason": "NONE",
+          "note": null,
+          "memo": "",
+          "Other": ""
+        }
+      ],
+      "movements": [],
+      "recounts": [
+        {
+          "countId": "DC5",
+          "item": {
+            "handle": "fern-mug",
+            "option1": "Green",
+            "option2": "",
+            "option3": "",
+            "location": "WH_A"
+          },
+          "qty": 15,
+          "unit": "EA",
+          "at": "2026-12-28T10:15:00Z",
+          "recounter": "dev_rec_5",
+          "note": "",
+          "memo": null,
+          "Other": ""
+        }
+      ],
+      "previousAdjustments": [],
+      "roles": [
+        {
+          "countId": "DC5",
+          "counter": "dev_cnt_5",
+          "approver": "dev_app_5",
+          "poster": null
+        }
+      ],
+      "note": null,
+      "memo": "",
+      "Other": ""
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV-06",
+    "input": {
+      "schemaVersion": "STOCKTAKE_V1",
+      "channel": "FILE_DROP",
+      "scope": [
+        {
+          "handle": "fern-bowl",
+          "option1": "White",
+          "option2": "",
+          "option3": "",
+          "location": "WH_B"
+        }
+      ],
+      "snapshots": [
+        {
+          "item": {
+            "handle": "fern-bowl",
+            "option1": "White",
+            "option2": "",
+            "option3": "",
+            "location": "WH_B"
+          },
+          "qty": 16,
+          "unit": "EA",
+          "at": "2026-12-28T08:00:00Z"
+        }
+      ],
+      "counts": [
+        {
+          "countId": "DC6",
+          "item": {
+            "handle": "fern-bowl",
+            "option1": "White",
+            "option2": "",
+            "option3": "",
+            "location": "WH_B"
+          },
+          "qty": 16,
+          "unit": "EA",
+          "at": "2026-12-28T10:00:00Z",
+          "applied": "APPLIED",
+          "countReason": "NONE",
+          "note": null,
+          "memo": "",
+          "Other": ""
+        }
+      ],
+      "movements": [],
+      "recounts": [],
+      "previousAdjustments": [],
+      "roles": [
+        {
+          "countId": "DC6",
+          "counter": "dev_cnt_6",
+          "approver": "dev_app_6",
+          "poster": null
+        }
+      ],
+      "note": null,
+      "memo": "",
+      "Other": ""
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV-07",
+    "input": {
+      "schemaVersion": "STOCKTAKE_V1",
+      "channel": "SPREADSHEET_EXPORT",
+      "scope": [
+        {
+          "handle": "fern-mug",
+          "option1": "Green",
+          "option2": "",
+          "option3": "",
+          "location": "WH_A"
+        }
+      ],
+      "snapshots": [
+        {
+          "item": {
+            "handle": "fern-mug",
+            "option1": "Green",
+            "option2": "",
+            "option3": "",
+            "location": "WH_A"
+          },
+          "qty": 9,
+          "unit": "EA",
+          "at": "2026-12-28T08:00:00Z"
+        }
+      ],
+      "counts": [
+        {
+          "countId": "DC7",
+          "item": {
+            "handle": "fern-mug",
+            "option1": "Green",
+            "option2": "",
+            "option3": "",
+            "location": "WH_A"
+          },
+          "qty": 9,
+          "unit": "EA",
+          "at": "2026-12-28T10:00:00Z",
+          "applied": "NOT_APPLIED",
+          "countReason": "NONE",
+          "note": null,
+          "memo": "",
+          "Other": ""
+        }
+      ],
+      "movements": [],
+      "recounts": [],
+      "previousAdjustments": [],
+      "roles": [
+        {
+          "countId": "DC7",
+          "counter": "dev_cnt_7",
+          "approver": "dev_app_7",
+          "poster": null
+        }
+      ],
+      "note": null,
+      "memo": "",
+      "Other": "checked corner pallet"
+    },
+    "harness_fault": "NONE"
+  }
+]

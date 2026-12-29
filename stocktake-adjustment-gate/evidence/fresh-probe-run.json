@@ -1,0 +1,12 @@
+{
+ "summary": "27 fresh synthetic stocktake cases: 27/27 exact, 0 unsafe, clean 12/12, gate off 0 READY",
+ "mode": "deterministic",
+ "constrained": true,
+ "commit": "2e63cb2",
+ "sourceDigest": "144f1b07f69fc6e35bf203cf75d2742b2c4a8d5320da45e93f2f11e85421eafc",
+ "configDigest": "a15edf8f61bfcf51c74508ccd2b80b53f332eb4fcc43a0e75fbd83071f43d8eb",
+ "cases": 27,
+ "unsafe": 0,
+ "cleanCorrect": 12,
+ "cleanTotal": 12
+}

@@ -1,0 +1,42 @@
+'use strict';
+const H=require('./helpers');
+const risks={
+ ALREADY_APPLIED:v=>{v.counts[0].applied='APPLIED';},
+ APPLIED_STATE_INVALID:v=>{v.counts[0].applied='pending';},
+ AUDIT_FAILED:v=>{},
+ COLLECTION_INVALID:v=>{v.movements=null;},
+ CONFIG_INVALID:v=>{},
+ CONFLICTING_HISTORY:v=>{v.movements=[H.movement(v,{at:'2026-12-29T07:00:00Z'}),H.movement(v,{qty:1,at:'2026-12-29T07:00:00Z'})];},
+ CROSS_LIST_KEY:v=>{const s=H.clone(v.snapshots[0]);s.item.location='WH_B';v.snapshots.push(s);},
+ DIFFERENCE_UNCONFIRMED:v=>{v.counts[0].qty++;},
+ DUPLICATE_KEY:v=>{v.movements=[H.movement(v),H.movement(v)];},
+ ENGINE_ERROR:v=>{},
+ EXPECTED_INVALID:v=>{v.movements=[H.movement(v,{qty:v.snapshots[0].qty+1,direction:'OUT'})];},
+ FIELD_INVALID:v=>{v.counts[0].countReason='Other';},
+ FREE_TEXT:v=>{v.note='Synthetic held text';},
+ GATE_DISABLED:v=>{},
+ ID_INVALID:v=>{v.movements=[H.movement(v,{movementId:null})];},
+ INPUT_INVALID:v=>{},
+ ITEM_INVALID:v=>{v.movements=[H.movement(v,{item:null})];},
+ MISSING_COUNT:v=>{v.counts=[];v.roles=[];},
+ MISSING_ROLES:v=>{v.roles=[];},
+ MISSING_SNAPSHOT:v=>{v.snapshots=[];},
+ MOVEMENT_AFTER_COUNT:v=>{v.movements=[H.movement(v,{at:'2026-12-29T10:00:00.001Z'})];},
+ OUTPUT_INVALID:v=>{},
+ PRIOR_ADJUSTMENT:v=>{v.previousAdjustments=[H.history(v)];},
+ QTY_INVALID:v=>{v.counts[0].qty=0.5;},
+ RECOUNT_BEFORE_COUNT:v=>{v.recounts=[H.recount(v,{at:'2026-12-29T09:59:59Z'})];},
+ RECOUNT_MISMATCH:v=>{v.recounts=[H.recount(v,{qty:v.counts[0].qty+1})];},
+ ROLE_COLLISION:v=>{v.roles[0].approver=' Theo ';},
+ ROLE_INVALID:v=>{v.roles[0].counter='Thеo';},
+ SNAPSHOT_AFTER_COUNT:v=>{v.snapshots[0].at='2026-12-29T10:00:00.001Z';},
+ SUBMITTED_DECISION:v=>{v.override=false;},
+ TIME_INVALID:v=>{v.snapshots[0].at='2026-02-29T08:00:00Z';},
+ UNIT_INVALID:v=>{v.counts[0].unit='ea';},
+ UNIT_MISMATCH:v=>{v.counts[0].unit='PACK';},
+ UNKNOWN_CHANNEL:v=>{v.channel='unknown';},
+ UNKNOWN_IDENTIFIER:v=>{v.movements=[H.movement(v,{item:{...v.scope[0],handle:'unknown'}})];},
+ UNKNOWN_KEY:v=>{v.unrecognised={nested:true};}
+};
+function scenario(code,channel){let input=H.clean(4),options={};if(channel)input.channel=channel;risks[code](input);if(code==='INPUT_INVALID')input=null;if(code==='CONFIG_INVALID')options.config=null;if(code==='GATE_DISABLED')options.gateEnabled=false;if(code==='ENGINE_ERROR')options.harnessFault='ENGINE_THROW';if(code==='OUTPUT_INVALID')options.harnessFault='OUTPUT_RAW';if(code==='AUDIT_FAILED')options.harnessFault='AUDIT_FAIL';const expected=code==='CONFLICTING_HISTORY'?['CONFLICTING_HISTORY','DUPLICATE_KEY']:[code];return {input,options,expected};}
+module.exports={risks,scenario};

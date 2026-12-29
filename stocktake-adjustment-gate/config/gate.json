@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "STOCKTAKE_V1",
+  "defaultGateEnabled": false,
+  "requireExplicitGateFlag": true,
+  "stockMutationEnabled": false,
+  "limits": {
+    "maxRecordIdLength": 64,
+    "maxRoleIdLength": 32,
+    "maxLocalReceipts": 200,
+    "maxPayloadBytes": 1048576,
+    "maxCollectionItems": 500,
+    "maxNestingDepth": 8
+  },
+  "audit": {
+    "hashAlgorithm": "sha256",
+    "genesisHash": "0000000000000000000000000000000000000000000000000000000000000000"
+  }
+}

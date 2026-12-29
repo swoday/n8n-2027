@@ -1,0 +1,83 @@
+[
+  {
+    "ref": "DEV-01",
+    "category": "CLEAN_CONTROL",
+    "clean_control": true,
+    "expected": {
+      "status": "READY_FOR_STOCK_SIGNOFF",
+      "reasons": []
+    },
+    "rationale": "Expected 24 (snapshot 24, no movements) equals counted 24; blank text slots, distinct roles, valid EA unit and timestamps."
+  },
+  {
+    "ref": "DEV-02",
+    "category": "CLEAN_CONTROL",
+    "clean_control": true,
+    "expected": {
+      "status": "READY_FOR_STOCK_SIGNOFF",
+      "reasons": []
+    },
+    "rationale": "Snapshot 30 minus OUT 4 at 09:00Z gives expected 26; count 25 differs by -1 and is confirmed by independent recount 25 at 10:20Z with four distinct roles."
+  },
+  {
+    "ref": "DEV-03",
+    "category": "QUANTITY_UNIT",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_STOCK_REVIEW",
+      "reasons": [
+        "QTY_INVALID"
+      ]
+    },
+    "rationale": "Count qty 12.5 is fractional (not a non-negative safe integer); triggers QTY_INVALID and skips count-vs-expected comparison."
+  },
+  {
+    "ref": "DEV-04",
+    "category": "TIME_BOUNDARY",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_STOCK_REVIEW",
+      "reasons": [
+        "TIME_INVALID"
+      ]
+    },
+    "rationale": "2026 is not a leap year, so snapshot timestamp 2026-02-29T09:00:00Z is an invalid rollover date; triggers TIME_INVALID and skips time/expected comparisons."
+  },
+  {
+    "ref": "DEV-05",
+    "category": "DIFFERENCE_RECOUNT",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_STOCK_REVIEW",
+      "reasons": [
+        "DIFFERENCE_UNCONFIRMED",
+        "RECOUNT_MISMATCH"
+      ]
+    },
+    "rationale": "Expected 18 vs count 14 (difference -4); independent recount qty 15 differs from first count 14, giving RECOUNT_MISMATCH and leaving DIFFERENCE_UNCONFIRMED."
+  },
+  {
+    "ref": "DEV-06",
+    "category": "APPLIED_HISTORY",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_STOCK_REVIEW",
+      "reasons": [
+        "ALREADY_APPLIED"
+      ]
+    },
+    "rationale": "Count qty 16 equals expected 16, but applied is exact APPLIED, triggering ALREADY_APPLIED."
+  },
+  {
+    "ref": "DEV-07",
+    "category": "FREE_TEXT",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_STOCK_REVIEW",
+      "reasons": [
+        "FREE_TEXT"
+      ]
+    },
+    "rationale": "All numeric, time, and role checks pass (9 == 9), but envelope Other contains non-blank text, triggering FREE_TEXT."
+  }
+]
