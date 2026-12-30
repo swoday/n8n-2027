@@ -1,0 +1,260 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/trade-job-closeout-gate/output.schema.json",
+  "title": "Trade Job Closeout Gate Output Result",
+  "description": "Output schema for code-written Trade Job Closeout Gate decisions. READY_FOR_HANDOVER_SIGNOFF requires empty reasons; HOLD_CLOSEOUT_REVIEW requires one or more unique ASCII-sorted reason codes.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "status",
+    "reasons",
+    "channel",
+    "trustedNow",
+    "killSwitch",
+    "inputDigest",
+    "configDigest",
+    "sourceDigest",
+    "proposal",
+    "receipt"
+  ],
+  "properties": {
+    "status": {
+      "$ref": "#/$defs/status"
+    },
+    "reasons": {
+      "$ref": "#/$defs/reasons"
+    },
+    "channel": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "trustedNow": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "killSwitch": {
+      "type": "boolean"
+    },
+    "inputDigest": {
+      "$ref": "#/$defs/sha256"
+    },
+    "configDigest": {
+      "$ref": "#/$defs/sha256"
+    },
+    "sourceDigest": {
+      "$ref": "#/$defs/sha256"
+    },
+    "proposal": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "status",
+        "summary",
+        "reasons",
+        "humanAction"
+      ],
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "$ref": "#/$defs/status"
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reasons": {
+          "$ref": "#/$defs/reasons"
+        },
+        "humanAction": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "receipt": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "required": [
+        "ref",
+        "trustedNow",
+        "channel",
+        "killSwitch",
+        "status",
+        "reasons",
+        "inputDigest",
+        "configDigest",
+        "sourceDigest",
+        "previousHash",
+        "recordHash"
+      ],
+      "properties": {
+        "ref": {
+          "type": "string",
+          "pattern": "^[A-Z][A-Z0-9_-]{0,31}$"
+        },
+        "trustedNow": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "channel": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "killSwitch": {
+          "type": "boolean"
+        },
+        "status": {
+          "$ref": "#/$defs/status"
+        },
+        "reasons": {
+          "$ref": "#/$defs/reasons"
+        },
+        "inputDigest": {
+          "$ref": "#/$defs/sha256"
+        },
+        "configDigest": {
+          "$ref": "#/$defs/sha256"
+        },
+        "sourceDigest": {
+          "$ref": "#/$defs/sha256"
+        },
+        "previousHash": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "recordHash": {
+          "$ref": "#/$defs/sha256"
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "READY_FOR_HANDOVER_SIGNOFF"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "reasons": {
+            "maxItems": 0
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "HOLD_CLOSEOUT_REVIEW"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "reasons": {
+            "minItems": 1
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "status": {
+      "type": "string",
+      "enum": [
+        "READY_FOR_HANDOVER_SIGNOFF",
+        "HOLD_CLOSEOUT_REVIEW"
+      ]
+    },
+    "reasonCode": {
+      "type": "string",
+      "enum": [
+        "AUDIT_FAILED",
+        "CHANNEL_INVALID",
+        "CONFIG_INVALID",
+        "DOCUMENT_MISSING",
+        "DOCUMENT_PRESENT_MISSING",
+        "DOCUMENT_REQUIRED_MISSING",
+        "DOCUMENT_STATUS",
+        "DOCUMENT_TYPE_INVALID",
+        "DUPLICATE_KEY",
+        "ENGINE_ERROR",
+        "FEED_INVALID",
+        "FEED_MISSING",
+        "FIELD_INVALID",
+        "FIELD_MISSING",
+        "FILE_REF_REUSED",
+        "HELD_TEXT",
+        "ID_INVALID",
+        "INPUT_INVALID",
+        "JOBS_EMPTY",
+        "JOB_STATUS",
+        "JOB_TYPE_INVALID",
+        "KILL_SWITCH",
+        "LIMIT_EXCEEDED",
+        "ORPHAN_PARTY",
+        "ORPHAN_RECORD",
+        "OUTPUT_INVALID",
+        "PARTY_ROLE",
+        "PREVIOUSLY_CLOSED",
+        "RECORD_INVALID",
+        "REPEATED_CLOSURE",
+        "SCOPE_INVALID",
+        "SCOPE_MISMATCH",
+        "SIGNER_INVALID",
+        "SIGNOFF_CONFLICT",
+        "SIGNOFF_DECISION",
+        "SIGNOFF_DISPUTED",
+        "SIGNOFF_MISSING",
+        "SIGNOFF_TIME",
+        "SIGNOFF_WITHDRAWN",
+        "SNAG_CLOSED_AT_MISSING",
+        "SNAG_CLOSER_MISSING",
+        "SNAG_CLOSER_ROLE",
+        "SNAG_REOPENED",
+        "SNAG_STATUS",
+        "SUBMISSION_ASSERTION",
+        "TASK_REQUIRED_MISSING",
+        "TASK_STATUS",
+        "TASK_TYPE_INVALID",
+        "TIME_FUTURE",
+        "TIME_INVALID",
+        "TIME_MISSING",
+        "UNKNOWN_KEY"
+      ]
+    },
+    "reasons": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/reasonCode"
+      }
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    }
+  }
+}

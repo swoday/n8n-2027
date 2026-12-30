@@ -1,0 +1,5 @@
+'use strict';
+const {test}=require('node:test'),a=require('node:assert/strict'),h=require('./helpers');
+test('twelve independently constructed clean envelopes release',()=>{let released=0;for(let i=0;i<12;i++){const d=h.decide(h.clean(i));a.deepEqual(d.reasons,[],String(i));a.equal(d.status,'READY_FOR_HANDOVER_SIGNOFF');released++;}const D=require('../scripts/source-digest');D.save('evidence/clean-smoke.json',{...D.metadata('synthetic-clean-smoke',true),total:12,released,real_no_text_share:'unknown'});});
+test('batch findings accumulate across objects',()=>{const v=h.clean();v.jobs[0].status='closed';v.tasks[0].status='pending';v.documents[0].status='missing';v.signoffs[0].comment='private';a.deepEqual(h.decide(v).reasons,['DOCUMENT_MISSING','DOCUMENT_PRESENT_MISSING','HELD_TEXT','JOB_STATUS','PREVIOUSLY_CLOSED','TASK_STATUS']);});
+test('non-object root is the sole early cut',()=>{for(const v of [null,1,true,[],false,'', 'null','[]','broken'])a.deepEqual(h.decide(v,{config:null,killSwitch:true}).reasons,['INPUT_INVALID']);});

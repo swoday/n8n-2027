@@ -1,0 +1,92 @@
+[
+  {
+    "ref": "DEV_01",
+    "category": "CLEAN_KITCHEN",
+    "clean_control": true,
+    "expected": {
+      "status": "READY_FOR_HANDOVER_SIGNOFF",
+      "reasons": []
+    },
+    "rationale": "Clean kitchen job JD1 on APP_EXPORT with crew PD2 and customer PD1. signedAt 2026-12-29T11:00:00Z > max completion 2026-12-29T10:30:00Z <= trusted clock."
+  },
+  {
+    "ref": "DEV_02",
+    "category": "CLEAN_HEATING",
+    "clean_control": true,
+    "expected": {
+      "status": "READY_FOR_HANDOVER_SIGNOFF",
+      "reasons": []
+    },
+    "rationale": "Clean heating job JD2 on FILE_DROP with crew PD4 and subcontractor PD5. HELD fields contain only whitespace and U+200B (blank after normalisation). signedAt 2026-12-29T11:00:00Z > 2026-12-29T10:30:00Z."
+  },
+  {
+    "ref": "DEV_03",
+    "category": "CLEAN_CLOSED_SNAG",
+    "clean_control": true,
+    "expected": {
+      "status": "READY_FOR_HANDOVER_SIGNOFF",
+      "reasons": []
+    },
+    "rationale": "Clean bathroom job JD3 on API_EXPORT with closed snag SND3_1 by subcontractor PD8 at 2026-12-29T10:45:00Z. signedAt 2026-12-29T11:15:00Z > max 2026-12-29T10:45:00Z."
+  },
+  {
+    "ref": "DEV_04",
+    "category": "REQUIRED_ITEMS",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_CLOSEOUT_REVIEW",
+      "reasons": [
+        "DOCUMENT_REQUIRED_MISSING"
+      ]
+    },
+    "rationale": "Bathroom job JD4 omits required water_test document row completely, triggering DOCUMENT_REQUIRED_MISSING. All remaining tasks, docs, roles, and times pass."
+  },
+  {
+    "ref": "DEV_05",
+    "category": "SNAG_STATE",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_CLOSEOUT_REVIEW",
+      "reasons": [
+        "SNAG_STATUS"
+      ]
+    },
+    "rationale": "Kitchen job JD5 has snag SND5_1 with status open (reopened=false, valid crew closer PD12, closedAt 2026-12-29T10:45:00Z < signedAt 2026-12-29T11:30:00Z). Only SNAG_STATUS triggers."
+  },
+  {
+    "ref": "DEV_06",
+    "category": "HELD_FIELDS",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_CLOSEOUT_REVIEW",
+      "reasons": [
+        "HELD_TEXT"
+      ]
+    },
+    "rationale": "Heating job JD6 has non-blank text in tasks[].note, triggering HELD_TEXT once. All IDs, roles, docs, and timestamps pass."
+  },
+  {
+    "ref": "DEV_07",
+    "category": "CHANNEL_AND_SHAPE",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_CLOSEOUT_REVIEW",
+      "reasons": [
+        "SUBMISSION_ASSERTION"
+      ]
+    },
+    "rationale": "Kitchen job JD7 includes extra root key ready=true, triggering SUBMISSION_ASSERTION and suppressing UNKNOWN_KEY for that key."
+  },
+  {
+    "ref": "DEV_08",
+    "category": "RUNTIME_GUARDS",
+    "clean_control": false,
+    "expected": {
+      "status": "HOLD_CLOSEOUT_REVIEW",
+      "reasons": [
+        "AUDIT_FAILED"
+      ]
+    },
+    "rationale": "Clean bathroom envelope JD8 paired with harness_fault AUDIT_FAIL, verifying mock persistence failure produces AUDIT_FAILED."
+  }
+]

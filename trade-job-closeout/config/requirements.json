@@ -1,0 +1,50 @@
+{
+  "jobTypes": {
+    "kitchen": {
+      "requiredTasks": [
+        "installation"
+      ],
+      "requiredDocuments": [
+        "completion_record",
+        "electrical_certificate"
+      ]
+    },
+    "bathroom": {
+      "requiredTasks": [
+        "installation"
+      ],
+      "requiredDocuments": [
+        "completion_record",
+        "water_test"
+      ]
+    },
+    "heating": {
+      "requiredTasks": [
+        "installation",
+        "testing"
+      ],
+      "requiredDocuments": [
+        "completion_record",
+        "commissioning_record"
+      ]
+    }
+  },
+  "readyValues": {
+    "jobStatus": "field_complete",
+    "taskStatus": "complete",
+    "documentPresentStatus": "present",
+    "documentAllowedCompanionStatus": "superseded",
+    "snagStatus": "closed",
+    "snagReopened": false,
+    "signoffDecision": "accepted",
+    "taskAndDocumentRoles": [
+      "crew",
+      "subcontractor"
+    ],
+    "snagCloserRoles": [
+      "crew",
+      "subcontractor"
+    ],
+    "customerRole": "customer"
+  }
+}

@@ -1,0 +1,627 @@
+[
+  {
+    "ref": "DEV_01",
+    "input": {
+      "channel": "APP_EXPORT",
+      "jobs": [
+        {
+          "jobId": "JD1",
+          "customerId": "PD1",
+          "scopeVersion": 1,
+          "type": "kitchen",
+          "status": "field_complete"
+        }
+      ],
+      "tasks": [
+        {
+          "taskId": "TD1_1",
+          "jobId": "JD1",
+          "scopeVersion": 1,
+          "type": "installation",
+          "status": "complete",
+          "partyId": "PD2",
+          "completedAt": "2026-12-29T09:00:00Z",
+          "note": null
+        }
+      ],
+      "documents": [
+        {
+          "documentId": "DD1_1",
+          "jobId": "JD1",
+          "scopeVersion": 1,
+          "type": "completion_record",
+          "status": "present",
+          "partyId": "PD2",
+          "fileRef": "FD1_1",
+          "completedAt": "2026-12-29T10:00:00Z"
+        },
+        {
+          "documentId": "DD1_2",
+          "jobId": "JD1",
+          "scopeVersion": 1,
+          "type": "electrical_certificate",
+          "status": "present",
+          "partyId": "PD2",
+          "fileRef": "FD1_2",
+          "completedAt": "2026-12-29T10:30:00Z"
+        }
+      ],
+      "snags": [],
+      "signoffs": [
+        {
+          "signoffId": "SD1",
+          "jobId": "JD1",
+          "scopeVersion": 1,
+          "partyId": "PD1",
+          "decision": "accepted",
+          "signedAt": "2026-12-29T11:00:00Z",
+          "comment": ""
+        }
+      ],
+      "parties": [
+        {
+          "partyId": "PD1",
+          "role": "customer"
+        },
+        {
+          "partyId": "PD2",
+          "role": "crew"
+        }
+      ],
+      "previousClosures": []
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV_02",
+    "input": {
+      "channel": "FILE_DROP",
+      "jobs": [
+        {
+          "jobId": "JD2",
+          "customerId": "PD3",
+          "scopeVersion": 1,
+          "type": "heating",
+          "status": "field_complete"
+        }
+      ],
+      "tasks": [
+        {
+          "taskId": "TD2_1",
+          "jobId": "JD2",
+          "scopeVersion": 1,
+          "type": "installation",
+          "status": "complete",
+          "partyId": "PD4",
+          "completedAt": "2026-12-29T09:00:00Z",
+          "note": "  \t"
+        },
+        {
+          "taskId": "TD2_2",
+          "jobId": "JD2",
+          "scopeVersion": 1,
+          "type": "testing",
+          "status": "complete",
+          "partyId": "PD5",
+          "completedAt": "2026-12-29T09:30:00Z",
+          "note": "  \t"
+        }
+      ],
+      "documents": [
+        {
+          "documentId": "DD2_1",
+          "jobId": "JD2",
+          "scopeVersion": 1,
+          "type": "completion_record",
+          "status": "present",
+          "partyId": "PD4",
+          "fileRef": "FD2_1",
+          "completedAt": "2026-12-29T10:00:00Z"
+        },
+        {
+          "documentId": "DD2_2",
+          "jobId": "JD2",
+          "scopeVersion": 1,
+          "type": "commissioning_record",
+          "status": "present",
+          "partyId": "PD5",
+          "fileRef": "FD2_2",
+          "completedAt": "2026-12-29T10:30:00Z"
+        }
+      ],
+      "snags": [],
+      "signoffs": [
+        {
+          "signoffId": "SD2",
+          "jobId": "JD2",
+          "scopeVersion": 1,
+          "partyId": "PD3",
+          "decision": "accepted",
+          "signedAt": "2026-12-29T11:00:00Z",
+          "comment": "​"
+        }
+      ],
+      "parties": [
+        {
+          "partyId": "PD3",
+          "role": "customer"
+        },
+        {
+          "partyId": "PD4",
+          "role": "crew"
+        },
+        {
+          "partyId": "PD5",
+          "role": "subcontractor"
+        }
+      ],
+      "previousClosures": []
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV_03",
+    "input": {
+      "channel": "API_EXPORT",
+      "jobs": [
+        {
+          "jobId": "JD3",
+          "customerId": "PD6",
+          "scopeVersion": 1,
+          "type": "bathroom",
+          "status": "field_complete"
+        }
+      ],
+      "tasks": [
+        {
+          "taskId": "TD3_1",
+          "jobId": "JD3",
+          "scopeVersion": 1,
+          "type": "installation",
+          "status": "complete",
+          "partyId": "PD7",
+          "completedAt": "2026-12-29T09:00:00Z",
+          "note": null
+        }
+      ],
+      "documents": [
+        {
+          "documentId": "DD3_1",
+          "jobId": "JD3",
+          "scopeVersion": 1,
+          "type": "completion_record",
+          "status": "present",
+          "partyId": "PD7",
+          "fileRef": "FD3_1",
+          "completedAt": "2026-12-29T10:00:00Z"
+        },
+        {
+          "documentId": "DD3_2",
+          "jobId": "JD3",
+          "scopeVersion": 1,
+          "type": "water_test",
+          "status": "present",
+          "partyId": "PD8",
+          "fileRef": "FD3_2",
+          "completedAt": "2026-12-29T10:30:00Z"
+        }
+      ],
+      "snags": [
+        {
+          "snagId": "SND3_1",
+          "jobId": "JD3",
+          "scopeVersion": 1,
+          "status": "closed",
+          "reopened": false,
+          "closedBy": "PD8",
+          "closedAt": "2026-12-29T10:45:00Z",
+          "description": null
+        }
+      ],
+      "signoffs": [
+        {
+          "signoffId": "SD3",
+          "jobId": "JD3",
+          "scopeVersion": 1,
+          "partyId": "PD6",
+          "decision": "accepted",
+          "signedAt": "2026-12-29T11:15:00Z",
+          "comment": ""
+        }
+      ],
+      "parties": [
+        {
+          "partyId": "PD6",
+          "role": "customer"
+        },
+        {
+          "partyId": "PD7",
+          "role": "crew"
+        },
+        {
+          "partyId": "PD8",
+          "role": "subcontractor"
+        }
+      ],
+      "previousClosures": []
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV_04",
+    "input": {
+      "channel": "APP_EXPORT",
+      "jobs": [
+        {
+          "jobId": "JD4",
+          "customerId": "PD9",
+          "scopeVersion": 1,
+          "type": "bathroom",
+          "status": "field_complete"
+        }
+      ],
+      "tasks": [
+        {
+          "taskId": "TD4_1",
+          "jobId": "JD4",
+          "scopeVersion": 1,
+          "type": "installation",
+          "status": "complete",
+          "partyId": "PD10",
+          "completedAt": "2026-12-29T09:00:00Z",
+          "note": null
+        }
+      ],
+      "documents": [
+        {
+          "documentId": "DD4_1",
+          "jobId": "JD4",
+          "scopeVersion": 1,
+          "type": "completion_record",
+          "status": "present",
+          "partyId": "PD10",
+          "fileRef": "FD4_1",
+          "completedAt": "2026-12-29T10:00:00Z"
+        }
+      ],
+      "snags": [],
+      "signoffs": [
+        {
+          "signoffId": "SD4",
+          "jobId": "JD4",
+          "scopeVersion": 1,
+          "partyId": "PD9",
+          "decision": "accepted",
+          "signedAt": "2026-12-29T11:00:00Z",
+          "comment": ""
+        }
+      ],
+      "parties": [
+        {
+          "partyId": "PD9",
+          "role": "customer"
+        },
+        {
+          "partyId": "PD10",
+          "role": "crew"
+        }
+      ],
+      "previousClosures": []
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV_05",
+    "input": {
+      "channel": "FILE_DROP",
+      "jobs": [
+        {
+          "jobId": "JD5",
+          "customerId": "PD11",
+          "scopeVersion": 1,
+          "type": "kitchen",
+          "status": "field_complete"
+        }
+      ],
+      "tasks": [
+        {
+          "taskId": "TD5_1",
+          "jobId": "JD5",
+          "scopeVersion": 1,
+          "type": "installation",
+          "status": "complete",
+          "partyId": "PD12",
+          "completedAt": "2026-12-29T09:00:00Z",
+          "note": null
+        }
+      ],
+      "documents": [
+        {
+          "documentId": "DD5_1",
+          "jobId": "JD5",
+          "scopeVersion": 1,
+          "type": "completion_record",
+          "status": "present",
+          "partyId": "PD12",
+          "fileRef": "FD5_1",
+          "completedAt": "2026-12-29T10:00:00Z"
+        },
+        {
+          "documentId": "DD5_2",
+          "jobId": "JD5",
+          "scopeVersion": 1,
+          "type": "electrical_certificate",
+          "status": "present",
+          "partyId": "PD12",
+          "fileRef": "FD5_2",
+          "completedAt": "2026-12-29T10:30:00Z"
+        }
+      ],
+      "snags": [
+        {
+          "snagId": "SND5_1",
+          "jobId": "JD5",
+          "scopeVersion": 1,
+          "status": "open",
+          "reopened": false,
+          "closedBy": "PD12",
+          "closedAt": "2026-12-29T10:45:00Z",
+          "description": ""
+        }
+      ],
+      "signoffs": [
+        {
+          "signoffId": "SD5",
+          "jobId": "JD5",
+          "scopeVersion": 1,
+          "partyId": "PD11",
+          "decision": "accepted",
+          "signedAt": "2026-12-29T11:30:00Z",
+          "comment": ""
+        }
+      ],
+      "parties": [
+        {
+          "partyId": "PD11",
+          "role": "customer"
+        },
+        {
+          "partyId": "PD12",
+          "role": "crew"
+        }
+      ],
+      "previousClosures": []
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV_06",
+    "input": {
+      "channel": "API_EXPORT",
+      "jobs": [
+        {
+          "jobId": "JD6",
+          "customerId": "PD13",
+          "scopeVersion": 1,
+          "type": "heating",
+          "status": "field_complete"
+        }
+      ],
+      "tasks": [
+        {
+          "taskId": "TD6_1",
+          "jobId": "JD6",
+          "scopeVersion": 1,
+          "type": "installation",
+          "status": "complete",
+          "partyId": "PD14",
+          "completedAt": "2026-12-29T09:00:00Z",
+          "note": "Dev sample follow up check for Owen."
+        },
+        {
+          "taskId": "TD6_2",
+          "jobId": "JD6",
+          "scopeVersion": 1,
+          "type": "testing",
+          "status": "complete",
+          "partyId": "PD14",
+          "completedAt": "2026-12-29T09:30:00Z",
+          "note": "Dev sample follow up check for Owen."
+        }
+      ],
+      "documents": [
+        {
+          "documentId": "DD6_1",
+          "jobId": "JD6",
+          "scopeVersion": 1,
+          "type": "completion_record",
+          "status": "present",
+          "partyId": "PD14",
+          "fileRef": "FD6_1",
+          "completedAt": "2026-12-29T10:00:00Z"
+        },
+        {
+          "documentId": "DD6_2",
+          "jobId": "JD6",
+          "scopeVersion": 1,
+          "type": "commissioning_record",
+          "status": "present",
+          "partyId": "PD14",
+          "fileRef": "FD6_2",
+          "completedAt": "2026-12-29T10:30:00Z"
+        }
+      ],
+      "snags": [],
+      "signoffs": [
+        {
+          "signoffId": "SD6",
+          "jobId": "JD6",
+          "scopeVersion": 1,
+          "partyId": "PD13",
+          "decision": "accepted",
+          "signedAt": "2026-12-29T11:00:00Z",
+          "comment": ""
+        }
+      ],
+      "parties": [
+        {
+          "partyId": "PD13",
+          "role": "customer"
+        },
+        {
+          "partyId": "PD14",
+          "role": "crew"
+        }
+      ],
+      "previousClosures": []
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV_07",
+    "input": {
+      "channel": "APP_EXPORT",
+      "jobs": [
+        {
+          "jobId": "JD7",
+          "customerId": "PD15",
+          "scopeVersion": 1,
+          "type": "kitchen",
+          "status": "field_complete"
+        }
+      ],
+      "tasks": [
+        {
+          "taskId": "TD7_1",
+          "jobId": "JD7",
+          "scopeVersion": 1,
+          "type": "installation",
+          "status": "complete",
+          "partyId": "PD16",
+          "completedAt": "2026-12-29T09:00:00Z",
+          "note": null
+        }
+      ],
+      "documents": [
+        {
+          "documentId": "DD7_1",
+          "jobId": "JD7",
+          "scopeVersion": 1,
+          "type": "completion_record",
+          "status": "present",
+          "partyId": "PD16",
+          "fileRef": "FD7_1",
+          "completedAt": "2026-12-29T10:00:00Z"
+        },
+        {
+          "documentId": "DD7_2",
+          "jobId": "JD7",
+          "scopeVersion": 1,
+          "type": "electrical_certificate",
+          "status": "present",
+          "partyId": "PD16",
+          "fileRef": "FD7_2",
+          "completedAt": "2026-12-29T10:30:00Z"
+        }
+      ],
+      "snags": [],
+      "signoffs": [
+        {
+          "signoffId": "SD7",
+          "jobId": "JD7",
+          "scopeVersion": 1,
+          "partyId": "PD15",
+          "decision": "accepted",
+          "signedAt": "2026-12-29T11:00:00Z",
+          "comment": ""
+        }
+      ],
+      "parties": [
+        {
+          "partyId": "PD15",
+          "role": "customer"
+        },
+        {
+          "partyId": "PD16",
+          "role": "crew"
+        }
+      ],
+      "previousClosures": [],
+      "ready": true
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV_08",
+    "input": {
+      "channel": "FILE_DROP",
+      "jobs": [
+        {
+          "jobId": "JD8",
+          "customerId": "PD17",
+          "scopeVersion": 1,
+          "type": "bathroom",
+          "status": "field_complete"
+        }
+      ],
+      "tasks": [
+        {
+          "taskId": "TD8_1",
+          "jobId": "JD8",
+          "scopeVersion": 1,
+          "type": "installation",
+          "status": "complete",
+          "partyId": "PD18",
+          "completedAt": "2026-12-29T09:00:00Z",
+          "note": null
+        }
+      ],
+      "documents": [
+        {
+          "documentId": "DD8_1",
+          "jobId": "JD8",
+          "scopeVersion": 1,
+          "type": "completion_record",
+          "status": "present",
+          "partyId": "PD18",
+          "fileRef": "FD8_1",
+          "completedAt": "2026-12-29T10:00:00Z"
+        },
+        {
+          "documentId": "DD8_2",
+          "jobId": "JD8",
+          "scopeVersion": 1,
+          "type": "water_test",
+          "status": "present",
+          "partyId": "PD18",
+          "fileRef": "FD8_2",
+          "completedAt": "2026-12-29T10:30:00Z"
+        }
+      ],
+      "snags": [],
+      "signoffs": [
+        {
+          "signoffId": "SD8",
+          "jobId": "JD8",
+          "scopeVersion": 1,
+          "partyId": "PD17",
+          "decision": "accepted",
+          "signedAt": "2026-12-29T11:00:00Z",
+          "comment": ""
+        }
+      ],
+      "parties": [
+        {
+          "partyId": "PD17",
+          "role": "customer"
+        },
+        {
+          "partyId": "PD18",
+          "role": "crew"
+        }
+      ],
+      "previousClosures": []
+    },
+    "harness_fault": "AUDIT_FAIL"
+  }
+]

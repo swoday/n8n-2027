@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/trade-job-closeout-gate/cases.schema.json",
+  "title": "Trade Job Closeout Gate Case Array",
+  "description": "Row schema for development and evaluation case arrays. Runtime inputs carry no category, expected label, or rationale.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "ref",
+      "input",
+      "harness_fault"
+    ],
+    "properties": {
+      "ref": {
+        "type": "string",
+        "pattern": "^[A-Z][A-Z0-9_-]{0,31}$"
+      },
+      "input": {
+        "description": "Entire candidate envelope supplied to the single gate entry point. Hold cases may contain deliberately invalid shapes or values."
+      },
+      "harness_fault": {
+        "type": "string",
+        "enum": [
+          "NONE",
+          "ENGINE_THROW",
+          "OUTPUT_TAMPER",
+          "AUDIT_FAIL"
+        ]
+      }
+    }
+  }
+}

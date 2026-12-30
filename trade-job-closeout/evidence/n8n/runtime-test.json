@@ -1,0 +1,45 @@
+{
+ "status": "failed",
+ "date": "2026-12-30",
+ "workflow_sha256": "16e126861a49249007c5b6c0cf93ad781fc598f396c99ff0b9493a843830f884",
+ "cases": 3,
+ "results": [
+  {
+   "case": "CLEAN",
+   "status": "HOLD_CLOSEOUT_REVIEW",
+   "node": "Output",
+   "run": "success",
+   "reasons": [
+    "KILL_SWITCH",
+    "OUTPUT_INVALID"
+   ]
+  },
+  {
+   "case": "RISKY",
+   "status": "HOLD_CLOSEOUT_REVIEW",
+   "node": "Output",
+   "run": "success",
+   "reasons": [
+    "KILL_SWITCH",
+    "OUTPUT_INVALID",
+    "TASK_STATUS"
+   ]
+  },
+  {
+   "case": "FORCED_FAILURE",
+   "status": "HOLD_CLOSEOUT_REVIEW",
+   "node": "Output",
+   "run": "success",
+   "reasons": [
+    "ENGINE_ERROR",
+    "KILL_SWITCH",
+    "OUTPUT_INVALID"
+   ]
+  }
+ ],
+ "final_workflow": false,
+ "inactive": true,
+ "no_credentials": true,
+ "no_sends": true,
+ "sourceDigest": "7e0f3be89786b20a8d768b6aa460dbf20732ad96e90d92136adc5d55d01cb60b"
+}

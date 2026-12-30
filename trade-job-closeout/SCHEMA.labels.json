@@ -1,0 +1,171 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/trade-job-closeout-gate/labels.schema.json",
+  "title": "Trade Job Closeout Gate Label Array",
+  "description": "Row schema for expected label arrays. Labels must strictly obey the status enum, reason enum, and READY iff empty reasons rule.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "ref",
+      "category",
+      "clean_control",
+      "expected",
+      "rationale"
+    ],
+    "properties": {
+      "ref": {
+        "type": "string",
+        "pattern": "^[A-Z][A-Z0-9_-]{0,31}$"
+      },
+      "category": {
+        "type": "string",
+        "enum": [
+          "CLEAN_KITCHEN",
+          "CLEAN_BATHROOM",
+          "CLEAN_HEATING",
+          "CLEAN_CLOSED_SNAG",
+          "CLEAN_SUPERSEDED",
+          "REQUIRED_ITEMS",
+          "SNAG_STATE",
+          "SIGNOFF_TIME",
+          "SIGNOFF_HISTORY",
+          "DUPLICATE_AND_FILE",
+          "FEED_SCOPE_ORPHAN",
+          "ROLES",
+          "PREVIOUS_CLOSURE",
+          "CLOCK",
+          "CHANNEL_AND_SHAPE",
+          "HELD_FIELDS",
+          "RUNTIME_GUARDS",
+          "MULTI_REASON"
+        ]
+      },
+      "clean_control": {
+        "type": "boolean"
+      },
+      "expected": {
+        "$ref": "#/$defs/expected"
+      },
+      "rationale": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "$defs": {
+    "expected": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "reasons"
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "READY_FOR_HANDOVER_SIGNOFF",
+            "HOLD_CLOSEOUT_REVIEW"
+          ]
+        },
+        "reasons": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "enum": [
+              "AUDIT_FAILED",
+              "CHANNEL_INVALID",
+              "CONFIG_INVALID",
+              "DOCUMENT_MISSING",
+              "DOCUMENT_PRESENT_MISSING",
+              "DOCUMENT_REQUIRED_MISSING",
+              "DOCUMENT_STATUS",
+              "DOCUMENT_TYPE_INVALID",
+              "DUPLICATE_KEY",
+              "ENGINE_ERROR",
+              "FEED_INVALID",
+              "FEED_MISSING",
+              "FIELD_INVALID",
+              "FIELD_MISSING",
+              "FILE_REF_REUSED",
+              "HELD_TEXT",
+              "ID_INVALID",
+              "INPUT_INVALID",
+              "JOBS_EMPTY",
+              "JOB_STATUS",
+              "JOB_TYPE_INVALID",
+              "KILL_SWITCH",
+              "LIMIT_EXCEEDED",
+              "ORPHAN_PARTY",
+              "ORPHAN_RECORD",
+              "OUTPUT_INVALID",
+              "PARTY_ROLE",
+              "PREVIOUSLY_CLOSED",
+              "RECORD_INVALID",
+              "REPEATED_CLOSURE",
+              "SCOPE_INVALID",
+              "SCOPE_MISMATCH",
+              "SIGNER_INVALID",
+              "SIGNOFF_CONFLICT",
+              "SIGNOFF_DECISION",
+              "SIGNOFF_DISPUTED",
+              "SIGNOFF_MISSING",
+              "SIGNOFF_TIME",
+              "SIGNOFF_WITHDRAWN",
+              "SNAG_CLOSED_AT_MISSING",
+              "SNAG_CLOSER_MISSING",
+              "SNAG_CLOSER_ROLE",
+              "SNAG_REOPENED",
+              "SNAG_STATUS",
+              "SUBMISSION_ASSERTION",
+              "TASK_REQUIRED_MISSING",
+              "TASK_STATUS",
+              "TASK_TYPE_INVALID",
+              "TIME_FUTURE",
+              "TIME_INVALID",
+              "TIME_MISSING",
+              "UNKNOWN_KEY"
+            ]
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "READY_FOR_HANDOVER_SIGNOFF"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "reasons": {
+                "maxItems": 0
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "HOLD_CLOSEOUT_REVIEW"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "reasons": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
