@@ -1,0 +1,219 @@
+{
+  "name": "Rental Return Gate",
+  "statusOrder": [
+    "READY_FOR_STOCK_RELEASE_SIGNOFF",
+    "HOLD_RETURN_REVIEW"
+  ],
+  "statuses": {
+    "READY_FOR_STOCK_RELEASE_SIGNOFF": {
+      "order": 0,
+      "message": "Ready for stock-release signoff: every pinned check passed on the data supplied; a person decides."
+    },
+    "HOLD_RETURN_REVIEW": {
+      "order": 1,
+      "message": "Held for return review: one or more pinned checks triggered on the data supplied; a person decides."
+    }
+  },
+  "reasons": {
+    "ACCESSORIES_MISSING": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "Valid accessoriesMissing count on a target return is not zero."
+    },
+    "ACCESSORIES_SHORT": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "Valid accessoriesReturned count on a target return is below the configured requirement for the asset type."
+    },
+    "ACCESSORY_COUNT_INVALID": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "Either accessoriesReturned or accessoriesMissing is missing or not a valid safe non-negative integer."
+    },
+    "ACTIVE_RENTAL": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "Another rental record for a target asset has status active."
+    },
+    "ASSET_BATCH_CONFLICT": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "Two or more target rentals in the batch reference the same asset."
+    },
+    "AUDIT_FAILED": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "Audit receipt creation or chain verification failed."
+    },
+    "CHANNEL_INVALID": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "The incoming channel is absent or outside the registered channel list."
+    },
+    "CLOCK_INVALID": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "The trusted clock value is absent or not a valid ISO 8601 calendar timestamp."
+    },
+    "CONFIG_INVALID": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "Required configuration is missing, malformed, contains unknown keys, or defines invalid accessory counts."
+    },
+    "CROSS_LIST_MISMATCH": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "Valid joined asset, rental, or return references disagree, or inspection role differs from joined staff role."
+    },
+    "DUPLICATE_KEY": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "A duplicate primary ID exists in a feed after ID canonicalisation."
+    },
+    "ENGINE_ERROR": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "An engine exception or forced engine failure occurred during evaluation."
+    },
+    "ENUM_INVALID": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "A required staff role or asset type is missing or outside its closed allow-list."
+    },
+    "FEED_MISSING": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "One or more of the seven required input feeds is absent from the envelope."
+    },
+    "FIELD_MISSING": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "A required generic field is absent from the envelope or a feed record."
+    },
+    "HELD_TEXT": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "A declared HELD free-text field contains non-blank text requiring human review."
+    },
+    "ID_INVALID": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "A required identifier is missing, empty, or fails the trimmed ASCII ID pattern."
+    },
+    "INPUT_INVALID": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "The input root is not an object, contains malformed JSON, or contains a duplicate JSON member."
+    },
+    "INSPECTION_CONDITION": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "An inspection condition for a target return is missing or anything other than good."
+    },
+    "INSPECTION_COUNT": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "More than one inspection record exists for a target rental."
+    },
+    "INSPECTION_MISSING": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "The present inspections feed contains zero records for a target rental."
+    },
+    "INSPECTION_ORDER": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "Valid inspection timestamp is earlier than or equal to the return timestamp."
+    },
+    "INSPECTOR_ROLE": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "The valid declared or joined inspector role is outside technician and warehouse."
+    },
+    "KILL_SWITCH": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "The trusted enabled flag is false, absent, or malformed."
+    },
+    "NUMBER_OVERFLOW": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "A computed arithmetic sum left the JavaScript safe integer range."
+    },
+    "ORPHAN_RECORD": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "A valid foreign identifier is absent from its present, structurally valid referenced feed."
+    },
+    "OUTPUT_INVALID": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "The output result was missing, malformed, forged, or passed raw input through."
+    },
+    "PREVIOUS_RELEASE": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "A previous release record identifies a target return."
+    },
+    "RENTAL_STATUS": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "A target rental status is missing or anything other than returned."
+    },
+    "RETURN_BEFORE_START": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "Valid return timestamp is strictly earlier than the joined rental start timestamp."
+    },
+    "RETURN_COUNT": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "More than one return record exists for a target rental."
+    },
+    "RETURN_MISSING": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "The present returns feed contains zero records for a target rental."
+    },
+    "RETURN_STATUS": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "A return status for a target rental is missing or anything other than returned."
+    },
+    "SERVICE_DUE_TIME": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "The trusted clock is equal to or later than a service row serviceDueAt timestamp for a target asset."
+    },
+    "SERVICE_DUE_TIME_INVALID": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "A service row serviceDueAt field is missing, wrong type, or not a valid ISO 8601 calendar timestamp."
+    },
+    "SERVICE_DUE_USAGE": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "Valid return usageHours is equal to or greater than a service row serviceDueUsage for a target asset."
+    },
+    "SERVICE_DUE_USAGE_INVALID": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "A service row serviceDueUsage field is missing or not a valid safe non-negative integer."
+    },
+    "SERVICE_MISSING": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "The present services feed contains zero rows for a target asset."
+    },
+    "SERVICE_STATUS": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "A service row status for a target asset is missing or anything other than completed."
+    },
+    "STAFF_COLLISION": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "Two or more present valid checker-in, inspector, or releaser staff IDs match after trim and lowercase."
+    },
+    "SUBMISSION_ASSERTION": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "An extra status, release, approval, approved, waiver, or override key appears outside declared status fields."
+    },
+    "TARGET_INVALID": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "targetRentalIds is absent, empty, wrong type, duplicated, or references a rental not found in valid rentals."
+    },
+    "TIME_FUTURE": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "A rental, return, inspection, or previous release timestamp is strictly later than the trusted clock."
+    },
+    "TIME_INVALID": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "A present event timestamp is null, wrong type, or not a valid ISO 8601 calendar timestamp."
+    },
+    "TIME_MISSING": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "A required event timestamp field is absent."
+    },
+    "TYPE_INVALID": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "A field or feed has an invalid structural or leaf type without a more specific reason code."
+    },
+    "UNKNOWN_KEY": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "An undeclared extra key appears at any depth of the input envelope."
+    },
+    "USAGE_INVALID": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "Return usageHours is missing or not a valid safe non-negative integer."
+    },
+    "VERSION_INVALID": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "A required rentalVersion or policyVersion is missing or not a valid safe integer from 1 upwards."
+    },
+    "VERSION_MISMATCH": {
+      "status": "HOLD_RETURN_REVIEW",
+      "message": "A valid return or inspection rentalVersion or policyVersion differs from the joined rental."
+    }
+  }
+}

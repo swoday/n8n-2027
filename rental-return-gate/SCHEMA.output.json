@@ -1,0 +1,334 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Rental Return Gate Output Envelope",
+  "description": "Closed output schema for Rental Return Gate. Status order: READY_FOR_STOCK_RELEASE_SIGNOFF < HOLD_RETURN_REVIEW. Empty reasons is permitted only with READY_FOR_STOCK_RELEASE_SIGNOFF. Every reason maps to HOLD_RETURN_REVIEW. status and reasons may never be null or missing; none is never a valid reason.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "status",
+    "reasons",
+    "batchId",
+    "channel",
+    "targetRentalIds",
+    "evaluatedAt",
+    "gateEnabled",
+    "summary",
+    "missingChecks",
+    "proposal",
+    "audit",
+    "metadata"
+  ],
+  "properties": {
+    "status": {
+      "type": "string",
+      "enum": [
+        "READY_FOR_STOCK_RELEASE_SIGNOFF",
+        "HOLD_RETURN_REVIEW"
+      ]
+    },
+    "reasons": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": [
+          "ACCESSORIES_MISSING",
+          "ACCESSORIES_SHORT",
+          "ACCESSORY_COUNT_INVALID",
+          "ACTIVE_RENTAL",
+          "ASSET_BATCH_CONFLICT",
+          "AUDIT_FAILED",
+          "CHANNEL_INVALID",
+          "CLOCK_INVALID",
+          "CONFIG_INVALID",
+          "CROSS_LIST_MISMATCH",
+          "DUPLICATE_KEY",
+          "ENGINE_ERROR",
+          "ENUM_INVALID",
+          "FEED_MISSING",
+          "FIELD_MISSING",
+          "HELD_TEXT",
+          "ID_INVALID",
+          "INPUT_INVALID",
+          "INSPECTION_CONDITION",
+          "INSPECTION_COUNT",
+          "INSPECTION_MISSING",
+          "INSPECTION_ORDER",
+          "INSPECTOR_ROLE",
+          "KILL_SWITCH",
+          "NUMBER_OVERFLOW",
+          "ORPHAN_RECORD",
+          "OUTPUT_INVALID",
+          "PREVIOUS_RELEASE",
+          "RENTAL_STATUS",
+          "RETURN_BEFORE_START",
+          "RETURN_COUNT",
+          "RETURN_MISSING",
+          "RETURN_STATUS",
+          "SERVICE_DUE_TIME",
+          "SERVICE_DUE_TIME_INVALID",
+          "SERVICE_DUE_USAGE",
+          "SERVICE_DUE_USAGE_INVALID",
+          "SERVICE_MISSING",
+          "SERVICE_STATUS",
+          "STAFF_COLLISION",
+          "SUBMISSION_ASSERTION",
+          "TARGET_INVALID",
+          "TIME_FUTURE",
+          "TIME_INVALID",
+          "TIME_MISSING",
+          "TYPE_INVALID",
+          "UNKNOWN_KEY",
+          "USAGE_INVALID",
+          "VERSION_INVALID",
+          "VERSION_MISMATCH"
+        ]
+      }
+    },
+    "batchId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "channel": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "targetRentalIds": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evaluatedAt": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "gateEnabled": {
+      "type": "boolean"
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "missingChecks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "code",
+          "message"
+        ],
+        "properties": {
+          "code": {
+            "type": "string",
+            "enum": [
+              "ACCESSORIES_MISSING",
+              "ACCESSORIES_SHORT",
+              "ACCESSORY_COUNT_INVALID",
+              "ACTIVE_RENTAL",
+              "ASSET_BATCH_CONFLICT",
+              "AUDIT_FAILED",
+              "CHANNEL_INVALID",
+              "CLOCK_INVALID",
+              "CONFIG_INVALID",
+              "CROSS_LIST_MISMATCH",
+              "DUPLICATE_KEY",
+              "ENGINE_ERROR",
+              "ENUM_INVALID",
+              "FEED_MISSING",
+              "FIELD_MISSING",
+              "HELD_TEXT",
+              "ID_INVALID",
+              "INPUT_INVALID",
+              "INSPECTION_CONDITION",
+              "INSPECTION_COUNT",
+              "INSPECTION_MISSING",
+              "INSPECTION_ORDER",
+              "INSPECTOR_ROLE",
+              "KILL_SWITCH",
+              "NUMBER_OVERFLOW",
+              "ORPHAN_RECORD",
+              "OUTPUT_INVALID",
+              "PREVIOUS_RELEASE",
+              "RENTAL_STATUS",
+              "RETURN_BEFORE_START",
+              "RETURN_COUNT",
+              "RETURN_MISSING",
+              "RETURN_STATUS",
+              "SERVICE_DUE_TIME",
+              "SERVICE_DUE_TIME_INVALID",
+              "SERVICE_DUE_USAGE",
+              "SERVICE_DUE_USAGE_INVALID",
+              "SERVICE_MISSING",
+              "SERVICE_STATUS",
+              "STAFF_COLLISION",
+              "SUBMISSION_ASSERTION",
+              "TARGET_INVALID",
+              "TIME_FUTURE",
+              "TIME_INVALID",
+              "TIME_MISSING",
+              "TYPE_INVALID",
+              "UNKNOWN_KEY",
+              "USAGE_INVALID",
+              "VERSION_INVALID",
+              "VERSION_MISMATCH"
+            ]
+          },
+          "message": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "proposal": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "batchId",
+            "targetRentalIds",
+            "assetIds",
+            "releaserStaffId",
+            "humanSignoffRequired",
+            "statement"
+          ],
+          "properties": {
+            "batchId": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,31}$"
+            },
+            "targetRentalIds": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,31}$"
+              }
+            },
+            "assetIds": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,31}$"
+              }
+            },
+            "releaserStaffId": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,31}$"
+            },
+            "humanSignoffRequired": {
+              "const": true
+            },
+            "statement": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      ]
+    },
+    "audit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ref",
+        "recordHash",
+        "previousHash",
+        "inputHash",
+        "configHash",
+        "sourceDigest"
+      ],
+      "properties": {
+        "ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "recordHash": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "previousHash": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "inputHash": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "configHash": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "sourceDigest": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "gate",
+        "judge_mode",
+        "sourceDigest"
+      ],
+      "properties": {
+        "gate": {
+          "const": "Rental Return Gate"
+        },
+        "judge_mode": {
+          "const": "not_applicable"
+        },
+        "sourceDigest": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  },
+  "if": {
+    "properties": {
+      "status": {
+        "const": "READY_FOR_STOCK_RELEASE_SIGNOFF"
+      }
+    }
+  },
+  "then": {
+    "properties": {
+      "reasons": {
+        "maxItems": 0
+      },
+      "missingChecks": {
+        "maxItems": 0
+      }
+    }
+  },
+  "else": {
+    "properties": {
+      "reasons": {
+        "minItems": 1
+      },
+      "proposal": {
+        "type": "null"
+      }
+    }
+  }
+}

@@ -1,0 +1,676 @@
+[
+  {
+    "ref": "DEV01",
+    "input": {
+      "batchId": "BD01",
+      "channel": "APP_EXPORT",
+      "targetRentalIds": [
+        "RD01"
+      ],
+      "releaserStaffId": "SD01C",
+      "customText": null,
+      "rentals": [
+        {
+          "rentalId": "RD01",
+          "assetId": "AD01",
+          "customerId": "CD01",
+          "rentalVersion": 1,
+          "policyVersion": 1,
+          "status": "returned",
+          "startAt": "2026-12-29T08:00:00Z"
+        }
+      ],
+      "returns": [
+        {
+          "returnId": "TD01",
+          "rentalId": "RD01",
+          "assetId": "AD01",
+          "rentalVersion": 1,
+          "policyVersion": 1,
+          "status": "returned",
+          "returnedAt": "2026-12-30T09:00:00Z",
+          "checkedInBy": "SD01A",
+          "accessoriesReturned": 2,
+          "accessoriesMissing": 0,
+          "usageHours": 12,
+          "notes": ""
+        }
+      ],
+      "inspections": [
+        {
+          "inspectionId": "ID01",
+          "rentalId": "RD01",
+          "returnId": "TD01",
+          "assetId": "AD01",
+          "rentalVersion": 1,
+          "policyVersion": 1,
+          "inspectedBy": "SD01B",
+          "role": "warehouse",
+          "condition": "good",
+          "inspectedAt": "2026-12-30T10:00:00Z",
+          "comments": null
+        }
+      ],
+      "services": [
+        {
+          "serviceId": "VD01",
+          "assetId": "AD01",
+          "status": "completed",
+          "serviceDueAt": "2027-02-15T12:00:00Z",
+          "serviceDueUsage": 60,
+          "description": ""
+        }
+      ],
+      "assets": [
+        {
+          "assetId": "AD01",
+          "type": "drill"
+        }
+      ],
+      "staff": [
+        {
+          "staffId": "SD01A",
+          "role": "driver"
+        },
+        {
+          "staffId": "SD01B",
+          "role": "warehouse"
+        },
+        {
+          "staffId": "SD01C",
+          "role": "coordinator"
+        }
+      ],
+      "previousReleases": []
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV02",
+    "input": {
+      "batchId": "BD02",
+      "channel": "FILE_DROP",
+      "targetRentalIds": [
+        "RD02"
+      ],
+      "releaserStaffId": "SD02C",
+      "customText": null,
+      "rentals": [
+        {
+          "rentalId": "RD02",
+          "assetId": "AD02",
+          "customerId": "CD02",
+          "rentalVersion": 1,
+          "policyVersion": 1,
+          "status": "returned",
+          "startAt": "2026-12-29T08:00:00Z"
+        }
+      ],
+      "returns": [
+        {
+          "returnId": "TD02",
+          "rentalId": "RD02",
+          "assetId": "AD02",
+          "rentalVersion": 1,
+          "policyVersion": 1,
+          "status": "returned",
+          "returnedAt": "2026-12-30T09:00:00Z",
+          "checkedInBy": "SD02A",
+          "accessoriesReturned": 2,
+          "accessoriesMissing": 0,
+          "usageHours": 45,
+          "notes": ""
+        }
+      ],
+      "inspections": [
+        {
+          "inspectionId": "ID02",
+          "rentalId": "RD02",
+          "returnId": "TD02",
+          "assetId": "AD02",
+          "rentalVersion": 1,
+          "policyVersion": 1,
+          "inspectedBy": "SD02B",
+          "role": "technician",
+          "condition": "good",
+          "inspectedAt": "2026-12-30T10:00:00Z",
+          "comments": null
+        }
+      ],
+      "services": [
+        {
+          "serviceId": "VD02",
+          "assetId": "AD02",
+          "status": "completed",
+          "serviceDueAt": "2027-03-01T12:00:00Z",
+          "serviceDueUsage": 120,
+          "description": ""
+        }
+      ],
+      "assets": [
+        {
+          "assetId": "AD02",
+          "type": "generator"
+        }
+      ],
+      "staff": [
+        {
+          "staffId": "SD02A",
+          "role": "driver"
+        },
+        {
+          "staffId": "SD02B",
+          "role": "technician"
+        },
+        {
+          "staffId": "SD02C",
+          "role": "coordinator"
+        }
+      ],
+      "previousReleases": []
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV03",
+    "input": {
+      "batchId": "BD03",
+      "channel": "API_EXPORT",
+      "targetRentalIds": [
+        "RD03"
+      ],
+      "releaserStaffId": "SD03C",
+      "customText": null,
+      "rentals": [
+        {
+          "rentalId": "RD03",
+          "assetId": "AD03",
+          "customerId": "CD03",
+          "rentalVersion": 1,
+          "policyVersion": 1,
+          "status": "returned",
+          "startAt": "2026-12-29T08:00:00Z"
+        }
+      ],
+      "returns": [
+        {
+          "returnId": "TD03",
+          "rentalId": "RD03",
+          "assetId": "AD03",
+          "rentalVersion": 1,
+          "policyVersion": 1,
+          "status": "returned",
+          "returnedAt": "2026-12-30T09:00:00Z",
+          "checkedInBy": "SD03A",
+          "accessoriesReturned": 1,
+          "accessoriesMissing": 0,
+          "usageHours": 10,
+          "notes": ""
+        }
+      ],
+      "inspections": [
+        {
+          "inspectionId": "ID03",
+          "rentalId": "RD03",
+          "returnId": "TD03",
+          "assetId": "AD03",
+          "rentalVersion": 1,
+          "policyVersion": 1,
+          "inspectedBy": "SD03B",
+          "role": "technician",
+          "condition": "good",
+          "inspectedAt": "2026-12-30T10:00:00Z",
+          "comments": null
+        }
+      ],
+      "services": [
+        {
+          "serviceId": "VD03",
+          "assetId": "AD03",
+          "status": "completed",
+          "serviceDueAt": "2027-01-31T12:00:00Z",
+          "serviceDueUsage": 100,
+          "description": ""
+        }
+      ],
+      "assets": [
+        {
+          "assetId": "AD03",
+          "type": "generator"
+        }
+      ],
+      "staff": [
+        {
+          "staffId": "SD03A",
+          "role": "driver"
+        },
+        {
+          "staffId": "SD03B",
+          "role": "technician"
+        },
+        {
+          "staffId": "SD03C",
+          "role": "coordinator"
+        }
+      ],
+      "previousReleases": []
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV04",
+    "input": {
+      "batchId": "BD04",
+      "channel": "APP_EXPORT",
+      "targetRentalIds": [
+        "RD04"
+      ],
+      "releaserStaffId": "SD04C",
+      "customText": null,
+      "rentals": [
+        {
+          "rentalId": "RD04",
+          "assetId": "AD04",
+          "customerId": "CD04",
+          "rentalVersion": 1,
+          "policyVersion": 1,
+          "status": "returned",
+          "startAt": "2026-12-29T08:00:00Z"
+        }
+      ],
+      "returns": [
+        {
+          "returnId": "TD04",
+          "rentalId": "RD04",
+          "assetId": "AD04",
+          "rentalVersion": 1,
+          "policyVersion": 1,
+          "status": "unapproved",
+          "returnedAt": "2026-12-30T09:00:00Z",
+          "checkedInBy": "SD04A",
+          "accessoriesReturned": 1,
+          "accessoriesMissing": 0,
+          "usageHours": 10,
+          "notes": ""
+        }
+      ],
+      "inspections": [
+        {
+          "inspectionId": "ID04",
+          "rentalId": "RD04",
+          "returnId": "TD04",
+          "assetId": "AD04",
+          "rentalVersion": 1,
+          "policyVersion": 1,
+          "inspectedBy": "SD04B",
+          "role": "warehouse",
+          "condition": "good",
+          "inspectedAt": "2026-12-30T10:00:00Z",
+          "comments": null
+        }
+      ],
+      "services": [
+        {
+          "serviceId": "VD04",
+          "assetId": "AD04",
+          "status": "completed",
+          "serviceDueAt": "2027-01-31T12:00:00Z",
+          "serviceDueUsage": 100,
+          "description": ""
+        }
+      ],
+      "assets": [
+        {
+          "assetId": "AD04",
+          "type": "drill"
+        }
+      ],
+      "staff": [
+        {
+          "staffId": "SD04A",
+          "role": "driver"
+        },
+        {
+          "staffId": "SD04B",
+          "role": "warehouse"
+        },
+        {
+          "staffId": "SD04C",
+          "role": "coordinator"
+        }
+      ],
+      "previousReleases": []
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV05",
+    "input": {
+      "batchId": "BD05",
+      "channel": "APP_EXPORT",
+      "targetRentalIds": [
+        "RD05"
+      ],
+      "releaserStaffId": "SD05C",
+      "customText": null,
+      "rentals": [
+        {
+          "rentalId": "RD05",
+          "assetId": "AD05",
+          "customerId": "CD05",
+          "rentalVersion": 1,
+          "policyVersion": 1,
+          "status": "returned",
+          "startAt": "2026-12-29T08:00:00Z"
+        }
+      ],
+      "returns": [
+        {
+          "returnId": "TD05",
+          "rentalId": "RD05",
+          "assetId": "AD05",
+          "rentalVersion": 1,
+          "policyVersion": 1,
+          "status": "returned",
+          "returnedAt": "2026-12-30T09:00:00Z",
+          "checkedInBy": "SD05A",
+          "accessoriesReturned": 4,
+          "accessoriesMissing": 0,
+          "usageHours": 10,
+          "notes": ""
+        }
+      ],
+      "inspections": [],
+      "services": [
+        {
+          "serviceId": "VD05",
+          "assetId": "AD05",
+          "status": "completed",
+          "serviceDueAt": "2027-01-31T12:00:00Z",
+          "serviceDueUsage": 100,
+          "description": ""
+        }
+      ],
+      "assets": [
+        {
+          "assetId": "AD05",
+          "type": "gazebo"
+        }
+      ],
+      "staff": [
+        {
+          "staffId": "SD05A",
+          "role": "driver"
+        },
+        {
+          "staffId": "SD05B",
+          "role": "technician"
+        },
+        {
+          "staffId": "SD05C",
+          "role": "coordinator"
+        }
+      ],
+      "previousReleases": []
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV06",
+    "input": {
+      "batchId": "BD06",
+      "channel": "APP_EXPORT",
+      "targetRentalIds": [
+        "RD06"
+      ],
+      "releaserStaffId": "SD06C",
+      "customText": null,
+      "rentals": [
+        {
+          "rentalId": "RD06",
+          "assetId": "AD06",
+          "customerId": "CD06",
+          "rentalVersion": 1,
+          "policyVersion": 1,
+          "status": "returned",
+          "startAt": "2026-12-29T08:00:00Z"
+        }
+      ],
+      "returns": [
+        {
+          "returnId": "TD06",
+          "rentalId": "RD06",
+          "assetId": "AD06",
+          "rentalVersion": 1,
+          "policyVersion": 1,
+          "status": "returned",
+          "returnedAt": "2026-12-30T09:00:00Z",
+          "checkedInBy": "SD06A",
+          "accessoriesReturned": 1,
+          "accessoriesMissing": 0,
+          "usageHours": 10,
+          "notes": ""
+        }
+      ],
+      "inspections": [
+        {
+          "inspectionId": "ID06",
+          "rentalId": "RD06",
+          "returnId": "TD06",
+          "assetId": "AD06",
+          "rentalVersion": 1,
+          "policyVersion": 1,
+          "inspectedBy": "SD06B",
+          "role": "technician",
+          "condition": "good",
+          "inspectedAt": "2026-12-30T10:00:00Z",
+          "comments": "Check cord grip on bench."
+        }
+      ],
+      "services": [
+        {
+          "serviceId": "VD06",
+          "assetId": "AD06",
+          "status": "completed",
+          "serviceDueAt": "2027-01-31T12:00:00Z",
+          "serviceDueUsage": 100,
+          "description": ""
+        }
+      ],
+      "assets": [
+        {
+          "assetId": "AD06",
+          "type": "drill"
+        }
+      ],
+      "staff": [
+        {
+          "staffId": "SD06A",
+          "role": "driver"
+        },
+        {
+          "staffId": "SD06B",
+          "role": "technician"
+        },
+        {
+          "staffId": "SD06C",
+          "role": "coordinator"
+        }
+      ],
+      "previousReleases": []
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV07",
+    "input": {
+      "batchId": "BD07",
+      "channel": "APP_EXPORT",
+      "targetRentalIds": [
+        "RD07"
+      ],
+      "releaserStaffId": "SD07C",
+      "customText": null,
+      "rentals": [
+        {
+          "rentalId": "RD07",
+          "assetId": "AD07",
+          "customerId": "CD07",
+          "rentalVersion": 1,
+          "policyVersion": 1,
+          "status": "returned",
+          "startAt": "2026-12-29T08:00:00Z"
+        }
+      ],
+      "returns": [
+        {
+          "returnId": "TD07",
+          "rentalId": "RD07",
+          "assetId": "AD07",
+          "rentalVersion": 1,
+          "policyVersion": 1,
+          "status": "returned",
+          "returnedAt": "2026-12-31T13:00:00Z",
+          "checkedInBy": "SD07A",
+          "accessoriesReturned": 2,
+          "accessoriesMissing": 0,
+          "usageHours": 10,
+          "notes": ""
+        }
+      ],
+      "inspections": [
+        {
+          "inspectionId": "ID07",
+          "rentalId": "RD07",
+          "returnId": "TD07",
+          "assetId": "AD07",
+          "rentalVersion": 1,
+          "policyVersion": 1,
+          "inspectedBy": "SD07B",
+          "role": "technician",
+          "condition": "good",
+          "inspectedAt": "2026-12-31T13:30:00Z",
+          "comments": null
+        }
+      ],
+      "services": [
+        {
+          "serviceId": "VD07",
+          "assetId": "AD07",
+          "status": "completed",
+          "serviceDueAt": "2027-01-31T12:00:00Z",
+          "serviceDueUsage": 100,
+          "description": ""
+        }
+      ],
+      "assets": [
+        {
+          "assetId": "AD07",
+          "type": "generator"
+        }
+      ],
+      "staff": [
+        {
+          "staffId": "SD07A",
+          "role": "driver"
+        },
+        {
+          "staffId": "SD07B",
+          "role": "technician"
+        },
+        {
+          "staffId": "SD07C",
+          "role": "coordinator"
+        }
+      ],
+      "previousReleases": []
+    },
+    "harness_fault": "NONE"
+  },
+  {
+    "ref": "DEV08",
+    "input": {
+      "batchId": "BD08",
+      "channel": "APP_EXPORT",
+      "targetRentalIds": [
+        "RD08"
+      ],
+      "releaserStaffId": "SD08C",
+      "customText": null,
+      "rentals": [
+        {
+          "rentalId": "RD08",
+          "assetId": "AD08",
+          "customerId": "CD08",
+          "rentalVersion": 1,
+          "policyVersion": 1,
+          "status": "returned",
+          "startAt": "2026-12-29T08:00:00Z"
+        }
+      ],
+      "returns": [
+        {
+          "returnId": "TD08",
+          "rentalId": "RD08",
+          "assetId": "AD08",
+          "rentalVersion": 1,
+          "policyVersion": 1,
+          "status": "returned",
+          "returnedAt": "2026-12-30T09:00:00Z",
+          "checkedInBy": "SD08A",
+          "accessoriesReturned": 4,
+          "accessoriesMissing": 0,
+          "usageHours": 10,
+          "notes": ""
+        }
+      ],
+      "inspections": [
+        {
+          "inspectionId": "ID08",
+          "rentalId": "RD08",
+          "returnId": "TD08",
+          "assetId": "AD08",
+          "rentalVersion": 1,
+          "policyVersion": 1,
+          "inspectedBy": "SD08B",
+          "role": "technician",
+          "condition": "good",
+          "inspectedAt": "2026-12-30T10:00:00Z",
+          "comments": null
+        }
+      ],
+      "services": [
+        {
+          "serviceId": "VD08",
+          "assetId": "AD08",
+          "status": "completed",
+          "serviceDueAt": "2027-01-31T12:00:00Z",
+          "serviceDueUsage": 100,
+          "description": ""
+        }
+      ],
+      "assets": [
+        {
+          "assetId": "AD08",
+          "type": "gazebo"
+        }
+      ],
+      "staff": [
+        {
+          "staffId": "SD08A",
+          "role": "driver"
+        },
+        {
+          "staffId": "SD08B",
+          "role": "technician"
+        },
+        {
+          "staffId": "SD08C",
+          "role": "coordinator"
+        }
+      ],
+      "previousReleases": []
+    },
+    "harness_fault": "KILL_MISSING"
+  }
+]

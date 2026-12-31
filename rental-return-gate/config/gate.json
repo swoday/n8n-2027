@@ -1,0 +1,20 @@
+{
+  "name": "Rental Return Gate",
+  "business": "Fenwright Tool Hire Ltd",
+  "trustedFixtureClock": "2026-12-31T12:00:00Z",
+  "requireEnabled": true,
+  "defaultEnabled": false,
+  "channels": [
+    "APP_EXPORT",
+    "FILE_DROP",
+    "API_EXPORT"
+  ],
+  "maxSafeInteger": 9007199254740991,
+  "sizeLimits": {
+    "maxTargets": 50,
+    "maxRecordsPerFeed": 500,
+    "maxIdLength": 32,
+    "maxPayloadBytes": 262144,
+    "maxAuditReceipts": 200
+  }
+}

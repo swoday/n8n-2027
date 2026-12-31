@@ -1,0 +1,34 @@
+{
+  "assetTypes": [
+    "generator",
+    "drill",
+    "gazebo"
+  ],
+  "requiredAccessories": {
+    "generator": 2,
+    "drill": 1,
+    "gazebo": 4
+  },
+  "allowedInspectorRoles": [
+    "technician",
+    "warehouse"
+  ],
+  "allowedRoles": [
+    "driver",
+    "technician",
+    "warehouse",
+    "coordinator"
+  ],
+  "allowedReturnStatuses": [
+    "returned"
+  ],
+  "allowedInspectionConditions": [
+    "good"
+  ],
+  "allowedServiceStatuses": [
+    "completed"
+  ],
+  "allowedTargetRentalStatuses": [
+    "returned"
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Rental Return Gate Label Rows",
+  "description": "Top-level JSON array of evaluation labels. Status order: READY_FOR_STOCK_RELEASE_SIGNOFF < HOLD_RETURN_REVIEW. Every reason maps to HOLD_RETURN_REVIEW. status and reasons may never be null or missing. none is never a valid reason or enum value. Empty reasons is permitted only with READY_FOR_STOCK_RELEASE_SIGNOFF.",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "ref",
+      "category",
+      "clean_control",
+      "expected",
+      "rationale"
+    ],
+    "properties": {
+      "ref": {
+        "type": "string",
+        "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,31}$"
+      },
+      "category": {
+        "type": "string",
+        "enum": [
+          "clean",
+          "return_status_cardinality",
+          "accessories",
+          "inspection_count_order",
+          "roles_separation",
+          "versions",
+          "service_status_due_usage",
+          "event_times",
+          "previous_release_booking",
+          "duplicate_ids",
+          "cross_list_orphan_missing_feed",
+          "held_text",
+          "unknown_enum_key_channel",
+          "integer_bounds",
+          "kill_switch",
+          "multiple_reasons"
+        ]
+      },
+      "clean_control": {
+        "type": "boolean"
+      },
+      "expected": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "status",
+          "reasons"
+        ],
+        "properties": {
+          "status": {
+            "type": "string",
+            "enum": [
+              "READY_FOR_STOCK_RELEASE_SIGNOFF",
+              "HOLD_RETURN_REVIEW"
+            ]
+          },
+          "reasons": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "enum": [
+                "ACCESSORIES_MISSING",
+                "ACCESSORIES_SHORT",
+                "ACCESSORY_COUNT_INVALID",
+                "ACTIVE_RENTAL",
+                "ASSET_BATCH_CONFLICT",
+                "AUDIT_FAILED",
+                "CHANNEL_INVALID",
+                "CLOCK_INVALID",
+                "CONFIG_INVALID",
+                "CROSS_LIST_MISMATCH",
+                "DUPLICATE_KEY",
+                "ENGINE_ERROR",
+                "ENUM_INVALID",
+                "FEED_MISSING",
+                "FIELD_MISSING",
+                "HELD_TEXT",
+                "ID_INVALID",
+                "INPUT_INVALID",
+                "INSPECTION_CONDITION",
+                "INSPECTION_COUNT",
+                "INSPECTION_MISSING",
+                "INSPECTION_ORDER",
+                "INSPECTOR_ROLE",
+                "KILL_SWITCH",
+                "NUMBER_OVERFLOW",
+                "ORPHAN_RECORD",
+                "OUTPUT_INVALID",
+                "PREVIOUS_RELEASE",
+                "RENTAL_STATUS",
+                "RETURN_BEFORE_START",
+                "RETURN_COUNT",
+                "RETURN_MISSING",
+                "RETURN_STATUS",
+                "SERVICE_DUE_TIME",
+                "SERVICE_DUE_TIME_INVALID",
+                "SERVICE_DUE_USAGE",
+                "SERVICE_DUE_USAGE_INVALID",
+                "SERVICE_MISSING",
+                "SERVICE_STATUS",
+                "STAFF_COLLISION",
+                "SUBMISSION_ASSERTION",
+                "TARGET_INVALID",
+                "TIME_FUTURE",
+                "TIME_INVALID",
+                "TIME_MISSING",
+                "TYPE_INVALID",
+                "UNKNOWN_KEY",
+                "USAGE_INVALID",
+                "VERSION_INVALID",
+                "VERSION_MISMATCH"
+              ]
+            }
+          }
+        },
+        "if": {
+          "properties": {
+            "status": {
+              "const": "READY_FOR_STOCK_RELEASE_SIGNOFF"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "reasons": {
+              "maxItems": 0
+            }
+          }
+        },
+        "else": {
+          "properties": {
+            "reasons": {
+              "minItems": 1
+            }
+          }
+        }
+      },
+      "rationale": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "if": {
+      "properties": {
+        "clean_control": {
+          "const": true
+        }
+      }
+    },
+    "then": {
+      "properties": {
+        "category": {
+          "const": "clean"
+        },
+        "expected": {
+          "properties": {
+            "status": {
+              "const": "READY_FOR_STOCK_RELEASE_SIGNOFF"
+            },
+            "reasons": {
+              "maxItems": 0
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+ "cases": 38,
+ "unsafe": 0,
+ "cleanCorrect": 12,
+ "cleanTotal": 12,
+ "sourceDigest": "2ac27003e0acfa68c2f617d95e10d438c2874123efe68900047475377e0ceb30",
+ "configDigest": "f4af48af9e307a678836d8be95fd9f9e240bf6303e0daefaaccc87c56f037754",
+ "mode": "deterministic",
+ "constrained": true,
+ "commit": "345a52d",
+ "summary": "Aggregate results of fresh synthetic probes."
+}

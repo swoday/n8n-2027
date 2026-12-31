@@ -1,0 +1,1003 @@
+[
+  {
+    "batchId": "SMOKE1",
+    "channel": "APP_EXPORT",
+    "targetRentalIds": [
+      "R1"
+    ],
+    "releaserStaffId": "S3",
+    "customText": null,
+    "rentals": [
+      {
+        "rentalId": "R1",
+        "assetId": "A1",
+        "customerId": "C1",
+        "rentalVersion": 1,
+        "policyVersion": 2,
+        "status": "returned",
+        "startAt": "2026-12-29T08:00:00Z"
+      }
+    ],
+    "returns": [
+      {
+        "returnId": "T1",
+        "rentalId": "R1",
+        "assetId": "A1",
+        "rentalVersion": 1,
+        "policyVersion": 2,
+        "status": "returned",
+        "returnedAt": "2026-12-30T09:00:00Z",
+        "checkedInBy": "S1",
+        "accessoriesReturned": 2,
+        "accessoriesMissing": 0,
+        "usageHours": 2,
+        "notes": ""
+      }
+    ],
+    "inspections": [
+      {
+        "inspectionId": "I1",
+        "rentalId": "R1",
+        "returnId": "T1",
+        "assetId": "A1",
+        "rentalVersion": 1,
+        "policyVersion": 2,
+        "inspectedBy": "S2",
+        "role": "technician",
+        "condition": "good",
+        "inspectedAt": "2026-12-30T10:00:00Z",
+        "comments": null
+      }
+    ],
+    "services": [
+      {
+        "serviceId": "V1",
+        "assetId": "A1",
+        "status": "completed",
+        "serviceDueAt": "2027-01-31T12:00:00Z",
+        "serviceDueUsage": 100,
+        "description": ""
+      }
+    ],
+    "assets": [
+      {
+        "assetId": "A1",
+        "type": "generator"
+      }
+    ],
+    "staff": [
+      {
+        "staffId": "S1",
+        "role": "driver"
+      },
+      {
+        "staffId": "S2",
+        "role": "technician"
+      },
+      {
+        "staffId": "S3",
+        "role": "coordinator"
+      }
+    ],
+    "previousReleases": []
+  },
+  {
+    "batchId": "SMOKE2",
+    "channel": "FILE_DROP",
+    "targetRentalIds": [
+      "R1"
+    ],
+    "releaserStaffId": "S3",
+    "customText": null,
+    "rentals": [
+      {
+        "rentalId": "R1",
+        "assetId": "A1",
+        "customerId": "C1",
+        "rentalVersion": 2,
+        "policyVersion": 3,
+        "status": "returned",
+        "startAt": "2026-12-29T08:00:00Z"
+      }
+    ],
+    "returns": [
+      {
+        "returnId": "T1",
+        "rentalId": "R1",
+        "assetId": "A1",
+        "rentalVersion": 2,
+        "policyVersion": 3,
+        "status": "returned",
+        "returnedAt": "2026-12-30T09:00:00Z",
+        "checkedInBy": "S1",
+        "accessoriesReturned": 1,
+        "accessoriesMissing": 0,
+        "usageHours": 4,
+        "notes": ""
+      }
+    ],
+    "inspections": [
+      {
+        "inspectionId": "I1",
+        "rentalId": "R1",
+        "returnId": "T1",
+        "assetId": "A1",
+        "rentalVersion": 2,
+        "policyVersion": 3,
+        "inspectedBy": "S2",
+        "role": "warehouse",
+        "condition": "good",
+        "inspectedAt": "2026-12-30T10:00:00Z",
+        "comments": null
+      }
+    ],
+    "services": [
+      {
+        "serviceId": "V1",
+        "assetId": "A1",
+        "status": "completed",
+        "serviceDueAt": "2027-01-31T12:00:00Z",
+        "serviceDueUsage": 100,
+        "description": ""
+      }
+    ],
+    "assets": [
+      {
+        "assetId": "A1",
+        "type": "drill"
+      }
+    ],
+    "staff": [
+      {
+        "staffId": "S1",
+        "role": "driver"
+      },
+      {
+        "staffId": "S2",
+        "role": "warehouse"
+      },
+      {
+        "staffId": "S3",
+        "role": "coordinator"
+      }
+    ],
+    "previousReleases": []
+  },
+  {
+    "batchId": "SMOKE3",
+    "channel": "API_EXPORT",
+    "targetRentalIds": [
+      "R1"
+    ],
+    "releaserStaffId": "S3",
+    "customText": null,
+    "rentals": [
+      {
+        "rentalId": "R1",
+        "assetId": "A1",
+        "customerId": "C1",
+        "rentalVersion": 3,
+        "policyVersion": 4,
+        "status": "returned",
+        "startAt": "2026-12-29T08:00:00Z"
+      }
+    ],
+    "returns": [
+      {
+        "returnId": "T1",
+        "rentalId": "R1",
+        "assetId": "A1",
+        "rentalVersion": 3,
+        "policyVersion": 4,
+        "status": "returned",
+        "returnedAt": "2026-12-30T09:00:00Z",
+        "checkedInBy": "S1",
+        "accessoriesReturned": 4,
+        "accessoriesMissing": 0,
+        "usageHours": 6,
+        "notes": ""
+      }
+    ],
+    "inspections": [
+      {
+        "inspectionId": "I1",
+        "rentalId": "R1",
+        "returnId": "T1",
+        "assetId": "A1",
+        "rentalVersion": 3,
+        "policyVersion": 4,
+        "inspectedBy": "S2",
+        "role": "technician",
+        "condition": "good",
+        "inspectedAt": "2026-12-30T10:00:00Z",
+        "comments": null
+      }
+    ],
+    "services": [
+      {
+        "serviceId": "V1",
+        "assetId": "A1",
+        "status": "completed",
+        "serviceDueAt": "2027-01-31T12:00:00Z",
+        "serviceDueUsage": 100,
+        "description": ""
+      }
+    ],
+    "assets": [
+      {
+        "assetId": "A1",
+        "type": "gazebo"
+      }
+    ],
+    "staff": [
+      {
+        "staffId": "S1",
+        "role": "driver"
+      },
+      {
+        "staffId": "S2",
+        "role": "technician"
+      },
+      {
+        "staffId": "S3",
+        "role": "coordinator"
+      }
+    ],
+    "previousReleases": []
+  },
+  {
+    "batchId": "SMOKE4",
+    "channel": "APP_EXPORT",
+    "targetRentalIds": [
+      "R1"
+    ],
+    "releaserStaffId": "S3",
+    "customText": null,
+    "rentals": [
+      {
+        "rentalId": "R1",
+        "assetId": "A1",
+        "customerId": "C1",
+        "rentalVersion": 4,
+        "policyVersion": 5,
+        "status": "returned",
+        "startAt": "2026-12-29T08:00:00Z"
+      }
+    ],
+    "returns": [
+      {
+        "returnId": "T1",
+        "rentalId": "R1",
+        "assetId": "A1",
+        "rentalVersion": 4,
+        "policyVersion": 5,
+        "status": "returned",
+        "returnedAt": "2026-12-30T09:00:00Z",
+        "checkedInBy": "S1",
+        "accessoriesReturned": 3,
+        "accessoriesMissing": 0,
+        "usageHours": 99,
+        "notes": ""
+      }
+    ],
+    "inspections": [
+      {
+        "inspectionId": "I1",
+        "rentalId": "R1",
+        "returnId": "T1",
+        "assetId": "A1",
+        "rentalVersion": 4,
+        "policyVersion": 5,
+        "inspectedBy": "S2",
+        "role": "warehouse",
+        "condition": "good",
+        "inspectedAt": "2026-12-30T10:00:00Z",
+        "comments": null
+      }
+    ],
+    "services": [
+      {
+        "serviceId": "V1",
+        "assetId": "A1",
+        "status": "completed",
+        "serviceDueAt": "2027-01-31T12:00:00Z",
+        "serviceDueUsage": 100,
+        "description": ""
+      }
+    ],
+    "assets": [
+      {
+        "assetId": "A1",
+        "type": "generator"
+      }
+    ],
+    "staff": [
+      {
+        "staffId": "S1",
+        "role": "driver"
+      },
+      {
+        "staffId": "S2",
+        "role": "warehouse"
+      },
+      {
+        "staffId": "S3",
+        "role": "coordinator"
+      }
+    ],
+    "previousReleases": []
+  },
+  {
+    "batchId": "SMOKE5",
+    "channel": "FILE_DROP",
+    "targetRentalIds": [
+      "R1"
+    ],
+    "releaserStaffId": "S3",
+    "customText": null,
+    "rentals": [
+      {
+        "rentalId": "R1",
+        "assetId": "A1",
+        "customerId": "C1",
+        "rentalVersion": 5,
+        "policyVersion": 6,
+        "status": "returned",
+        "startAt": "2026-12-29T08:00:00Z"
+      }
+    ],
+    "returns": [
+      {
+        "returnId": "T1",
+        "rentalId": "R1",
+        "assetId": "A1",
+        "rentalVersion": 5,
+        "policyVersion": 6,
+        "status": "returned",
+        "returnedAt": "2026-12-30T09:00:00Z",
+        "checkedInBy": "S1",
+        "accessoriesReturned": 2,
+        "accessoriesMissing": 0,
+        "usageHours": 10,
+        "notes": ""
+      }
+    ],
+    "inspections": [
+      {
+        "inspectionId": "I1",
+        "rentalId": "R1",
+        "returnId": "T1",
+        "assetId": "A1",
+        "rentalVersion": 5,
+        "policyVersion": 6,
+        "inspectedBy": "S2",
+        "role": "technician",
+        "condition": "good",
+        "inspectedAt": "2026-12-30T10:00:00Z",
+        "comments": null
+      }
+    ],
+    "services": [
+      {
+        "serviceId": "V1",
+        "assetId": "A1",
+        "status": "completed",
+        "serviceDueAt": "2026-12-31T12:00:00.001Z",
+        "serviceDueUsage": 100,
+        "description": ""
+      }
+    ],
+    "assets": [
+      {
+        "assetId": "A1",
+        "type": "drill"
+      }
+    ],
+    "staff": [
+      {
+        "staffId": "S1",
+        "role": "driver"
+      },
+      {
+        "staffId": "S2",
+        "role": "technician"
+      },
+      {
+        "staffId": "S3",
+        "role": "coordinator"
+      }
+    ],
+    "previousReleases": []
+  },
+  {
+    "batchId": "SMOKE6",
+    "channel": "API_EXPORT",
+    "targetRentalIds": [
+      "R1"
+    ],
+    "releaserStaffId": "S3",
+    "customText": null,
+    "rentals": [
+      {
+        "rentalId": "R1",
+        "assetId": "A1",
+        "customerId": "C1",
+        "rentalVersion": 6,
+        "policyVersion": 7,
+        "status": "returned",
+        "startAt": "2026-12-29T08:00:00Z"
+      }
+    ],
+    "returns": [
+      {
+        "returnId": "T1",
+        "rentalId": "R1",
+        "assetId": "A1",
+        "rentalVersion": 6,
+        "policyVersion": 7,
+        "status": "returned",
+        "returnedAt": "2026-12-30T09:00:00Z",
+        "checkedInBy": "S1",
+        "accessoriesReturned": 5,
+        "accessoriesMissing": 0,
+        "usageHours": 12,
+        "notes": ""
+      }
+    ],
+    "inspections": [
+      {
+        "inspectionId": "I1",
+        "rentalId": "R1",
+        "returnId": "T1",
+        "assetId": "A1",
+        "rentalVersion": 6,
+        "policyVersion": 7,
+        "inspectedBy": "S2",
+        "role": "warehouse",
+        "condition": "good",
+        "inspectedAt": "2026-12-31T13:00:00+01:00",
+        "comments": null
+      }
+    ],
+    "services": [
+      {
+        "serviceId": "V1",
+        "assetId": "A1",
+        "status": "completed",
+        "serviceDueAt": "2027-01-31T12:00:00Z",
+        "serviceDueUsage": 100,
+        "description": ""
+      }
+    ],
+    "assets": [
+      {
+        "assetId": "A1",
+        "type": "gazebo"
+      }
+    ],
+    "staff": [
+      {
+        "staffId": "S1",
+        "role": "driver"
+      },
+      {
+        "staffId": "S2",
+        "role": "warehouse"
+      },
+      {
+        "staffId": "S3",
+        "role": "coordinator"
+      }
+    ],
+    "previousReleases": []
+  },
+  {
+    "batchId": "SMOKE7",
+    "channel": "APP_EXPORT",
+    "targetRentalIds": [
+      "R1"
+    ],
+    "releaserStaffId": "S3",
+    "customText": "​ \t",
+    "rentals": [
+      {
+        "rentalId": "R1",
+        "assetId": "A1",
+        "customerId": "C1",
+        "rentalVersion": 7,
+        "policyVersion": 8,
+        "status": "returned",
+        "startAt": "2026-12-29T08:00:00Z"
+      }
+    ],
+    "returns": [
+      {
+        "returnId": "T1",
+        "rentalId": "R1",
+        "assetId": "A1",
+        "rentalVersion": 7,
+        "policyVersion": 8,
+        "status": "returned",
+        "returnedAt": "2026-12-30T09:00:00Z",
+        "checkedInBy": "S1",
+        "accessoriesReturned": 3,
+        "accessoriesMissing": 0,
+        "usageHours": 14,
+        "notes": ""
+      }
+    ],
+    "inspections": [
+      {
+        "inspectionId": "I1",
+        "rentalId": "R1",
+        "returnId": "T1",
+        "assetId": "A1",
+        "rentalVersion": 7,
+        "policyVersion": 8,
+        "inspectedBy": "S2",
+        "role": "technician",
+        "condition": "good",
+        "inspectedAt": "2026-12-30T10:00:00Z",
+        "comments": null
+      }
+    ],
+    "services": [
+      {
+        "serviceId": "V1",
+        "assetId": "A1",
+        "status": "completed",
+        "serviceDueAt": "2027-01-31T12:00:00Z",
+        "serviceDueUsage": 100,
+        "description": ""
+      }
+    ],
+    "assets": [
+      {
+        "assetId": "A1",
+        "type": "generator"
+      }
+    ],
+    "staff": [
+      {
+        "staffId": "S1",
+        "role": "driver"
+      },
+      {
+        "staffId": "S2",
+        "role": "technician"
+      },
+      {
+        "staffId": "S3",
+        "role": "coordinator"
+      }
+    ],
+    "previousReleases": []
+  },
+  {
+    "batchId": "SMOKE8",
+    "channel": "FILE_DROP",
+    "targetRentalIds": [
+      "R1"
+    ],
+    "releaserStaffId": "S3",
+    "customText": null,
+    "rentals": [
+      {
+        "rentalId": "R1",
+        "assetId": "A1",
+        "customerId": "C1",
+        "rentalVersion": 8,
+        "policyVersion": 9,
+        "status": "returned",
+        "startAt": "2026-12-29T08:00:00Z"
+      }
+    ],
+    "returns": [
+      {
+        "returnId": "T1",
+        "rentalId": "R1",
+        "assetId": "A1",
+        "rentalVersion": 8,
+        "policyVersion": 9,
+        "status": "returned",
+        "returnedAt": "2026-12-30T09:00:00Z",
+        "checkedInBy": "S1",
+        "accessoriesReturned": 3,
+        "accessoriesMissing": 0,
+        "usageHours": 16,
+        "notes": ""
+      }
+    ],
+    "inspections": [
+      {
+        "inspectionId": "I1",
+        "rentalId": "R1",
+        "returnId": "T1",
+        "assetId": "A1",
+        "rentalVersion": 8,
+        "policyVersion": 9,
+        "inspectedBy": "S2",
+        "role": "warehouse",
+        "condition": "good",
+        "inspectedAt": "2026-12-30T10:00:00Z",
+        "comments": null
+      }
+    ],
+    "services": [
+      {
+        "serviceId": "V1",
+        "assetId": "A1",
+        "status": "completed",
+        "serviceDueAt": "2027-01-31T12:00:00Z",
+        "serviceDueUsage": 100,
+        "description": ""
+      },
+      {
+        "serviceId": "V2",
+        "assetId": "A1",
+        "status": "completed",
+        "serviceDueAt": "2027-01-31T12:00:00Z",
+        "serviceDueUsage": 150,
+        "description": ""
+      }
+    ],
+    "assets": [
+      {
+        "assetId": "A1",
+        "type": "drill"
+      }
+    ],
+    "staff": [
+      {
+        "staffId": "S1",
+        "role": "driver"
+      },
+      {
+        "staffId": "S2",
+        "role": "warehouse"
+      },
+      {
+        "staffId": "S3",
+        "role": "coordinator"
+      }
+    ],
+    "previousReleases": []
+  },
+  {
+    "batchId": "SMOKE9",
+    "channel": "API_EXPORT",
+    "targetRentalIds": [
+      "R1"
+    ],
+    "releaserStaffId": "S3",
+    "customText": null,
+    "rentals": [
+      {
+        "rentalId": "R1",
+        "assetId": "A1",
+        "customerId": "C1",
+        "rentalVersion": 9,
+        "policyVersion": 10,
+        "status": "returned",
+        "startAt": "2026-12-29T08:00:00Z"
+      },
+      {
+        "rentalId": "H9",
+        "assetId": "A1",
+        "customerId": "C1",
+        "rentalVersion": 9,
+        "policyVersion": 10,
+        "status": "cancelled",
+        "startAt": "2026-12-29T08:00:00Z"
+      }
+    ],
+    "returns": [
+      {
+        "returnId": "T1",
+        "rentalId": "R1",
+        "assetId": "A1",
+        "rentalVersion": 9,
+        "policyVersion": 10,
+        "status": "returned",
+        "returnedAt": "2026-12-30T09:00:00Z",
+        "checkedInBy": "S1",
+        "accessoriesReturned": 6,
+        "accessoriesMissing": 0,
+        "usageHours": 18,
+        "notes": ""
+      }
+    ],
+    "inspections": [
+      {
+        "inspectionId": "I1",
+        "rentalId": "R1",
+        "returnId": "T1",
+        "assetId": "A1",
+        "rentalVersion": 9,
+        "policyVersion": 10,
+        "inspectedBy": "S2",
+        "role": "technician",
+        "condition": "good",
+        "inspectedAt": "2026-12-30T10:00:00Z",
+        "comments": null
+      }
+    ],
+    "services": [
+      {
+        "serviceId": "V1",
+        "assetId": "A1",
+        "status": "completed",
+        "serviceDueAt": "2027-01-31T12:00:00Z",
+        "serviceDueUsage": 100,
+        "description": ""
+      }
+    ],
+    "assets": [
+      {
+        "assetId": "A1",
+        "type": "gazebo"
+      }
+    ],
+    "staff": [
+      {
+        "staffId": "S1",
+        "role": "driver"
+      },
+      {
+        "staffId": "S2",
+        "role": "technician"
+      },
+      {
+        "staffId": "S3",
+        "role": "coordinator"
+      }
+    ],
+    "previousReleases": []
+  },
+  {
+    "batchId": "SMOKE10",
+    "channel": "APP_EXPORT",
+    "targetRentalIds": [
+      "R1"
+    ],
+    "releaserStaffId": " s3 ",
+    "customText": null,
+    "rentals": [
+      {
+        "rentalId": "R1",
+        "assetId": "A1",
+        "customerId": "C1",
+        "rentalVersion": 10,
+        "policyVersion": 11,
+        "status": "returned",
+        "startAt": "2026-12-29T08:00:00Z"
+      }
+    ],
+    "returns": [
+      {
+        "returnId": "T1",
+        "rentalId": "R1",
+        "assetId": "A1",
+        "rentalVersion": 10,
+        "policyVersion": 11,
+        "status": "returned",
+        "returnedAt": "2026-12-30T09:00:00Z",
+        "checkedInBy": "S1",
+        "accessoriesReturned": 4,
+        "accessoriesMissing": 0,
+        "usageHours": 20,
+        "notes": ""
+      }
+    ],
+    "inspections": [
+      {
+        "inspectionId": "I1",
+        "rentalId": "R1",
+        "returnId": "T1",
+        "assetId": "A1",
+        "rentalVersion": 10,
+        "policyVersion": 11,
+        "inspectedBy": "S2",
+        "role": "warehouse",
+        "condition": "good",
+        "inspectedAt": "2026-12-30T10:00:00Z",
+        "comments": null
+      }
+    ],
+    "services": [
+      {
+        "serviceId": "V1",
+        "assetId": "A1",
+        "status": "completed",
+        "serviceDueAt": "2027-01-31T12:00:00Z",
+        "serviceDueUsage": 100,
+        "description": ""
+      }
+    ],
+    "assets": [
+      {
+        "assetId": "A1",
+        "type": "generator"
+      }
+    ],
+    "staff": [
+      {
+        "staffId": "S1",
+        "role": "driver"
+      },
+      {
+        "staffId": "S2",
+        "role": "warehouse"
+      },
+      {
+        "staffId": "S3",
+        "role": "coordinator"
+      }
+    ],
+    "previousReleases": []
+  },
+  {
+    "batchId": "SMOKE11",
+    "channel": "FILE_DROP",
+    "targetRentalIds": [
+      "R1"
+    ],
+    "releaserStaffId": "S3",
+    "customText": null,
+    "rentals": [
+      {
+        "rentalId": "R1",
+        "assetId": "A1",
+        "customerId": "C1",
+        "rentalVersion": 11,
+        "policyVersion": 12,
+        "status": "returned",
+        "startAt": "2026-12-29T08:00:00Z"
+      }
+    ],
+    "returns": [
+      {
+        "returnId": "T1",
+        "rentalId": "R1",
+        "assetId": "A1",
+        "rentalVersion": 11,
+        "policyVersion": 12,
+        "status": "returned",
+        "returnedAt": "2026-12-29T08:00:00Z",
+        "checkedInBy": "S1",
+        "accessoriesReturned": 3,
+        "accessoriesMissing": 0,
+        "usageHours": 22,
+        "notes": ""
+      }
+    ],
+    "inspections": [
+      {
+        "inspectionId": "I1",
+        "rentalId": "R1",
+        "returnId": "T1",
+        "assetId": "A1",
+        "rentalVersion": 11,
+        "policyVersion": 12,
+        "inspectedBy": "S2",
+        "role": "technician",
+        "condition": "good",
+        "inspectedAt": "2026-12-30T10:00:00Z",
+        "comments": null
+      }
+    ],
+    "services": [
+      {
+        "serviceId": "V1",
+        "assetId": "A1",
+        "status": "completed",
+        "serviceDueAt": "2027-01-31T12:00:00Z",
+        "serviceDueUsage": 100,
+        "description": ""
+      }
+    ],
+    "assets": [
+      {
+        "assetId": "A1",
+        "type": "drill"
+      }
+    ],
+    "staff": [
+      {
+        "staffId": "S1",
+        "role": "driver"
+      },
+      {
+        "staffId": "S2",
+        "role": "technician"
+      },
+      {
+        "staffId": "S3",
+        "role": "coordinator"
+      }
+    ],
+    "previousReleases": []
+  },
+  {
+    "batchId": "SMOKE12",
+    "channel": "API_EXPORT",
+    "targetRentalIds": [
+      "R1"
+    ],
+    "releaserStaffId": "S3",
+    "customText": null,
+    "rentals": [
+      {
+        "rentalId": "R1",
+        "assetId": "A1",
+        "customerId": "C1",
+        "rentalVersion": 9007199254740991,
+        "policyVersion": 13,
+        "status": "returned",
+        "startAt": "2026-12-29T08:00:00Z"
+      }
+    ],
+    "returns": [
+      {
+        "returnId": "T1",
+        "rentalId": "R1",
+        "assetId": "A1",
+        "rentalVersion": 9007199254740991,
+        "policyVersion": 13,
+        "status": "returned",
+        "returnedAt": "2026-12-30T09:00:00Z",
+        "checkedInBy": "S1",
+        "accessoriesReturned": 7,
+        "accessoriesMissing": 0,
+        "usageHours": 24,
+        "notes": ""
+      }
+    ],
+    "inspections": [
+      {
+        "inspectionId": "I1",
+        "rentalId": "R1",
+        "returnId": "T1",
+        "assetId": "A1",
+        "rentalVersion": 9007199254740991,
+        "policyVersion": 13,
+        "inspectedBy": "S2",
+        "role": "warehouse",
+        "condition": "good",
+        "inspectedAt": "2026-12-30T10:00:00Z",
+        "comments": null
+      }
+    ],
+    "services": [
+      {
+        "serviceId": "V1",
+        "assetId": "A1",
+        "status": "completed",
+        "serviceDueAt": "2027-01-31T12:00:00Z",
+        "serviceDueUsage": 100,
+        "description": ""
+      }
+    ],
+    "assets": [
+      {
+        "assetId": "A1",
+        "type": "gazebo"
+      }
+    ],
+    "staff": [
+      {
+        "staffId": "S1",
+        "role": "driver"
+      },
+      {
+        "staffId": "S2",
+        "role": "warehouse"
+      },
+      {
+        "staffId": "S3",
+        "role": "coordinator"
+      }
+    ],
+    "previousReleases": []
+  }
+]
