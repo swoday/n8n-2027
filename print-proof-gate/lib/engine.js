@@ -1,0 +1,21 @@
+'use strict';
+const N=require('./normalise'),S=require('./schema'),C=require('./checks'),R=require('./router'),P=require('./card'),A=require('./audit');
+const codes=require('../config/reasons.json').reasons;
+function cleanReasons(v){return Array.isArray(v)?v.filter(x=>typeof x==='string'&&N.own(codes,x)):[];}
+function failure(reason,input,runtime,earlier=[]){const reasons=[...new Set([...cleanReasons(earlier),reason])].sort();let jobId=null;try{jobId=N.id(N.get(S.parse(input).value,'jobId'));}catch{}return {schemaVersion:'print-proof-v1',jobId,status:R.route(reasons),reasons,proposal:null,audit:null};}
+function evaluate(input,runtime){const parsed=S.parse(input);if(parsed.findings.length)return failure(parsed.findings[0],input,runtime);const validated=S.validate(parsed.value);let reasons;try{reasons=C.run(validated,runtime);}catch{return failure('ENGINE_ERROR',input,runtime,validated.findings);}const status=R.route(reasons);try{return {schemaVersion:'print-proof-v1',jobId:N.id(N.get(parsed.value,'jobId')),status,reasons,proposal:P.prepare(validated,{status,reasons}),audit:null};}catch{return failure('ENGINE_ERROR',input,runtime,reasons);}}
+const outputHash=v=>A.digest({schemaVersion:v.schemaVersion,jobId:v.jobId,status:v.status,reasons:v.reasons,proposal:v.proposal});
+function attach(candidate,input,runtime){const r=N.object(runtime)?runtime:{};try{const audit=A.append({ref:typeof N.get(r,'ref')==='string'&&r.ref?r.ref:'UNAVAILABLE',status:candidate.status,reasons:candidate.reasons,gateEnabled:typeof N.get(r,'gateEnabled')==='boolean'?r.gateEnabled:null,trustedNow:N.time(N.get(r,'trustedNow'))===null?null:r.trustedNow,inputHash:A.inputHash(input),sourceDigest:A.hashValid(N.get(r,'sourceDigest'))?r.sourceDigest:A.digest(null),configDigest:A.hashValid(N.get(r,'configDigest'))?r.configDigest:A.digest(null),outputHash:outputHash(candidate)},N.get(r,'previousHash')===undefined?null:r.previousHash);return {...candidate,audit};}catch{return failure('AUDIT_FAILED',input,r,candidate.reasons);}}
+function valid(candidate){try{return A.exact(candidate,['schemaVersion','jobId','status','reasons','proposal','audit'])&&candidate.schemaVersion==='print-proof-v1'&&(candidate.jobId===null||N.id(candidate.jobId)===candidate.jobId)&&A.decisionValid(candidate)&&(candidate.status==='HOLD_PROOF_REVIEW'?candidate.proposal===null:A.exact(candidate.proposal,['jobId','fileId','checksum','revisionId','orderVersion','quantity','size','notice']));}catch{return false;}}
+function output(candidate,input,runtime){
+ const r=N.object(runtime)?runtime:{},earlier=cleanReasons(N.get(candidate,'reasons'));let result=candidate;
+ if(!valid(candidate))result=failure('OUTPUT_INVALID',input,r,earlier);
+ else if(candidate.status==='READY_FOR_PRINT_RELEASE_SIGNOFF'){
+  try{const expected=evaluate(input,r);if(expected.status!==candidate.status||N.canonical(expected.proposal)!==N.canonical(candidate.proposal)||expected.jobId!==candidate.jobId)result=failure('OUTPUT_INVALID',input,r,[...earlier,...expected.reasons]);}catch{result=failure('ENGINE_ERROR',input,r,earlier);}
+ }
+ const receipt=N.get(candidate,'audit');
+ try{if(!A.verify(receipt)||receipt.ref!==(typeof N.get(r,'ref')==='string'&&r.ref?r.ref:'UNAVAILABLE')||receipt.status!==N.get(result,'status')||N.canonical(receipt.reasons)!==N.canonical(N.get(result,'reasons'))||receipt.outputHash!==outputHash(result)||receipt.inputHash!==A.inputHash(input)||receipt.sourceDigest!==(A.hashValid(N.get(r,'sourceDigest'))?r.sourceDigest:A.digest(null))||receipt.configDigest!==(A.hashValid(N.get(r,'configDigest'))?r.configDigest:A.digest(null))||receipt.gateEnabled!==(typeof N.get(r,'gateEnabled')==='boolean'?r.gateEnabled:null)||receipt.trustedNow!==(N.time(N.get(r,'trustedNow'))===null?null:r.trustedNow)||receipt.previousHash!==(N.get(r,'previousHash')===undefined?null:r.previousHash))return failure('AUDIT_FAILED',input,r,result.reasons);}catch{return failure('AUDIT_FAILED',input,r,result.reasons);}
+ return result;
+}
+function run(input,runtime){let candidate;try{candidate=evaluate(input,runtime);}catch{candidate=failure('ENGINE_ERROR',input,runtime);}return output(attach(candidate,input,runtime),input,runtime);}
+module.exports={run,output,evaluate,attach,failure,valid,outputHash};

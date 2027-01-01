@@ -1,0 +1,3 @@
+'use strict';
+const test=require('node:test'),assert=require('node:assert/strict'),{list}=require('../lib/channels'),{clean,run}=require('./helpers'),risks=require('./risk-cases');
+test('every varied clean base and every risk class crosses the full channel registry',()=>{assert.deepEqual(list(),['drive_export','file_drop','api_export']);for(const channel of list()){for(let i=0;i<12;i++){const c=clean(i);c.input.channel=channel;assert.equal(run(c).status,'READY_FOR_PRINT_RELEASE_SIGNOFF');}for(const [code,mutate,,execute=run]of risks){const c=clean();c.input.channel=channel;mutate(c);assert.equal(execute(c).status,'HOLD_PROOF_REVIEW',channel+' '+code);}}});

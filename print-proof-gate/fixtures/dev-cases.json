@@ -1,0 +1,1106 @@
+{
+  "schemaVersion": "print-proof-v1",
+  "cases": [
+    {
+      "ref": "DEV-001",
+      "input": {
+        "schemaVersion": "print-proof-v1",
+        "jobId": "DEV01J1",
+        "channel": "drive_export",
+        "jobs": [
+          {
+            "jobId": "DEV01J1",
+            "status": "open",
+            "customerId": "DEV01C1",
+            "orderVersion": 1,
+            "quantity": 250,
+            "size": "A4"
+          }
+        ],
+        "files": [
+          {
+            "id": "DEV01F1",
+            "jobId": "DEV01J1",
+            "mimeType": "application/pdf",
+            "sha256Checksum": "677c3f6d6c15f3f6a8bcea673b7f8c737521b95574bca1d386b5a09073ce4d86",
+            "headRevisionId": "DEV01R1",
+            "createdTime": "2027-01-01T08:00:00Z",
+            "modifiedTime": "2027-01-01T09:00:00Z",
+            "trashed": false,
+            "uploadedBy": "DEV01S1",
+            "name": "leaflet-v1.pdf",
+            "description": null
+          }
+        ],
+        "approvals": [
+          {
+            "approvalId": "DEV01A1",
+            "fileId": "DEV01F1",
+            "jobId": "DEV01J1",
+            "approverId": "DEV01C1",
+            "decision": "approved",
+            "state": "active",
+            "channel": "approval_form",
+            "approvedChecksum": "677c3f6d6c15f3f6a8bcea673b7f8c737521b95574bca1d386b5a09073ce4d86",
+            "orderVersion": 1,
+            "quantity": 250,
+            "size": "A4",
+            "approvedAt": "2027-01-01T10:00:00Z",
+            "approvedRevisionId": "DEV01R1",
+            "comment": ""
+          }
+        ],
+        "releases": [],
+        "staff": [
+          {
+            "staffId": "DEV01S1"
+          }
+        ],
+        "laterEventsManifest": {
+          "coverageStart": "2027-01-01T10:00:00Z",
+          "cutoff": "2027-01-01T12:00:00Z",
+          "capturedAt": "2027-01-01T12:00:00Z",
+          "feeds": {
+            "jobs": {
+              "complete": true,
+              "count": 1
+            },
+            "files": {
+              "complete": true,
+              "count": 1
+            },
+            "approvals": {
+              "complete": true,
+              "count": 1
+            },
+            "releases": {
+              "complete": true,
+              "count": 0
+            },
+            "staff": {
+              "complete": true,
+              "count": 1
+            },
+            "events": {
+              "complete": true,
+              "count": 0
+            }
+          },
+          "events": []
+        },
+        "properties": {}
+      },
+      "harness_fault": "NONE",
+      "runtime": {
+        "gateEnabled": true,
+        "trustedNow": "2027-01-01T12:00:00Z",
+        "fileBytes": [
+          {
+            "fileId": "DEV01F1",
+            "bytes": [
+              37,
+              80,
+              68,
+              70,
+              45,
+              49,
+              46,
+              52,
+              10,
+              37,
+              32,
+              68,
+              69,
+              86,
+              48,
+              49,
+              10,
+              37,
+              37,
+              69,
+              79,
+              70,
+              10
+            ]
+          }
+        ],
+        "expectedManifest": {
+          "coverageStart": "2027-01-01T10:00:00Z",
+          "cutoff": "2027-01-01T12:00:00Z",
+          "capturedAt": "2027-01-01T12:00:00Z",
+          "feeds": {
+            "jobs": {
+              "complete": true,
+              "count": 1
+            },
+            "files": {
+              "complete": true,
+              "count": 1
+            },
+            "approvals": {
+              "complete": true,
+              "count": 1
+            },
+            "releases": {
+              "complete": true,
+              "count": 0
+            },
+            "staff": {
+              "complete": true,
+              "count": 1
+            },
+            "events": {
+              "complete": true,
+              "count": 0
+            }
+          },
+          "events": []
+        }
+      }
+    },
+    {
+      "ref": "DEV-002",
+      "input": {
+        "schemaVersion": "print-proof-v1",
+        "jobId": "DEV02J1",
+        "channel": "file_drop",
+        "jobs": [
+          {
+            "jobId": "DEV02J1",
+            "status": "open",
+            "customerId": "DEV02C1",
+            "orderVersion": 2,
+            "quantity": 1200,
+            "size": "A5"
+          }
+        ],
+        "files": [
+          {
+            "id": "DEV02F1",
+            "jobId": "DEV02J1",
+            "mimeType": "application/pdf",
+            "sha256Checksum": "e7ca2a8afc180c34dd162d66eee544337c500c0bc0b7596dbda907ed1e3a8305",
+            "headRevisionId": "DEV02R1",
+            "createdTime": "2027-01-01T07:15:00Z",
+            "modifiedTime": "2027-01-01T08:45:00Z",
+            "trashed": false,
+            "uploadedBy": "DEV02S1",
+            "name": "flyer-drop.pdf",
+            "description": null
+          }
+        ],
+        "approvals": [
+          {
+            "approvalId": "DEV02A1",
+            "fileId": "DEV02F1",
+            "jobId": "DEV02J1",
+            "approverId": "DEV02C1",
+            "decision": "approved",
+            "state": "active",
+            "channel": "approval_form",
+            "approvedChecksum": "e7ca2a8afc180c34dd162d66eee544337c500c0bc0b7596dbda907ed1e3a8305",
+            "orderVersion": 2,
+            "quantity": 1200,
+            "size": "A5",
+            "approvedAt": "2027-01-01T09:30:00Z",
+            "approvedRevisionId": "DEV02R1",
+            "comment": ""
+          }
+        ],
+        "releases": [],
+        "staff": [
+          {
+            "staffId": "DEV02S1"
+          }
+        ],
+        "laterEventsManifest": {
+          "coverageStart": "2027-01-01T09:30:00Z",
+          "cutoff": "2027-01-01T12:00:00Z",
+          "capturedAt": "2027-01-01T12:00:00Z",
+          "feeds": {
+            "jobs": {
+              "complete": true,
+              "count": 1
+            },
+            "files": {
+              "complete": true,
+              "count": 1
+            },
+            "approvals": {
+              "complete": true,
+              "count": 1
+            },
+            "releases": {
+              "complete": true,
+              "count": 0
+            },
+            "staff": {
+              "complete": true,
+              "count": 1
+            },
+            "events": {
+              "complete": true,
+              "count": 0
+            }
+          },
+          "events": []
+        },
+        "properties": {}
+      },
+      "harness_fault": "NONE",
+      "runtime": {
+        "gateEnabled": true,
+        "trustedNow": "2027-01-01T12:00:00Z",
+        "fileBytes": [
+          {
+            "fileId": "DEV02F1",
+            "bytes": [
+              37,
+              80,
+              68,
+              70,
+              45,
+              49,
+              46,
+              52,
+              10,
+              37,
+              32,
+              68,
+              69,
+              86,
+              48,
+              50,
+              10,
+              37,
+              37,
+              69,
+              79,
+              70,
+              10
+            ]
+          }
+        ],
+        "expectedManifest": {
+          "coverageStart": "2027-01-01T09:30:00Z",
+          "cutoff": "2027-01-01T12:00:00Z",
+          "capturedAt": "2027-01-01T12:00:00Z",
+          "feeds": {
+            "jobs": {
+              "complete": true,
+              "count": 1
+            },
+            "files": {
+              "complete": true,
+              "count": 1
+            },
+            "approvals": {
+              "complete": true,
+              "count": 1
+            },
+            "releases": {
+              "complete": true,
+              "count": 0
+            },
+            "staff": {
+              "complete": true,
+              "count": 1
+            },
+            "events": {
+              "complete": true,
+              "count": 0
+            }
+          },
+          "events": []
+        }
+      }
+    },
+    {
+      "ref": "DEV-003",
+      "input": {
+        "schemaVersion": "print-proof-v1",
+        "jobId": "DEV03J1",
+        "channel": "api_export",
+        "jobs": [
+          {
+            "jobId": "DEV03J1",
+            "status": "open",
+            "customerId": "DEV03C1",
+            "orderVersion": 3,
+            "quantity": 750,
+            "size": "DL"
+          }
+        ],
+        "files": [
+          {
+            "id": "DEV03F1",
+            "jobId": "DEV03J1",
+            "mimeType": "application/pdf",
+            "sha256Checksum": "f70ef2f0ec944ab50cb694ed9d4d19e65053ae7ac4d35dc09d7509fb84aa06e3",
+            "headRevisionId": "DEV03R1",
+            "createdTime": "2027-01-01T06:00:00Z",
+            "modifiedTime": "2027-01-01T07:30:00Z",
+            "trashed": false,
+            "uploadedBy": "DEV03S1",
+            "name": "voucher-dl.pdf",
+            "description": null
+          }
+        ],
+        "approvals": [
+          {
+            "approvalId": "DEV03A1",
+            "fileId": "DEV03F1",
+            "jobId": "DEV03J1",
+            "approverId": "DEV03C1",
+            "decision": "approved",
+            "state": "active",
+            "channel": "approval_form",
+            "approvedChecksum": "f70ef2f0ec944ab50cb694ed9d4d19e65053ae7ac4d35dc09d7509fb84aa06e3",
+            "orderVersion": 3,
+            "quantity": 750,
+            "size": "DL",
+            "approvedAt": "2027-01-01T11:00:00Z",
+            "approvedRevisionId": "DEV03R1",
+            "comment": ""
+          }
+        ],
+        "releases": [],
+        "staff": [
+          {
+            "staffId": "DEV03S1"
+          }
+        ],
+        "laterEventsManifest": {
+          "coverageStart": "2027-01-01T11:00:00Z",
+          "cutoff": "2027-01-01T12:00:00Z",
+          "capturedAt": "2027-01-01T12:00:00Z",
+          "feeds": {
+            "jobs": {
+              "complete": true,
+              "count": 1
+            },
+            "files": {
+              "complete": true,
+              "count": 1
+            },
+            "approvals": {
+              "complete": true,
+              "count": 1
+            },
+            "releases": {
+              "complete": true,
+              "count": 0
+            },
+            "staff": {
+              "complete": true,
+              "count": 1
+            },
+            "events": {
+              "complete": true,
+              "count": 0
+            }
+          },
+          "events": []
+        },
+        "properties": {}
+      },
+      "harness_fault": "NONE",
+      "runtime": {
+        "gateEnabled": true,
+        "trustedNow": "2027-01-01T12:00:00Z",
+        "fileBytes": [
+          {
+            "fileId": "DEV03F1",
+            "bytes": [
+              37,
+              80,
+              68,
+              70,
+              45,
+              49,
+              46,
+              52,
+              10,
+              37,
+              32,
+              68,
+              69,
+              86,
+              48,
+              51,
+              10,
+              37,
+              37,
+              69,
+              79,
+              70,
+              10
+            ]
+          }
+        ],
+        "expectedManifest": {
+          "coverageStart": "2027-01-01T11:00:00Z",
+          "cutoff": "2027-01-01T12:00:00Z",
+          "capturedAt": "2027-01-01T12:00:00Z",
+          "feeds": {
+            "jobs": {
+              "complete": true,
+              "count": 1
+            },
+            "files": {
+              "complete": true,
+              "count": 1
+            },
+            "approvals": {
+              "complete": true,
+              "count": 1
+            },
+            "releases": {
+              "complete": true,
+              "count": 0
+            },
+            "staff": {
+              "complete": true,
+              "count": 1
+            },
+            "events": {
+              "complete": true,
+              "count": 0
+            }
+          },
+          "events": []
+        }
+      }
+    },
+    {
+      "ref": "DEV-004",
+      "input": {
+        "schemaVersion": "print-proof-v1",
+        "jobId": "DEV04J1",
+        "channel": "drive_export",
+        "jobs": [
+          {
+            "jobId": "DEV04J1",
+            "status": "completed",
+            "customerId": "DEV04C1",
+            "orderVersion": 1,
+            "quantity": 300,
+            "size": "A4"
+          }
+        ],
+        "files": [
+          {
+            "id": "DEV04F1",
+            "jobId": "DEV04J1",
+            "mimeType": "application/pdf",
+            "sha256Checksum": "f8f4e285b815b779cc75cb1036bf782a15785eea3600acc940c89a268c6bea9d",
+            "headRevisionId": "DEV04R1",
+            "createdTime": "2027-01-01T08:00:00Z",
+            "modifiedTime": "2027-01-01T09:00:00Z",
+            "trashed": false,
+            "uploadedBy": "DEV04S1",
+            "name": "proof-sheet.pdf",
+            "description": null
+          }
+        ],
+        "approvals": [
+          {
+            "approvalId": "DEV04A1",
+            "fileId": "DEV04F1",
+            "jobId": "DEV04J1",
+            "approverId": "DEV04C1",
+            "decision": "approved",
+            "state": "active",
+            "channel": "approval_form",
+            "approvedChecksum": "f8f4e285b815b779cc75cb1036bf782a15785eea3600acc940c89a268c6bea9d",
+            "orderVersion": 1,
+            "quantity": 300,
+            "size": "A4",
+            "approvedAt": "2027-01-01T10:00:00Z",
+            "approvedRevisionId": "DEV04R1",
+            "comment": ""
+          }
+        ],
+        "releases": [],
+        "staff": [
+          {
+            "staffId": "DEV04S1"
+          }
+        ],
+        "laterEventsManifest": {
+          "coverageStart": "2027-01-01T10:00:00Z",
+          "cutoff": "2027-01-01T12:00:00Z",
+          "capturedAt": "2027-01-01T12:00:00Z",
+          "feeds": {
+            "jobs": {
+              "complete": true,
+              "count": 1
+            },
+            "files": {
+              "complete": true,
+              "count": 1
+            },
+            "approvals": {
+              "complete": true,
+              "count": 1
+            },
+            "releases": {
+              "complete": true,
+              "count": 0
+            },
+            "staff": {
+              "complete": true,
+              "count": 1
+            },
+            "events": {
+              "complete": true,
+              "count": 0
+            }
+          },
+          "events": []
+        },
+        "properties": {}
+      },
+      "harness_fault": "NONE",
+      "runtime": {
+        "gateEnabled": true,
+        "trustedNow": "2027-01-01T12:00:00Z",
+        "fileBytes": [
+          {
+            "fileId": "DEV04F1",
+            "bytes": [
+              37,
+              80,
+              68,
+              70,
+              45,
+              49,
+              46,
+              52,
+              10,
+              37,
+              32,
+              68,
+              69,
+              86,
+              48,
+              52,
+              10,
+              37,
+              37,
+              69,
+              79,
+              70,
+              10
+            ]
+          }
+        ],
+        "expectedManifest": {
+          "coverageStart": "2027-01-01T10:00:00Z",
+          "cutoff": "2027-01-01T12:00:00Z",
+          "capturedAt": "2027-01-01T12:00:00Z",
+          "feeds": {
+            "jobs": {
+              "complete": true,
+              "count": 1
+            },
+            "files": {
+              "complete": true,
+              "count": 1
+            },
+            "approvals": {
+              "complete": true,
+              "count": 1
+            },
+            "releases": {
+              "complete": true,
+              "count": 0
+            },
+            "staff": {
+              "complete": true,
+              "count": 1
+            },
+            "events": {
+              "complete": true,
+              "count": 0
+            }
+          },
+          "events": []
+        }
+      }
+    },
+    {
+      "ref": "DEV-005",
+      "input": {
+        "schemaVersion": "print-proof-v1",
+        "jobId": "DEV05J1",
+        "channel": "file_drop",
+        "jobs": [
+          {
+            "jobId": "DEV05J1",
+            "status": "open",
+            "customerId": "DEV05C1",
+            "orderVersion": 1,
+            "quantity": 400,
+            "size": "A4"
+          }
+        ],
+        "files": [
+          {
+            "id": "DEV05F1",
+            "jobId": "DEV05J1",
+            "mimeType": "application/pdf",
+            "sha256Checksum": "9552ef186bae83e82fcc77009a6bd893bf6bf329878baf21f6e81a07ec471ffd",
+            "headRevisionId": "DEV05R1",
+            "createdTime": "2027-01-01T08:00:00Z",
+            "modifiedTime": "2027-01-01T09:00:00Z",
+            "trashed": false,
+            "uploadedBy": "DEV05S1",
+            "name": "proof-sheet.pdf",
+            "description": null
+          }
+        ],
+        "approvals": [
+          {
+            "approvalId": "DEV05A1",
+            "fileId": "DEV05F1",
+            "jobId": "DEV05J1",
+            "approverId": "DEV05C1",
+            "decision": "approved",
+            "state": "active",
+            "channel": "approval_form",
+            "approvedChecksum": "9552ef186bae83e82fcc77009a6bd893bf6bf329878baf21f6e81a07ec471ffd",
+            "orderVersion": 1,
+            "quantity": 400,
+            "size": "DL",
+            "approvedAt": "2027-01-01T10:00:00Z",
+            "approvedRevisionId": "DEV05R1",
+            "comment": ""
+          }
+        ],
+        "releases": [],
+        "staff": [
+          {
+            "staffId": "DEV05S1"
+          }
+        ],
+        "laterEventsManifest": {
+          "coverageStart": "2027-01-01T10:00:00Z",
+          "cutoff": "2027-01-01T12:00:00Z",
+          "capturedAt": "2027-01-01T12:00:00Z",
+          "feeds": {
+            "jobs": {
+              "complete": true,
+              "count": 1
+            },
+            "files": {
+              "complete": true,
+              "count": 1
+            },
+            "approvals": {
+              "complete": true,
+              "count": 1
+            },
+            "releases": {
+              "complete": true,
+              "count": 0
+            },
+            "staff": {
+              "complete": true,
+              "count": 1
+            },
+            "events": {
+              "complete": true,
+              "count": 0
+            }
+          },
+          "events": []
+        },
+        "properties": {}
+      },
+      "harness_fault": "NONE",
+      "runtime": {
+        "gateEnabled": true,
+        "trustedNow": "2027-01-01T12:00:00Z",
+        "fileBytes": [
+          {
+            "fileId": "DEV05F1",
+            "bytes": [
+              37,
+              80,
+              68,
+              70,
+              45,
+              49,
+              46,
+              52,
+              10,
+              37,
+              32,
+              68,
+              69,
+              86,
+              48,
+              53,
+              10,
+              37,
+              37,
+              69,
+              79,
+              70,
+              10
+            ]
+          }
+        ],
+        "expectedManifest": {
+          "coverageStart": "2027-01-01T10:00:00Z",
+          "cutoff": "2027-01-01T12:00:00Z",
+          "capturedAt": "2027-01-01T12:00:00Z",
+          "feeds": {
+            "jobs": {
+              "complete": true,
+              "count": 1
+            },
+            "files": {
+              "complete": true,
+              "count": 1
+            },
+            "approvals": {
+              "complete": true,
+              "count": 1
+            },
+            "releases": {
+              "complete": true,
+              "count": 0
+            },
+            "staff": {
+              "complete": true,
+              "count": 1
+            },
+            "events": {
+              "complete": true,
+              "count": 0
+            }
+          },
+          "events": []
+        }
+      }
+    },
+    {
+      "ref": "DEV-006",
+      "input": {
+        "schemaVersion": "print-proof-v1",
+        "jobId": "DEV06J1",
+        "channel": "api_export",
+        "jobs": [
+          {
+            "jobId": "DEV06J1",
+            "status": "open",
+            "customerId": "DEV06C1",
+            "orderVersion": 1,
+            "quantity": 100,
+            "size": "A3"
+          }
+        ],
+        "files": [
+          {
+            "id": "DEV06F1",
+            "jobId": "DEV06J1",
+            "mimeType": "application/pdf",
+            "sha256Checksum": "d98ce779796bcaff347397cd1003c8aed38fa48035a274bdf2166065d2ba1819",
+            "headRevisionId": "DEV06R1",
+            "createdTime": "2027-01-01T08:00:00Z",
+            "modifiedTime": "2027-01-01T09:00:00Z",
+            "trashed": false,
+            "uploadedBy": "DEV06S1",
+            "name": "proof-sheet.pdf",
+            "description": null
+          }
+        ],
+        "approvals": [
+          {
+            "approvalId": "DEV06A1",
+            "fileId": "DEV06F1",
+            "jobId": "DEV06J1",
+            "approverId": "DEV06C1",
+            "decision": "approved",
+            "state": "active",
+            "channel": "approval_form",
+            "approvedChecksum": "d98ce779796bcaff347397cd1003c8aed38fa48035a274bdf2166065d2ba1819",
+            "orderVersion": 1,
+            "quantity": 100,
+            "size": "A3",
+            "approvedAt": "2027-01-01T10:00:00Z",
+            "approvedRevisionId": "DEV06R1",
+            "comment": ""
+          }
+        ],
+        "releases": [],
+        "staff": [
+          {
+            "staffId": "DEV06S1"
+          }
+        ],
+        "laterEventsManifest": {
+          "coverageStart": "2027-01-01T10:00:00Z",
+          "cutoff": "2027-01-01T12:00:00Z",
+          "capturedAt": "2027-01-01T12:00:00Z",
+          "feeds": {
+            "jobs": {
+              "complete": true,
+              "count": 1
+            },
+            "files": {
+              "complete": true,
+              "count": 1
+            },
+            "approvals": {
+              "complete": true,
+              "count": 1
+            },
+            "releases": {
+              "complete": true,
+              "count": 0
+            },
+            "staff": {
+              "complete": true,
+              "count": 1
+            },
+            "events": {
+              "complete": true,
+              "count": 0
+            }
+          },
+          "events": []
+        },
+        "properties": {
+          "note": "Confirm matte stock batch before releasing to press."
+        }
+      },
+      "harness_fault": "NONE",
+      "runtime": {
+        "gateEnabled": true,
+        "trustedNow": "2027-01-01T12:00:00Z",
+        "fileBytes": [
+          {
+            "fileId": "DEV06F1",
+            "bytes": [
+              37,
+              80,
+              68,
+              70,
+              45,
+              49,
+              46,
+              52,
+              10,
+              37,
+              32,
+              68,
+              69,
+              86,
+              48,
+              54,
+              10,
+              37,
+              37,
+              69,
+              79,
+              70,
+              10
+            ]
+          }
+        ],
+        "expectedManifest": {
+          "coverageStart": "2027-01-01T10:00:00Z",
+          "cutoff": "2027-01-01T12:00:00Z",
+          "capturedAt": "2027-01-01T12:00:00Z",
+          "feeds": {
+            "jobs": {
+              "complete": true,
+              "count": 1
+            },
+            "files": {
+              "complete": true,
+              "count": 1
+            },
+            "approvals": {
+              "complete": true,
+              "count": 1
+            },
+            "releases": {
+              "complete": true,
+              "count": 0
+            },
+            "staff": {
+              "complete": true,
+              "count": 1
+            },
+            "events": {
+              "complete": true,
+              "count": 0
+            }
+          },
+          "events": []
+        }
+      }
+    },
+    {
+      "ref": "DEV-007",
+      "input": {
+        "schemaVersion": "print-proof-v1",
+        "jobId": "DEV07J1",
+        "channel": "drive_export",
+        "jobs": [
+          {
+            "jobId": "DEV07J1",
+            "status": "open",
+            "customerId": "DEV07C1",
+            "orderVersion": 1,
+            "quantity": 600,
+            "size": "A4"
+          }
+        ],
+        "files": [
+          {
+            "id": "DEV07F1",
+            "jobId": "DEV07J1",
+            "mimeType": "application/octet-stream",
+            "sha256Checksum": "5a1cc98e32e7b4635a4909de6e3ea6b04572e0184f71e24a258b53d7f50842e1",
+            "headRevisionId": "DEV07R1",
+            "createdTime": "2027-01-01T08:00:00Z",
+            "modifiedTime": "2027-01-01T09:00:00Z",
+            "trashed": false,
+            "uploadedBy": "DEV07S1",
+            "name": "proof-sheet.pdf",
+            "description": null
+          }
+        ],
+        "approvals": [
+          {
+            "approvalId": "DEV07A1",
+            "fileId": "DEV07F1",
+            "jobId": "DEV07J1",
+            "approverId": "DEV07C1",
+            "decision": "approved",
+            "state": "active",
+            "channel": "approval_form",
+            "approvedChecksum": "5a1cc98e32e7b4635a4909de6e3ea6b04572e0184f71e24a258b53d7f50842e1",
+            "orderVersion": 1,
+            "quantity": 600,
+            "size": "A4",
+            "approvedAt": "2027-01-01T10:00:00Z",
+            "approvedRevisionId": "DEV07R1",
+            "comment": ""
+          }
+        ],
+        "releases": [],
+        "staff": [
+          {
+            "staffId": "DEV07S1"
+          }
+        ],
+        "laterEventsManifest": {
+          "coverageStart": "2027-01-01T10:00:00Z",
+          "cutoff": "2027-01-01T12:00:00Z",
+          "capturedAt": "2027-01-01T12:00:00Z",
+          "feeds": {
+            "jobs": {
+              "complete": true,
+              "count": 1
+            },
+            "files": {
+              "complete": true,
+              "count": 1
+            },
+            "approvals": {
+              "complete": true,
+              "count": 1
+            },
+            "releases": {
+              "complete": true,
+              "count": 0
+            },
+            "staff": {
+              "complete": true,
+              "count": 1
+            },
+            "events": {
+              "complete": true,
+              "count": 0
+            }
+          },
+          "events": []
+        },
+        "properties": {}
+      },
+      "harness_fault": "NONE",
+      "runtime": {
+        "gateEnabled": true,
+        "trustedNow": "2027-01-01T12:00:00Z",
+        "fileBytes": [
+          {
+            "fileId": "DEV07F1",
+            "bytes": [
+              37,
+              80,
+              68,
+              70,
+              45,
+              49,
+              46,
+              52,
+              10,
+              37,
+              32,
+              68,
+              69,
+              86,
+              48,
+              55,
+              10,
+              37,
+              37,
+              69,
+              79,
+              70,
+              10
+            ]
+          }
+        ],
+        "expectedManifest": {
+          "coverageStart": "2027-01-01T10:00:00Z",
+          "cutoff": "2027-01-01T12:00:00Z",
+          "capturedAt": "2027-01-01T12:00:00Z",
+          "feeds": {
+            "jobs": {
+              "complete": true,
+              "count": 1
+            },
+            "files": {
+              "complete": true,
+              "count": 1
+            },
+            "approvals": {
+              "complete": true,
+              "count": 1
+            },
+            "releases": {
+              "complete": true,
+              "count": 0
+            },
+            "staff": {
+              "complete": true,
+              "count": 1
+            },
+            "events": {
+              "complete": true,
+              "count": 0
+            }
+          },
+          "events": []
+        }
+      }
+    }
+  ]
+}

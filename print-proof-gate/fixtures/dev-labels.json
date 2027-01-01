@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "print-proof-v1",
+  "labels": [
+    {
+      "ref": "DEV-001",
+      "category": "CLEAN",
+      "clean_control": true,
+      "expected": {
+        "status": "READY_FOR_PRINT_RELEASE_SIGNOFF",
+        "reasons": []
+      },
+      "rationale": "Clean drive_export A4 control (qty 250). Recomputed SHA-256 677c3f6d6c15f3f6a8bcea673b7f8c737521b95574bca1d386b5a09073ce4d86 matches file and approval checksums; timestamps 08:00Z <= 09:00Z < 10:00Z <= 12:00Z; approver DEV01C1 != uploader DEV01S1."
+    },
+    {
+      "ref": "DEV-002",
+      "category": "CLEAN",
+      "clean_control": true,
+      "expected": {
+        "status": "READY_FOR_PRINT_RELEASE_SIGNOFF",
+        "reasons": []
+      },
+      "rationale": "Clean file_drop A5 control (orderVersion 2, qty 1200). SHA-256 e7ca2a8afc180c34dd162d66eee544337c500c0bc0b7596dbda907ed1e3a8305 matches; valid ordering 07:15Z <= 08:45Z < 09:30Z <= 12:00Z."
+    },
+    {
+      "ref": "DEV-003",
+      "category": "CLEAN",
+      "clean_control": true,
+      "expected": {
+        "status": "READY_FOR_PRINT_RELEASE_SIGNOFF",
+        "reasons": []
+      },
+      "rationale": "Clean api_export DL control (orderVersion 3, qty 750). SHA-256 f70ef2f0ec944ab50cb694ed9d4d19e65053ae7ac4d35dc09d7509fb84aa06e3 matches; valid ordering 06:00Z <= 07:30Z < 11:00Z <= 12:00Z."
+    },
+    {
+      "ref": "DEV-004",
+      "category": "JOB_CARDINALITY",
+      "clean_control": false,
+      "expected": {
+        "status": "HOLD_PROOF_REVIEW",
+        "reasons": [
+          "JOB_NOT_OPEN"
+        ]
+      },
+      "rationale": "Target job status is completed instead of open; all other checks pass."
+    },
+    {
+      "ref": "DEV-005",
+      "category": "ORDER_MATCH",
+      "clean_control": false,
+      "expected": {
+        "status": "HOLD_PROOF_REVIEW",
+        "reasons": [
+          "SIZE_MISMATCH"
+        ]
+      },
+      "rationale": "Job size A4 differs from approval size DL; all other checks pass."
+    },
+    {
+      "ref": "DEV-006",
+      "category": "HELD_TEXT",
+      "clean_control": false,
+      "expected": {
+        "status": "HOLD_PROOF_REVIEW",
+        "reasons": [
+          "HELD_TEXT"
+        ]
+      },
+      "rationale": "properties.note contains non-blank free text and holds for human review."
+    },
+    {
+      "ref": "DEV-007",
+      "category": "FILE_IDENTITY",
+      "clean_control": false,
+      "expected": {
+        "status": "HOLD_PROOF_REVIEW",
+        "reasons": [
+          "MIME_UNSUPPORTED"
+        ]
+      },
+      "rationale": "File mimeType is application/octet-stream instead of application/pdf."
+    }
+  ]
+}

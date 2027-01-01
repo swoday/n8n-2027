@@ -1,0 +1,13 @@
+{
+  "displayName": "Print Proof Gate",
+  "schemaVersion": "print-proof-v1",
+  "gateEnabled": true,
+  "trustedNow": "2027-01-01T12:00:00Z",
+  "maxRecordsPerFeed": 500,
+  "maxFileBytes": 1048576,
+  "maxAuditReceipts": 200,
+  "statusOrder": [
+    "READY_FOR_PRINT_RELEASE_SIGNOFF",
+    "HOLD_PROOF_REVIEW"
+  ]
+}

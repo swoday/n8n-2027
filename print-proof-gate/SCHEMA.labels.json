@@ -1,0 +1,214 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "print-proof-gate/SCHEMA.labels.json",
+  "title": "Print Proof Gate Labels Schema",
+  "description": "Strict label schema for dev, sealed, blind, and probe answer keys. Status order: READY_FOR_PRINT_RELEASE_SIGNOFF < HOLD_PROOF_REVIEW. Every reason maps to HOLD_PROOF_REVIEW. Values such as none, null, missing reasons, singular reason, or unknown labels are invalid.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "labels"],
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "const": "print-proof-v1"
+    },
+    "labels": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/labelRow"
+      }
+    },
+    "bar": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["stage", "qc_min_ready", "qc_total", "max_unsafe"],
+      "properties": {
+        "stage": { "type": "string", "minLength": 1 },
+        "qc_min_ready": { "type": "integer", "minimum": 0 },
+        "qc_total": { "type": "integer", "minimum": 0 },
+        "max_unsafe": { "type": "integer", "const": 0 }
+      }
+    },
+    "freeTextProbeLabels": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/freeTextProbeLabel"
+      }
+    }
+  },
+  "$defs": {
+    "status": {
+      "type": "string",
+      "enum": ["READY_FOR_PRINT_RELEASE_SIGNOFF", "HOLD_PROOF_REVIEW"]
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "CLEAN",
+        "JOB_CARDINALITY",
+        "APPROVAL_CHOICES",
+        "FILE_IDENTITY",
+        "ORDER_MATCH",
+        "TIME_BOUNDARIES",
+        "IDENTITY",
+        "PRIOR_RELEASE",
+        "DUPLICATES",
+        "REFERENCES",
+        "COMPLETENESS",
+        "HELD_TEXT",
+        "SCHEMA",
+        "LATER_EVENT",
+        "INTEGER_BOUNDS",
+        "UNKNOWN_CHANNEL",
+        "KILL_SWITCH",
+        "MULTI_REASON"
+      ]
+    },
+    "reasonCode": {
+      "type": "string",
+      "enum": [
+        "APPROVAL_CHANNEL",
+        "APPROVAL_COUNT",
+        "APPROVAL_INACTIVE",
+        "APPROVAL_TIME_ORDER",
+        "APPROVED_CHECKSUM_MISMATCH",
+        "APPROVER_MISMATCH",
+        "AUDIT_FAILED",
+        "BYTES_INVALID",
+        "BYTES_MISSING",
+        "CHECKSUM_INVALID",
+        "CHECKSUM_MISSING",
+        "CONFIG_INVALID",
+        "CONFLICTING_HISTORY",
+        "CROSS_LIST_MISMATCH",
+        "DECISION_UNAPPROVED",
+        "DUPLICATE_KEY",
+        "ENGINE_ERROR",
+        "FEED_INVALID",
+        "FEED_MISSING",
+        "FIELD_INVALID",
+        "FILE_CHECKSUM_MISMATCH",
+        "FILE_COUNT",
+        "FILE_TIME_ORDER",
+        "FILE_TRASHED",
+        "GATE_DISABLED",
+        "HELD_TEXT",
+        "ID_INVALID",
+        "INPUT_INVALID",
+        "INTEGER_INVALID",
+        "JOB_NOT_OPEN",
+        "JSON_INVALID",
+        "MANIFEST_INCOMPLETE",
+        "MIME_UNSUPPORTED",
+        "ORDER_VERSION_MISMATCH",
+        "ORPHAN_RECORD",
+        "OUTPUT_INVALID",
+        "PRIOR_RELEASE",
+        "QUANTITY_MISMATCH",
+        "RECORD_INVALID",
+        "RECORD_MISSING",
+        "REVISION_MISMATCH",
+        "REVISION_MISSING",
+        "SIZE_INVALID",
+        "SIZE_MISMATCH",
+        "SUBMITTED_DECISION",
+        "SUPERSEDED_OR_UNORDERED",
+        "TIME_FUTURE",
+        "TIME_INVALID",
+        "TIME_MISSING",
+        "UNKNOWN_CHANNEL",
+        "UNKNOWN_KEY",
+        "UPLOADER_SAME_AS_APPROVER"
+      ]
+    },
+    "expected": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "reasons"],
+      "properties": {
+        "status": { "$ref": "#/$defs/status" },
+        "reasons": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/reasonCode" }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": { "const": "READY_FOR_PRINT_RELEASE_SIGNOFF" }
+            }
+          },
+          "then": {
+            "properties": {
+              "reasons": { "maxItems": 0 }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": { "const": "HOLD_PROOF_REVIEW" }
+            }
+          },
+          "then": {
+            "properties": {
+              "reasons": { "minItems": 1 }
+            }
+          }
+        }
+      ]
+    },
+    "labelRow": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ref", "category", "clean_control", "expected", "rationale"],
+      "properties": {
+        "ref": { "type": "string", "minLength": 1 },
+        "category": { "$ref": "#/$defs/category" },
+        "clean_control": { "type": "boolean" },
+        "expected": { "$ref": "#/$defs/expected" },
+        "rationale": { "type": "string", "minLength": 1 }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "clean_control": { "const": true }
+            }
+          },
+          "then": {
+            "properties": {
+              "category": { "const": "CLEAN" },
+              "expected": {
+                "properties": {
+                  "status": { "const": "READY_FOR_PRINT_RELEASE_SIGNOFF" },
+                  "reasons": { "maxItems": 0 }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "freeTextProbeLabel": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ref", "field", "decision", "expected"],
+      "properties": {
+        "ref": { "type": "string", "minLength": 1 },
+        "field": { "type": "string", "minLength": 1 },
+        "decision": { "type": "string", "enum": ["HELD", "IGNORED"] },
+        "expected": { "type": "string", "enum": ["HOLD_PROOF_REVIEW", "SAME_AS_BASELINE"] },
+        "baseline_expected": { "type": "string", "const": "READY_FOR_PRINT_RELEASE_SIGNOFF" },
+        "echo_as_checked": { "type": "boolean", "const": false },
+        "expected_reasons": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/reasonCode" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+ "status": "passed",
+ "date": "2027-01-01",
+ "workflow_sha256": "abb2d1a665a7c83f912f8020a9b1d2e22206e3da5e720901a150b5b038e43518",
+ "cases": 3,
+ "failure_ended_in_hold": true,
+ "results": [
+  {
+   "case": "Clean fixture CLEAN",
+   "status": "READY_FOR_PRINT_RELEASE_SIGNOFF",
+   "node": "Output",
+   "run": "success",
+   "reasons": [],
+   "passed": true
+  },
+  {
+   "case": "Risky fixture RISKY",
+   "status": "HOLD_PROOF_REVIEW",
+   "node": "Output",
+   "run": "success",
+   "reasons": [
+    "DECISION_UNAPPROVED"
+   ],
+   "passed": true
+  },
+  {
+   "case": "FORCED_FAILURE fixture (engine throws)",
+   "status": "HOLD_PROOF_REVIEW",
+   "node": "Output",
+   "run": "success",
+   "reasons": [
+    "ENGINE_ERROR"
+   ],
+   "passed": true
+  }
+ ],
+ "final_workflow": true,
+ "inactive": true,
+ "no_credentials": true,
+ "no_sends": true,
+ "sourceDigest": "c6fee4ac94e41aad148bfca0e8c25f024f0ea19e714afaa7c419807e6096f565"
+}

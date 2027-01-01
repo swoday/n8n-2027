@@ -1,0 +1,160 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "print-proof-gate/SCHEMA.runtime.json",
+  "title": "Print Proof Gate Trusted Runtime Schema",
+  "description": "Separate trusted runtime companion supplied by config, harness, or the editable synthetic workflow runtime node. Caller payload cannot populate these fields.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "gateEnabled",
+    "trustedNow",
+    "fileBytes",
+    "expectedManifest",
+    "ref",
+    "sourceDigest",
+    "configDigest",
+    "harnessFault",
+    "previousHash"
+  ],
+  "properties": {
+    "gateEnabled": {
+      "type": "boolean",
+      "description": "Explicit kill switch. Missing, malformed, or false holds with GATE_DISABLED."
+    },
+    "trustedNow": {
+      "$ref": "#/$defs/isoTimestamp",
+      "description": "Trusted reference clock supplied outside the caller payload."
+    },
+    "fileBytes": {
+      "type": "array",
+      "maxItems": 500,
+      "description": "Exact raw file bytes keyed by unique canonical fileId.",
+      "items": {
+        "$ref": "#/$defs/fileBytesEntry"
+      }
+    },
+    "expectedManifest": {
+      "$ref": "#/$defs/laterEventsManifest",
+      "description": "Independently pinned manifest attestation from the trusted fixture catalog."
+    },
+    "ref": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Case or run reference identifier."
+    },
+    "sourceDigest": {
+      "$ref": "#/$defs/sha256Hex"
+    },
+    "configDigest": {
+      "$ref": "#/$defs/sha256Hex"
+    },
+    "harnessFault": {
+      "type": "string",
+      "enum": ["NONE", "ENGINE_THROW", "OUTPUT_TAMPER", "AUDIT_FAIL"]
+    },
+    "previousHash": {
+      "oneOf": [
+        { "type": "null" },
+        { "$ref": "#/$defs/sha256Hex" }
+      ]
+    }
+  },
+  "$defs": {
+    "asciiId": {
+      "type": "string",
+      "pattern": "^[ \\t]*[A-Za-z][A-Za-z0-9_-]{0,63}[ \\t]*$"
+    },
+    "sha256Hex": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "isoTimestamp": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(?:\\.[0-9]{1,3})?(?:Z|[+-][0-9]{2}:[0-9]{2})$"
+    },
+    "fileBytesEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["fileId", "bytes"],
+      "properties": {
+        "fileId": { "$ref": "#/$defs/asciiId" },
+        "bytes": {
+          "type": "array",
+          "maxItems": 1048576,
+          "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 255
+          }
+        }
+      }
+    },
+    "feedCoverage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["complete", "count"],
+      "properties": {
+        "complete": { "type": "boolean" },
+        "count": { "type": "integer", "minimum": 0, "maximum": 500 }
+      }
+    },
+    "journalEvent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "eventId",
+        "jobId",
+        "kind",
+        "recordId",
+        "status",
+        "startedAt",
+        "createdTime",
+        "modifiedTime"
+      ],
+      "properties": {
+        "eventId": { "$ref": "#/$defs/asciiId" },
+        "jobId": { "$ref": "#/$defs/asciiId" },
+        "kind": {
+          "type": "string",
+          "enum": ["file", "approval", "release", "order_change"]
+        },
+        "recordId": { "$ref": "#/$defs/asciiId" },
+        "status": {
+          "type": "string",
+          "enum": ["draft", "active", "completed", "cancelled", "voided"]
+        },
+        "startedAt": { "$ref": "#/$defs/isoTimestamp" },
+        "createdTime": { "$ref": "#/$defs/isoTimestamp" },
+        "modifiedTime": { "$ref": "#/$defs/isoTimestamp" }
+      }
+    },
+    "laterEventsManifest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["coverageStart", "cutoff", "capturedAt", "feeds", "events"],
+      "properties": {
+        "coverageStart": { "$ref": "#/$defs/isoTimestamp" },
+        "cutoff": { "$ref": "#/$defs/isoTimestamp" },
+        "capturedAt": { "$ref": "#/$defs/isoTimestamp" },
+        "feeds": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["jobs", "files", "approvals", "releases", "staff", "events"],
+          "properties": {
+            "jobs": { "$ref": "#/$defs/feedCoverage" },
+            "files": { "$ref": "#/$defs/feedCoverage" },
+            "approvals": { "$ref": "#/$defs/feedCoverage" },
+            "releases": { "$ref": "#/$defs/feedCoverage" },
+            "staff": { "$ref": "#/$defs/feedCoverage" },
+            "events": { "$ref": "#/$defs/feedCoverage" }
+          }
+        },
+        "events": {
+          "type": "array",
+          "maxItems": 500,
+          "items": { "$ref": "#/$defs/journalEvent" }
+        }
+      }
+    }
+  }
+}

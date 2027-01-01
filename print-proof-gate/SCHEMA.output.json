@@ -1,0 +1,219 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "print-proof-gate/SCHEMA.output.json",
+  "title": "Print Proof Gate Output Schema",
+  "description": "Output contract for Print Proof Gate. READY_FOR_PRINT_RELEASE_SIGNOFF requires reasons [] and a bounded proposal object; HOLD_PROOF_REVIEW requires at least one unique ASCII-sorted reason and proposal null.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "jobId", "status", "reasons", "proposal", "audit"],
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "const": "print-proof-v1"
+    },
+    "jobId": {
+      "type": ["string", "null"]
+    },
+    "status": {
+      "type": "string",
+      "enum": ["READY_FOR_PRINT_RELEASE_SIGNOFF", "HOLD_PROOF_REVIEW"]
+    },
+    "reasons": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/reasonCode"
+      }
+    },
+    "proposal": {
+      "oneOf": [
+        { "type": "null" },
+        { "$ref": "#/$defs/proposal" }
+      ]
+    },
+    "audit": {
+      "oneOf": [
+        { "type": "null" },
+        { "$ref": "#/$defs/auditReceipt" }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": { "const": "READY_FOR_PRINT_RELEASE_SIGNOFF" }
+        }
+      },
+      "then": {
+        "properties": {
+          "reasons": { "maxItems": 0 },
+          "proposal": { "$ref": "#/$defs/proposal" },
+          "audit": { "$ref": "#/$defs/auditReceipt" }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": { "const": "HOLD_PROOF_REVIEW" }
+        }
+      },
+      "then": {
+        "properties": {
+          "reasons": { "minItems": 1 },
+          "proposal": { "type": "null" }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "reasonCode": {
+      "type": "string",
+      "enum": [
+        "APPROVAL_CHANNEL",
+        "APPROVAL_COUNT",
+        "APPROVAL_INACTIVE",
+        "APPROVAL_TIME_ORDER",
+        "APPROVED_CHECKSUM_MISMATCH",
+        "APPROVER_MISMATCH",
+        "AUDIT_FAILED",
+        "BYTES_INVALID",
+        "BYTES_MISSING",
+        "CHECKSUM_INVALID",
+        "CHECKSUM_MISSING",
+        "CONFIG_INVALID",
+        "CONFLICTING_HISTORY",
+        "CROSS_LIST_MISMATCH",
+        "DECISION_UNAPPROVED",
+        "DUPLICATE_KEY",
+        "ENGINE_ERROR",
+        "FEED_INVALID",
+        "FEED_MISSING",
+        "FIELD_INVALID",
+        "FILE_CHECKSUM_MISMATCH",
+        "FILE_COUNT",
+        "FILE_TIME_ORDER",
+        "FILE_TRASHED",
+        "GATE_DISABLED",
+        "HELD_TEXT",
+        "ID_INVALID",
+        "INPUT_INVALID",
+        "INTEGER_INVALID",
+        "JOB_NOT_OPEN",
+        "JSON_INVALID",
+        "MANIFEST_INCOMPLETE",
+        "MIME_UNSUPPORTED",
+        "ORDER_VERSION_MISMATCH",
+        "ORPHAN_RECORD",
+        "OUTPUT_INVALID",
+        "PRIOR_RELEASE",
+        "QUANTITY_MISMATCH",
+        "RECORD_INVALID",
+        "RECORD_MISSING",
+        "REVISION_MISMATCH",
+        "REVISION_MISSING",
+        "SIZE_INVALID",
+        "SIZE_MISMATCH",
+        "SUBMITTED_DECISION",
+        "SUPERSEDED_OR_UNORDERED",
+        "TIME_FUTURE",
+        "TIME_INVALID",
+        "TIME_MISSING",
+        "UNKNOWN_CHANNEL",
+        "UNKNOWN_KEY",
+        "UPLOADER_SAME_AS_APPROVER"
+      ]
+    },
+    "proposal": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "jobId",
+        "fileId",
+        "checksum",
+        "revisionId",
+        "orderVersion",
+        "quantity",
+        "size",
+        "notice"
+      ],
+      "properties": {
+        "jobId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,63}$"
+        },
+        "fileId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,63}$"
+        },
+        "checksum": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "revisionId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,63}$"
+        },
+        "orderVersion": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "quantity": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "size": {
+          "type": "string",
+          "enum": ["A3", "A4", "A5", "DL", "business_card_85x55"]
+        },
+        "notice": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "auditReceipt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ref",
+        "status",
+        "reasons",
+        "gateEnabled",
+        "trustedNow",
+        "inputHash",
+        "configDigest",
+        "sourceDigest",
+        "outputHash",
+        "previousHash",
+        "receiptHash"
+      ],
+      "properties": {
+        "ref": { "type": "string", "minLength": 1 },
+        "status": {
+          "type": "string",
+          "enum": ["READY_FOR_PRINT_RELEASE_SIGNOFF", "HOLD_PROOF_REVIEW"]
+        },
+        "reasons": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/reasonCode" }
+        },
+        "gateEnabled": { "type": ["boolean", "null"] },
+        "trustedNow": { "type": ["string", "null"] },
+        "inputHash": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "configDigest": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "sourceDigest": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "outputHash": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "previousHash": {
+          "type": ["string", "null"],
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "receiptHash": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+      }
+    }
+  }
+}

@@ -1,0 +1,3 @@
+'use strict';
+const test=require('node:test'),assert=require('node:assert/strict'),path=require('node:path'),{clean,run}=require('./helpers'),D=require('../scripts/source-digest');
+test('twelve independently written varied print-job envelopes',()=>{const rows=Array.from({length:12},(_,i)=>clean(i)),results=rows.map(run),ready=results.filter(r=>r.status==='READY_FOR_PRINT_RELEASE_SIGNOFF').length;assert.equal(ready,12);D.save(path.join(D.root,'evidence/clean-smoke.json'),{...D.metadata('synthetic_usefulness_smoke',true),total:12,proposal_ready:ready,held:12-ready,actual_releases:0,job_types:['menus','business cards','posters','flyers']});});

@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "print-proof-gate/SCHEMA.cases.json",
+  "title": "Print Proof Gate Evaluation Cases Schema",
+  "description": "Case collection schema for dev, sealed, blind, and probe inputs. Rows never contain category, clean_control, expected labels, or rationale.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "cases"],
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "const": "print-proof-v1"
+    },
+    "cases": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/caseRow"
+      }
+    },
+    "freeTextProbes": {
+      "type": "array",
+      "description": "Optional companion free-text probe rows for reviewer probe suites.",
+      "items": {
+        "$ref": "#/$defs/freeTextProbeInput"
+      }
+    }
+  },
+  "$defs": {
+    "caseRow": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ref", "input", "harness_fault"],
+      "properties": {
+        "ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "input": {
+          "description": "Complete envelope object matching SCHEMA.json, raw JSON string when exact syntax or integer literals above 2^53-1 must be preserved before parsing, or deliberately invalid root value for INPUT_INVALID tests."
+        },
+        "harness_fault": {
+          "type": "string",
+          "enum": ["NONE", "ENGINE_THROW", "OUTPUT_TAMPER", "AUDIT_FAIL"]
+        },
+        "runtime": {
+          "$ref": "#/$defs/runtimeCompanion",
+          "description": "Optional trusted fixture-catalog runtime companion supplied separately from caller input."
+        }
+      }
+    },
+    "runtimeCompanion": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "gateEnabled": {
+          "description": "Trusted switch state for this fixture; intentionally omitted or malformed only in kill-switch test cases."
+        },
+        "trustedNow": {
+          "type": "string"
+        },
+        "fileBytes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["fileId", "bytes"],
+            "properties": {
+              "fileId": { "type": "string" },
+              "bytes": {
+                "type": "array",
+                "items": { "type": "integer", "minimum": 0, "maximum": 255 }
+              }
+            }
+          }
+        },
+        "expectedManifest": {
+          "type": ["object", "null"]
+        }
+      }
+    },
+    "freeTextProbeInput": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ref", "field", "baseline", "input", "risky"],
+      "properties": {
+        "ref": { "type": "string", "minLength": 1 },
+        "field": { "type": "string", "minLength": 1 },
+        "baseline": { "type": "object" },
+        "input": { "type": "object" },
+        "risky": { "type": "string", "minLength": 1 },
+        "runtime": { "$ref": "#/$defs/runtimeCompanion" }
+      }
+    }
+  }
+}

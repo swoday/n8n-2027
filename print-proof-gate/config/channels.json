@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "print-proof-v1",
+  "intakeChannels": [
+    {
+      "id": "drive_export",
+      "entryNode": "Entry",
+      "allowedForReady": true,
+      "description": "Synthetic Drive-shaped export package routed through the shared Entry node and identical checks."
+    },
+    {
+      "id": "file_drop",
+      "entryNode": "Entry",
+      "allowedForReady": true,
+      "description": "Synthetic local file-drop export package routed through the shared Entry node and identical checks."
+    },
+    {
+      "id": "api_export",
+      "entryNode": "Entry",
+      "allowedForReady": true,
+      "description": "Synthetic API export package routed through the shared Entry node and identical checks."
+    }
+  ],
+  "approvalChannels": [
+    "approval_form",
+    "email_export",
+    "chat_export",
+    "other"
+  ],
+  "readyAllowedApprovalChannels": [
+    "approval_form"
+  ]
+}
